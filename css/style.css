@@ -153,22 +153,128 @@ html {
   font-size: 16px;
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
-}
-
-body {
-  font-family: var(--font);
-  font-size: var(--text-base);
-  color: var(--text-primary);
+  isolation: isolate;
+  --flag-watermark-top: 35%;
+  --flag-watermark-right: 3vw;
+  --flag-watermark-left: auto;
+  --flag-watermark-width: min(56vw, 680px);
+  --flag-watermark-opacity: 0.075;
+  --chakra-watermark-opacity: 0.24;
   background: var(--bg-base);
   background-image:
     radial-gradient(ellipse 80% 60% at 20% 10%, var(--bg-gradient-1) 0%, transparent 60%),
     radial-gradient(ellipse 60% 50% at 80% 90%, var(--bg-gradient-2) 0%, transparent 55%),
     radial-gradient(ellipse 50% 40% at 50% 50%, var(--bg-gradient-3) 0%, transparent 70%);
   background-attachment: fixed;
+}
+
+html[data-theme="dark"] {
+  --flag-watermark-opacity: 0.095;
+  --chakra-watermark-opacity: 0.3;
+}
+
+html::before,
+html::after {
+  content: "";
+  position: fixed;
+  z-index: 0;
+  top: var(--flag-watermark-top);
+  right: var(--flag-watermark-right);
+  left: var(--flag-watermark-left);
+  width: var(--flag-watermark-width);
+  aspect-ratio: 3 / 2;
+  pointer-events: none;
+}
+
+html::before {
+  background: url("../images/flag-watermark.svg") center / contain no-repeat;
+  opacity: var(--flag-watermark-opacity);
+}
+
+html::after {
+  background: url("../images/ashoka-chakra-watermark.svg") center / contain no-repeat;
+  opacity: var(--chakra-watermark-opacity);
+}
+
+html[data-theme="dark"]::after { filter: brightness(2); }
+
+body {
+  position: relative;
+  z-index: 1;
+  font-family: var(--font);
+  font-size: var(--text-base);
+  color: var(--text-primary);
+  background: transparent;
   min-height: 100vh;
   line-height: 1.6;
   transition: background-color var(--trans-slow), color var(--trans-slow);
   -webkit-font-smoothing: antialiased;
+}
+
+html:has(body[data-page-title="Practice Tests"]) {
+  --flag-watermark-top: 19%;
+  --flag-watermark-right: 5vw;
+  --flag-watermark-width: min(58vw, 680px);
+}
+
+html:has(body[data-page-title="Subject"]) {
+  --flag-watermark-top: 31%;
+  --flag-watermark-right: 4vw;
+}
+
+html:has(body[data-page-title="Exam"]) {
+  --flag-watermark-top: 57%;
+  --flag-watermark-right: auto;
+  --flag-watermark-left: 3vw;
+  --flag-watermark-width: min(51vw, 660px);
+}
+:root[data-theme="dark"]:has(body[data-page-title="Exam"]) {
+  --flag-watermark-opacity: 0.1;
+  --chakra-watermark-opacity: 0.34;
+}
+
+html:has(body[data-page-title="Revision Materials"]) {
+  --flag-watermark-top: 15%;
+  --flag-watermark-right: 4vw;
+  --flag-watermark-width: min(58vw, 640px);
+}
+:root[data-theme="dark"]:has(body[data-page-title="Revision Materials"]) {
+  --flag-watermark-opacity: 0.1;
+  --chakra-watermark-opacity: 0.34;
+}
+
+html:has(body[data-page-title="Result"]) {
+  --flag-watermark-opacity: 0.075;
+}
+:root[data-theme="dark"]:has(body[data-page-title="Result"]) {
+  --flag-watermark-opacity: 0.1;
+  --chakra-watermark-opacity: 0.34;
+}
+
+@media (max-width: 640px) {
+  html {
+    --flag-watermark-top: 49%;
+    --flag-watermark-right: -9vw;
+    --flag-watermark-width: min(92vw, 500px);
+  }
+  html:has(body[data-page-title="Practice Tests"]) {
+    --flag-watermark-top: clamp(260px, 32vh, 290px);
+    --flag-watermark-right: -6vw;
+    --flag-watermark-width: min(92vw, 500px);
+  }
+  html:has(body[data-page-title="Subject"]) {
+    --flag-watermark-top: 48%;
+  }
+  html:has(body[data-page-title="Exam"]) {
+    --flag-watermark-top: 56%;
+    --flag-watermark-right: -6vw;
+    --flag-watermark-left: auto;
+    --flag-watermark-width: min(90vw, 480px);
+  }
+  html:has(body[data-page-title="Revision Materials"]) {
+    --flag-watermark-top: 0.75vh;
+    --flag-watermark-right: -8vw;
+  }
 }
 
 a { color: var(--accent); text-decoration: none; transition: color var(--trans-fast); }
@@ -816,6 +922,7 @@ img, svg { max-width: 100%; display: block; }
   padding: var(--space-lg) var(--space-xl);
   margin-bottom: var(--space-lg);
 }
+body[data-page-title="Exam"] .question-wrapper { background: rgba(255, 255, 255, 0.65); }
 
 .question-number {
   font-size: var(--text-xs);
@@ -1565,6 +1672,157 @@ img, svg { max-width: 100%; display: block; }
 }
 
 /* ── 12. LOADING STATE ────────────────────────────────────── */
+.startup-splash {
+  position: fixed;
+  z-index: 10000;
+  inset: 0;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+  color: #f0eee3;
+  background:
+    radial-gradient(ellipse at 18% 68%, rgba(98, 111, 84, 0.18), transparent 38%),
+    radial-gradient(ellipse at 82% 28%, rgba(185, 113, 48, 0.08), transparent 34%),
+    linear-gradient(180deg, #090c0a 0%, #111813 66%, #090d0a 100%);
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 480ms ease, visibility 480ms;
+  animation: splash-css-fallback 6s steps(1, end) forwards;
+}
+.startup-splash.is-dismissed {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+.splash-terrain {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse 42% 18% at 25% 80%, rgba(149, 153, 125, 0.08), transparent 75%),
+    radial-gradient(ellipse 36% 13% at 78% 72%, rgba(136, 146, 117, 0.08), transparent 75%);
+}
+.splash-terrain::before,
+.splash-terrain::after {
+  content: "";
+  position: absolute;
+  right: -8%;
+  bottom: 17%;
+  left: -8%;
+  height: 24%;
+  background: linear-gradient(155deg, rgba(53, 65, 53, 0.45), rgba(17, 26, 20, 0.7));
+  clip-path: polygon(0 76%, 13% 48%, 25% 70%, 39% 27%, 54% 66%, 69% 39%, 83% 70%, 100% 34%, 100% 100%, 0 100%);
+}
+.splash-terrain::after {
+  right: -12%;
+  bottom: 13%;
+  left: -12%;
+  height: 17%;
+  opacity: 0.8;
+  background: linear-gradient(180deg, rgba(18, 27, 21, 0.5), #080c09 92%);
+  clip-path: polygon(0 36%, 17% 72%, 32% 45%, 51% 80%, 68% 39%, 82% 70%, 100% 34%, 100% 100%, 0 100%);
+}
+.splash-run-track {
+  position: absolute;
+  z-index: 1;
+  right: 0;
+  bottom: 25%;
+  left: 0;
+  height: clamp(72px, 16vh, 132px);
+  overflow: hidden;
+}
+.splash-runner {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: clamp(54px, 8vw, 88px);
+  height: 100%;
+  object-fit: contain;
+  object-position: center bottom;
+  animation: splash-run 3.1s linear infinite;
+  will-change: transform;
+}
+.splash-content {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: -6vh;
+  text-align: center;
+}
+.splash-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.28);
+}
+.splash-brand {
+  font-size: clamp(1.05rem, 3vw, 1.35rem);
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+.splash-message {
+  color: #b6b9aa;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+}
+.splash-progress {
+  position: relative;
+  display: block;
+  width: 136px;
+  height: 2px;
+  margin-top: 5px;
+  overflow: hidden;
+  background: rgba(235, 231, 211, 0.16);
+}
+.splash-progress::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, #d7893c 0 33%, #f0eee3 33% 66%, #72966a 66%);
+  transform: translateX(-100%);
+  animation: splash-progress 1.7s ease-in-out infinite;
+}
+.splash-tricolor {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background: linear-gradient(90deg, #ff9933 0 33.33%, #fff 33.33% 66.66%, #138808 66.66%);
+  opacity: 0.72;
+}
+@keyframes splash-run {
+  from { transform: translateX(-120px); }
+  to { transform: translateX(calc(100vw + 120px)); }
+}
+@keyframes splash-progress {
+  to { transform: translateX(100%); }
+}
+@keyframes splash-css-fallback {
+  0%, 99% { visibility: visible; }
+  100% { visibility: hidden; }
+}
+@media (max-width: 480px) {
+  .splash-run-track { bottom: 23%; }
+  .splash-message { font-size: 0.65rem; letter-spacing: 0.15em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .startup-splash { animation-duration: 6s !important; }
+  .splash-runner {
+    left: 50%;
+    transform: translateX(-50%);
+    animation: none;
+    will-change: auto;
+  }
+  .splash-progress::after { animation: none; transform: translateX(0); }
+}
+
 .loading-screen {
   display: flex;
   flex-direction: column;
@@ -1635,7 +1893,7 @@ img, svg { max-width: 100%; display: block; }
   align-items: start;
 }
 .revision-sidebar {
-  background: rgba(255, 255, 255, 0.7);
+  background: rgba(255, 255, 255, 0.66);
   backdrop-filter: blur(12px);
   border: 1px solid rgba(0, 0, 0, 0.08);
   border-radius: 16px;
@@ -1707,7 +1965,7 @@ img, svg { max-width: 100%; display: block; }
   font-weight: 600;
 }
 .revision-content {
-  background: rgba(255, 255, 255, 0.8);
+  background: rgba(255, 255, 255, 0.7);
   backdrop-filter: blur(16px);
   border: 1px solid rgba(0, 0, 0, 0.08);
   border-radius: 20px;
@@ -1783,8 +2041,12 @@ img, svg { max-width: 100%; display: block; }
 .revision-error { padding: 20px; color: #dc2626; }
 .revision-load-state { text-align: center; padding: 40px; color: var(--text-muted); }
 @media (max-width: 840px) {
-  .revision-layout { grid-template-columns: 1fr; }
+  .revision-layout { grid-template-columns: minmax(0, 1fr); }
   .revision-sidebar { position: static; max-height: none; }
+  .revision-sidebar,
+  .revision-content { min-width: 0; }
+  .filter-select,
+  .revision-search { max-width: 100%; }
 }
 
 /* ── Dark palette: shared surfaces and section accents ───── */
@@ -1843,6 +2105,16 @@ img, svg { max-width: 100%; display: block; }
   background: var(--surface);
   border-color: var(--border);
   border-radius: 14px;
+}
+[data-theme="dark"] body[data-page-title="Exam"] .question-wrapper {
+  background: rgba(17, 21, 30, 0.82);
+}
+[data-theme="dark"] body[data-page-title="Result"] .section-box {
+  background: rgba(17, 21, 30, 0.86);
+}
+[data-theme="dark"] body[data-page-title="Practice Tests"] .subject-card,
+[data-theme="dark"] body[data-page-title="Subject"] .paper-card {
+  background: rgba(17, 21, 30, 0.88);
 }
 [data-theme="dark"] .paper-card::before {
   background: var(--practice-primary);
@@ -1953,7 +2225,7 @@ img, svg { max-width: 100%; display: block; }
 }
 [data-theme="dark"] body[data-page-title="Revision Materials"] .revision-sidebar,
 [data-theme="dark"] body[data-page-title="Revision Materials"] .revision-content {
-  background: var(--surface);
+  background: rgba(17, 21, 30, 0.82);
   border-color: var(--border);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
   border-radius: 14px;
@@ -2074,6 +2346,13 @@ img, svg { max-width: 100%; display: block; }
   .live-counters { display: none; }
   .subj-table { font-size: var(--text-xs); }
   .subj-table th, .subj-table td { padding: var(--space-xs) var(--space-sm); }
+  .review-q-header { flex-wrap: wrap; }
+  .review-q-num {
+    flex: 1 1 100%;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
   .result-actions { flex-direction: column; align-items: stretch; }
   .score-main { font-size: clamp(40px, 15vw, 60px); }
 }

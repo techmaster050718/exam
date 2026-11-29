@@ -4,13 +4,32 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="description" content="SSB Target — Next 6 Months roadmap">
+  <meta name="theme-color" content="#111713">
   <title>SSB Target</title>
+  <link rel="icon" type="image/svg+xml" href="images/app-icon.svg">
+  <link rel="icon" type="image/png" sizes="16x16" href="images/favicon-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="icon" href="images/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" as="image" href="images/soldier-run.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261115-dark-colors">
+  <link rel="stylesheet" href="css/style.css?v=20261129-watermark16">
 </head>
-<body data-page-title="SSB Target">
+<body class="startup-pending" data-page-title="SSB Target">
+  <div class="startup-splash" id="startup-splash" role="status" aria-live="polite">
+    <div class="splash-terrain" aria-hidden="true"></div>
+    <div class="splash-run-track" aria-hidden="true"><img class="splash-runner" src="images/soldier-run.svg" alt="" fetchpriority="high"></div>
+    <div class="splash-content">
+      <img class="splash-icon" src="images/app-icon.svg" alt="" width="44" height="44">
+      <span class="splash-brand">Lakshya</span>
+      <span class="splash-message">Preparing for mission…</span>
+      <span class="splash-progress" aria-hidden="true"></span>
+    </div>
+    <div class="splash-tricolor" aria-hidden="true"></div>
+  </div>
   <header class="topbar" role="banner">
     <a href="index.html" class="topbar-brand" aria-label="Home"><span data-site-name>Loading…</span></a>
     <div class="topbar-actions">

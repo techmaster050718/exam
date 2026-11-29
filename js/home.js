@@ -16,6 +16,7 @@
     });
     App.showLoading(root, 'Loading subjects…');
     try { const [site, papers, raw] = await Promise.all([App.applyBranding(), App.loadPapersList(), App.loadSubjects()]); render(site, App.normaliseSubjects(raw, papers), papers); } catch (err) { App.showError(root, 'Could not load practice papers', err.message); }
+    App.finishStartup();
   }
   function render(site, subjects, papers) {
     const overall = App.getOverallProgress(papers); root.innerHTML = '';

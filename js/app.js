@@ -6,6 +6,34 @@
 (function () {
   'use strict';
 
+  const startupSplash = document.getElementById('startup-splash');
+  const startupStartedAt = performance.now();
+  const startupMinimumDuration = 780;
+  let startupFinished = false;
+  let startupFallbackTimer;
+
+  if (startupSplash) {
+    startupSplash.querySelectorAll('img').forEach((image) => {
+      image.addEventListener('error', () => {
+        image.hidden = true;
+        console.warn(`Startup splash asset failed to load: ${image.getAttribute('src')}`);
+      }, { once: true });
+    });
+    startupFallbackTimer = window.setTimeout(finishStartup, 4500);
+  }
+
+  function finishStartup() {
+    if (!startupSplash || startupFinished) return;
+    startupFinished = true;
+    window.clearTimeout(startupFallbackTimer);
+    const remaining = Math.max(0, startupMinimumDuration - (performance.now() - startupStartedAt));
+    window.setTimeout(() => {
+      document.body.classList.remove('startup-pending');
+      startupSplash.classList.add('is-dismissed');
+      window.setTimeout(() => startupSplash.remove(), 520);
+    }, remaining);
+  }
+
   /* ── Storage Key ────────────────────────────────────────── */
   const STORAGE_KEY = 'ibps_mocktest_v1';
   const THEME_KEY   = 'ibps_mocktest_theme';
@@ -533,6 +561,7 @@
     renderText, renderBilingualText, getLanguageMode, initLanguageMode,
     // DOM
     qs, qsa, el, showError, showLoading,
+    finishStartup,
     // Toast
     showToast,
     // Theme

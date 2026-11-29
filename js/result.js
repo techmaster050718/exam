@@ -66,6 +66,7 @@
     } catch (err) {
       App.showError(root, 'Failed to load result', err.message.replace(/\n/g, '<br>'));
     }
+    App.finishStartup();
   });
 
   /* ── Render ─────────────────────────────────────────────── */

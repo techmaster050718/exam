@@ -19,7 +19,10 @@
       window.location.assign(revisionLink.href);
     });
 
-    App.applyBranding().then(() => render());
+    App.applyBranding().then(() => {
+      render();
+      App.finishStartup();
+    });
   }
 
   function render() {

@@ -158,9 +158,11 @@
       const urlParams = new URLSearchParams(window.location.search);
       const modParam = urlParams.get('module');
       if (modParam && revisionIndex.modules.some(m => m.id === modParam)) {
-        loadModule(modParam);
+        await loadModule(modParam);
       } else if (revisionIndex.modules.length > 0) {
-        loadModule(revisionIndex.modules[0].id);
+        await loadModule(revisionIndex.modules[0].id);
+      } else {
+        App.finishStartup();
       }
     } catch (err) {
       console.error(err);
@@ -171,6 +173,7 @@
           <p style="color:var(--text-muted); font-size:0.85rem;">Run with a local server (e.g. <code>python3 -m http.server</code>) to enable fetch.</p>
         </div>
       `;
+      App.finishStartup();
     }
   }
 
@@ -353,6 +356,8 @@
       window.scrollTo({ top: 0, behavior: 'smooth' });
     } catch (err) {
       mainContainer.innerHTML = `<div class="revision-error">Error: ${err.message}</div>`;
+    } finally {
+      App.finishStartup();
     }
   }
 

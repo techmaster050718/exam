@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 260">
+  <style>
+    .front-leg { animation: front-leg .58s ease-in-out infinite alternate; transform-origin: 105px 151px; }
+    .back-leg { animation: back-leg .58s ease-in-out infinite alternate; transform-origin: 105px 151px; }
+    .front-arm { animation: front-arm .58s ease-in-out infinite alternate; transform-origin: 113px 106px; }
+    .back-arm { animation: back-arm .58s ease-in-out infinite alternate; transform-origin: 91px 106px; }
+    .pack { animation: pack-bob .29s ease-in-out infinite alternate; transform-origin: 80px 107px; }
+    @keyframes front-leg { to { transform: rotate(27deg); } }
+    @keyframes back-leg { to { transform: rotate(-27deg); } }
+    @keyframes front-arm { to { transform: rotate(-25deg); } }
+    @keyframes back-arm { to { transform: rotate(25deg); } }
+    @keyframes pack-bob { to { transform: translateY(-3px) rotate(2deg); } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; }
+    }
+  </style>
+  <g fill="#d5d0ba">
+    <g class="back-leg">
+      <path d="M91 145l28 8-7 38-28 38-20-12 22-43z"/>
+      <path d="M65 220l23 13-14 17-32 1-3-7z"/>
+    </g>
+    <g class="back-arm">
+      <path d="M92 93l-22 8-16 39 15 8 23-32 10-5z"/>
+      <path d="M56 140l15 7-5 15-14-5z"/>
+    </g>
+    <g class="pack">
+      <path d="M67 71h39l9 54-12 23-39-10 4-44z" fill="#8a9276"/>
+      <path d="M70 84h32v29H70z" fill="#737e66"/>
+      <path d="M76 71v-9h22l8 9" fill="#9ba087"/>
+      <path d="M63 93l-8 44 12 6 8-47z" fill="#c6c0a9"/>
+    </g>
+    <g class="front-leg">
+      <path d="M103 145l29 8 17 31 29 21-14 21-39-25-24-31z"/>
+      <path d="M174 199l17 11 18 27-4 8-35-7-10-12z"/>
+    </g>
+    <path d="M91 94l22-8 26 14-6 43-16 16-25-14-9-33z"/>
+    <path d="M102 129h31l6 18-11 13-28-12z" fill="#b9b49f"/>
+    <g class="front-arm">
+      <path d="M127 96l18 11 4 37-15 8-12-34z"/>
+      <path d="M136 145l15-3 7 14-15 9z"/>
+    </g>
+    <path d="M99 48c4-17 16-27 30-25 15 2 24 14 22 31l-4 13-42-5z"/>
+    <path d="M105 51h36v34l-14 13-21-11z"/>
+    <path d="M97 50c4-20 18-32 35-30 15 2 25 11 29 26l-5 7-58 3z" fill="#9ba087"/>
+    <path d="M97 51h61v7H97z" fill="#d5d0ba"/>
+    <path d="M127 29l2-7" fill="none" stroke="#d7a348" stroke-width="3"/>
+    <path d="M92 99l5 46" fill="none" stroke="#8a9276" stroke-width="3"/>
+    <path d="M103 159h25" fill="none" stroke="#8a9276" stroke-width="4"/>
+  </g>
+</svg>

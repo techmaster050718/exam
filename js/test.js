@@ -113,6 +113,7 @@
     } catch (err) {
       App.showError(mainEl, 'Failed to load paper', err.message.replace(/\n/g, '<br>'), err.stack || '');
     }
+    App.finishStartup();
   });
 
   /* ── UI Builder ─────────────────────────────────────────── */
