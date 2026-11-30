@@ -8,6 +8,8 @@
   "contentMode": "INTERNAL",
   "source": "Original syllabus-based questions with official reference metadata",
   "verificationStatus": "PRACTICE — official-source metadata; calculation and concept verification completed",
+  "sourceLabel": "PYQ_PATTERN_AND_ORIGINAL_ADVANCED",
+  "realPyqCount": 0,
   "sections": [
     {
       "name": "Indian Economy – Fundamentals",
@@ -20,6 +22,8 @@
           "topic": "Indian Economy – Fundamentals",
           "subtopic": "National income",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance / Ministry of Statistics and Programme Implementation",
           "sourceReference": "https://www.mospi.gov.in/",
@@ -37,7 +41,19 @@
             "Fiscal deficit",
             "Consumer expenditure"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-002",
@@ -47,6 +63,8 @@
           "topic": "Indian Economy – Fundamentals",
           "subtopic": "Nominal and real GDP",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance / Ministry of Statistics and Programme Implementation",
           "sourceReference": "https://www.mospi.gov.in/",
@@ -64,7 +82,19 @@
             "Measures only government spending",
             "Excludes final goods"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-003",
@@ -74,6 +104,8 @@
           "topic": "Indian Economy – Fundamentals",
           "subtopic": "Nominal and real GDP",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance / Ministry of Statistics and Programme Implementation",
           "sourceReference": "https://www.mospi.gov.in/",
@@ -91,7 +123,19 @@
             "Leave both unchanged",
             "Eliminate GDP growth"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-004",
@@ -101,6 +145,8 @@
           "topic": "Indian Economy – Fundamentals",
           "subtopic": "Per capita income",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance / Ministry of Statistics and Programme Implementation",
           "sourceReference": "https://www.mospi.gov.in/",
@@ -118,7 +164,19 @@
             "Number of firms",
             "Exports"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-005",
@@ -128,6 +186,8 @@
           "topic": "Indian Economy – Fundamentals",
           "subtopic": "Growth versus development",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance / Ministry of Statistics and Programme Implementation",
           "sourceReference": "https://www.mospi.gov.in/",
@@ -145,7 +205,19 @@
             "Only higher exports",
             "Only higher tax revenue"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-006",
@@ -155,6 +227,8 @@
           "topic": "Indian Economy – Fundamentals",
           "subtopic": "Economic sectors",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance / Ministry of Statistics and Programme Implementation",
           "sourceReference": "https://www.mospi.gov.in/",
@@ -172,7 +246,19 @@
             "Tertiary sector",
             "Financial sector only"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-007",
@@ -182,6 +268,8 @@
           "topic": "Indian Economy – Fundamentals",
           "subtopic": "Economic sectors",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance / Ministry of Statistics and Programme Implementation",
           "sourceReference": "https://www.mospi.gov.in/",
@@ -199,7 +287,19 @@
             "Tertiary sector",
             "Informal household sector"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-008",
@@ -209,6 +309,8 @@
           "topic": "Indian Economy – Fundamentals",
           "subtopic": "Formal and informal economy",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance / Ministry of Statistics and Programme Implementation",
           "sourceReference": "https://www.mospi.gov.in/",
@@ -226,7 +328,19 @@
             "Capital account",
             "Primary deficit"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-009",
@@ -236,6 +350,8 @@
           "topic": "Indian Economy – Fundamentals",
           "subtopic": "Public and private sectors",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance / Ministry of Statistics and Programme Implementation",
           "sourceReference": "https://www.mospi.gov.in/",
@@ -253,7 +369,19 @@
             "Only household production",
             "Foreign consumers"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-010",
@@ -263,6 +391,8 @@
           "topic": "Indian Economy – Fundamentals",
           "subtopic": "Fiscal deficit",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance / Ministry of Statistics and Programme Implementation",
           "sourceReference": "https://www.mospi.gov.in/",
@@ -280,7 +410,19 @@
             "Only tax revenue",
             "Only borrowing"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-011",
@@ -290,6 +432,8 @@
           "topic": "Indian Economy – Fundamentals",
           "subtopic": "Revenue deficit",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance / Ministry of Statistics and Programme Implementation",
           "sourceReference": "https://www.mospi.gov.in/",
@@ -307,7 +451,19 @@
             "Tax receipts exceed total expenditure",
             "Government borrowing is zero"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-012",
@@ -317,6 +473,8 @@
           "topic": "Indian Economy – Fundamentals",
           "subtopic": "Per capita income",
           "difficulty": "ADVANCED",
+          "question_type": "numerical",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance / Ministry of Statistics and Programme Implementation",
           "sourceReference": "https://www.mospi.gov.in/",
@@ -329,7 +487,19 @@
             "Banking"
           ],
           "answer": 4000,
-          "tolerance": 0
+          "tolerance": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         }
       ]
     },
@@ -344,6 +514,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Tax fundamentals",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -361,7 +533,19 @@
             "Is optional for citizens",
             "Is always a penalty"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-014",
@@ -371,6 +555,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Direct and indirect taxes",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -388,7 +574,19 @@
             "Customs duty",
             "Excise duty"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-015",
@@ -398,6 +596,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Direct and indirect taxes",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -415,7 +615,19 @@
             "A customs receipt only",
             "A personal income tax"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-016",
@@ -425,6 +637,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Corporate tax",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -442,7 +656,19 @@
             "All imports only",
             "Household savings only"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-017",
@@ -452,6 +678,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Capital gains",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -469,7 +697,19 @@
             "GST registration",
             "Bank account opening"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-018",
@@ -479,6 +719,8 @@
           "topic": "Indian Tax System",
           "subtopic": "TDS",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -496,7 +738,19 @@
             "A tax-free subsidy",
             "Tax paid only at year-end by every taxpayer"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-019",
@@ -506,6 +760,8 @@
           "topic": "Indian Tax System",
           "subtopic": "TCS",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -523,7 +779,19 @@
             "Tax paid by customs only",
             "Tax-free capital subsidy"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-020",
@@ -533,6 +801,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Tax regimes",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -550,7 +820,19 @@
             "Who owns the RBI",
             "Whether customs duty exists"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-021",
@@ -560,6 +842,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Deductions and exemptions",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -577,7 +861,19 @@
             "Replaces GST",
             "Increases tax liability automatically"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-022",
@@ -587,6 +883,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Deductions and exemptions",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -604,7 +902,19 @@
             "The taxpayer pays no customs duty only",
             "The tax authority waives all future tax"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-023",
@@ -614,6 +924,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Tax compliance",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -631,7 +943,19 @@
             "Claiming a refund correctly",
             "Paying tax in instalments"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-024",
@@ -641,6 +965,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Tax planning",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -658,7 +984,19 @@
             "Is automatically criminal",
             "Applies only to customs"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-025",
@@ -668,6 +1006,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Tax structures",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -685,7 +1025,19 @@
             "Everyone pays the same percentage",
             "Only imports are taxed"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-026",
@@ -695,6 +1047,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Tax structures",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -712,7 +1066,19 @@
             "A higher rate at every income level",
             "Different rates depending on customs origin"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-027",
@@ -722,6 +1088,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Tax structures",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -739,7 +1107,19 @@
             "It applies only to corporations",
             "It is not paid as money"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-028",
@@ -749,6 +1129,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Central and state taxes",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -766,7 +1148,19 @@
             "Municipal service charge",
             "Customs receipt"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-029",
@@ -776,6 +1170,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Practical tax calculation",
           "difficulty": "ADVANCED",
+          "question_type": "numerical",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -788,7 +1184,19 @@
             "Banking"
           ],
           "answer": 45000,
-          "tolerance": 0
+          "tolerance": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-030",
@@ -798,6 +1206,8 @@
           "topic": "Indian Tax System",
           "subtopic": "Tax revenue and public services",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Income Tax Department",
           "sourceReference": "https://www.incometax.gov.in/",
@@ -815,7 +1225,19 @@
             "Only stock-market dividends",
             "Only foreign reserve accumulation"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         }
       ]
     },
@@ -830,6 +1252,8 @@
           "topic": "GST and Customs Duty",
           "subtopic": "GST fundamentals",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "CBIC / GST Council",
           "sourceReference": "https://www.cbic.gov.in/",
@@ -847,7 +1271,19 @@
             "Only salaries",
             "Only imported crude oil"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-032",
@@ -857,6 +1293,8 @@
           "topic": "GST and Customs Duty",
           "subtopic": "Intra-state and inter-state GST",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "CBIC / GST Council",
           "sourceReference": "https://www.cbic.gov.in/",
@@ -870,11 +1308,21 @@
           ],
           "options": [
             "True",
-            "False",
-            "True only for imports",
-            "True only for services"
+            "False"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-033",
@@ -884,6 +1332,8 @@
           "topic": "GST and Customs Duty",
           "subtopic": "Intra-state and inter-state GST",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "CBIC / GST Council",
           "sourceReference": "https://www.cbic.gov.in/",
@@ -901,7 +1351,19 @@
             "Outside GST",
             "Subject only to income tax"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-034",
@@ -911,6 +1373,8 @@
           "topic": "GST and Customs Duty",
           "subtopic": "Input Tax Credit",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "CBIC / GST Council",
           "sourceReference": "https://www.cbic.gov.in/",
@@ -928,7 +1392,19 @@
             "Replace customs duty",
             "Receive a refund in every case"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-035",
@@ -938,6 +1414,8 @@
           "topic": "GST and Customs Duty",
           "subtopic": "Registration",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "CBIC / GST Council",
           "sourceReference": "https://www.cbic.gov.in/",
@@ -955,7 +1433,19 @@
             "Only a bank account is opened",
             "Only imported gold is consumed"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-036",
@@ -965,6 +1455,8 @@
           "topic": "GST and Customs Duty",
           "subtopic": "GST invoice",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "CBIC / GST Council",
           "sourceReference": "https://www.cbic.gov.in/",
@@ -982,7 +1474,19 @@
             "No tax information",
             "Proof of customs exemption only"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-037",
@@ -992,6 +1496,8 @@
           "topic": "GST and Customs Duty",
           "subtopic": "GST Council",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "CBIC / GST Council",
           "sourceReference": "https://www.cbic.gov.in/",
@@ -1009,7 +1515,19 @@
             "Fixing RBI repo rates",
             "Managing customs ports"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-038",
@@ -1019,6 +1537,8 @@
           "topic": "GST and Customs Duty",
           "subtopic": "GST collection",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "CBIC / GST Council",
           "sourceReference": "https://www.cbic.gov.in/",
@@ -1036,7 +1556,19 @@
             "Only the Ministry of Commerce",
             "Only State treasuries directly from consumers"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-039",
@@ -1046,6 +1578,8 @@
           "topic": "GST and Customs Duty",
           "subtopic": "Customs duty",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "CBIC / GST Council",
           "sourceReference": "https://www.cbic.gov.in/",
@@ -1063,7 +1597,19 @@
             "Only domestic retail sales",
             "Only share dividends"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-040",
@@ -1073,6 +1619,8 @@
           "topic": "GST and Customs Duty",
           "subtopic": "Import duty",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "CBIC / GST Council",
           "sourceReference": "https://www.cbic.gov.in/",
@@ -1090,7 +1638,19 @@
             "Is only a corporate income tax",
             "Is never charged at customs"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-041",
@@ -1100,6 +1660,8 @@
           "topic": "GST and Customs Duty",
           "subtopic": "Export duty",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "CBIC / GST Council",
           "sourceReference": "https://www.cbic.gov.in/",
@@ -1117,7 +1679,19 @@
             "An RBI policy rate",
             "GST input tax credit"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-042",
@@ -1127,6 +1701,8 @@
           "topic": "GST and Customs Duty",
           "subtopic": "CGST and SGST",
           "difficulty": "ADVANCED",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "CBIC / GST Council",
           "sourceReference": "https://www.cbic.gov.in/",
@@ -1144,7 +1720,19 @@
             "Import-only customs",
             "Corporate dividend tax"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         }
       ]
     },
@@ -1159,6 +1747,8 @@
           "topic": "Union Budget",
           "subtopic": "Budget fundamentals",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance",
           "sourceReference": "https://www.indiabudget.gov.in/",
@@ -1176,7 +1766,19 @@
             "Only company balance sheets",
             "Only exports by category"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-044",
@@ -1186,6 +1788,8 @@
           "topic": "Union Budget",
           "subtopic": "Revenue and capital receipts",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance",
           "sourceReference": "https://www.indiabudget.gov.in/",
@@ -1203,7 +1807,19 @@
             "Fiscal reserve",
             "External debt stock"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-045",
@@ -1213,6 +1829,8 @@
           "topic": "Union Budget",
           "subtopic": "Revenue and capital receipts",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance",
           "sourceReference": "https://www.indiabudget.gov.in/",
@@ -1230,7 +1848,19 @@
             "A customs duty",
             "A revenue expenditure"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-046",
@@ -1240,6 +1870,8 @@
           "topic": "Union Budget",
           "subtopic": "Revenue and capital expenditure",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance",
           "sourceReference": "https://www.indiabudget.gov.in/",
@@ -1257,7 +1889,19 @@
             "Tax deduction",
             "GST input credit"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-047",
@@ -1267,6 +1911,8 @@
           "topic": "Union Budget",
           "subtopic": "Expenditure",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance",
           "sourceReference": "https://www.indiabudget.gov.in/",
@@ -1284,7 +1930,19 @@
             "Capital receipt",
             "Fiscal deficit"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-048",
@@ -1294,6 +1952,8 @@
           "topic": "Union Budget",
           "subtopic": "Subsidies",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance",
           "sourceReference": "https://www.indiabudget.gov.in/",
@@ -1311,7 +1971,19 @@
             "A foreign reserve",
             "Always a loan recovery"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-049",
@@ -1321,6 +1993,8 @@
           "topic": "Union Budget",
           "subtopic": "Infrastructure",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance",
           "sourceReference": "https://www.indiabudget.gov.in/",
@@ -1338,7 +2012,19 @@
             "A customs barrier",
             "An export incentive"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-050",
@@ -1348,6 +2034,8 @@
           "topic": "Union Budget",
           "subtopic": "Borrowing and debt",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance",
           "sourceReference": "https://www.indiabudget.gov.in/",
@@ -1365,7 +2053,19 @@
             "Only GST rates",
             "Foreign trade policy"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-051",
@@ -1375,6 +2075,8 @@
           "topic": "Union Budget",
           "subtopic": "Institutional role",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance",
           "sourceReference": "https://www.indiabudget.gov.in/",
@@ -1392,7 +2094,19 @@
             "The GST Council alone",
             "The Directorate General of Foreign Trade"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-052",
@@ -1402,6 +2116,8 @@
           "topic": "Union Budget",
           "subtopic": "Fiscal deficit",
           "difficulty": "ADVANCED",
+          "question_type": "numerical",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Ministry of Finance",
           "sourceReference": "https://www.indiabudget.gov.in/",
@@ -1414,7 +2130,19 @@
             "Banking"
           ],
           "answer": 10,
-          "tolerance": 0
+          "tolerance": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         }
       ]
     },
@@ -1429,6 +2157,8 @@
           "topic": "RBI and Banking",
           "subtopic": "RBI role",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -1446,7 +2176,19 @@
             "Only tax authority",
             "Only export promotion agency"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-054",
@@ -1456,6 +2198,8 @@
           "topic": "RBI and Banking",
           "subtopic": "Repo rate",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -1473,7 +2217,19 @@
             "Automatic GST exemption",
             "Higher customs duty"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-055",
@@ -1483,6 +2239,8 @@
           "topic": "RBI and Banking",
           "subtopic": "CRR",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -1500,7 +2258,19 @@
             "Current Repo Revenue",
             "Central Road Reserve"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-056",
@@ -1510,6 +2280,8 @@
           "topic": "RBI and Banking",
           "subtopic": "SLR",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -1527,7 +2299,19 @@
             "Only corporate loans",
             "Only unlisted shares"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-057",
@@ -1537,6 +2321,8 @@
           "topic": "RBI and Banking",
           "subtopic": "Monetary policy",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -1554,7 +2340,19 @@
             "Customs tariff codes",
             "GST Council seats"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-058",
@@ -1564,6 +2362,8 @@
           "topic": "RBI and Banking",
           "subtopic": "Inflation",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -1581,7 +2381,19 @@
             "A customs surplus",
             "Fiscal consolidation"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-059",
@@ -1591,6 +2403,8 @@
           "topic": "RBI and Banking",
           "subtopic": "Deflation",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -1608,7 +2422,19 @@
             "A rise in GDP only",
             "A loss of foreign reserves only"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-060",
@@ -1618,6 +2444,8 @@
           "topic": "RBI and Banking",
           "subtopic": "CPI",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -1635,7 +2463,19 @@
             "Only stock prices",
             "Only government borrowing"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-061",
@@ -1645,6 +2485,8 @@
           "topic": "RBI and Banking",
           "subtopic": "WPI",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -1662,7 +2504,19 @@
             "Only stock market returns",
             "Only customs collections"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-062",
@@ -1672,6 +2526,8 @@
           "topic": "RBI and Banking",
           "subtopic": "Bank rate",
           "difficulty": "ADVANCED",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -1689,7 +2545,19 @@
             "A customs import duty",
             "GST charged to customers"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-063",
@@ -1699,6 +2567,8 @@
           "topic": "RBI and Banking",
           "subtopic": "Financial inclusion",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -1716,7 +2586,19 @@
             "Restrict digital payments",
             "Replace taxation"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-064",
@@ -1726,6 +2608,8 @@
           "topic": "RBI and Banking",
           "subtopic": "Interest rates",
           "difficulty": "ADVANCED",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -1743,7 +2627,19 @@
             "Cannot change",
             "Is fixed by GST"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         }
       ]
     },
@@ -1758,6 +2654,8 @@
           "topic": "Foreign Trade",
           "subtopic": "Imports and exports",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce / DGFT",
           "sourceReference": "https://www.commerce.gov.in/",
@@ -1775,7 +2673,19 @@
             "Domestic barter only",
             "A bank deposit in India"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-066",
@@ -1785,6 +2695,8 @@
           "topic": "Foreign Trade",
           "subtopic": "Imports and exports",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce / DGFT",
           "sourceReference": "https://www.commerce.gov.in/",
@@ -1802,7 +2714,19 @@
             "A customs return",
             "Domestic tax payment"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-067",
@@ -1812,6 +2736,8 @@
           "topic": "Foreign Trade",
           "subtopic": "Energy imports",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce / DGFT",
           "sourceReference": "https://www.commerce.gov.in/",
@@ -1829,7 +2755,19 @@
             "India bans all crude production",
             "Oil imports have no cost"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-068",
@@ -1839,6 +2777,8 @@
           "topic": "Foreign Trade",
           "subtopic": "Export categories",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce / DGFT",
           "sourceReference": "https://www.commerce.gov.in/",
@@ -1856,7 +2796,19 @@
             "Only imported gold",
             "Only domestic real estate"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-069",
@@ -1866,6 +2818,8 @@
           "topic": "Foreign Trade",
           "subtopic": "Import categories",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce / DGFT",
           "sourceReference": "https://www.commerce.gov.in/",
@@ -1883,7 +2837,19 @@
             "Only Indian software",
             "Only local rail tickets"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-070",
@@ -1893,6 +2859,8 @@
           "topic": "Foreign Trade",
           "subtopic": "Merchandise and services",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "PYQ_PATTERN",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce / DGFT",
           "sourceReference": "https://www.commerce.gov.in/",
@@ -1910,7 +2878,19 @@
             "Only patents",
             "Only tourism"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-071",
@@ -1920,6 +2900,8 @@
           "topic": "Foreign Trade",
           "subtopic": "Trade balance",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce / DGFT",
           "sourceReference": "https://www.commerce.gov.in/",
@@ -1933,11 +2915,21 @@
           ],
           "options": [
             "True",
-            "False",
-            "True only for exports",
-            "True only for services trade"
+            "False"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-072",
@@ -1947,6 +2939,8 @@
           "topic": "Foreign Trade",
           "subtopic": "Trade and services",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce / DGFT",
           "sourceReference": "https://www.commerce.gov.in/",
@@ -1964,7 +2958,19 @@
             "It has no foreign payments",
             "Its currency is never exchanged"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-073",
@@ -1974,6 +2980,8 @@
           "topic": "Foreign Trade",
           "subtopic": "Tariffs",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce / DGFT",
           "sourceReference": "https://www.commerce.gov.in/",
@@ -1991,7 +2999,19 @@
             "An exchange reserve",
             "A customs invoice only"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-074",
@@ -2001,6 +3021,8 @@
           "topic": "Foreign Trade",
           "subtopic": "Trade barriers",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce / DGFT",
           "sourceReference": "https://www.commerce.gov.in/",
@@ -2018,7 +3040,19 @@
             "Only corporate tax",
             "Only GST on cinema tickets"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-075",
@@ -2028,6 +3062,8 @@
           "topic": "Foreign Trade",
           "subtopic": "Export incentives",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce / DGFT",
           "sourceReference": "https://www.commerce.gov.in/",
@@ -2045,7 +3081,19 @@
             "Eliminate the exchange market",
             "Replace customs at all borders"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-076",
@@ -2055,6 +3103,8 @@
           "topic": "Foreign Trade",
           "subtopic": "Logistics",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce / DGFT",
           "sourceReference": "https://www.commerce.gov.in/",
@@ -2072,7 +3122,19 @@
             "Replacing exchange rates",
             "Preventing exports"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-077",
@@ -2082,6 +3144,8 @@
           "topic": "Foreign Trade",
           "subtopic": "Employment",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce / DGFT",
           "sourceReference": "https://www.commerce.gov.in/",
@@ -2099,7 +3163,19 @@
             "Only foreign tourism",
             "Only currency printing"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-078",
@@ -2109,6 +3185,8 @@
           "topic": "Foreign Trade",
           "subtopic": "Trade balance",
           "difficulty": "ADVANCED",
+          "question_type": "numerical",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce / DGFT",
           "sourceReference": "https://www.commerce.gov.in/",
@@ -2121,7 +3199,19 @@
             "Banking"
           ],
           "answer": 30,
-          "tolerance": 0
+          "tolerance": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         }
       ]
     },
@@ -2136,6 +3226,8 @@
           "topic": "India's Trading Partners",
           "subtopic": "United States",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce",
           "sourceReference": "https://commerce.gov.in/trade-statistics/",
@@ -2153,7 +3245,19 @@
             "Only defence spending",
             "Only weather cooperation"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-080",
@@ -2163,6 +3267,8 @@
           "topic": "India's Trading Partners",
           "subtopic": "China",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce",
           "sourceReference": "https://commerce.gov.in/trade-statistics/",
@@ -2180,7 +3286,19 @@
             "Only Indian rupee notes",
             "Only petroleum from Indian refineries"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-081",
@@ -2190,6 +3308,8 @@
           "topic": "India's Trading Partners",
           "subtopic": "United Arab Emirates",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce",
           "sourceReference": "https://commerce.gov.in/trade-statistics/",
@@ -2207,7 +3327,19 @@
             "A member of India's Parliament",
             "A customs-free domestic state"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-082",
@@ -2217,6 +3349,8 @@
           "topic": "India's Trading Partners",
           "subtopic": "Russia",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce",
           "sourceReference": "https://commerce.gov.in/trade-statistics/",
@@ -2234,7 +3368,19 @@
             "No bilateral trade",
             "Only domestic Indian banking"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-083",
@@ -2244,6 +3390,8 @@
           "topic": "India's Trading Partners",
           "subtopic": "Saudi Arabia",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce",
           "sourceReference": "https://commerce.gov.in/trade-statistics/",
@@ -2261,7 +3409,19 @@
             "Only agricultural trade",
             "Only digital services"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-084",
@@ -2271,6 +3431,8 @@
           "topic": "India's Trading Partners",
           "subtopic": "Singapore",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce",
           "sourceReference": "https://commerce.gov.in/trade-statistics/",
@@ -2288,7 +3450,19 @@
             "An Indian state",
             "A commodity-producing island without connectivity"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-085",
@@ -2298,6 +3472,8 @@
           "topic": "India's Trading Partners",
           "subtopic": "European Union",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce",
           "sourceReference": "https://commerce.gov.in/trade-statistics/",
@@ -2315,7 +3491,19 @@
             "Only a military alliance",
             "A global customs-free currency only"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-086",
@@ -2325,6 +3513,8 @@
           "topic": "India's Trading Partners",
           "subtopic": "Japan",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce",
           "sourceReference": "https://commerce.gov.in/trade-statistics/",
@@ -2342,7 +3532,19 @@
             "No economic relationship",
             "Only a visa-free border"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-087",
@@ -2352,6 +3554,8 @@
           "topic": "India's Trading Partners",
           "subtopic": "Bangladesh",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce",
           "sourceReference": "https://commerce.gov.in/trade-statistics/",
@@ -2369,7 +3573,19 @@
             "Only defence aircraft exports",
             "Only gold imports"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-088",
@@ -2379,6 +3595,8 @@
           "topic": "India's Trading Partners",
           "subtopic": "Australia",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Department of Commerce",
           "sourceReference": "https://commerce.gov.in/trade-statistics/",
@@ -2396,7 +3614,19 @@
             "Only landlocked trade",
             "No bilateral trade framework"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         }
       ]
     },
@@ -2411,6 +3641,8 @@
           "topic": "International Organisations and Trade Agreements",
           "subtopic": "WTO",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "World Trade Organization / IMF / World Bank",
           "sourceReference": "https://www.wto.org/",
@@ -2428,7 +3660,19 @@
             "Only customs duty collection in India",
             "Only military alliances"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-090",
@@ -2438,6 +3682,8 @@
           "topic": "International Organisations and Trade Agreements",
           "subtopic": "IMF",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "World Trade Organization / IMF / World Bank",
           "sourceReference": "https://www.wto.org/",
@@ -2455,7 +3701,19 @@
             "Only export subsidies",
             "Only national election administration"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-091",
@@ -2465,6 +3723,8 @@
           "topic": "International Organisations and Trade Agreements",
           "subtopic": "World Bank",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "World Trade Organization / IMF / World Bank",
           "sourceReference": "https://www.wto.org/",
@@ -2482,7 +3742,19 @@
             "GST registration",
             "Corporate tax assessment"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-092",
@@ -2492,6 +3764,8 @@
           "topic": "International Organisations and Trade Agreements",
           "subtopic": "ADB",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "World Trade Organization / IMF / World Bank",
           "sourceReference": "https://www.wto.org/",
@@ -2509,7 +3783,19 @@
             "Only Indian customs",
             "Only private retail payments"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-093",
@@ -2519,6 +3805,8 @@
           "topic": "International Organisations and Trade Agreements",
           "subtopic": "BRICS",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "World Trade Organization / IMF / World Bank",
           "sourceReference": "https://www.wto.org/",
@@ -2536,7 +3824,19 @@
             "A central-bank reserve rate",
             "A WTO court"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-094",
@@ -2546,6 +3846,8 @@
           "topic": "International Organisations and Trade Agreements",
           "subtopic": "Trade agreements",
           "difficulty": "ADVANCED",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "World Trade Organization / IMF / World Bank",
           "sourceReference": "https://www.wto.org/",
@@ -2563,7 +3865,19 @@
             "Close all borders",
             "Replace every domestic tax"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         }
       ]
     },
@@ -2578,6 +3892,8 @@
           "topic": "Foreign Exchange and Rupee",
           "subtopic": "Exchange rates",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -2595,7 +3911,19 @@
             "A stock-market index",
             "A tax exemption"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-096",
@@ -2605,6 +3933,8 @@
           "topic": "Foreign Exchange and Rupee",
           "subtopic": "Rupee depreciation",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -2622,7 +3952,19 @@
             "Becomes fixed",
             "Disappears"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-097",
@@ -2632,6 +3974,8 @@
           "topic": "Foreign Exchange and Rupee",
           "subtopic": "Rupee depreciation",
           "difficulty": "ADVANCED",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -2649,7 +3993,19 @@
             "Entirely customs-free",
             "Unconnected to trade"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-098",
@@ -2659,6 +4015,8 @@
           "topic": "Foreign Exchange and Rupee",
           "subtopic": "Forex reserves",
           "difficulty": "BASIC",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -2676,7 +4034,19 @@
             "Only customs revenue",
             "Only foreign direct investment applications"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-099",
@@ -2686,6 +4056,8 @@
           "topic": "Foreign Exchange and Rupee",
           "subtopic": "FDI and FPI",
           "difficulty": "INTERMEDIATE",
+          "question_type": "single-correct",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -2703,7 +4075,19 @@
             "Always includes only imports",
             "Is prohibited in India"
           ],
-          "answer": 0
+          "answer": 0,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         },
         {
           "id": "econ-iwt-1-100",
@@ -2713,6 +4097,8 @@
           "topic": "Foreign Exchange and Rupee",
           "subtopic": "Exchange conversion",
           "difficulty": "ADVANCED",
+          "question_type": "numerical",
+          "source_label": "ORIGINAL_ADVANCED",
           "sourceType": "PRACTICE",
           "sourceName": "Reserve Bank of India",
           "sourceReference": "https://www.rbi.org.in/",
@@ -2725,7 +4111,19 @@
             "Banking"
           ],
           "answer": 9.6386,
-          "tolerance": 0.01
+          "tolerance": 0.01,
+          "exam": "ECONOMICS_PRACTICE",
+          "year": null,
+          "paper": null,
+          "verification_status": "NOT_REAL_PYQ - practice content checked against official-source metadata",
+          "tags": [
+            "ECONOMICS",
+            "CDS",
+            "UPSC",
+            "CAPF",
+            "NDA",
+            "SSC"
+          ]
         }
       ]
     }

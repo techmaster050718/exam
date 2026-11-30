@@ -57,7 +57,15 @@ def build_index():
             "description": "Physics Formulas & Laws, Chemistry Reactions & Compounds, Biology Human Systems & Cell",
             "files": [
                 "data/revision/physics/physics-revision.md",
-                "data/revision/chemistry/chemistry-revision.md",
+                "data/revision/chemistry/chemistry-revision.md"
+            ]
+        },
+        {
+            "id": "biology",
+            "name": "BIOLOGY — Complete Revision",
+            "icon": "🧬",
+            "description": "Cell biology, human systems, genetics, microorganisms, plant physiology and ecology",
+            "files": [
                 "data/revision/biology/biology-revision.md"
             ]
         },
@@ -68,8 +76,32 @@ def build_index():
             "description": "Indian Polity & Constitution, Indian & Physical Geography, Indian History Timeline",
             "files": [
                 "data/revision/polity/polity-revision.md",
-                "data/revision/geography/geography-revision.md",
+                "data/revision/polity/core-constitution-revision.md",
+                "data/revision/economics/economics-complete-revision.md",
                 "data/revision/history/history-revision.md"
+            ]
+        },
+        {
+            "id": "geography",
+            "name": "GEOGRAPHY — Complete Revision",
+            "icon": "🌍",
+            "description": "Physical Geography, Indian Geography and World Geography",
+            "files": [
+                "data/revision/geography/physical-geography-revision.md",
+                "data/revision/geography/indian-geography-revision.md",
+                "data/revision/geography/world-geography-revision.md",
+                "data/revision/geography/geography-revision.md"
+            ]
+        },
+        {
+            "id": "history",
+            "name": "HISTORY — Complete Revision",
+            "icon": "🏛️",
+            "description": "Ancient, Medieval and Modern Indian History",
+            "files": [
+                "data/revision/history/ancient-india-revision.md",
+                "data/revision/history/medieval-india-revision.md",
+                "data/revision/history/modern-india-revision.md"
             ]
         },
         {
@@ -80,6 +112,7 @@ def build_index():
             "files": [
                 "data/revision/defence/defence-revision.md",
                 "data/revision/general-awareness/general-awareness-revision.md",
+                "data/revision/general-awareness/miscellaneous-gk-current-affairs-revision.md",
                 "data/revision/exam-specific/exam-specific-revision.md"
             ]
         }

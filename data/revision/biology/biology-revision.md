@@ -1,4 +1,4 @@
-# 🧬 BIOLOGY REVISION — Government Exam Master Sheet
+# BIOLOGY — Complete Revision
 
 > **Exam Focus:** SSC, UPSC, Railways, State PSC, NEET Prelims  
 > **Coverage:** Cell Biology → Ecology → Biotechnology  

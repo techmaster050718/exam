@@ -30,6 +30,8 @@ def q(qid, text, options, answer, explanation, topic, subtopic, difficulty,
         "topic": topic,
         "subtopic": subtopic,
         "difficulty": difficulty,
+        "question_type": "single-correct" if question_type == "MCQ" else "numerical",
+        "source_label": "PYQ_PATTERN",
         "sourceType": "PRACTICE",
         "sourceName": name,
         "sourceReference": ref,
@@ -205,6 +207,8 @@ def normalized(text):
 
 existing = set()
 for path in (DATA.glob("*.json")):
+    if path.name == "economics-india-world-trade-100.json":
+        continue
     try:
         bank = json.loads(path.read_text())
     except Exception:
@@ -216,6 +220,14 @@ for path in (DATA.glob("*.json")):
 for r in rows:
     assert normalized(r["q"]) not in existing, f"Duplicate: {r['q']}"
 
+for index, r in enumerate(rows, 1):
+    r["source_label"] = "ORIGINAL_ADVANCED" if index > 70 else "PYQ_PATTERN"
+    r["exam"] = "ECONOMICS_PRACTICE"
+    r["year"] = None
+    r["paper"] = None
+    r["verification_status"] = "NOT_REAL_PYQ - practice content checked against official-source metadata"
+    r["tags"] = ["ECONOMICS", "CDS", "UPSC", "CAPF", "NDA", "SSC"]
+
 bank = {
     "id": "economics-india-world-trade-100",
     "title": "ECONOMICS – INDIA & WORLD TRADE",
@@ -226,6 +238,8 @@ bank = {
     "contentMode": "INTERNAL",
     "source": "Original syllabus-based questions with official reference metadata",
     "verificationStatus": "PRACTICE — official-source metadata; calculation and concept verification completed",
+    "sourceLabel": "PYQ_PATTERN_AND_ORIGINAL_ADVANCED",
+    "realPyqCount": 0,
     "sections": [],
 }
 
@@ -267,6 +281,8 @@ papers.insert(1, {
     "exam": "Economics",
     "paperType": "PRACTICE",
     "contentMode": "INTERNAL",
+    "sourceLabel": "PYQ_PATTERN_AND_ORIGINAL_ADVANCED",
+    "realPyqCount": 0,
     "source": "Original economics practice questions with official-source metadata",
     "verificationStatus": "PRACTICE — original content; verified against official reference sources",
 })

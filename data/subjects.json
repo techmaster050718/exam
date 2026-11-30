@@ -85,15 +85,21 @@
     "icon": "🔬"
   },
   {
+    "id": "biology",
+    "title": "BIOLOGY",
+    "description": "Complete Biology preparation covering cell biology, human physiology, genetics, plants, microbiology and ecology",
+    "icon": "🧬"
+  },
+  {
     "id": "geography",
-    "title": "Geography",
-    "description": "Physical, Indian and World Geography",
+    "title": "GEOGRAPHY",
+    "description": "Physical, Indian and World Geography revision and practice",
     "icon": "🌍"
   },
   {
     "id": "indian-history",
-    "title": "Indian History",
-    "description": "Ancient, medieval and modern Indian History PYQ patterns for defence and central government exams",
+    "title": "HISTORY",
+    "description": "Ancient, Medieval and Modern Indian History revision and exam practice for CDS, UPSC, CAPF, NDA and SSC",
     "icon": "🏛️"
   },
   {
@@ -104,8 +110,8 @@
   },
   {
     "id": "general-awareness",
-    "title": "General & Defence Awareness",
-    "description": "Current affairs, geography, defence, Indian epics and cloud computing",
+    "title": "Miscellaneous GK & Current Affairs",
+    "description": "National and international affairs, defence, space, awards, sports, schemes and science",
     "icon": "🎯"
   },
   {

@@ -1,11 +1,11 @@
 {
   "title": "Lakshya Question Bank — Master Revision Encyclopedia",
   "description": "High-density exam revision materials covering all 79 papers and 21 exam subjects present in the question bank.",
-  "version": "1.1",
-  "lastUpdated": "2026-11-18",
-  "totalModules": 59,
-  "totalLines": 8965,
-  "totalWords": 56361,
+  "version": "1.0",
+  "lastUpdated": "2026-11-15",
+  "totalModules": 68,
+  "totalLines": 15117,
+  "totalWords": 108124,
   "categories": [
     {
       "id": "computer-science",
@@ -55,7 +55,15 @@
       "description": "Physics Formulas & Laws, Chemistry Reactions & Compounds, Biology Human Systems & Cell",
       "files": [
         "data/revision/physics/physics-revision.md",
-        "data/revision/chemistry/chemistry-revision.md",
+        "data/revision/chemistry/chemistry-revision.md"
+      ]
+    },
+    {
+      "id": "biology",
+      "name": "BIOLOGY — Complete Revision",
+      "icon": "🧬",
+      "description": "Cell biology, human systems, genetics, microorganisms, plant physiology and ecology",
+      "files": [
         "data/revision/biology/biology-revision.md"
       ]
     },
@@ -66,8 +74,32 @@
       "description": "Indian Polity & Constitution, Indian & Physical Geography, Indian History Timeline",
       "files": [
         "data/revision/polity/polity-revision.md",
-        "data/revision/geography/geography-revision.md",
+        "data/revision/polity/core-constitution-revision.md",
+        "data/revision/economics/economics-complete-revision.md",
         "data/revision/history/history-revision.md"
+      ]
+    },
+    {
+      "id": "geography",
+      "name": "GEOGRAPHY — Complete Revision",
+      "icon": "🌍",
+      "description": "Physical Geography, Indian Geography and World Geography",
+      "files": [
+        "data/revision/geography/physical-geography-revision.md",
+        "data/revision/geography/indian-geography-revision.md",
+        "data/revision/geography/world-geography-revision.md",
+        "data/revision/geography/geography-revision.md"
+      ]
+    },
+    {
+      "id": "history",
+      "name": "HISTORY — Complete Revision",
+      "icon": "🏛️",
+      "description": "Ancient, Medieval and Modern Indian History",
+      "files": [
+        "data/revision/history/ancient-india-revision.md",
+        "data/revision/history/medieval-india-revision.md",
+        "data/revision/history/modern-india-revision.md"
       ]
     },
     {
@@ -78,129 +110,9 @@
       "files": [
         "data/revision/defence/defence-revision.md",
         "data/revision/general-awareness/general-awareness-revision.md",
+        "data/revision/general-awareness/miscellaneous-gk-current-affairs-revision.md",
         "data/revision/exam-specific/exam-specific-revision.md"
       ]
-    },
-    {
-      "id": "general-awareness-command-center",
-      "name": "General Awareness Command Center",
-      "icon": "🛰️",
-      "description": "India GK, Defence, Police, Intelligence, UP, Gorakhpur, Technology, Security, Geopolitics, Current Affairs",
-      "files": [
-        "data/revision/general-awareness/india-master-gk.md",
-        "data/revision/general-awareness/defence-command-center.md",
-        "data/revision/general-awareness/special-forces-command-center.md",
-        "data/revision/general-awareness/indian-military-operations.md",
-        "data/revision/general-awareness/intelligence-security-command-center.md",
-        "data/revision/general-awareness/police-capf-command-center.md",
-        "data/revision/general-awareness/up-gk-command-center.md",
-        "data/revision/general-awareness/gorakhpur-command-center.md",
-        "data/revision/general-awareness/neighbours-and-ir.md",
-        "data/revision/general-awareness/current-wars-hotspots.md",
-        "data/revision/general-awareness/technology-and-cyber-command-center.md",
-        "data/revision/general-awareness/space-command-center.md",
-        "data/revision/general-awareness/nuclear-command-center.md",
-        "data/revision/general-awareness/defence-technology-command-center.md",
-        "data/revision/general-awareness/defence-exercises-command-center.md",
-        "data/revision/general-awareness/exam-revision-layer.md",
-        "data/revision/general-awareness/quick-revision-layer.md"
-      ]
-    },
-    {
-      "id": "backend-api",
-      "name": "01 — Backend",
-      "icon": "🔌",
-      "description": "APIs, authentication, caching, queues, uploads, validation, and backend testing"
-    },
-    {
-      "id": "cyber-security",
-      "name": "02 — Cyber Security",
-      "icon": "🛡️",
-      "description": "Web vulnerabilities, cryptography, secure sessions, IAM, headers, and prompt security"
-    },
-    {
-      "id": "lld",
-      "name": "03 — LLD / Low Level Design",
-      "icon": "🧩",
-      "description": "OOP, SOLID, design principles, UML, patterns, concurrency, and machine coding"
-    },
-    {
-      "id": "agentic-ai",
-      "name": "04 — AI / Agentic AI",
-      "icon": "🤖",
-      "description": "LLMs, embeddings, RAG, tool calling, agents, memory, guardrails, and evaluations"
-    },
-    {
-      "id": "devops",
-      "name": "05 — DevOps",
-      "icon": "⚙️",
-      "description": "Linux, Git, containers, Kubernetes, CI/CD, infrastructure, and observability"
-    },
-    {
-      "id": "hld",
-      "name": "06 — High Level Design",
-      "icon": "🏗️",
-      "description": "Scalability, caching, sharding, consistency, messaging, and system trade-offs"
-    },
-    {
-      "id": "dsa",
-      "name": "07 — DSA",
-      "icon": "🧮",
-      "description": "Core arrays, strings, trees, graphs, sorting, search, and dynamic programming"
-    },
-    {
-      "id": "cs-fundamentals",
-      "name": "08 — CS Fundamentals",
-      "icon": "💻",
-      "description": "Processes, scheduling, memory, file systems, networks, compilers, and garbage collection"
-    },
-    {
-      "id": "databases",
-      "name": "09 — Databases",
-      "icon": "🗄️",
-      "description": "SQL, indexing, transactions, MVCC, optimization, NoSQL, and recovery"
-    },
-    {
-      "id": "python-backend",
-      "name": "10 — Python / Backend Advanced",
-      "icon": "🐍",
-      "description": "Async Python, decorators, dependency injection, FastAPI, ORM, and task queues"
-    },
-    {
-      "id": "database-advanced",
-      "name": "11 — Database Advanced",
-      "icon": "🧠",
-      "description": "PostgreSQL, ER modeling, pgvector, migrations, CDC, and N+1 queries"
-    },
-    {
-      "id": "aws-cloud",
-      "name": "12 — AWS / Cloud",
-      "icon": "☁️",
-      "description": "AWS services and core IaaS, PaaS, SaaS, serverless, and cloud architecture concepts"
-    },
-    {
-      "id": "sre",
-      "name": "13 — DevOps Advanced / SRE",
-      "icon": "📈",
-      "description": "GitOps, ArgoCD, Docker security, zero-downtime delivery, IaC, SLI, SLO, and SLA"
-    },
-    {
-      "id": "advanced-system-design",
-      "name": "14 — Advanced System Design",
-      "icon": "🌐",
-      "description": "Distributed coordination, patterns, data consistency, and product case studies"
-    },
-    {
-      "id": "llm-advanced",
-      "name": "15 — AI / LLM Advanced",
-      "icon": "✨",
-      "description": "LangGraph, RAG evaluation, semantic caching, hybrid search, and streaming"
-    },
-    {
-      "id": "interview-preparation",
-      "name": "16 — Interview Preparation",
-      "icon": "🎯",
-      "description": "SQL practice, coding rounds, resume and project answers, STAR, and mock interviews"
     }
   ],
   "modules": [
@@ -209,11 +121,12 @@
       "title": "Artificial Intelligence, Machine Learning & Big Data Revision Notes",
       "file": "data/revision/ai-ml/ai-ml-revision.md",
       "category": "computer-science",
-      "lineCount": 55,
-      "wordCount": 449,
+      "lineCount": 67,
+      "wordCount": 519,
       "estimatedReadMin": 3,
-      "subtopicsCount": 5,
+      "subtopicsCount": 6,
       "subtopics": [
+        "AI/ML command map",
         "1. MACHINE LEARNING PARADIGMS",
         "2. MODEL EVALUATION & CONFUSION MATRIX",
         "3. BIAS-VARIANCE TRADEOFF & REGULARIZATION",
@@ -226,11 +139,12 @@
       "title": "Algorithms – Searching & Sorting Revision Notes",
       "file": "data/revision/algorithms/algorithms-revision.md",
       "category": "computer-science",
-      "lineCount": 144,
-      "wordCount": 1420,
-      "estimatedReadMin": 9,
-      "subtopicsCount": 5,
+      "lineCount": 156,
+      "wordCount": 1497,
+      "estimatedReadMin": 10,
+      "subtopicsCount": 6,
       "subtopics": [
+        "Algorithms command map",
         "MASTER COMPARISON TABLE: SORTING ALGORITHMS",
         "1. SEARCHING ALGORITHMS",
         "2. SORTING ALGORITHMS (STEP-BY-STEP EXAMPLES)",
@@ -243,11 +157,12 @@
       "title": "Algorithmic Complexity & Asymptotic Analysis",
       "file": "data/revision/algorithms/complexity-revision.md",
       "category": "computer-science",
-      "lineCount": 124,
-      "wordCount": 803,
-      "estimatedReadMin": 5,
-      "subtopicsCount": 6,
+      "lineCount": 136,
+      "wordCount": 880,
+      "estimatedReadMin": 6,
+      "subtopicsCount": 7,
       "subtopics": [
+        "Complexity command map",
         "1. COMPLEXITY GROWTH HIERARCHY",
         "2. ASYMPTOTIC NOTATIONS DEFINITIONS",
         "3. LOOP COMPLEXITY PATTERNS",
@@ -261,11 +176,12 @@
       "title": "📐 Quantitative Aptitude — Complete Revision Guide",
       "file": "data/revision/aptitude/aptitude-revision.md",
       "category": "aptitude-reasoning",
-      "lineCount": 1356,
-      "wordCount": 6881,
+      "lineCount": 1369,
+      "wordCount": 6970,
       "estimatedReadMin": 46,
-      "subtopicsCount": 25,
+      "subtopicsCount": 26,
       "subtopics": [
+        "Aptitude command map",
         "📋 TABLE OF CONTENTS",
         "1. Percentage",
         "2. Profit & Loss",
@@ -279,8 +195,7 @@
         "10. Time & Work",
         "11. Pipes & Cisterns",
         "12. Time, Speed & Distance",
-        "13. Boats & Streams",
-        "14. Trains"
+        "13. Boats & Streams"
       ]
     },
     {
@@ -288,11 +203,12 @@
       "title": "High-Frequency Number Tables & Speed Math Shortcuts",
       "file": "data/revision/aptitude/number-tables.md",
       "category": "aptitude-reasoning",
-      "lineCount": 135,
-      "wordCount": 1378,
-      "estimatedReadMin": 9,
-      "subtopicsCount": 6,
+      "lineCount": 146,
+      "wordCount": 1445,
+      "estimatedReadMin": 10,
+      "subtopicsCount": 7,
       "subtopics": [
+        "Speed-math command map",
         "1. POWERS OF 2 (2⁰ to 2²⁰)",
         "2. POWERS OF 3 AND 10",
         "3. SQUARES (1² to 50²)",
@@ -306,11 +222,12 @@
       "title": "Banking Technology, Digital Payments & IT Governance Revision Notes",
       "file": "data/revision/banking-technology/banking-tech-revision.md",
       "category": "computer-science",
-      "lineCount": 40,
-      "wordCount": 374,
+      "lineCount": 52,
+      "wordCount": 458,
       "estimatedReadMin": 3,
-      "subtopicsCount": 4,
+      "subtopicsCount": 5,
       "subtopics": [
+        "Banking technology command map",
         "1. PAYMENT SYSTEMS IN INDIA COMPARISON",
         "2. CORE BANKING SOLUTION (CBS)",
         "3. FINANCIAL MESSAGING STANDARDS",
@@ -319,14 +236,15 @@
     },
     {
       "id": "biology-revision",
-      "title": "🧬 BIOLOGY REVISION — Government Exam Master Sheet",
+      "title": "BIOLOGY — Complete Revision",
       "file": "data/revision/biology/biology-revision.md",
-      "category": "general-science",
-      "lineCount": 597,
-      "wordCount": 4399,
-      "estimatedReadMin": 29,
-      "subtopicsCount": 15,
+      "category": "biology",
+      "lineCount": 609,
+      "wordCount": 4471,
+      "estimatedReadMin": 30,
+      "subtopicsCount": 16,
       "subtopics": [
+        "Biology command map",
         "1. CELL BIOLOGY",
         "2. HUMAN BODY SYSTEMS",
         "3. BLOOD",
@@ -340,8 +258,7 @@
         "11. BIOTECHNOLOGY",
         "12. IMPORTANT SCIENTISTS & DISCOVERIES",
         "✅ MUST REMEMBER — TOP 20 FACTS",
-        "⚠️ COMMON TRAPS",
-        "⚡ 30-SECOND REVISION CARD"
+        "⚠️ COMMON TRAPS"
       ]
     },
     {
@@ -349,11 +266,12 @@
       "title": "General Science – Chemistry Revision Notes",
       "file": "data/revision/chemistry/chemistry-revision.md",
       "category": "general-science",
-      "lineCount": 78,
-      "wordCount": 656,
-      "estimatedReadMin": 4,
-      "subtopicsCount": 4,
+      "lineCount": 90,
+      "wordCount": 732,
+      "estimatedReadMin": 5,
+      "subtopicsCount": 5,
       "subtopics": [
+        "Chemistry command map",
         "1. ATOMIC STRUCTURE & PERIODIC TABLE",
         "2. COMMON CHEMICAL COMPOUNDS & NAMES (HIGH-FREQUENCY EXAM TABLE)",
         "3. ACIDS, BASES & PH VALUES",
@@ -365,11 +283,12 @@
       "title": "☁️ CLOUD COMPUTING — COMPLETE REVISION GUIDE",
       "file": "data/revision/cloud-computing/cloud-revision.md",
       "category": "computer-science",
-      "lineCount": 683,
-      "wordCount": 4404,
-      "estimatedReadMin": 29,
-      "subtopicsCount": 15,
+      "lineCount": 695,
+      "wordCount": 4475,
+      "estimatedReadMin": 30,
+      "subtopicsCount": 16,
       "subtopics": [
+        "Cloud command map",
         "1. Cloud Service Models (IaaS / PaaS / SaaS / FaaS)",
         "2. Cloud Deployment Models",
         "3. Virtualization",
@@ -383,8 +302,7 @@
         "11. High Availability & Disaster Recovery",
         "12. DevOps on Cloud",
         "📌 MUST REMEMBER — Cloud Computing",
-        "⚠️ COMMON TRAPS — Cloud Computing",
-        "⚡ 30-SECOND REVISION — Cloud Computing"
+        "⚠️ COMMON TRAPS — Cloud Computing"
       ]
     },
     {
@@ -392,11 +310,12 @@
       "title": "Computer Architecture — Revision Notes",
       "file": "data/revision/computer-architecture/architecture-revision.md",
       "category": "computer-science",
-      "lineCount": 560,
-      "wordCount": 3172,
-      "estimatedReadMin": 21,
-      "subtopicsCount": 12,
+      "lineCount": 572,
+      "wordCount": 3250,
+      "estimatedReadMin": 22,
+      "subtopicsCount": 13,
       "subtopics": [
+        "Architecture command map",
         "1. Basic Computer Organization",
         "2. Instruction Cycle (Fetch–Decode–Execute–Store)",
         "3. Registers — Detailed Reference",
@@ -416,11 +335,12 @@
       "title": "Computer Networks – Complete Exam Revision Notes",
       "file": "data/revision/computer-networks/networks-revision.md",
       "category": "computer-science",
-      "lineCount": 124,
-      "wordCount": 872,
+      "lineCount": 136,
+      "wordCount": 953,
       "estimatedReadMin": 6,
-      "subtopicsCount": 6,
+      "subtopicsCount": 7,
       "subtopics": [
+        "Networks command map",
         "1. OSI VS TCP/IP PROTOCOL SUITE",
         "2. IP ADDRESSING & SUBNETTING CHEAT SHEET",
         "3. TCP VS UDP COMPARISON",
@@ -434,11 +354,12 @@
       "title": "Information Security & Cryptography Revision Notes",
       "file": "data/revision/cybersecurity/security-revision.md",
       "category": "computer-science",
-      "lineCount": 60,
-      "wordCount": 467,
-      "estimatedReadMin": 3,
-      "subtopicsCount": 4,
+      "lineCount": 72,
+      "wordCount": 540,
+      "estimatedReadMin": 4,
+      "subtopicsCount": 5,
       "subtopics": [
+        "Cybersecurity command map",
         "1. CRYPTOGRAPHIC ALGORITHMS OVERVIEW",
         "2. DIGITAL SIGNATURES & PKI",
         "3. WEB APPLICATION SECURITY (OWASP TOP 10)",
@@ -450,11 +371,12 @@
       "title": "Data Structures – Complete Revision Notes",
       "file": "data/revision/data-structures/data-structures-revision.md",
       "category": "computer-science",
-      "lineCount": 1125,
-      "wordCount": 6103,
+      "lineCount": 1137,
+      "wordCount": 6178,
       "estimatedReadMin": 41,
-      "subtopicsCount": 21,
+      "subtopicsCount": 22,
       "subtopics": [
+        "Data structures command map",
         "TABLE OF CONTENTS",
         "1. ARRAY",
         "2. SINGLY LINKED LIST",
@@ -468,8 +390,7 @@
         "10. HASH TABLE",
         "11. TREE",
         "12. BINARY TREE",
-        "13. BINARY SEARCH TREE (BST)",
-        "14. AVL TREE"
+        "13. BINARY SEARCH TREE (BST)"
       ]
     },
     {
@@ -477,11 +398,12 @@
       "title": "Database Management Systems (DBMS) & SQL Revision Notes",
       "file": "data/revision/dbms/dbms-revision.md",
       "category": "computer-science",
-      "lineCount": 113,
-      "wordCount": 823,
-      "estimatedReadMin": 5,
-      "subtopicsCount": 6,
+      "lineCount": 125,
+      "wordCount": 895,
+      "estimatedReadMin": 6,
+      "subtopicsCount": 7,
       "subtopics": [
+        "DBMS command map",
         "1. ENTITY-RELATIONSHIP (ER) MODEL",
         "2. RELATIONAL KEYS HIERARCHY",
         "3. NORMALIZATION SUMMARY TABLE",
@@ -495,11 +417,12 @@
       "title": "Defence, Armed Forces & Security Revision Notes",
       "file": "data/revision/defence/defence-revision.md",
       "category": "defence-gk-exam",
-      "lineCount": 82,
-      "wordCount": 635,
-      "estimatedReadMin": 4,
-      "subtopicsCount": 4,
+      "lineCount": 94,
+      "wordCount": 724,
+      "estimatedReadMin": 5,
+      "subtopicsCount": 5,
       "subtopics": [
+        "Defence command map",
         "1. ARMED FORCES EQUIVALENT RANKS",
         "2. COMMAND HEADQUARTERS",
         "3. INDIAN MISSILE SYSTEMS (DRDO IGMDP PROGRAM)",
@@ -507,15 +430,43 @@
       ]
     },
     {
+      "id": "economics-complete-revision",
+      "title": "Economics — Complete Revision",
+      "file": "data/revision/economics/economics-complete-revision.md",
+      "category": "general-studies",
+      "lineCount": 346,
+      "wordCount": 2609,
+      "estimatedReadMin": 17,
+      "subtopicsCount": 16,
+      "subtopics": [
+        "1. Basic Economic Concepts",
+        "2. GDP, GNP and National Income",
+        "3. Economic Sectors",
+        "4. Banking System",
+        "5. RBI and Monetary Policy",
+        "6. Inflation and Deflation",
+        "7. Fiscal Policy and Union Budget",
+        "8. Taxation and GST",
+        "9. Planning and NITI Aayog",
+        "10. Poverty and Unemployment",
+        "11. Agriculture and Government Schemes",
+        "12. Balance of Payments and Exchange Rate",
+        "13. International Institutions",
+        "14. Formula Sheet",
+        "QUICK COMPARISON TABLES"
+      ]
+    },
+    {
       "id": "english-revision",
       "title": "English Language & Verbal Ability Revision Notes",
       "file": "data/revision/english/english-revision.md",
       "category": "english-verbal",
-      "lineCount": 71,
-      "wordCount": 749,
+      "lineCount": 83,
+      "wordCount": 821,
       "estimatedReadMin": 5,
-      "subtopicsCount": 4,
+      "subtopicsCount": 5,
       "subtopics": [
+        "English command map",
         "1. SUBJECT-VERB AGREEMENT (10 GOLDEN RULES)",
         "2. ACTIVE & PASSIVE VOICE CONVERSION SUMMARY",
         "3. HIGH-FREQUENCY IDIOMS & PHRASES",
@@ -527,11 +478,12 @@
       "title": "Exam-Specific Target Revision Modules",
       "file": "data/revision/exam-specific/exam-specific-revision.md",
       "category": "defence-gk-exam",
-      "lineCount": 82,
-      "wordCount": 868,
+      "lineCount": 94,
+      "wordCount": 956,
       "estimatedReadMin": 6,
-      "subtopicsCount": 5,
+      "subtopicsCount": 6,
       "subtopics": [
+        "Exam-specific command map",
         "1. IBPS SO IT OFFICER (SCALE-I) — PRELIMS & MAINS",
         "2. UP POLICE SI (17 PAPERS IN BANK)",
         "3. RRB ASSISTANT LOCO PILOT (ALP) — CBT-1 & CBT-2 (14 PAPERS IN BANK)",
@@ -540,30 +492,424 @@
       ]
     },
     {
+      "id": "current-wars-hotspots",
+      "title": "Current Wars, Global Hotspots & Dynamic Affairs Tracker",
+      "file": "data/revision/general-awareness/current-wars-hotspots.md",
+      "category": "general",
+      "lineCount": 154,
+      "wordCount": 1214,
+      "estimatedReadMin": 8,
+      "subtopicsCount": 7,
+      "subtopics": [
+        "1. Dynamic tracker format",
+        "2. Major tracked conflict zones",
+        "3. Major strategic hotspots",
+        "4. Current-affairs categories for exam use",
+        "5. Dynamic field notes",
+        "6. Quick exam revision",
+        "7. Source and verification"
+      ]
+    },
+    {
+      "id": "defence-command-center",
+      "title": "Indian Defence Command Center",
+      "file": "data/revision/general-awareness/defence-command-center.md",
+      "category": "general",
+      "lineCount": 391,
+      "wordCount": 2670,
+      "estimatedReadMin": 18,
+      "subtopicsCount": 12,
+      "subtopics": [
+        "1. Defence structure at a glance",
+        "2. Army commands and rank hierarchy",
+        "3. Indian Navy",
+        "4. Indian Air Force",
+        "5. Defence organisations, coastal security and major platforms",
+        "6. Special Forces and elite units",
+        "7. Missiles and defence technology",
+        "8. Defence exercises",
+        "9. Major military operations and public facts",
+        "10. Exam-oriented quick revision: 10-second facts",
+        "11. Common traps",
+        "12. Source and verification"
+      ]
+    },
+    {
+      "id": "defence-exercises-command-center",
+      "title": "Defence Exercises Command Center",
+      "file": "data/revision/general-awareness/defence-exercises-command-center.md",
+      "category": "general",
+      "lineCount": 86,
+      "wordCount": 607,
+      "estimatedReadMin": 4,
+      "subtopicsCount": 8,
+      "subtopics": [
+        "1. Exercise matrix",
+        "2. Tri-service and joint exercises",
+        "3. Army exercises",
+        "4. Navy exercises",
+        "5. Air force exercises",
+        "6. Quick revision one-liners",
+        "7. Common exam traps",
+        "8. Source and verification"
+      ]
+    },
+    {
+      "id": "defence-technology-command-center",
+      "title": "Defence Technology Command Center",
+      "file": "data/revision/general-awareness/defence-technology-command-center.md",
+      "category": "general",
+      "lineCount": 118,
+      "wordCount": 755,
+      "estimatedReadMin": 5,
+      "subtopicsCount": 9,
+      "subtopics": [
+        "1. Major technology domains",
+        "2. Indigenous missile and air-defence systems",
+        "3. Aircraft, helicopters, and drones",
+        "4. Naval and maritime technologies",
+        "5. Electronic warfare, radars, and communications",
+        "6. Defence electronics and industry",
+        "7. Quick revision matrix",
+        "8. Common exam traps",
+        "9. Source and verification"
+      ]
+    },
+    {
+      "id": "exam-revision-layer",
+      "title": "Exam Revision Layer",
+      "file": "data/revision/general-awareness/exam-revision-layer.md",
+      "category": "general",
+      "lineCount": 96,
+      "wordCount": 613,
+      "estimatedReadMin": 4,
+      "subtopicsCount": 7,
+      "subtopics": [
+        "1. Top 100 India GK facts",
+        "2. Top 100 defence facts",
+        "3. Top 100 IR and security facts",
+        "4. Top 100 police and CAPF facts",
+        "5. Short one-line quick recall",
+        "6. Final exam focus",
+        "7. Source and verification"
+      ]
+    },
+    {
       "id": "general-awareness-revision",
       "title": "General Awareness & Static GK Revision Notes",
       "file": "data/revision/general-awareness/general-awareness-revision.md",
       "category": "defence-gk-exam",
-      "lineCount": 55,
-      "wordCount": 792,
-      "estimatedReadMin": 5,
-      "subtopicsCount": 3,
+      "lineCount": 68,
+      "wordCount": 905,
+      "estimatedReadMin": 6,
+      "subtopicsCount": 4,
       "subtopics": [
+        "Static GK command map",
         "1. MAJOR INTERNATIONAL ORGANIZATIONS & HEADQUARTERS",
         "2. AWARDS & HONOURS SUMMARY TABLE",
         "3. IMPORTANT NATIONAL & INTERNATIONAL DAYS"
       ]
     },
     {
+      "id": "gorakhpur-command-center",
+      "title": "Gorakhpur GK Command Center",
+      "file": "data/revision/general-awareness/gorakhpur-command-center.md",
+      "category": "general",
+      "lineCount": 145,
+      "wordCount": 990,
+      "estimatedReadMin": 7,
+      "subtopicsCount": 9,
+      "subtopics": [
+        "1. Geography and location",
+        "2. Historical and cultural significance",
+        "3. Important institutions located in Gorakhpur",
+        "4. Railway and logistics importance",
+        "5. Economic and regional importance",
+        "6. Why Gorakhpur matters",
+        "7. Quick revision checklist",
+        "8. Common exam traps",
+        "9. Source and verification"
+      ]
+    },
+    {
+      "id": "india-master-gk",
+      "title": "India Master GK Command Center",
+      "file": "data/revision/general-awareness/india-master-gk.md",
+      "category": "general",
+      "lineCount": 483,
+      "wordCount": 2501,
+      "estimatedReadMin": 17,
+      "subtopicsCount": 13,
+      "subtopics": [
+        "1. India at a glance",
+        "2. States, Union Territories and capitals",
+        "3. Geography and physical features",
+        "4. Major rivers, origins and tributaries",
+        "5. National institutions and constitutional bodies",
+        "6. Economy, agriculture and infrastructure",
+        "7. History: timeline and key landmarks",
+        "8. Culture, languages and arts",
+        "9. Science, technology and security",
+        "10. Quick revision — 25 facts",
+        "11. Common exam traps",
+        "11. Common exam traps",
+        "12. Source and verification"
+      ]
+    },
+    {
+      "id": "indian-military-operations",
+      "title": "Indian Military Operations — Chronological Revision",
+      "file": "data/revision/general-awareness/indian-military-operations.md",
+      "category": "general",
+      "lineCount": 432,
+      "wordCount": 3643,
+      "estimatedReadMin": 24,
+      "subtopicsCount": 26,
+      "subtopics": [
+        "1. Master operations matrix",
+        "2. Operation Vijay (Goa, 1961)",
+        "3. 1947–48 Jammu & Kashmir operations",
+        "4. 1965 India-Pakistan War",
+        "5. 1971 Bangladesh Liberation War",
+        "6. Operation Trident and Operation Python",
+        "7. 1971 war air operations (publicly documented context)",
+        "8. Operation Meghdoot (1984)",
+        "9. Operation Pawan (1987–90)",
+        "10. Operation Cactus (1988)",
+        "11. Operation Vijay (Kargil, 1999)",
+        "12. 2008 Mumbai attacks and security response",
+        "13. 2015 Myanmar-related cross-border operation",
+        "14. Surgical strikes (2016)",
+        "15. Pulwama and Balakot (2019)"
+      ]
+    },
+    {
+      "id": "intelligence-security-command-center",
+      "title": "Intelligence & Security Command Center",
+      "file": "data/revision/general-awareness/intelligence-security-command-center.md",
+      "category": "general",
+      "lineCount": 196,
+      "wordCount": 1504,
+      "estimatedReadMin": 10,
+      "subtopicsCount": 9,
+      "subtopics": [
+        "1. Intelligence agencies overview",
+        "2. RAW — Publicly known facts",
+        "3. Intelligence Bureau (IB)",
+        "4. NIA, CBI, NSG and related agencies",
+        "5. CAPFs and police intelligence linkages",
+        "6. Security architecture and internal security",
+        "7. Common confusion traps",
+        "8. Quick revision notes",
+        "9. Source and verification"
+      ]
+    },
+    {
+      "id": "miscellaneous-gk-current-affairs-revision",
+      "title": "Miscellaneous GK and Current Affairs",
+      "file": "data/revision/general-awareness/miscellaneous-gk-current-affairs-revision.md",
+      "category": "defence-gk-exam",
+      "lineCount": 193,
+      "wordCount": 1252,
+      "estimatedReadMin": 8,
+      "subtopicsCount": 17,
+      "subtopics": [
+        "STATIC GK / CURRENT AFFAIRS RULE",
+        "1. National Affairs",
+        "2. International Affairs",
+        "3. Defence Exercises",
+        "4. Indian Armed Forces",
+        "5. Missiles and Defence Technology",
+        "6. ISRO and Space Missions",
+        "7. DRDO",
+        "8. Awards and Honours",
+        "9. Sports",
+        "10. Books and Authors",
+        "11. Important Days",
+        "12. Government Schemes",
+        "13. International Organisations",
+        "14. Important Appointments"
+      ]
+    },
+    {
+      "id": "neighbours-and-ir",
+      "title": "India’s Neighbours, International Relations & Global Hotspots",
+      "file": "data/revision/general-awareness/neighbours-and-ir.md",
+      "category": "general",
+      "lineCount": 198,
+      "wordCount": 1535,
+      "estimatedReadMin": 10,
+      "subtopicsCount": 11,
+      "subtopics": [
+        "1. India’s neighbours at a glance",
+        "2. Country-by-country matrix",
+        "3. India–China",
+        "4. India–Pakistan",
+        "5. Central international organizations",
+        "6. Indo-Pacific and strategic frameworks",
+        "7. Maritime security and chokepoints",
+        "8. Current wars and conflict zones",
+        "9. Global hotspots summary",
+        "10. Quick revision one-liners",
+        "10. Source and verification"
+      ]
+    },
+    {
+      "id": "nuclear-command-center",
+      "title": "Nuclear Command Center",
+      "file": "data/revision/general-awareness/nuclear-command-center.md",
+      "category": "general",
+      "lineCount": 120,
+      "wordCount": 719,
+      "estimatedReadMin": 5,
+      "subtopicsCount": 9,
+      "subtopics": [
+        "1. Nuclear basics relevant for exams",
+        "2. Indian institutions",
+        "3. Civilian nuclear power",
+        "4. Strategic nuclear context",
+        "5. International non-proliferation context",
+        "6. India’s nuclear position",
+        "7. Quick revision matrix",
+        "8. Common exam traps",
+        "9. Source and verification"
+      ]
+    },
+    {
+      "id": "police-capf-command-center",
+      "title": "Police, CAPFs & Internal Security Command Center",
+      "file": "data/revision/general-awareness/police-capf-command-center.md",
+      "category": "general",
+      "lineCount": 203,
+      "wordCount": 1290,
+      "estimatedReadMin": 9,
+      "subtopicsCount": 9,
+      "subtopics": [
+        "1. Police hierarchy",
+        "2. CAPFs and main roles",
+        "3. Special police units",
+        "4. Internal security architecture",
+        "5. UP Police and special units",
+        "6. Internal security and intelligence agencies",
+        "7. Quick revision one-liners",
+        "8. Common traps",
+        "9. Source and verification"
+      ]
+    },
+    {
+      "id": "quick-revision-layer",
+      "title": "Quick Revision Layer",
+      "file": "data/revision/general-awareness/quick-revision-layer.md",
+      "category": "general",
+      "lineCount": 92,
+      "wordCount": 537,
+      "estimatedReadMin": 4,
+      "subtopicsCount": 7,
+      "subtopics": [
+        "1. 5-minute revision",
+        "2. 15-minute revision",
+        "3. 30-minute revision",
+        "4. 1-hour revision",
+        "5. Full forms and acronyms",
+        "6. Final memory rule",
+        "7. Source and verification"
+      ]
+    },
+    {
+      "id": "space-command-center",
+      "title": "Space Command Center",
+      "file": "data/revision/general-awareness/space-command-center.md",
+      "category": "general",
+      "lineCount": 134,
+      "wordCount": 842,
+      "estimatedReadMin": 6,
+      "subtopicsCount": 8,
+      "subtopics": [
+        "1. Indian space ecosystem",
+        "2. Launch vehicles",
+        "3. Satellite categories",
+        "4. Major missions and programmes",
+        "5. Defence and strategic relevance",
+        "6. Quick revision table",
+        "7. Common exam traps",
+        "8. Source and verification"
+      ]
+    },
+    {
+      "id": "special-forces-command-center",
+      "title": "Special Forces Command Center",
+      "file": "data/revision/general-awareness/special-forces-command-center.md",
+      "category": "general",
+      "lineCount": 141,
+      "wordCount": 1141,
+      "estimatedReadMin": 8,
+      "subtopicsCount": 9,
+      "subtopics": [
+        "1. Special Forces ecosystem",
+        "2. Para SF",
+        "3. MARCOS",
+        "4. Garud Commandos",
+        "5. Special Frontier Force (SFF)",
+        "6. NSG and high-risk security response",
+        "7. Quick revision one-liners",
+        "8. Common exam traps",
+        "9. Source and verification"
+      ]
+    },
+    {
+      "id": "technology-and-cyber-command-center",
+      "title": "Technology, Cybersecurity & National Security Command Center",
+      "file": "data/revision/general-awareness/technology-and-cyber-command-center.md",
+      "category": "general",
+      "lineCount": 212,
+      "wordCount": 1485,
+      "estimatedReadMin": 10,
+      "subtopicsCount": 10,
+      "subtopics": [
+        "1. Cybersecurity basics",
+        "2. AI, deepfakes and national security",
+        "3. Emerging technologies",
+        "4. Space and defence technology",
+        "5. Nuclear security and strategic doctrine",
+        "5. Nuclear security and strategic doctrine",
+        "6. Defence technology and warfare",
+        "7. Quick revision table",
+        "8. Exam traps",
+        "9. Source and verification"
+      ]
+    },
+    {
+      "id": "up-gk-command-center",
+      "title": "Uttar Pradesh GK Command Center",
+      "file": "data/revision/general-awareness/up-gk-command-center.md",
+      "category": "general",
+      "lineCount": 206,
+      "wordCount": 1616,
+      "estimatedReadMin": 11,
+      "subtopicsCount": 9,
+      "subtopics": [
+        "1. Geography and location",
+        "2. History and cultural significance",
+        "3. Economy and infrastructure",
+        "4. Polity and administration",
+        "5. Defence, security, and policing",
+        "6. Important locations and institutions",
+        "7. Quick revision: 25 facts",
+        "8. Common exam confusion",
+        "9. Source and verification"
+      ]
+    },
+    {
       "id": "geography-revision",
       "title": "Geography – Physical & Indian Geography Revision Notes",
       "file": "data/revision/geography/geography-revision.md",
-      "category": "general-studies",
-      "lineCount": 56,
-      "wordCount": 585,
+      "category": "geography",
+      "lineCount": 68,
+      "wordCount": 665,
       "estimatedReadMin": 4,
-      "subtopicsCount": 4,
+      "subtopicsCount": 5,
       "subtopics": [
+        "Geography command map",
         "1. EARTH'S INTERIOR & CRUSTAL LAYERS",
         "2. ATMOSPHERIC LAYERS",
         "3. DRAINAGE SYSTEMS OF INDIA (RIVERS QUICK CHEAT SHEET)",
@@ -571,15 +917,92 @@
       ]
     },
     {
+      "id": "indian-geography-revision",
+      "title": "Indian Geography — Complete Revision",
+      "file": "data/revision/geography/indian-geography-revision.md",
+      "category": "geography",
+      "lineCount": 79,
+      "wordCount": 537,
+      "estimatedReadMin": 4,
+      "subtopicsCount": 7,
+      "subtopics": [
+        "1. Physiographic divisions",
+        "2. Drainage",
+        "3. Monsoon",
+        "4. Soils and Agriculture",
+        "5. Minerals and Industries",
+        "6. National Parks",
+        "India Map Traps"
+      ]
+    },
+    {
+      "id": "physical-geography-revision",
+      "title": "Physical Geography — Complete Revision",
+      "file": "data/revision/geography/physical-geography-revision.md",
+      "category": "geography",
+      "lineCount": 92,
+      "wordCount": 704,
+      "estimatedReadMin": 5,
+      "subtopicsCount": 7,
+      "subtopics": [
+        "1. Earth and Universe",
+        "2. Solar System",
+        "3. Latitude and Longitude",
+        "4. Earth Interior and Rocks",
+        "5. Landforms",
+        "6. Atmosphere and Climate",
+        "7. Oceans"
+      ]
+    },
+    {
+      "id": "world-geography-revision",
+      "title": "World Geography — Complete Revision",
+      "file": "data/revision/geography/world-geography-revision.md",
+      "category": "geography",
+      "lineCount": 63,
+      "wordCount": 430,
+      "estimatedReadMin": 3,
+      "subtopicsCount": 6,
+      "subtopics": [
+        "1. Continents and Oceans",
+        "2. Major Features",
+        "3. Straits, Canals and Seas",
+        "4. Capitals and Borders",
+        "5. Map-Based Facts",
+        "6. Formula and Time Calculations"
+      ]
+    },
+    {
+      "id": "ancient-india-revision",
+      "title": "Ancient India — Complete Revision",
+      "file": "data/revision/history/ancient-india-revision.md",
+      "category": "history",
+      "lineCount": 91,
+      "wordCount": 680,
+      "estimatedReadMin": 5,
+      "subtopicsCount": 8,
+      "subtopics": [
+        "1. Indus Valley Civilization",
+        "2. Vedic Period",
+        "3. Buddhism and Jainism",
+        "4. Mauryan Empire",
+        "5. Gupta Empire",
+        "6. South Indian Kingdoms",
+        "Ancient India Timeline",
+        "Must Remember"
+      ]
+    },
+    {
       "id": "history-revision",
       "title": "📜 HISTORY REVISION — Government Exam Master File",
       "file": "data/revision/history/history-revision.md",
       "category": "general-studies",
-      "lineCount": 809,
-      "wordCount": 6126,
+      "lineCount": 820,
+      "wordCount": 6210,
       "estimatedReadMin": 41,
-      "subtopicsCount": 29,
+      "subtopicsCount": 30,
       "subtopics": [
+        "History command map",
         "🗓️ MASTER TIMELINE AT A GLANCE",
         "1. Prehistoric Period",
         "2. Indus Valley Civilisation (IVC)",
@@ -593,8 +1016,49 @@
         "10. Post-Gupta Period",
         "11. Delhi Sultanate (1206–1526 CE)",
         "12. Mughal Empire (1526–1857)",
-        "13. Bhakti Movement",
-        "14. Sufi Movement"
+        "13. Bhakti Movement"
+      ]
+    },
+    {
+      "id": "medieval-india-revision",
+      "title": "Medieval India — Complete Revision",
+      "file": "data/revision/history/medieval-india-revision.md",
+      "category": "history",
+      "lineCount": 72,
+      "wordCount": 487,
+      "estimatedReadMin": 3,
+      "subtopicsCount": 7,
+      "subtopics": [
+        "1. Delhi Sultanate",
+        "2. Mughal Empire",
+        "3. Vijayanagara",
+        "4. Bhakti and Sufi movements",
+        "5. Maratha Empire",
+        "Medieval Timeline",
+        "Common Traps"
+      ]
+    },
+    {
+      "id": "modern-india-revision",
+      "title": "Modern India — Complete Revision",
+      "file": "data/revision/history/modern-india-revision.md",
+      "category": "history",
+      "lineCount": 104,
+      "wordCount": 635,
+      "estimatedReadMin": 4,
+      "subtopicsCount": 11,
+      "subtopics": [
+        "1. European Arrival",
+        "2. British Expansion",
+        "3. Revolt of 1857",
+        "4. Social and Religious Reform",
+        "5. Indian National Congress",
+        "6. Revolutionary Movement",
+        "7. Gandhian Movements",
+        "8. Important British Acts",
+        "9. Independence and Partition",
+        "Modern Chronology",
+        "Common Traps"
       ]
     },
     {
@@ -602,11 +1066,12 @@
       "title": "Operating Systems — Exam Revision",
       "file": "data/revision/os/os-revision.md",
       "category": "computer-science",
-      "lineCount": 706,
-      "wordCount": 3741,
-      "estimatedReadMin": 25,
-      "subtopicsCount": 9,
+      "lineCount": 719,
+      "wordCount": 3826,
+      "estimatedReadMin": 26,
+      "subtopicsCount": 10,
       "subtopics": [
+        "OS command map",
         "1. Process Management",
         "2. CPU Scheduling",
         "3. Synchronization",
@@ -623,11 +1088,12 @@
       "title": "General Science – Physics Revision Notes & Formula Cheat Sheet",
       "file": "data/revision/physics/physics-revision.md",
       "category": "general-science",
-      "lineCount": 82,
-      "wordCount": 738,
+      "lineCount": 95,
+      "wordCount": 822,
       "estimatedReadMin": 5,
-      "subtopicsCount": 6,
+      "subtopicsCount": 7,
       "subtopics": [
+        "Physics command map",
         "1. UNITS & DIMENSIONS CHEAT SHEET",
         "2. MOTION & MECHANICS FORMULAS",
         "3. GRAVITATION & SATELLITE DYNAMICS",
@@ -637,20 +1103,51 @@
       ]
     },
     {
+      "id": "core-constitution-revision",
+      "title": "Indian Polity — Core Constitution",
+      "file": "data/revision/polity/core-constitution-revision.md",
+      "category": "general-studies",
+      "lineCount": 423,
+      "wordCount": 3322,
+      "estimatedReadMin": 22,
+      "subtopicsCount": 20,
+      "subtopics": [
+        "1. Making of the Indian Constitution",
+        "2. Preamble",
+        "3. Fundamental Rights",
+        "4. Directive Principles of State Policy",
+        "5. Fundamental Duties",
+        "6. President of India",
+        "7. Vice-President",
+        "8. Prime Minister and Council of Ministers",
+        "9. Parliament",
+        "10. Supreme Court",
+        "11. High Courts",
+        "12. District and Subordinate Judiciary",
+        "13. Governor",
+        "14. Chief Minister and State Council",
+        "15. State Legislature"
+      ]
+    },
+    {
       "id": "polity-revision",
-      "title": "Indian Polity & Constitution Revision Notes",
+      "title": "Indian Polity Revision Encyclopedia",
       "file": "data/revision/polity/polity-revision.md",
       "category": "general-studies",
-      "lineCount": 69,
-      "wordCount": 788,
-      "estimatedReadMin": 5,
-      "subtopicsCount": 5,
+      "lineCount": 255,
+      "wordCount": 3180,
+      "estimatedReadMin": 21,
+      "subtopicsCount": 9,
       "subtopics": [
-        "1. PREAMBLE & SALIENT FEATURES",
-        "2. FUNDAMENTAL RIGHTS (ARTICLES 12 – 35)",
-        "3. CONSTITUTIONAL BODIES COMPARISON TABLE",
-        "4. EMERGENCY PROVISIONS",
-        "5. SCHEDULES OF THE CONSTITUTION (1 TO 12)"
+        "1. Constitutional Bodies: High-Yield Comparison",
+        "2. Other Constitutional and Quasi-Constitutional Offices",
+        "3. Panchayati Raj and Municipal Government",
+        "4. Emergency Provisions",
+        "5. Constitutional Amendments",
+        "6. Important Constitutional Article Map",
+        "7. Constitutional Schedules",
+        "8. High-Yield PYQ and Pattern Analysis",
+        "MUST REMEMBER"
       ]
     },
     {
@@ -658,11 +1155,12 @@
       "title": "Object-Oriented Programming (OOP) & Language Fundamentals",
       "file": "data/revision/programming/programming-revision.md",
       "category": "computer-science",
-      "lineCount": 117,
-      "wordCount": 713,
+      "lineCount": 129,
+      "wordCount": 786,
       "estimatedReadMin": 5,
-      "subtopicsCount": 6,
+      "subtopicsCount": 7,
       "subtopics": [
+        "Programming command map",
         "1. CORE OOP PILLARS",
         "2. SOLID PRINCIPLES QUICK REFERENCE",
         "3. JAVA INTERNALS & MEMORY ARCHITECTURE",
@@ -676,11 +1174,12 @@
       "title": "REASONING ABILITY — COMPLETE REVISION GUIDE",
       "file": "data/revision/reasoning/reasoning-revision.md",
       "category": "aptitude-reasoning",
-      "lineCount": 1562,
-      "wordCount": 7817,
-      "estimatedReadMin": 52,
-      "subtopicsCount": 22,
+      "lineCount": 1574,
+      "wordCount": 7894,
+      "estimatedReadMin": 53,
+      "subtopicsCount": 23,
       "subtopics": [
+        "Reasoning command map",
         "📌 MASTER REFERENCE TABLES (Read First)",
         "1. SERIES (Number / Alphabet / Alphanumeric)",
         "2. ANALOGY & CLASSIFICATION",
@@ -694,8 +1193,7 @@
         "10. FLOOR & BOX PUZZLES",
         "11. SCHEDULING / MONTH / DAY PUZZLES",
         "12. INPUT-OUTPUT MACHINE",
-        "13. DATA SUFFICIENCY",
-        "14. STATEMENT & ASSUMPTION"
+        "13. DATA SUFFICIENCY"
       ]
     },
     {
@@ -703,11 +1201,12 @@
       "title": "Software Engineering & SDLC Revision Notes",
       "file": "data/revision/software-engineering/se-revision.md",
       "category": "computer-science",
-      "lineCount": 80,
-      "wordCount": 608,
-      "estimatedReadMin": 4,
-      "subtopicsCount": 5,
+      "lineCount": 92,
+      "wordCount": 683,
+      "estimatedReadMin": 5,
+      "subtopicsCount": 6,
       "subtopics": [
+        "Software engineering command map",
         "1. SDLC MODELS COMPARISON",
         "2. AGILE & SCRUM CEREMONIES AND ARTIFACTS",
         "3. SOFTWARE METRICS & COCOMO",
@@ -716,955 +1215,405 @@
       ]
     },
     {
-      "id": "india-master-gk",
-      "title": "India Master GK Command Center",
-      "file": "data/revision/general-awareness/india-master-gk.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 87,
-      "wordCount": 1200,
-      "estimatedReadMin": 8,
-      "subtopicsCount": 9,
-      "subtopics": [
-        "1. CONSTITUTIONAL BASICS",
-        "2. NATIONAL SYMBOLS",
-        "3. GEOGRAPHY & STATES",
-        "4. RIVERS & PHYSICAL FEATURES",
-        "5. DAMS & PORTS",
-        "6. INSTITUTIONS & ECONOMY",
-        "7. HISTORY & FREEDOM MOVEMENT",
-        "8. AWARDS & FIRSTS",
-        "9. QUICK REVISION"
-      ],
-      "subCategory": "India",
-      "exams": [
-        "CDS",
-        "AFCAT",
-        "CAPF",
-        "UP SI",
-        "SSB",
-        "General Government Exams"
-      ],
-      "depth": "Deep",
-      "estimatedTime": "5 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "NCERT",
-        "PIB",
-        "Census",
-        "Official government portals"
-      ],
-      "tags": [
-        "India",
-        "Geography",
-        "History",
-        "Constitution",
-        "Economy"
-      ]
-    },
-    {
-      "id": "defence-command-center",
-      "title": "Indian Defence Command Center",
-      "file": "data/revision/general-awareness/defence-command-center.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 123,
-      "wordCount": 1650,
-      "estimatedReadMin": 9,
+      "id": "advanced-system-design-revision",
+      "title": "Advanced System Design Revision",
+      "file": "data/revision/technical/advanced-system-design-revision.md",
+      "category": "general",
+      "lineCount": 31,
+      "wordCount": 515,
+      "estimatedReadMin": 3,
       "subtopicsCount": 10,
       "subtopics": [
-        "1. ARMY COMMANDS & RANKS",
-        "2. INDIAN NAVY",
-        "3. INDIAN AIR FORCE",
-        "4. SPECIAL FORCES",
-        "5. MISSILES & DEFENCE TECH",
-        "6. EXERCISES",
-        "7. DEFENCE ORGANIZATIONS",
-        "8. MILITARY OPERATIONS",
-        "9. QUICK REVISION",
-        "10. COMMON TRAPS"
-      ],
-      "subCategory": "Defence",
-      "exams": [
-        "CDS",
-        "AFCAT",
-        "SSB"
-      ],
-      "depth": "Deep",
-      "estimatedTime": "5 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "MoD",
-        "PIB",
-        "Official service history"
-      ],
-      "tags": [
-        "Defence",
-        "Army",
-        "Navy",
-        "Air Force",
-        "Special Forces"
+        "Distributed Locks",
+        "Leader Election",
+        "Service Discovery",
+        "Outbox Pattern",
+        "CQRS",
+        "Event Sourcing",
+        "Two-Phase Commit",
+        "URL Shortener Design",
+        "Chat System Design",
+        "Notification System Design"
       ]
     },
     {
-      "id": "intelligence-security-command-center",
-      "title": "Intelligence & Security Command Center",
-      "file": "data/revision/general-awareness/intelligence-security-command-center.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 81,
-      "wordCount": 1185,
+      "id": "agentic-ai-revision",
+      "title": "AI / Agentic AI Interview Revision",
+      "file": "data/revision/technical/agentic-ai-revision.md",
+      "category": "general",
+      "lineCount": 61,
+      "wordCount": 1194,
       "estimatedReadMin": 8,
-      "subtopicsCount": 8,
+      "subtopicsCount": 20,
       "subtopics": [
-        "1. AGENCY OVERVIEW",
-        "2. RAW",
-        "3. IB",
-        "4. NIA & CBI",
-        "5. NSG",
-        "6. INTERNAL SECURITY",
-        "7. SECTION COMPARISON",
-        "8. QUICK REVISION"
-      ],
-      "subCategory": "Intelligence",
-      "exams": [
-        "CAPF",
-        "CDS",
-        "SSB",
-        "UP SI"
-      ],
-      "depth": "Standard",
-      "estimatedTime": "5 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "MHA",
-        "PIB",
-        "Official public institutional histories"
-      ],
-      "tags": [
-        "Intelligence",
-        "Security",
-        "IB",
-        "RAW",
-        "NIA",
-        "NSG"
+        "LLM Fundamentals",
+        "Tokens & Context Window",
+        "Prompt Engineering",
+        "Structured Outputs",
+        "Embeddings",
+        "Vector Databases",
+        "RAG Pipelines",
+        "Chunking Strategies",
+        "Reranking",
+        "Tool Calling",
+        "MCP Protocol",
+        "ReAct Agent Loop",
+        "Planning & Reflection",
+        "Agent Memory",
+        "Multi-Agent Systems"
       ]
     },
     {
-      "id": "up-gk-command-center",
-      "title": "Uttar Pradesh GK Command Center",
-      "file": "data/revision/general-awareness/up-gk-command-center.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 90,
-      "wordCount": 1300,
-      "estimatedReadMin": 8,
-      "subtopicsCount": 8,
+      "id": "aws-cloud-revision",
+      "title": "AWS / Cloud Interview Revision",
+      "file": "data/revision/technical/aws-cloud-revision.md",
+      "category": "general",
+      "lineCount": 52,
+      "wordCount": 718,
+      "estimatedReadMin": 5,
+      "subtopicsCount": 17,
       "subtopics": [
-        "1. GEOGRAPHY",
-        "2. HISTORY & CULTURE",
-        "3. ECONOMY",
-        "4. POLITY",
-        "5. DEFENCE & SECURITY",
-        "6. IMPORTANT CITIES",
-        "7. QUICK REVISION",
-        "8. EXAM TRAPS"
-      ],
-      "subCategory": "UP",
-      "exams": [
-        "UP SI",
-        "General Government Exams",
-        "CAPF"
-      ],
-      "depth": "Deep",
-      "estimatedTime": "5 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "UP government",
-        "Census",
-        "District profiles"
-      ],
-      "tags": [
-        "UP",
-        "Geography",
-        "Economy",
-        "Police",
-        "History"
-      ]
-    },
-    {
-      "id": "gorakhpur-command-center",
-      "title": "Gorakhpur GK Command Center",
-      "file": "data/revision/general-awareness/gorakhpur-command-center.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 75,
-      "wordCount": 1050,
-      "estimatedReadMin": 7,
-      "subtopicsCount": 7,
-      "subtopics": [
-        "1. GEOGRAPHY",
-        "2. HISTORY & CULTURE",
-        "3. INSTITUTIONS",
-        "4. RAILWAY IMPORTANCE",
-        "5. ECONOMY",
-        "6. WHY GORAKHPUR MATTERS",
-        "7. QUICK REVISION"
-      ],
-      "subCategory": "Gorakhpur",
-      "exams": [
-        "UP SI",
-        "General Government Exams"
-      ],
-      "depth": "Standard",
-      "estimatedTime": "4 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "District profiles",
-        "Railway notices",
-        "Official institutions"
-      ],
-      "tags": [
-        "Gorakhpur",
-        "UP",
-        "Railways",
-        "Education",
-        "Healthcare"
-      ]
-    },
-    {
-      "id": "neighbours-and-ir",
-      "title": "Neighbours, International Relations & Strategic Hotspots",
-      "file": "data/revision/general-awareness/neighbours-and-ir.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 100,
-      "wordCount": 1460,
-      "estimatedReadMin": 9,
-      "subtopicsCount": 9,
-      "subtopics": [
-        "1. NEIGHBOUR COUNTRY MATRIX",
-        "2. INDIA–CHINA",
-        "3. INDIA–PAKISTAN",
-        "4. INTERNATIONAL ORGANIZATIONS",
-        "5. INDO-PACIFIC FRAMEWORKS",
-        "6. MARITIME CHOKEPOINTS",
-        "7. GLOBAL HOTSPOTS",
-        "8. QUICK REVISION",
-        "9. SOURCE POLICY"
-      ],
-      "subCategory": "IR",
-      "exams": [
-        "CDS",
-        "SSB",
-        "CAPF",
-        "General Government Exams"
-      ],
-      "depth": "Deep",
-      "estimatedTime": "5 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "MEA",
-        "PIB",
-        "Official international institutions"
-      ],
-      "tags": [
-        "IR",
-        "Neighbours",
-        "China",
-        "Pakistan",
-        "Indo-Pacific"
-      ]
-    },
-    {
-      "id": "current-wars-hotspots",
-      "title": "Current Wars, Global Hotspots & Dynamic Affairs Tracker",
-      "file": "data/revision/general-awareness/current-wars-hotspots.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 68,
-      "wordCount": 980,
-      "estimatedReadMin": 6,
-      "subtopicsCount": 6,
-      "subtopics": [
-        "1. DYNAMIC TRACKER FORMAT",
-        "2. CONFLICT ZONES",
-        "3. STRATEGIC HOTSPOTS",
-        "4. CURRENT AFFAIRS CATEGORIES",
-        "5. DATE STAMPING RULE",
-        "6. QUICK REVISION"
-      ],
-      "subCategory": "Current Affairs",
-      "exams": [
-        "CDS",
-        "SSB",
-        "General Government Exams"
-      ],
-      "depth": "Standard",
-      "estimatedTime": "4 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "Official statements",
-        "Public reporting",
-        "Reliable institutions"
-      ],
-      "tags": [
-        "Current Affairs",
-        "Wars",
-        "Hotspots",
-        "Geopolitics"
-      ]
-    },
-    {
-      "id": "technology-and-cyber-command-center",
-      "title": "Technology, Cybersecurity & National Security Command Center",
-      "file": "data/revision/general-awareness/technology-and-cyber-command-center.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 94,
-      "wordCount": 1350,
-      "estimatedReadMin": 8,
-      "subtopicsCount": 8,
-      "subtopics": [
-        "1. CYBERSECURITY BASICS",
-        "2. AI & DEEPFAKES",
-        "3. EMERGING TECHNOLOGIES",
-        "4. SPACE & DEFENCE TECH",
-        "5. NUCLEAR SECURITY",
-        "6. EMERGING WARFARE",
-        "7. QUICK REVISION",
-        "8. SOURCE POLICY"
-      ],
-      "subCategory": "Technology",
-      "exams": [
-        "IBPS",
-        "SBI SO",
-        "CDS",
-        "SSB",
-        "General Government Exams"
-      ],
-      "depth": "Deep",
-      "estimatedTime": "5 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "CERT-In",
-        "ISRO",
-        "DRDO",
-        "Public policy documents"
-      ],
-      "tags": [
-        "Cyber",
-        "AI",
-        "Space",
-        "Nuclear",
-        "Defence Technology"
-      ]
-    },
-    {
-      "id": "indian-military-operations",
-      "title": "Indian Military Operations — Chronological Revision",
-      "file": "data/revision/general-awareness/indian-military-operations.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 166,
-      "wordCount": 2200,
-      "estimatedReadMin": 12,
-      "subtopicsCount": 10,
-      "subtopics": [
-        "1. 1947–48 KASHMIR",
-        "2. GOA 1961",
-        "3. 1965 WAR",
-        "4. 1971 BANGLADESH WAR",
-        "5. OPERATION TRIDENT",
-        "6. SIACHEN 1984",
-        "7. OPERATION PAWAN",
-        "8. KARGIL 1999",
-        "9. 26/11 SECURITY RESPONSE",
-        "10. SURGICAL STRIKES & BALAKOT"
-      ],
-      "subCategory": "Defence",
-      "exams": [
-        "CDS",
-        "AFCAT",
-        "SSB"
-      ],
-      "depth": "Deep",
-      "estimatedTime": "6 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "MoD",
-        "Official military histories",
-        "Public records"
-      ],
-      "tags": [
-        "Operations",
-        "War",
-        "India",
-        "Defence",
-        "Kargil"
-      ]
-    },
-    {
-      "id": "police-capf-command-center",
-      "title": "Police, CAPFs & Internal Security Command Center",
-      "file": "data/revision/general-awareness/police-capf-command-center.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 93,
-      "wordCount": 1240,
-      "estimatedReadMin": 8,
-      "subtopicsCount": 8,
-      "subtopics": [
-        "1. POLICE HIERARCHY",
-        "2. CAPFS",
-        "3. SPECIAL POLICE UNITS",
-        "4. INTERNAL SECURITY",
-        "5. UP POLICE",
-        "6. AGENCY COMPARISON",
-        "7. FAST REVISION",
-        "8. TRAPS"
-      ],
-      "subCategory": "Police",
-      "exams": [
-        "CAPF",
-        "UP SI",
-        "General Government Exams",
-        "CDS"
-      ],
-      "depth": "Deep",
-      "estimatedTime": "5 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "MHA",
-        "State police portals",
-        "Official public records"
-      ],
-      "tags": [
-        "Police",
-        "CAPF",
-        "Internal Security",
-        "ATS",
-        "STF"
-      ]
-    },
-    {
-      "id": "special-forces-command-center",
-      "title": "Special Forces Command Center",
-      "file": "data/revision/general-awareness/special-forces-command-center.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 94,
-      "wordCount": 1420,
-      "estimatedReadMin": 8,
-      "subtopicsCount": 8,
-      "subtopics": [
-        "1. SPECIAL FORCES ECOSYSTEM",
-        "2. PARA SF",
-        "3. MARCOS",
-        "4. GARUD",
-        "5. SFF",
-        "6. NSG",
-        "7. QUICK REVISION",
-        "8. EXAM TRAPS"
-      ],
-      "subCategory": "Special Forces",
-      "exams": [
-        "CDS",
-        "CAPF",
-        "SSB",
-        "General Government Exams"
-      ],
-      "depth": "Deep",
-      "estimatedTime": "5 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "MoD",
-        "Service public briefs",
-        "Official institutional material"
-      ],
-      "tags": [
-        "Special Forces",
-        "Army",
-        "Navy",
-        "Air Force",
-        "Defence"
-      ]
-    },
-    {
-      "id": "space-command-center",
-      "title": "Space Command Center",
-      "file": "data/revision/general-awareness/space-command-center.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 98,
-      "wordCount": 1460,
-      "estimatedReadMin": 9,
-      "subtopicsCount": 8,
-      "subtopics": [
-        "1. INDIAN SPACE ECOSYSTEM",
-        "2. LAUNCH VEHICLES",
-        "3. SATELLITE TYPES",
-        "4. MAJOR MISSIONS",
-        "5. DEFENCE RELEVANCE",
-        "6. QUICK REVISION",
-        "7. TRAPS",
-        "8. VERIFICATION"
-      ],
-      "subCategory": "Space",
-      "exams": [
-        "CDS",
-        "AFCAT",
-        "General Government Exams",
-        "IBPS"
-      ],
-      "depth": "Deep",
-      "estimatedTime": "5 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "ISRO",
-        "Public mission documents",
-        "Official government releases"
-      ],
-      "tags": [
-        "Space",
-        "ISRO",
-        "Launch Vehicles",
-        "NavIC",
-        "Defence"
-      ]
-    },
-    {
-      "id": "nuclear-command-center",
-      "title": "Nuclear Command Center",
-      "file": "data/revision/general-awareness/nuclear-command-center.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 90,
-      "wordCount": 1380,
-      "estimatedReadMin": 8,
-      "subtopicsCount": 8,
-      "subtopics": [
-        "1. NUCLEAR BASICS",
-        "2. INDIAN INSTITUTIONS",
-        "3. CIVILIAN NUCLEAR POWER",
-        "4. STRATEGIC CONTEXT",
-        "5. NON-PROLIFERATION",
-        "6. INDIA’S POSITION",
-        "7. QUICK REVISION",
-        "8. TRAPS"
-      ],
-      "subCategory": "Nuclear",
-      "exams": [
-        "CDS",
-        "General Government Exams",
-        "AFCAT",
-        "CAPF"
-      ],
-      "depth": "Deep",
-      "estimatedTime": "5 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "DAE",
-        "BARC",
-        "NPCIL",
-        "IAEA"
-      ],
-      "tags": [
-        "Nuclear",
-        "BARC",
-        "DAE",
-        "Strategic Security",
-        "Energy"
-      ]
-    },
-    {
-      "id": "defence-technology-command-center",
-      "title": "Defence Technology Command Center",
-      "file": "data/revision/general-awareness/defence-technology-command-center.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 96,
-      "wordCount": 1510,
-      "estimatedReadMin": 9,
-      "subtopicsCount": 8,
-      "subtopics": [
-        "1. TECHNOLOGY DOMAINS",
-        "2. MISSILES",
-        "3. AIR DEFENCE",
-        "4. AIRCRAFT & DRONES",
-        "5. NAVAL TECHNOLOGY",
-        "6. EW & RADAR",
-        "7. QUICK REVISION",
-        "8. TRAPS"
-      ],
-      "subCategory": "Defence Technology",
-      "exams": [
-        "CDS",
-        "AFCAT",
-        "General Government Exams",
-        "CAPF"
-      ],
-      "depth": "Deep",
-      "estimatedTime": "5 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "DRDO",
-        "MoD",
-        "Public defence procurement",
-        "Service public information"
-      ],
-      "tags": [
-        "Defence Technology",
-        "Missiles",
-        "Radar",
-        "EW",
-        "ISR"
-      ]
-    },
-    {
-      "id": "defence-exercises-command-center",
-      "title": "Defence Exercises Command Center",
-      "file": "data/revision/general-awareness/defence-exercises-command-center.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 82,
-      "wordCount": 1295,
-      "estimatedReadMin": 8,
-      "subtopicsCount": 7,
-      "subtopics": [
-        "1. EXERCISE MATRIX",
-        "2. TRI-SERVICE DRILLS",
-        "3. ARMY EXERCISES",
-        "4. NAVY EXERCISES",
-        "5. AIR EXERCISES",
-        "6. QUICK REVISION",
-        "7. TRAPS"
-      ],
-      "subCategory": "Exercises",
-      "exams": [
-        "CDS",
-        "AFCAT",
-        "CAPF",
-        "General Government Exams"
-      ],
-      "depth": "Deep",
-      "estimatedTime": "5 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "MoD",
-        "Service HQ releases",
-        "Public defence cooperation updates"
-      ],
-      "tags": [
-        "Exercises",
-        "Defence",
-        "Maritime",
-        "Indo-Pacific",
-        "Joint Operations"
-      ]
-    },
-    {
-      "id": "exam-revision-layer",
-      "title": "Exam Revision Layer",
-      "file": "data/revision/general-awareness/exam-revision-layer.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 72,
-      "wordCount": 1110,
-      "estimatedReadMin": 7,
-      "subtopicsCount": 6,
-      "subtopics": [
-        "1. INDIA GK FACTS",
-        "2. DEFENCE FACTS",
-        "3. IR FACTS",
-        "4. POLICE FACTS",
-        "5. QUICK RECALL",
-        "6. FINAL EXAM FOCUS"
-      ],
-      "subCategory": "Exam Revision",
-      "exams": [
-        "CDS",
-        "CAPF",
-        "UP SI",
-        "General Government Exams"
-      ],
-      "depth": "Standard",
-      "estimatedTime": "10 sec",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "Compiled static modules",
-        "Official institutional references"
-      ],
-      "tags": [
-        "Exam Revision",
-        "GK",
-        "Defence",
-        "Security",
-        "IR"
-      ]
-    },
-    {
-      "id": "quick-revision-layer",
-      "title": "Quick Revision Layer",
-      "file": "data/revision/general-awareness/quick-revision-layer.md",
-      "category": "general-awareness-command-center",
-      "lineCount": 69,
-      "wordCount": 980,
-      "estimatedReadMin": 6,
-      "subtopicsCount": 6,
-      "subtopics": [
-        "1. 5-MINUTE REVISION",
-        "2. 15-MINUTE REVISION",
-        "3. 30-MINUTE REVISION",
-        "4. 1-HOUR REVISION",
-        "5. ACRONYMS",
-        "6. MEMORY RULE"
-      ],
-      "subCategory": "Quick Revision",
-      "exams": [
-        "CDS",
-        "CAPF",
-        "UP SI",
-        "General Government Exams"
-      ],
-      "depth": "Quick",
-      "estimatedTime": "1 min",
-      "lastUpdated": "2026-11-15",
-      "sources": [
-        "Compiled command-center modules",
-        "Public official sources"
-      ],
-      "tags": [
-        "Quick Revision",
-        "GK",
-        "Defence",
-        "Security",
-        "IR"
+        "EC2",
+        "S3",
+        "IAM",
+        "VPC",
+        "RDS",
+        "Lambda",
+        "CloudWatch",
+        "Route 53",
+        "ECS",
+        "EKS",
+        "SQS",
+        "SNS",
+        "Cloud Service Models",
+        "Scalability, Elasticity & Availability",
+        "Regions & Availability Zones"
       ]
     },
     {
       "id": "backend-revision",
       "title": "Backend Interview Revision",
       "file": "data/revision/technical/backend-revision.md",
-      "category": "backend-api",
-      "lineCount": 85,
-      "wordCount": 2200,
-      "estimatedReadMin": 12,
-      "subtopicsCount": 20,
-      "subtopics": ["REST APIs","HTTP & Status Codes","GraphQL","gRPC","JWT Authentication","OAuth 2.0","Sessions & Cookies","Caching with Redis","Message Queues","Rate Limiting","WebSockets","Background Jobs","Webhooks","Idempotency","File Uploads to S3","Pagination","API Versioning","Input Validation","Logging & Monitoring","Unit & Integration Tests"],
-      "subCategory": "Backend",
-      "exams": ["IBPS","SBI SO","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["Backend","REST","GraphQL","gRPC","JWT","OAuth","Redis","Redis Caching","Redis Data Types","Message Queue","WebSocket","API","S3","Pagination","Idempotency"]
-    },
-    {
-      "id": "cybersecurity-revision",
-      "title": "Cyber Security Interview Revision",
-      "file": "data/revision/technical/cybersecurity-revision.md",
-      "category": "cyber-security",
-      "lineCount": 85,
-      "wordCount": 2000,
-      "estimatedReadMin": 11,
-      "subtopicsCount": 20,
-      "subtopics": ["OWASP Top 10","SQL Injection","XSS","CSRF","CORS","SSRF","HTTPS & TLS","Hashing & Encryption","Password Hashing","Secure Sessions","JWT Security","OAuth Security","Secrets Management","IAM & Least Privilege","Security Headers & CSP","Rate Limiting & DDoS","Input Validation","Dependency Scanning","Penetration Testing","Prompt Injection"],
-      "subCategory": "Cyber Security",
-      "exams": ["IBPS","SBI SO","CDS","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["Cyber Security","OWASP","SQLi","XSS","CSRF","CORS","SSRF","TLS","Encryption","IAM","CSP","DDoS","Prompt Injection"]
-    },
-    {
-      "id": "lld-revision",
-      "title": "LLD / Low Level Design Revision",
-      "file": "data/revision/technical/lld-revision.md",
-      "category": "lld",
-      "lineCount": 80,
-      "wordCount": 1700,
-      "estimatedReadMin": 10,
-      "subtopicsCount": 21,
-      "subtopics": ["OOP Pillars","SOLID","DRY","KISS","YAGNI","Composition over Inheritance","UML Class Diagrams","Singleton","Factory","Abstract Factory","Builder","Prototype","Adapter","Decorator","Facade","Proxy","Observer","Strategy","Command","State","Thread Safety","Machine Coding"],
-      "subCategory": "LLD",
-      "exams": ["IBPS","SBI SO","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["LLD","OOP","SOLID","Design Patterns","Singleton","Factory","Adapter","Observer","Strategy","Thread Safety","Machine Coding"]
-    },
-    {
-      "id": "agentic-ai-revision",
-      "title": "AI / Agentic AI Interview Revision",
-      "file": "data/revision/technical/agentic-ai-revision.md",
-      "category": "agentic-ai",
-      "lineCount": 75,
-      "wordCount": 1800,
+      "category": "general",
+      "lineCount": 63,
+      "wordCount": 1460,
       "estimatedReadMin": 10,
       "subtopicsCount": 20,
-      "subtopics": ["LLM Fundamentals","Tokens & Context Window","Prompt Engineering","Structured Outputs","Embeddings","Vector Databases","RAG Pipelines","Chunking Strategies","Reranking","Tool Calling","MCP Protocol","ReAct Agent Loop","Planning & Reflection","Agent Memory","Multi-Agent Systems","Agent Orchestration","Guardrails","Evals","Observability & Tracing","Fine-Tuning with LoRA"],
-      "subCategory": "AI & Agentic AI",
-      "exams": ["IBPS","SBI SO","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["AI","Agentic AI","LLM","RAG","RAGAS","Embeddings","Vector Database","MCP","ReAct","LoRA","MCP Protocol"]
-    },
-    {
-      "id": "devops-revision",
-      "title": "DevOps Interview Revision",
-      "file": "data/revision/technical/devops-revision.md",
-      "category": "devops",
-      "lineCount": 75,
-      "wordCount": 1800,
-      "estimatedReadMin": 10,
-      "subtopicsCount": 20,
-      "subtopics": ["Linux & Bash","Networking Basics","Git & GitHub","Docker","Docker Compose","Kubernetes","Helm","CI/CD Pipelines","GitHub Actions","AWS Cloud","Terraform","Ansible","Nginx Reverse Proxy","Load Balancers","Prometheus","Grafana","ELK Logging","Blue-Green Deployments","Auto Scaling","Secrets Management"],
-      "subCategory": "DevOps",
-      "exams": ["IBPS","SBI SO","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["DevOps","Docker","Kubernetes","Terraform","CI/CD","GitHub Actions","Prometheus","Grafana","Load Balancing","Linux","AWS"]
-    },
-    {
-      "id": "hld-revision",
-      "title": "High Level Design Revision",
-      "file": "data/revision/technical/hld-revision.md",
-      "category": "hld",
-      "lineCount": 75,
-      "wordCount": 2000,
-      "estimatedReadMin": 11,
-      "subtopicsCount": 20,
-      "subtopics": ["Scalability","Load Balancing","Caching","CDN","Database Sharding","Replication","Consistent Hashing","CAP Theorem","PACELC","Consistency Models","Kafka & Pub/Sub","Event-Driven Architecture","Microservices","API Gateway","Rate Limiter Design","Bloom Filter","Circuit Breaker","Saga Pattern","Blob Storage","Back-of-the-Envelope Estimation"],
-      "subCategory": "System Design",
-      "exams": ["IBPS","SBI SO","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["HLD","System Design","Scalability","Load Balancer","CDN","Sharding","Kafka","CAP Theorem","Bloom Filter","Circuit Breaker","Saga"]
-    },
-    {
-      "id": "dsa-revision",
-      "title": "DSA Interview Revision",
-      "file": "data/revision/technical/dsa-revision.md",
-      "category": "dsa",
-      "lineCount": 70,
-      "wordCount": 1800,
-      "estimatedReadMin": 10,
-      "subtopicsCount": 20,
-      "subtopics": ["Arrays & Strings","Hashing","Two Pointers","Sliding Window","Prefix Sum","Binary Search","Stack & Queue","Monotonic Stack","Linked List","Recursion","Backtracking","Trees & BST","Heap / Priority Queue","Tries","Graphs BFS/DFS","Topological Sort","Dijkstra","Union Find","Greedy","Dynamic Programming"],
-      "subCategory": "DSA",
-      "exams": ["IBPS","SBI SO","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["DSA","Arrays","Hashing","Two Pointers","Sliding Window","Binary Search","Graph","Dijkstra","Dynamic Programming","Trees"]
+      "subtopics": [
+        "REST APIs",
+        "HTTP & Status Codes",
+        "GraphQL",
+        "gRPC",
+        "JWT Authentication",
+        "OAuth 2.0",
+        "Sessions & Cookies",
+        "Caching with Redis",
+        "Message Queues",
+        "Rate Limiting",
+        "WebSockets",
+        "Background Jobs",
+        "Webhooks",
+        "Idempotency",
+        "File Uploads to S3"
+      ]
     },
     {
       "id": "cs-fundamentals-revision",
       "title": "CS Fundamentals Interview Revision",
       "file": "data/revision/technical/cs-fundamentals-revision.md",
-      "category": "cs-fundamentals",
-      "lineCount": 75,
-      "wordCount": 1900,
-      "estimatedReadMin": 10,
+      "category": "general",
+      "lineCount": 61,
+      "wordCount": 905,
+      "estimatedReadMin": 6,
       "subtopicsCount": 20,
-      "subtopics": ["Processes & Threads","Context Switching","CPU Scheduling","Concurrency & Locks","Deadlocks","Memory Management","Virtual Memory & Paging","File Systems","System Calls","OSI Model","TCP vs UDP","TCP Handshake","IP & Subnets","DNS","HTTP/1.1 vs HTTP/2","TLS Handshake","Sockets","Compilers vs Interpreters","Garbage Collection","Character Encoding"],
-      "subCategory": "CS Fundamentals",
-      "exams": ["IBPS","SBI SO","ISRO","DRDO","NIC","BARC","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["OS","CS Fundamentals","Processes","Threads","Scheduling","Deadlock","OSI","TCP","UDP","DNS","TLS","Sockets","Garbage Collection"]
+      "subtopics": [
+        "Processes & Threads",
+        "Context Switching",
+        "CPU Scheduling",
+        "Concurrency & Locks",
+        "Deadlocks",
+        "Memory Management",
+        "Virtual Memory & Paging",
+        "File Systems",
+        "System Calls",
+        "OSI Model",
+        "TCP vs UDP",
+        "TCP Handshake",
+        "IP & Subnets",
+        "DNS",
+        "HTTP/1.1 vs HTTP/2"
+      ]
+    },
+    {
+      "id": "cybersecurity-revision",
+      "title": "Cyber Security Interview Revision",
+      "file": "data/revision/technical/cybersecurity-revision.md",
+      "category": "general",
+      "lineCount": 63,
+      "wordCount": 1268,
+      "estimatedReadMin": 8,
+      "subtopicsCount": 20,
+      "subtopics": [
+        "OWASP Top 10",
+        "SQL Injection",
+        "XSS",
+        "CSRF",
+        "CORS",
+        "SSRF",
+        "Input Validation",
+        "HTTPS & TLS",
+        "Hashing & Encryption",
+        "Password Hashing",
+        "Secure Sessions",
+        "JWT Security",
+        "OAuth Security",
+        "Secrets Management",
+        "IAM & Least Privilege"
+      ]
+    },
+    {
+      "id": "database-advanced-revision",
+      "title": "Database Advanced & Cloud Data Revision",
+      "file": "data/revision/technical/database-advanced-revision.md",
+      "category": "general",
+      "lineCount": 22,
+      "wordCount": 336,
+      "estimatedReadMin": 3,
+      "subtopicsCount": 7,
+      "subtopics": [
+        "PostgreSQL Internals",
+        "Data Modeling / ER Design",
+        "pgvector",
+        "Vector Search",
+        "Database Migrations",
+        "CDC / Change Data Capture",
+        "N+1 Query Problem"
+      ]
     },
     {
       "id": "databases-revision",
       "title": "Databases Interview Revision",
       "file": "data/revision/technical/databases-revision.md",
-      "category": "databases",
-      "lineCount": 75,
-      "wordCount": 1900,
-      "estimatedReadMin": 10,
+      "category": "general",
+      "lineCount": 61,
+      "wordCount": 862,
+      "estimatedReadMin": 6,
       "subtopicsCount": 20,
-      "subtopics": ["SQL Basics","Joins","Normalization","Indexing","B+ Tree Indexes","Transactions & ACID","Isolation Levels","Locks & MVCC","Query Optimization","EXPLAIN Plans","Stored Procedures","Views & Triggers","SQL vs NoSQL","MongoDB","Redis Data Types","Replication","Sharding","Partitioning","Connection Pooling","Backups & Recovery"],
-      "subCategory": "Databases",
-      "exams": ["IBPS","SBI SO","ISRO","DRDO","NIC","BARC","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["Database","SQL","Joins","Normalization","Index","ACID","MVCC","MongoDB","Redis","Replication","Sharding","Partitioning"]
+      "subtopics": [
+        "SQL Basics",
+        "Joins",
+        "Normalization",
+        "Indexing",
+        "B+ Tree Indexes",
+        "Transactions & ACID",
+        "Isolation Levels",
+        "Locks & MVCC",
+        "Query Optimization",
+        "EXPLAIN Plans",
+        "Stored Procedures",
+        "Views & Triggers",
+        "SQL vs NoSQL",
+        "MongoDB",
+        "Redis Data Types"
+      ]
     },
     {
-      "id": "python-backend-revision",
-      "title": "Python / Backend Advanced Revision",
-      "file": "data/revision/technical/python-backend-revision.md",
-      "category": "python-backend",
-      "lineCount": 55,
-      "wordCount": 1200,
-      "estimatedReadMin": 7,
-      "subtopicsCount": 13,
-      "subtopics": ["Async/Await & asyncio","GIL","Decorators & Generators","Dependency Injection","FastAPI Dependency Injection","Middleware","ORM & Migrations","SQLAlchemy","Alembic","Celery","Pydantic","Server-Sent Events","Django ORM Internals"],
-      "subCategory": "Python Backend",
-      "exams": ["IBPS","SBI SO","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["Python","Async","GIL","FastAPI","Pydantic","SQLAlchemy","Alembic","Celery","Django","Middleware","SSE"]
-    },
-    {
-      "id": "database-advanced-revision",
-      "title": "Database Advanced Revision",
-      "file": "data/revision/technical/database-advanced-revision.md",
-      "category": "database-advanced",
-      "lineCount": 35,
-      "wordCount": 800,
-      "estimatedReadMin": 5,
-      "subtopicsCount": 7,
-      "subtopics": ["PostgreSQL Internals","Data Modeling / ER Design","pgvector","Vector Search","Database Migrations","CDC / Change Data Capture","N+1 Query Problem"],
-      "subCategory": "Database Advanced",
-      "exams": ["IBPS","SBI SO","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["PostgreSQL","ER Model","pgvector","Vector Search","CDC","N+1","Database Migration"]
-    },
-    {
-      "id": "aws-cloud-revision",
-      "title": "AWS / Cloud Interview Revision",
-      "file": "data/revision/technical/aws-cloud-revision.md",
-      "category": "aws-cloud",
-      "lineCount": 75,
-      "wordCount": 1500,
-      "estimatedReadMin": 9,
-      "subtopicsCount": 16,
-      "subtopics": ["EC2","S3","IAM","VPC","RDS","Lambda","CloudWatch","Route 53","ECS","EKS","SQS","SNS","IaaS","PaaS","SaaS","Serverless","Scalability","Elasticity","Availability","Regions","Availability Zones","Object Storage","Cloud Networking","Cloud Security"],
-      "subCategory": "AWS & Cloud",
-      "exams": ["IBPS","SBI SO","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["AWS","Cloud","EC2","S3","IAM","VPC","RDS","Lambda","CloudWatch","Route 53","ECS","EKS","SQS","SNS","Serverless"]
-    },
-    {
-      "id": "sre-revision",
-      "title": "DevOps Advanced / SRE Revision",
-      "file": "data/revision/technical/sre-revision.md",
-      "category": "sre",
-      "lineCount": 45,
-      "wordCount": 900,
+      "id": "devops-revision",
+      "title": "DevOps Interview Revision",
+      "file": "data/revision/technical/devops-revision.md",
+      "category": "general",
+      "lineCount": 61,
+      "wordCount": 974,
       "estimatedReadMin": 6,
-      "subtopicsCount": 10,
-      "subtopics": ["GitOps","ArgoCD","Docker Security","Multi-stage Docker Builds","Zero-Downtime Deployments","Infrastructure as Code Best Practices","SRE Basics","SLI","SLO","SLA"],
-      "subCategory": "SRE",
-      "exams": ["IBPS","SBI SO","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["SRE","GitOps","ArgoCD","Docker Security","Multi-stage","Zero Downtime","IaC","SLI","SLO","SLA"]
+      "subtopicsCount": 20,
+      "subtopics": [
+        "Linux & Bash",
+        "Networking Basics",
+        "Git & GitHub",
+        "Docker",
+        "Docker Compose",
+        "Kubernetes",
+        "Helm",
+        "CI/CD Pipelines",
+        "GitHub Actions",
+        "AWS Cloud",
+        "Terraform",
+        "Ansible",
+        "Nginx Reverse Proxy",
+        "Load Balancers",
+        "Prometheus"
+      ]
     },
     {
-      "id": "advanced-system-design-revision",
-      "title": "Advanced System Design Revision",
-      "file": "data/revision/technical/advanced-system-design-revision.md",
-      "category": "advanced-system-design",
-      "lineCount": 45,
-      "wordCount": 1200,
-      "estimatedReadMin": 7,
-      "subtopicsCount": 10,
-      "subtopics": ["Distributed Locks","Leader Election","Service Discovery","Outbox Pattern","CQRS","Event Sourcing","Two-Phase Commit","URL Shortener Design","Chat System Design","Notification System Design"],
-      "subCategory": "Advanced System Design",
-      "exams": ["IBPS","SBI SO","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["Distributed Lock","Leader Election","Outbox","CQRS","Event Sourcing","2PC","URL Shortener","Chat System","Notification System"]
-    },
-    {
-      "id": "llm-advanced-revision",
-      "title": "AI / LLM Advanced Revision",
-      "file": "data/revision/technical/llm-advanced-revision.md",
-      "category": "llm-advanced",
-      "lineCount": 45,
-      "wordCount": 900,
+      "id": "dsa-revision",
+      "title": "DSA Interview Revision",
+      "file": "data/revision/technical/dsa-revision.md",
+      "category": "general",
+      "lineCount": 61,
+      "wordCount": 858,
       "estimatedReadMin": 6,
-      "subtopicsCount": 10,
-      "subtopics": ["LangGraph","RAG Evaluation","RAGAS","Semantic Caching","Hybrid Search","BM25","Vector Search","LLM Cost Optimization","LLM Latency Optimization","Streaming Responses"],
-      "subCategory": "AI LLM Advanced",
-      "exams": ["IBPS","SBI SO","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["LangGraph","RAG Evaluation","RAGAS","Semantic Cache","Hybrid Search","BM25","Vector Search","LLM Cost","LLM Latency","Streaming"]
+      "subtopicsCount": 20,
+      "subtopics": [
+        "Arrays & Strings",
+        "Hashing",
+        "Two Pointers",
+        "Sliding Window",
+        "Prefix Sum",
+        "Binary Search",
+        "Stack & Queue",
+        "Monotonic Stack",
+        "Linked List",
+        "Recursion",
+        "Backtracking",
+        "Trees & BST",
+        "Heap / Priority Queue",
+        "Tries",
+        "Graphs BFS/DFS"
+      ]
+    },
+    {
+      "id": "hld-revision",
+      "title": "High Level Design Revision",
+      "file": "data/revision/technical/hld-revision.md",
+      "category": "general",
+      "lineCount": 61,
+      "wordCount": 961,
+      "estimatedReadMin": 6,
+      "subtopicsCount": 20,
+      "subtopics": [
+        "Scalability",
+        "Load Balancing",
+        "Caching",
+        "CDN",
+        "Database Sharding",
+        "Replication",
+        "Consistent Hashing",
+        "CAP Theorem",
+        "PACELC",
+        "Consistency Models",
+        "Kafka & Pub/Sub",
+        "Event-Driven Architecture",
+        "Microservices",
+        "API Gateway",
+        "Rate Limiter Design"
+      ]
     },
     {
       "id": "interview-preparation-revision",
       "title": "Interview Preparation Action Guide",
       "file": "data/revision/technical/interview-preparation-revision.md",
-      "category": "interview-preparation",
-      "lineCount": 45,
-      "wordCount": 900,
-      "estimatedReadMin": 6,
+      "category": "general",
+      "lineCount": 28,
+      "wordCount": 379,
+      "estimatedReadMin": 3,
       "subtopicsCount": 9,
-      "subtopics": ["SQL Practice","Window Functions","CTEs","Python Coding Rounds","Resume Explanation","Project Explanation","Behavioral Questions","STAR Method","Mock Interviews"],
-      "subCategory": "Interview Preparation",
-      "exams": ["IBPS","SBI SO","CDS","General Government Exams"],
-      "depth": "Deep",
-      "tags": ["Interview","SQL Practice","Window Functions","CTEs","Python Coding","Resume","Project","Behavioral","STAR","Mock Interview"]
+      "subtopics": [
+        "SQL Practice",
+        "Window Functions",
+        "CTEs",
+        "Python Coding Rounds",
+        "Resume Explanation",
+        "Project Explanation",
+        "Behavioral Questions",
+        "STAR Method",
+        "Mock Interviews"
+      ]
+    },
+    {
+      "id": "lld-revision",
+      "title": "LLD / Low Level Design Revision",
+      "file": "data/revision/technical/lld-revision.md",
+      "category": "general",
+      "lineCount": 67,
+      "wordCount": 1172,
+      "estimatedReadMin": 8,
+      "subtopicsCount": 22,
+      "subtopics": [
+        "OOP Pillars",
+        "SOLID",
+        "DRY",
+        "KISS",
+        "YAGNI",
+        "Composition over Inheritance",
+        "UML Class Diagrams",
+        "Singleton",
+        "Factory",
+        "Abstract Factory",
+        "Builder",
+        "Prototype",
+        "Adapter",
+        "Decorator",
+        "Facade"
+      ]
+    },
+    {
+      "id": "llm-advanced-revision",
+      "title": "AI / LLM Advanced Revision",
+      "file": "data/revision/technical/llm-advanced-revision.md",
+      "category": "general",
+      "lineCount": 31,
+      "wordCount": 460,
+      "estimatedReadMin": 3,
+      "subtopicsCount": 10,
+      "subtopics": [
+        "LangGraph",
+        "RAG Evaluation",
+        "RAGAS",
+        "Semantic Caching",
+        "Hybrid Search",
+        "BM25",
+        "Vector Search",
+        "LLM Cost Optimization",
+        "LLM Latency Optimization",
+        "Streaming Responses"
+      ]
+    },
+    {
+      "id": "python-backend-revision",
+      "title": "Python / Backend Advanced Revision",
+      "file": "data/revision/technical/python-backend-revision.md",
+      "category": "general",
+      "lineCount": 40,
+      "wordCount": 562,
+      "estimatedReadMin": 4,
+      "subtopicsCount": 13,
+      "subtopics": [
+        "Async/Await & asyncio",
+        "GIL",
+        "Decorators & Generators",
+        "Dependency Injection",
+        "FastAPI Dependency Injection",
+        "Middleware",
+        "ORM & Migrations",
+        "SQLAlchemy",
+        "Alembic",
+        "Celery",
+        "Pydantic",
+        "Server-Sent Events",
+        "Django ORM Internals"
+      ]
+    },
+    {
+      "id": "sre-revision",
+      "title": "DevOps Advanced / SRE Revision",
+      "file": "data/revision/technical/sre-revision.md",
+      "category": "general",
+      "lineCount": 31,
+      "wordCount": 447,
+      "estimatedReadMin": 3,
+      "subtopicsCount": 10,
+      "subtopics": [
+        "GitOps",
+        "ArgoCD",
+        "Docker Security",
+        "Multi-stage Docker Builds",
+        "Zero-Downtime Deployments",
+        "Infrastructure as Code Best Practices",
+        "SRE Basics",
+        "SLI",
+        "SLO",
+        "SLA"
+      ]
     }
   ]
 }

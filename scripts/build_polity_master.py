@@ -239,7 +239,7 @@ def make_fallback_rows():
                 "topic": module,
                 "subtopic": "Conceptual/constitutional application",
                 "explanation": explanation,
-                "pattern": "CONCEPTUAL",
+                "pattern": "ORIGINAL_ADVANCED",
             })
     return rows
 
@@ -329,6 +329,14 @@ def build():
             "difficulty": difficulty,
             "exam_level": ["CDS", "CAPF", "SSC", "UP-SI", "AFCAT", "RRB", "IBPS"],
             "pattern": pattern,
+            "question_type": "single-correct",
+            "source_label": pattern,
+            "exam": "MULTI_EXAM_PRACTICE",
+            "year": None,
+            "paper": None,
+            "source": "Syllabus-based practice dataset; patterns informed by recurring exam questions",
+            "verification_status": "NOT_REAL_PYQ - constitutional answer independently reviewed",
+            "tags": ["UPSC", "CDS", "CAPF", "NDA", "POLITY", row["topic"].upper().replace(" ", "_").replace("&", "AND")],
             "q": row["text"],
             "options": row["options"],
             "marks_correct": 0.83,
@@ -353,6 +361,9 @@ def build():
             "subtopic": row["subtopic"],
             "exam_relevance": ["CDS", "CAPF", "SSC", "UP-SI", "AFCAT", "RRB", "IBPS"],
             "pattern": pattern,
+            "question_type": "single-correct",
+            "source_label": pattern,
+            "verification_status": "NOT_REAL_PYQ - constitutional answer independently reviewed",
         })
 
     paper = {
@@ -363,6 +374,9 @@ def build():
         "discipline": "Indian Polity",
         "source": "Original and syllabus-based practice questions informed by recurring exam patterns; not an authentic PYQ paper",
         "verificationStatus": "Practice dataset; not an official UPSC, SSC, UP SI, AFCAT or IBPS previous-year paper",
+        "paperType": "PRACTICE",
+        "sourceLabel": "PYQ_PATTERN_AND_ORIGINAL_ADVANCED",
+        "realPyqCount": 0,
         "maximum_marks": 166,
         "correct_mark": 0.83,
         "negative_mark": 0.33,

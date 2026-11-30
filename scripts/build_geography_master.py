@@ -25,10 +25,9 @@ TARGET = {
 }
 
 DIFFICULTY = (
-    ["Easy"] * 20 +
-    ["Moderate"] * 50 +
-    ["Hard"] * 90 +
-    ["Very Hard"] * 40
+    ["BASIC"] * 20 +
+    ["INTERMEDIATE"] * 50 +
+    ["ADVANCED"] * 130
 )
 
 
@@ -260,6 +259,9 @@ def build():
         "discipline": "Geography",
         "source": "Syllabus-based competitive Geography practice; not an official previous-year paper",
         "verificationStatus": "Practice dataset; not an official UPSC, SSC, UP SI, AFCAT or IBPS previous-year paper",
+        "paperType": "PRACTICE",
+        "sourceLabel": "PYQ_PATTERN_AND_ORIGINAL_ADVANCED",
+        "realPyqCount": 0,
         "maximum_marks": 166,
         "correct_mark": 0.83,
         "negative_mark": 0.33,
