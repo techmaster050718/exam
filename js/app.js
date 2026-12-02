@@ -208,6 +208,80 @@
     }).join(' ').toLocaleLowerCase();
   }
 
+  function questionVisibilityKey(question, paperMeta = {}) {
+    function normalise(value) {
+      if (typeof value === 'string') {
+        return value.normalize('NFKC')
+          .toLocaleLowerCase()
+          .replace(/[‘’]/g, "'")
+          .replace(/[“”]/g, '"')
+          .replace(/[\u2010-\u2015]/g, '-')
+          .replace(/\s*\((?:choose the correct option|सही विकल्प चुनिए)\)\s*$/i, '')
+          .replace(/\s+([,.;:!?])/g, '$1')
+          .replace(/[.?!]+$/g, '')
+          .replace(/\s+/g, ' ')
+          .trim();
+      }
+      if (Array.isArray(value)) return value.map(normalise);
+      if (value && typeof value === 'object') {
+        return Object.keys(value).sort().reduce((result, key) => {
+          result[key] = normalise(value[key]);
+          return result;
+        }, {});
+      }
+      return value ?? null;
+    }
+
+    return JSON.stringify([
+      paperMeta.subject || question.subject || '',
+      normalise(question.q),
+      normalise(question.options || []),
+    ]);
+  }
+
+  function filterGeneralQuestionPool(indexedQuestions) {
+    const pyqTypes = new Set([
+      'OFFICIAL_PYQ',
+      'MEMORY_BASED_PYQ',
+      'MEMORY_BASED_PAPER',
+      'PYQ',
+      'REAL_PYQ',
+    ]);
+    const isPyq = ({ paper, question }) => [
+      question.sourceType,
+      question.source_type,
+      question.sourceLabel,
+      question.source_label,
+      question.category,
+      question.source?.type,
+      question.source?.sourceType,
+      question.source?.source_type,
+      question.source?.label,
+      question.source?.source_label,
+      paper.paperType,
+      paper.sourceType,
+      paper.source_type,
+      paper.sourceLabel,
+      paper.source_label,
+      paper.category,
+      paper.source?.type,
+      paper.source?.sourceType,
+      paper.source?.source_type,
+      paper.source?.label,
+      paper.source?.source_label,
+    ].some((type) => pyqTypes.has(String(type || '').trim().toUpperCase()));
+    const pyqKeys = new Set(
+      indexedQuestions
+        .filter(isPyq)
+        .map(({ paper, question }) => questionVisibilityKey(question, paper))
+    );
+
+    return indexedQuestions.filter(({ paper, question }) =>
+      !isPyq({ paper, question }) &&
+      !pyqKeys.has(questionVisibilityKey(question, paper))
+    );
+  }
+
   /* ── Scoring ────────────────────────────────────────────── */
   function isAnswerCorrect(question, chosen) {
     if (chosen === undefined || chosen === null || chosen === '') return false;
@@ -552,7 +626,7 @@
     loadStore, saveStore, getPaperState, savePaperState, clearPaperState,
     resetAll,
     // Data
-    loadPapersList, loadPaper, loadSubjects, loadSite, loadAnswerKey, mergeAnswerKey, applyBranding, normaliseSubjects, subjectIdFor, flattenQuestions, getQuestionSearchText,
+    loadPapersList, loadPaper, loadSubjects, loadSite, loadAnswerKey, mergeAnswerKey, applyBranding, normaliseSubjects, subjectIdFor, flattenQuestions, getQuestionSearchText, questionVisibilityKey, filterGeneralQuestionPool,
     // Scoring
     computeScore, computeSectionStats, isAnswerCorrect,
     // Time

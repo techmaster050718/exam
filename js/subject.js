@@ -167,13 +167,6 @@
   async function renderMainsITQuestionFilters(papers) {
     const groups = [
       {
-        paperType: 'MEMORY_BASED_PAPER',
-        id: 'it-mains-memory-bank',
-        title: 'Browse Mains IT Officer Memory-Based Questions',
-        description: 'Memory-based paper; not an official IBPS question paper.',
-        filterLabel: 'Mains memory-based questions',
-      },
-      {
         paperType: 'WEBSITE_COPIED_MODEL_PAPER',
         id: 'it-mains-website-model-bank',
         title: 'Browse Mains IT Officer Website-Copied Model Questions',
@@ -245,10 +238,11 @@
   }
 
   async function renderQuestionBankSearch(subject, papers) {
-    const indexedQuestions = (await Promise.all(papers.map(async (paper) => {
+    const paperQuestions = await Promise.all(papers.map(async (paper) => {
       const data = await App.loadPaper(paper.file);
       return App.flattenQuestions(data).map((question) => ({ paper, question }));
-    }))).flat();
+    }));
+    const indexedQuestions = App.filterGeneralQuestionPool(paperQuestions.flat());
     const input = App.el('input', {
       id: 'bank-question-search',
       type: 'search',
