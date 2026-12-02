@@ -1,0 +1,3738 @@
+{
+  "id": "ibps-so-mains-it-website-model-001",
+  "title": "IBPS SO Mains — IT Officer — Website-Copied Model Paper",
+  "subject": "ibps-so-it",
+  "exam": "IBPS SO",
+  "examStage": "MAINS",
+  "paperType": "WEBSITE_COPIED_MODEL_PAPER",
+  "sourceLabel": "WEBSITE_COPIED_MODEL_PAPER",
+  "disclaimer": "User-provided website-copied model paper. Not an official IBPS question paper or verified exam content; this is not claimed to be an actual leaked examination paper.",
+  "sourcePaperId": "ibps-so-mains-it-live-leak-model-001",
+  "sourceQuestionCount": 60,
+  "questionCount": 39,
+  "reviewQuestionCount": 12,
+  "outOfScopeQuestionCount": 1,
+  "duplicateQuestionCount": 8,
+  "manualReviewQuestionIds": [
+    "IBPS-SO-MAINS-MODEL-LL-010",
+    "IBPS-SO-MAINS-MODEL-LL-018",
+    "IBPS-SO-MAINS-MODEL-LL-019",
+    "IBPS-SO-MAINS-MODEL-LL-030",
+    "IBPS-SO-MAINS-MODEL-LL-031",
+    "IBPS-SO-MAINS-MODEL-LL-033",
+    "IBPS-SO-MAINS-MODEL-LL-044",
+    "IBPS-SO-MAINS-MODEL-LL-046",
+    "IBPS-SO-MAINS-MODEL-LL-050",
+    "IBPS-SO-MAINS-MODEL-LL-054",
+    "IBPS-SO-MAINS-MODEL-LL-056",
+    "IBPS-SO-MAINS-MODEL-LL-060"
+  ],
+  "outOfScopeQuestionIds": [
+    "IBPS-SO-MAINS-MODEL-LL-017"
+  ],
+  "duplicateQuestionIds": [
+    "IBPS-SO-MAINS-MODEL-LL-004",
+    "IBPS-SO-MAINS-MODEL-LL-013",
+    "IBPS-SO-MAINS-MODEL-LL-014",
+    "IBPS-SO-MAINS-MODEL-LL-024",
+    "IBPS-SO-MAINS-MODEL-LL-032",
+    "IBPS-SO-MAINS-MODEL-LL-037",
+    "IBPS-SO-MAINS-MODEL-LL-040",
+    "IBPS-SO-MAINS-MODEL-LL-058"
+  ],
+  "topicDistribution": {
+    "Computer Fundamentals": 9,
+    "DBMS": 7,
+    "Data Structures and Algorithms": 1,
+    "Networking": 11,
+    "Operating Systems": 3,
+    "Programming": 5,
+    "Software Engineering": 2,
+    "Web Technologies": 1
+  },
+  "difficultyDistribution": {
+    "ADVANCED": 2,
+    "BASIC": 27,
+    "INTERMEDIATE": 10
+  },
+  "sourceMetadata": {
+    "paper_id": "ibps-so-mains-it-live-leak-model-001",
+    "title": "IBPS SO Mains IT Officer - Live Leak Model Question Paper (Website Copy)",
+    "exam": "IBPS SO",
+    "exam_stage": "MAINS",
+    "subject": "IT Officer",
+    "source_type": "WEBSITE_COPIED_MODEL_PAPER",
+    "official_previous_year_paper": false,
+    "question_count": 60,
+    "instructions": [
+      "This is a model/practice paper copied from user-provided website text; it is not verified as an official IBPS paper or actual exam leak.",
+      "Question 56 is incomplete in the supplied text and has no assigned answer.",
+      "Some source questions contain wording, option, or technical ambiguities and are flagged for review.",
+      "Do not label these questions REAL_PYQ."
+    ]
+  },
+  "duplicateAudit": {
+    "registeredQuestionsCompared": 672,
+    "exactDuplicateCount": 0,
+    "nearDuplicateCount": 4,
+    "semanticDuplicateCount": 4,
+    "duplicateQuestionIds": [
+      "IBPS-SO-MAINS-MODEL-LL-004",
+      "IBPS-SO-MAINS-MODEL-LL-013",
+      "IBPS-SO-MAINS-MODEL-LL-014",
+      "IBPS-SO-MAINS-MODEL-LL-024",
+      "IBPS-SO-MAINS-MODEL-LL-032",
+      "IBPS-SO-MAINS-MODEL-LL-037",
+      "IBPS-SO-MAINS-MODEL-LL-040",
+      "IBPS-SO-MAINS-MODEL-LL-058"
+    ],
+    "matches": [
+      {
+        "sourceQuestionId": "IBPS-SO-MAINS-MODEL-LL-004",
+        "sourceQuestionNumber": 4,
+        "matchType": "SEMANTIC_DUPLICATE",
+        "matches": [
+          {
+            "paperId": "paper1",
+            "file": "data/paper1.json",
+            "section": "Information Security",
+            "questionNumberWithinSection": 2,
+            "questionId": null,
+            "question": "Which algorithm is symmetric encryption?"
+          },
+          {
+            "paperId": "paper1",
+            "file": "data/paper1.json",
+            "section": "Information Security",
+            "questionNumberWithinSection": 3,
+            "questionId": null,
+            "question": "RSA is based on:"
+          }
+        ]
+      },
+      {
+        "sourceQuestionId": "IBPS-SO-MAINS-MODEL-LL-013",
+        "sourceQuestionNumber": 13,
+        "matchType": "SEMANTIC_DUPLICATE",
+        "matches": [
+          {
+            "paperId": "ibps-so-mains-2025-prepp-memory-based-it",
+            "file": "data/ibps-so-mains-2025-prepp-memory-based-it.json",
+            "section": "Professional Knowledge",
+            "questionNumberWithinSection": 1,
+            "questionId": "IBPS-SO-MAINS-2025-PREP-IT-001",
+            "question": "In the given schema, dept_id in EMPLOYEE is best described as:"
+          }
+        ]
+      },
+      {
+        "sourceQuestionId": "IBPS-SO-MAINS-MODEL-LL-014",
+        "sourceQuestionNumber": 14,
+        "matchType": "NEAR_DUPLICATE",
+        "matches": [
+          {
+            "paperId": "bonus",
+            "file": "data/bonus.json",
+            "section": "Networks & Operating Systems (Misc.)",
+            "questionNumberWithinSection": 4,
+            "questionId": null,
+            "question": "Which network topology connects all devices to a central hub or switch?"
+          }
+        ]
+      },
+      {
+        "sourceQuestionId": "IBPS-SO-MAINS-MODEL-LL-024",
+        "sourceQuestionNumber": 24,
+        "matchType": "SEMANTIC_DUPLICATE",
+        "matches": [
+          {
+            "paperId": "paper1",
+            "file": "data/paper1.json",
+            "section": "Computer Networks",
+            "questionNumberWithinSection": 2,
+            "questionId": null,
+            "question": "TCP provides:"
+          }
+        ]
+      },
+      {
+        "sourceQuestionId": "IBPS-SO-MAINS-MODEL-LL-032",
+        "sourceQuestionNumber": 32,
+        "matchType": "NEAR_DUPLICATE",
+        "matches": [
+          {
+            "paperId": "paper1",
+            "file": "data/paper1.json",
+            "section": "Data Structures & Algorithms",
+            "questionNumberWithinSection": 1,
+            "questionId": null,
+            "question": "Which data structure is used by BFS?"
+          }
+        ]
+      },
+      {
+        "sourceQuestionId": "IBPS-SO-MAINS-MODEL-LL-037",
+        "sourceQuestionNumber": 37,
+        "matchType": "NEAR_DUPLICATE",
+        "matches": [
+          {
+            "paperId": "paper1",
+            "file": "data/paper1.json",
+            "section": "Computer Networks",
+            "questionNumberWithinSection": 9,
+            "questionId": null,
+            "question": "Which protocol is connectionless and commonly used for low-overhead communication?"
+          }
+        ]
+      },
+      {
+        "sourceQuestionId": "IBPS-SO-MAINS-MODEL-LL-040",
+        "sourceQuestionNumber": 40,
+        "matchType": "SEMANTIC_DUPLICATE",
+        "matches": [
+          {
+            "paperId": "paper1",
+            "file": "data/paper1.json",
+            "section": "Operating System",
+            "questionNumberWithinSection": 8,
+            "questionId": null,
+            "question": "Which synchronization primitive is commonly used to control access to a critical section?"
+          }
+        ]
+      },
+      {
+        "sourceQuestionId": "IBPS-SO-MAINS-MODEL-LL-058",
+        "sourceQuestionNumber": 58,
+        "matchType": "NEAR_DUPLICATE",
+        "matches": [
+          {
+            "paperId": "paper1",
+            "file": "data/paper1.json",
+            "section": "DBMS & SQL",
+            "questionNumberWithinSection": 8,
+            "questionId": null,
+            "question": "Which command changes the definition of an existing table?"
+          }
+        ]
+      }
+    ]
+  },
+  "sections": [
+    {
+      "name": "Professional Knowledge",
+      "questions": [
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-001",
+          "q": "VoIP stands for—",
+          "options": [
+            "Voice over Internet Protocol",
+            "Voice on Internet Protocol",
+            "Valid online Internet Protocol",
+            "Voice over International Protocol",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "VoIP means Voice over Internet Protocol.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Networking",
+          "subtopic": "Network Basics",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 1,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 1,
+          "sourceQuestion": "VoIP stands for—",
+          "sourceOptions": {
+            "A": "Voice over Internet Protocol",
+            "B": "Voice on Internet Protocol",
+            "C": "Valid online Internet Protocol",
+            "D": "Voice over International Protocol",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Networking",
+          "sourceSubtopic": "Network Basics",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-001",
+            "question": "VoIP stands for—",
+            "options": {
+              "A": "Voice over Internet Protocol",
+              "B": "Voice on Internet Protocol",
+              "C": "Valid online Internet Protocol",
+              "D": "Voice over International Protocol",
+              "E": "None of these"
+            },
+            "correct_answer": "A",
+            "explanation": "VoIP means Voice over Internet Protocol.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Networking",
+            "subtopic": "Network Basics",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 1,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-002",
+          "q": "Which of the following are types of networks?",
+          "options": [
+            "WAN",
+            "PAN",
+            "LAN",
+            "MAN",
+            "All of these"
+          ],
+          "answer": 4,
+          "explanation": "WAN, PAN, LAN and MAN are network categories based on coverage or scope.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Networking",
+          "subtopic": "Network Types",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 2,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 2,
+          "sourceQuestion": "Which of the following are types of networks?",
+          "sourceOptions": {
+            "A": "WAN",
+            "B": "PAN",
+            "C": "LAN",
+            "D": "MAN",
+            "E": "All of these"
+          },
+          "sourceCorrectAnswer": "E",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Networking",
+          "sourceSubtopic": "Network Types",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-002",
+            "question": "Which of the following are types of networks?",
+            "options": {
+              "A": "WAN",
+              "B": "PAN",
+              "C": "LAN",
+              "D": "MAN",
+              "E": "All of these"
+            },
+            "correct_answer": "E",
+            "explanation": "WAN, PAN, LAN and MAN are network categories based on coverage or scope.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Networking",
+            "subtopic": "Network Types",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 2,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-003",
+          "q": "In SQL, which command is mainly used to remove a user-defined object from a database?",
+          "options": [
+            "Remove",
+            "Drop",
+            "Delete",
+            "Erase",
+            "Rollback"
+          ],
+          "answer": 1,
+          "explanation": "DROP removes database objects such as tables, views and schemas. DELETE removes rows.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "DBMS",
+          "subtopic": "SQL Commands",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 3,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 3,
+          "sourceQuestion": "In SQL, which command is mainly used to remove a user-defined object from a database?",
+          "sourceOptions": {
+            "A": "Remove",
+            "B": "Drop",
+            "C": "Delete",
+            "D": "Erase",
+            "E": "Rollback"
+          },
+          "sourceCorrectAnswer": "B",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "DBMS",
+          "sourceSubtopic": "SQL Commands",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-003",
+            "question": "In SQL, which command is mainly used to remove a user-defined object from a database?",
+            "options": {
+              "A": "Remove",
+              "B": "Drop",
+              "C": "Delete",
+              "D": "Erase",
+              "E": "Rollback"
+            },
+            "correct_answer": "B",
+            "explanation": "DROP removes database objects such as tables, views and schemas. DELETE removes rows.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "DBMS",
+            "subtopic": "SQL Commands",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 3,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-005",
+          "q": "Which of the following phases does not belong to the software development life cycle?",
+          "options": [
+            "Testing",
+            "Maintenance",
+            "Marketing",
+            "Coding",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "Marketing is not a standard SDLC phase; testing, coding and maintenance are commonly included.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Software Engineering",
+          "subtopic": "SDLC",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 5,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 5,
+          "sourceQuestion": "Which of the following phases does not belong to the software development life cycle?",
+          "sourceOptions": {
+            "A": "Testing",
+            "B": "Maintenance",
+            "C": "Marketing",
+            "D": "Coding",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "C",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Software Engineering",
+          "sourceSubtopic": "SDLC",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-005",
+            "question": "Which of the following phases does not belong to the software development life cycle?",
+            "options": {
+              "A": "Testing",
+              "B": "Maintenance",
+              "C": "Marketing",
+              "D": "Coding",
+              "E": "None of these"
+            },
+            "correct_answer": "C",
+            "explanation": "Marketing is not a standard SDLC phase; testing, coding and maintenance are commonly included.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Software Engineering",
+            "subtopic": "SDLC",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 5,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-006",
+          "q": "The full form of ISR is—",
+          "options": [
+            "Information Service Request",
+            "Information Select Routine",
+            "Interrupt Service Routine",
+            "Information Service Routine",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "ISR commonly stands for Interrupt Service Routine, a routine executed to handle an interrupt.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Operating Systems",
+          "subtopic": "Interrupts",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 6,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 6,
+          "sourceQuestion": "The full form of ISR is—",
+          "sourceOptions": {
+            "A": "Information Service Request",
+            "B": "Information Select Routine",
+            "C": "Interrupt Service Routine",
+            "D": "Information Service Routine",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "C",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Operating Systems",
+          "sourceSubtopic": "Interrupts",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-006",
+            "question": "The full form of ISR is—",
+            "options": {
+              "A": "Information Service Request",
+              "B": "Information Select Routine",
+              "C": "Interrupt Service Routine",
+              "D": "Information Service Routine",
+              "E": "None of these"
+            },
+            "correct_answer": "C",
+            "explanation": "ISR commonly stands for Interrupt Service Routine, a routine executed to handle an interrupt.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Operating Systems",
+            "subtopic": "Interrupts",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 6,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-007",
+          "q": "In Oracle, which data type is used to store unstructured binary data?",
+          "options": [
+            "INT",
+            "VARCHAR",
+            "DOUBLE",
+            "BLOB",
+            "None of these"
+          ],
+          "answer": 3,
+          "explanation": "BLOB (Binary Large Object) stores large binary data.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "DBMS",
+          "subtopic": "Oracle Data Types",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 7,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 7,
+          "sourceQuestion": "In Oracle, which data type is used to store unstructured binary data?",
+          "sourceOptions": {
+            "A": "INT",
+            "B": "VARCHAR",
+            "C": "DOUBLE",
+            "D": "BLOB",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "D",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "DBMS",
+          "sourceSubtopic": "Oracle Data Types",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-007",
+            "question": "In Oracle, which data type is used to store unstructured binary data?",
+            "options": {
+              "A": "INT",
+              "B": "VARCHAR",
+              "C": "DOUBLE",
+              "D": "BLOB",
+              "E": "None of these"
+            },
+            "correct_answer": "D",
+            "explanation": "BLOB (Binary Large Object) stores large binary data.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "DBMS",
+            "subtopic": "Oracle Data Types",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 7,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-008",
+          "q": "The hexadecimal number system is represented by which symbols and alphabets?",
+          "options": [
+            "0–9, A–E",
+            "0–9, A–F",
+            "1–10, A–E",
+            "1–10, A–F",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "Hexadecimal uses sixteen symbols: 0–9 and A–F.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Computer Fundamentals",
+          "subtopic": "Number Systems",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 8,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 8,
+          "sourceQuestion": "The hexadecimal number system is represented by which symbols and alphabets?",
+          "sourceOptions": {
+            "A": "0–9, A–E",
+            "B": "0–9, A–F",
+            "C": "1–10, A–E",
+            "D": "1–10, A–F",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "B",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Computer Fundamentals",
+          "sourceSubtopic": "Number Systems",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-008",
+            "question": "The hexadecimal number system is represented by which symbols and alphabets?",
+            "options": {
+              "A": "0–9, A–E",
+              "B": "0–9, A–F",
+              "C": "1–10, A–E",
+              "D": "1–10, A–F",
+              "E": "None of these"
+            },
+            "correct_answer": "B",
+            "explanation": "Hexadecimal uses sixteen symbols: 0–9 and A–F.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Computer Fundamentals",
+            "subtopic": "Number Systems",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 8,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-009",
+          "q": "Which OSI layer is associated with data representation, translation, formatting and syntax?",
+          "options": [
+            "Data Link layer",
+            "Presentation layer",
+            "Application layer",
+            "Session layer",
+            "Transport layer"
+          ],
+          "answer": 1,
+          "explanation": "The Presentation layer handles data representation, translation, encryption and compression.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Networking",
+          "subtopic": "OSI Model",
+          "difficulty": "INTERMEDIATE",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 9,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 9,
+          "sourceQuestion": "Which OSI layer is associated with data representation, translation, formatting and syntax?",
+          "sourceOptions": {
+            "A": "Data Link layer",
+            "B": "Presentation layer",
+            "C": "Application layer",
+            "D": "Session layer",
+            "E": "Transport layer"
+          },
+          "sourceCorrectAnswer": "B",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Networking",
+          "sourceSubtopic": "OSI Model",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "INTERMEDIATE",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-009",
+            "question": "Which OSI layer is associated with data representation, translation, formatting and syntax?",
+            "options": {
+              "A": "Data Link layer",
+              "B": "Presentation layer",
+              "C": "Application layer",
+              "D": "Session layer",
+              "E": "Transport layer"
+            },
+            "correct_answer": "B",
+            "explanation": "The Presentation layer handles data representation, translation, encryption and compression.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Networking",
+            "subtopic": "OSI Model",
+            "difficulty": "INTERMEDIATE",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 9,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-011",
+          "q": "UDP and TCP are categorised under which OSI layer?",
+          "options": [
+            "Physical",
+            "Data Link",
+            "Application",
+            "Transport",
+            "Network"
+          ],
+          "answer": 3,
+          "explanation": "TCP and UDP are transport-layer protocols.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Networking",
+          "subtopic": "TCP and UDP",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 11,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 11,
+          "sourceQuestion": "UDP and TCP are categorised under which OSI layer?",
+          "sourceOptions": {
+            "A": "Physical",
+            "B": "Data Link",
+            "C": "Application",
+            "D": "Transport",
+            "E": "Network"
+          },
+          "sourceCorrectAnswer": "D",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Networking",
+          "sourceSubtopic": "TCP and UDP",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-011",
+            "question": "UDP and TCP are categorised under which OSI layer?",
+            "options": {
+              "A": "Physical",
+              "B": "Data Link",
+              "C": "Application",
+              "D": "Transport",
+              "E": "Network"
+            },
+            "correct_answer": "D",
+            "explanation": "TCP and UDP are transport-layer protocols.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Networking",
+            "subtopic": "TCP and UDP",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 11,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-012",
+          "q": "In an ER diagram, what does an ellipse represent?",
+          "options": [
+            "Entity set",
+            "Relationship between entity sets",
+            "Attributes",
+            "Link between attributes and entity set",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "In standard ER notation, an ellipse represents an attribute.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "DBMS",
+          "subtopic": "ER Model",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 12,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 12,
+          "sourceQuestion": "In an ER diagram, what does an ellipse represent?",
+          "sourceOptions": {
+            "A": "Entity set",
+            "B": "Relationship between entity sets",
+            "C": "Attributes",
+            "D": "Link between attributes and entity set",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "C",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "DBMS",
+          "sourceSubtopic": "ER Model",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-012",
+            "question": "In an ER diagram, what does an ellipse represent?",
+            "options": {
+              "A": "Entity set",
+              "B": "Relationship between entity sets",
+              "C": "Attributes",
+              "D": "Link between attributes and entity set",
+              "E": "None of these"
+            },
+            "correct_answer": "C",
+            "explanation": "In standard ER notation, an ellipse represents an attribute.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "DBMS",
+            "subtopic": "ER Model",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 12,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-015",
+          "q": "Which communication mode allows sender and receiver to transmit simultaneously over a single communication channel?",
+          "options": [
+            "Simplex",
+            "Half-duplex",
+            "Full-duplex",
+            "Semi-duplex",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "Full-duplex communication allows simultaneous transmission in both directions.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Networking",
+          "subtopic": "Data Communication",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 15,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 15,
+          "sourceQuestion": "Which communication mode allows sender and receiver to transmit simultaneously over a single communication channel?",
+          "sourceOptions": {
+            "A": "Simplex",
+            "B": "Half-duplex",
+            "C": "Full-duplex",
+            "D": "Semi-duplex",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "C",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Networking",
+          "sourceSubtopic": "Data Communication",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-015",
+            "question": "Which communication mode allows sender and receiver to transmit simultaneously over a single communication channel?",
+            "options": {
+              "A": "Simplex",
+              "B": "Half-duplex",
+              "C": "Full-duplex",
+              "D": "Semi-duplex",
+              "E": "None of these"
+            },
+            "correct_answer": "C",
+            "explanation": "Full-duplex communication allows simultaneous transmission in both directions.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Networking",
+            "subtopic": "Data Communication",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 15,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-016",
+          "q": "What is the SI unit of frequency?",
+          "options": [
+            "Newton",
+            "Hertz",
+            "Watt",
+            "Hertz per second",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "Frequency is measured in hertz (Hz), equivalent to cycles per second.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Computer Fundamentals",
+          "subtopic": "Basic Science",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 16,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 16,
+          "sourceQuestion": "What is the SI unit of frequency?",
+          "sourceOptions": {
+            "A": "Newton",
+            "B": "Hertz",
+            "C": "Watt",
+            "D": "Hertz per second",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "B",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Computer Fundamentals",
+          "sourceSubtopic": "Basic Science",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-016",
+            "question": "What is the SI unit of frequency?",
+            "options": {
+              "A": "Newton",
+              "B": "Hertz",
+              "C": "Watt",
+              "D": "Hertz per second",
+              "E": "None of these"
+            },
+            "correct_answer": "B",
+            "explanation": "Frequency is measured in hertz (Hz), equivalent to cycles per second.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Computer Fundamentals",
+            "subtopic": "Basic Science",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 16,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-020",
+          "q": "CD-ROM is an example of—",
+          "options": [
+            "Flash memory",
+            "Optical memory",
+            "Magnetic memory",
+            "Solid-state drive",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "A CD-ROM stores data optically and is read using a laser.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Computer Fundamentals",
+          "subtopic": "Storage Devices",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 20,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 20,
+          "sourceQuestion": "CD-ROM is an example of—",
+          "sourceOptions": {
+            "A": "Flash memory",
+            "B": "Optical memory",
+            "C": "Magnetic memory",
+            "D": "Solid-state drive",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "B",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Computer Fundamentals",
+          "sourceSubtopic": "Storage Devices",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-020",
+            "question": "CD-ROM is an example of—",
+            "options": {
+              "A": "Flash memory",
+              "B": "Optical memory",
+              "C": "Magnetic memory",
+              "D": "Solid-state drive",
+              "E": "None of these"
+            },
+            "correct_answer": "B",
+            "explanation": "A CD-ROM stores data optically and is read using a laser.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Computer Fundamentals",
+            "subtopic": "Storage Devices",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 20,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-021",
+          "q": "A commonly used graphic format for the Web is—",
+          "options": [
+            "GIF",
+            "BMP",
+            "TXT",
+            "LMP",
+            "TIF"
+          ],
+          "answer": 0,
+          "explanation": "GIF is a widely recognized web image format; the question reflects older web-format conventions.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Computer Fundamentals",
+          "subtopic": "Image Formats",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 21,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 21,
+          "sourceQuestion": "A commonly used graphic format for the Web is—",
+          "sourceOptions": {
+            "A": "GIF",
+            "B": "BMP",
+            "C": "TXT",
+            "D": "LMP",
+            "E": "TIF"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Computer Fundamentals",
+          "sourceSubtopic": "Image Formats",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-021",
+            "question": "A commonly used graphic format for the Web is—",
+            "options": {
+              "A": "GIF",
+              "B": "BMP",
+              "C": "TXT",
+              "D": "LMP",
+              "E": "TIF"
+            },
+            "correct_answer": "A",
+            "explanation": "GIF is a widely recognized web image format; the question reflects older web-format conventions.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Computer Fundamentals",
+            "subtopic": "Image Formats",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 21,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-022",
+          "q": "Which command belongs to Transaction Control Language (TCL)?",
+          "options": [
+            "DROP",
+            "REVOKE",
+            "SAVEPOINT",
+            "TRUNCATE",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "SAVEPOINT is a TCL command used to mark a point within a transaction.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "DBMS",
+          "subtopic": "SQL Languages",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 22,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 22,
+          "sourceQuestion": "Which command belongs to Transaction Control Language (TCL)?",
+          "sourceOptions": {
+            "A": "DROP",
+            "B": "REVOKE",
+            "C": "SAVEPOINT",
+            "D": "TRUNCATE",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "C",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "DBMS",
+          "sourceSubtopic": "SQL Languages",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-022",
+            "question": "Which command belongs to Transaction Control Language (TCL)?",
+            "options": {
+              "A": "DROP",
+              "B": "REVOKE",
+              "C": "SAVEPOINT",
+              "D": "TRUNCATE",
+              "E": "None of these"
+            },
+            "correct_answer": "C",
+            "explanation": "SAVEPOINT is a TCL command used to mark a point within a transaction.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "DBMS",
+            "subtopic": "SQL Languages",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 22,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-023",
+          "q": "Which SQL statement is used to change existing data in a database table?",
+          "options": [
+            "UPDATE",
+            "INSERT",
+            "CREATE",
+            "TRUNCATE",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "UPDATE modifies existing rows; INSERT adds rows.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "DBMS",
+          "subtopic": "SQL Commands",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 23,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 23,
+          "sourceQuestion": "Which SQL statement is used to change existing data in a database table?",
+          "sourceOptions": {
+            "A": "UPDATE",
+            "B": "INSERT",
+            "C": "CREATE",
+            "D": "TRUNCATE",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "DBMS",
+          "sourceSubtopic": "SQL Commands",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-023",
+            "question": "Which SQL statement is used to change existing data in a database table?",
+            "options": {
+              "A": "UPDATE",
+              "B": "INSERT",
+              "C": "CREATE",
+              "D": "TRUNCATE",
+              "E": "None of these"
+            },
+            "correct_answer": "A",
+            "explanation": "UPDATE modifies existing rows; INSERT adds rows.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "DBMS",
+            "subtopic": "SQL Commands",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 23,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-025",
+          "q": "An ODMR (On-Demand Mail Relay) is a—",
+          "options": [
+            "SMTP extension",
+            "SMTP protocol",
+            "SMTP network",
+            "SMTP device",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "ODMR is an SMTP service extension that enables a client to request mail delivery from a server.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Networking",
+          "subtopic": "Email Protocols",
+          "difficulty": "INTERMEDIATE",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 25,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 25,
+          "sourceQuestion": "An ODMR (On-Demand Mail Relay) is a—",
+          "sourceOptions": {
+            "A": "SMTP extension",
+            "B": "SMTP protocol",
+            "C": "SMTP network",
+            "D": "SMTP device",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Networking",
+          "sourceSubtopic": "Email Protocols",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "INTERMEDIATE",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-025",
+            "question": "An ODMR (On-Demand Mail Relay) is a—",
+            "options": {
+              "A": "SMTP extension",
+              "B": "SMTP protocol",
+              "C": "SMTP network",
+              "D": "SMTP device",
+              "E": "None of these"
+            },
+            "correct_answer": "A",
+            "explanation": "ODMR is an SMTP service extension that enables a client to request mail delivery from a server.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Networking",
+            "subtopic": "Email Protocols",
+            "difficulty": "INTERMEDIATE",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 25,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-026",
+          "q": "A magnetic disk is an example of—",
+          "options": [
+            "Register",
+            "Primary storage device",
+            "Dynamic storage device",
+            "Non-volatile storage",
+            "None of these"
+          ],
+          "answer": 3,
+          "explanation": "Magnetic disks retain data without power and are non-volatile secondary storage.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Computer Fundamentals",
+          "subtopic": "Storage Devices",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 26,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 26,
+          "sourceQuestion": "A magnetic disk is an example of—",
+          "sourceOptions": {
+            "A": "Register",
+            "B": "Primary storage device",
+            "C": "Dynamic storage device",
+            "D": "Non-volatile storage",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "D",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Computer Fundamentals",
+          "sourceSubtopic": "Storage Devices",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-026",
+            "question": "A magnetic disk is an example of—",
+            "options": {
+              "A": "Register",
+              "B": "Primary storage device",
+              "C": "Dynamic storage device",
+              "D": "Non-volatile storage",
+              "E": "None of these"
+            },
+            "correct_answer": "D",
+            "explanation": "Magnetic disks retain data without power and are non-volatile secondary storage.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Computer Fundamentals",
+            "subtopic": "Storage Devices",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 26,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-027",
+          "q": "Which algorithmic approach can efficiently calculate single-source shortest paths in a Directed Acyclic Graph (DAG)?",
+          "options": [
+            "Dijkstra",
+            "Bellman–Ford",
+            "Topological ordering",
+            "Strongly Connected Components",
+            "None of these"
+          ],
+          "answer": 2,
+          "explanation": "Process vertices in topological order and relax outgoing edges to find shortest paths in a DAG in O(V+E).",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Data Structures and Algorithms",
+          "subtopic": "Graph Algorithms",
+          "difficulty": "ADVANCED",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 27,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 27,
+          "sourceQuestion": "Which algorithmic approach can efficiently calculate single-source shortest paths in a Directed Acyclic Graph (DAG)?",
+          "sourceOptions": {
+            "A": "Dijkstra",
+            "B": "Bellman–Ford",
+            "C": "Topological ordering",
+            "D": "Strongly Connected Components",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "C",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Data Structures and Algorithms",
+          "sourceSubtopic": "Graph Algorithms",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "ADVANCED",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-027",
+            "question": "Which algorithmic approach can efficiently calculate single-source shortest paths in a Directed Acyclic Graph (DAG)?",
+            "options": {
+              "A": "Dijkstra",
+              "B": "Bellman–Ford",
+              "C": "Topological ordering",
+              "D": "Strongly Connected Components",
+              "E": "None of these"
+            },
+            "correct_answer": "C",
+            "explanation": "Process vertices in topological order and relax outgoing edges to find shortest paths in a DAG in O(V+E).",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Data Structures and Algorithms",
+            "subtopic": "Graph Algorithms",
+            "difficulty": "ADVANCED",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 27,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-028",
+          "q": "BIOS firmware is traditionally stored on a non-volatile ROM/flash chip on the—",
+          "options": [
+            "Central processing unit",
+            "Motherboard",
+            "Hard disk",
+            "CPU cache",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "System firmware is stored on a chip attached to the motherboard.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Computer Fundamentals",
+          "subtopic": "BIOS and Booting",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 28,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 28,
+          "sourceQuestion": "BIOS firmware is traditionally stored on a non-volatile ROM/flash chip on the—",
+          "sourceOptions": {
+            "A": "Central processing unit",
+            "B": "Motherboard",
+            "C": "Hard disk",
+            "D": "CPU cache",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "B",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Computer Fundamentals",
+          "sourceSubtopic": "BIOS and Booting",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-028",
+            "question": "BIOS firmware is traditionally stored on a non-volatile ROM/flash chip on the—",
+            "options": {
+              "A": "Central processing unit",
+              "B": "Motherboard",
+              "C": "Hard disk",
+              "D": "CPU cache",
+              "E": "None of these"
+            },
+            "correct_answer": "B",
+            "explanation": "System firmware is stored on a chip attached to the motherboard.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Computer Fundamentals",
+            "subtopic": "BIOS and Booting",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 28,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-029",
+          "q": "What is the Gray-code representation of decimal 14?",
+          "options": [
+            "1010",
+            "1100",
+            "1001",
+            "1110",
+            "1101"
+          ],
+          "answer": 2,
+          "explanation": "Decimal 14 is binary 1110. Gray code is binary XOR (binary shifted right by one): 1110 XOR 0111 = 1001.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Computer Fundamentals",
+          "subtopic": "Number Systems",
+          "difficulty": "INTERMEDIATE",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 29,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 29,
+          "sourceQuestion": "What is the Gray-code representation of decimal 14?",
+          "sourceOptions": {
+            "A": "1010",
+            "B": "1100",
+            "C": "1001",
+            "D": "1110",
+            "E": "1101"
+          },
+          "sourceCorrectAnswer": "C",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Computer Fundamentals",
+          "sourceSubtopic": "Number Systems",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "INTERMEDIATE",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-029",
+            "question": "What is the Gray-code representation of decimal 14?",
+            "options": {
+              "A": "1010",
+              "B": "1100",
+              "C": "1001",
+              "D": "1110",
+              "E": "1101"
+            },
+            "correct_answer": "C",
+            "explanation": "Decimal 14 is binary 1110. Gray code is binary XOR (binary shifted right by one): 1110 XOR 0111 = 1001.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Computer Fundamentals",
+            "subtopic": "Number Systems",
+            "difficulty": "INTERMEDIATE",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 29,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-034",
+          "q": "Choose a disadvantage of the Waterfall Model in software engineering.",
+          "options": [
+            "It is unsuitable for projects where requirements are likely to change significantly.",
+            "Its phases are not completed sequentially.",
+            "It has no clearly defined stages.",
+            "It is impossible to manage because it has no deliverables or reviews.",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "Waterfall is rigid and handles changing requirements poorly; its phases are sequential and generally well-defined.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Software Engineering",
+          "subtopic": "SDLC Models",
+          "difficulty": "INTERMEDIATE",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 34,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 34,
+          "sourceQuestion": "Choose a disadvantage of the Waterfall Model in software engineering.",
+          "sourceOptions": {
+            "A": "It is unsuitable for projects where requirements are likely to change significantly.",
+            "B": "Its phases are not completed sequentially.",
+            "C": "It has no clearly defined stages.",
+            "D": "It is impossible to manage because it has no deliverables or reviews.",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Software Engineering",
+          "sourceSubtopic": "SDLC Models",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "INTERMEDIATE",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-034",
+            "question": "Choose a disadvantage of the Waterfall Model in software engineering.",
+            "options": {
+              "A": "It is unsuitable for projects where requirements are likely to change significantly.",
+              "B": "Its phases are not completed sequentially.",
+              "C": "It has no clearly defined stages.",
+              "D": "It is impossible to manage because it has no deliverables or reviews.",
+              "E": "None of these"
+            },
+            "correct_answer": "A",
+            "explanation": "Waterfall is rigid and handles changing requirements poorly; its phases are sequential and generally well-defined.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Software Engineering",
+            "subtopic": "SDLC Models",
+            "difficulty": "INTERMEDIATE",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 34,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-035",
+          "q": "The transport layer aggregates data from different applications into a stream before passing it to the—",
+          "options": [
+            "Network layer",
+            "Data Link layer",
+            "Application layer",
+            "Physical layer",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "The transport layer passes segments/datagrams to the network layer for delivery.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Networking",
+          "subtopic": "OSI Model",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 35,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 35,
+          "sourceQuestion": "The transport layer aggregates data from different applications into a stream before passing it to the—",
+          "sourceOptions": {
+            "A": "Network layer",
+            "B": "Data Link layer",
+            "C": "Application layer",
+            "D": "Physical layer",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Networking",
+          "sourceSubtopic": "OSI Model",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-035",
+            "question": "The transport layer aggregates data from different applications into a stream before passing it to the—",
+            "options": {
+              "A": "Network layer",
+              "B": "Data Link layer",
+              "C": "Application layer",
+              "D": "Physical layer",
+              "E": "None of these"
+            },
+            "correct_answer": "A",
+            "explanation": "The transport layer passes segments/datagrams to the network layer for delivery.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Networking",
+            "subtopic": "OSI Model",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 35,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-036",
+          "q": "A nibble and a byte respectively contain—",
+          "options": [
+            "4 and 8 bits",
+            "8 and 16 bits",
+            "10 and 20 bits",
+            "16 and 8 bits",
+            "32 and 8 bits"
+          ],
+          "answer": 0,
+          "explanation": "A nibble is 4 bits and a byte is 8 bits.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Computer Fundamentals",
+          "subtopic": "Data Representation",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 36,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 36,
+          "sourceQuestion": "A nibble and a byte respectively contain—",
+          "sourceOptions": {
+            "A": "4 and 8 bits",
+            "B": "8 and 16 bits",
+            "C": "10 and 20 bits",
+            "D": "16 and 8 bits",
+            "E": "32 and 8 bits"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Computer Fundamentals",
+          "sourceSubtopic": "Data Representation",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-036",
+            "question": "A nibble and a byte respectively contain—",
+            "options": {
+              "A": "4 and 8 bits",
+              "B": "8 and 16 bits",
+              "C": "10 and 20 bits",
+              "D": "16 and 8 bits",
+              "E": "32 and 8 bits"
+            },
+            "correct_answer": "A",
+            "explanation": "A nibble is 4 bits and a byte is 8 bits.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Computer Fundamentals",
+            "subtopic": "Data Representation",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 36,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-038",
+          "q": "What is the Document Object Model (DOM)?",
+          "options": [
+            "A convention for representing objects in a Java program",
+            "An application programming interface",
+            "An architecture for creating an object",
+            "A hierarchy of objects in ASP.NET",
+            "None of the mentioned"
+          ],
+          "answer": 1,
+          "explanation": "The DOM is a programming interface for documents; it represents document structure as a tree of objects.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Web Technologies",
+          "subtopic": "DOM",
+          "difficulty": "INTERMEDIATE",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 38,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 38,
+          "sourceQuestion": "What is the Document Object Model (DOM)?",
+          "sourceOptions": {
+            "A": "A convention for representing objects in a Java program",
+            "B": "An application programming interface",
+            "C": "An architecture for creating an object",
+            "D": "A hierarchy of objects in ASP.NET",
+            "E": "None of the mentioned"
+          },
+          "sourceCorrectAnswer": "B",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Web Technologies",
+          "sourceSubtopic": "DOM",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "INTERMEDIATE",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-038",
+            "question": "What is the Document Object Model (DOM)?",
+            "options": {
+              "A": "A convention for representing objects in a Java program",
+              "B": "An application programming interface",
+              "C": "An architecture for creating an object",
+              "D": "A hierarchy of objects in ASP.NET",
+              "E": "None of the mentioned"
+            },
+            "correct_answer": "B",
+            "explanation": "The DOM is a programming interface for documents; it represents document structure as a tree of objects.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Web Technologies",
+            "subtopic": "DOM",
+            "difficulty": "INTERMEDIATE",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 38,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-039",
+          "q": "The execution of a series of programs on a set or 'batch' of inputs, rather than one input at a time, is called—",
+          "options": [
+            "Batch gathering",
+            "Batch processing",
+            "Batch channeling",
+            "Batch networking",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "Batch processing runs jobs or groups of data together with limited or no interactive user intervention.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Operating Systems",
+          "subtopic": "Processing Types",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 39,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 39,
+          "sourceQuestion": "The execution of a series of programs on a set or 'batch' of inputs, rather than one input at a time, is called—",
+          "sourceOptions": {
+            "A": "Batch gathering",
+            "B": "Batch processing",
+            "C": "Batch channeling",
+            "D": "Batch networking",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "B",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Operating Systems",
+          "sourceSubtopic": "Processing Types",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-039",
+            "question": "The execution of a series of programs on a set or 'batch' of inputs, rather than one input at a time, is called—",
+            "options": {
+              "A": "Batch gathering",
+              "B": "Batch processing",
+              "C": "Batch channeling",
+              "D": "Batch networking",
+              "E": "None of these"
+            },
+            "correct_answer": "B",
+            "explanation": "Batch processing runs jobs or groups of data together with limited or no interactive user intervention.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Operating Systems",
+            "subtopic": "Processing Types",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 39,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-041",
+          "q": "What is the subnetwork (network) address for a host with IP address 172.16.66.0/21?",
+          "options": [
+            "172.16.64.0",
+            "172.16.48.0",
+            "172.16.36.0",
+            "172.16.0.0",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "A /21 mask is 255.255.248.0, giving blocks of 8 in the third octet. 66 falls in the 64–71 block; network address is 172.16.64.0.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Networking",
+          "subtopic": "Subnetting",
+          "difficulty": "ADVANCED",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 41,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 41,
+          "sourceQuestion": "What is the subnetwork (network) address for a host with IP address 172.16.66.0/21?",
+          "sourceOptions": {
+            "A": "172.16.64.0",
+            "B": "172.16.48.0",
+            "C": "172.16.36.0",
+            "D": "172.16.0.0",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Networking",
+          "sourceSubtopic": "Subnetting",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "ADVANCED",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-041",
+            "question": "What is the subnetwork (network) address for a host with IP address 172.16.66.0/21?",
+            "options": {
+              "A": "172.16.64.0",
+              "B": "172.16.48.0",
+              "C": "172.16.36.0",
+              "D": "172.16.0.0",
+              "E": "None of these"
+            },
+            "correct_answer": "A",
+            "explanation": "A /21 mask is 255.255.248.0, giving blocks of 8 in the third octet. 66 falls in the 64–71 block; network address is 172.16.64.0.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Networking",
+            "subtopic": "Subnetting",
+            "difficulty": "ADVANCED",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 41,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-042",
+          "q": "Which is a common characteristic of HTTP and FTP?",
+          "options": [
+            "Both run on top of TCP",
+            "Both are independent of an Internet connection",
+            "Both use two parallel TCP connections",
+            "Both A and B",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "HTTP and FTP traditionally run over TCP. FTP commonly uses separate control and data connections; HTTP does not generally use two parallel TCP connections. Both still require a network connection.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Networking",
+          "subtopic": "Application Layer Protocols",
+          "difficulty": "INTERMEDIATE",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 42,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 42,
+          "sourceQuestion": "Which is a common characteristic of HTTP and FTP?",
+          "sourceOptions": {
+            "A": "Both run on top of TCP",
+            "B": "Both are independent of an Internet connection",
+            "C": "Both use two parallel TCP connections",
+            "D": "Both A and B",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Networking",
+          "sourceSubtopic": "Application Layer Protocols",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "INTERMEDIATE",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-042",
+            "question": "Which is a common characteristic of HTTP and FTP?",
+            "options": {
+              "A": "Both run on top of TCP",
+              "B": "Both are independent of an Internet connection",
+              "C": "Both use two parallel TCP connections",
+              "D": "Both A and B",
+              "E": "None of these"
+            },
+            "correct_answer": "A",
+            "explanation": "HTTP and FTP traditionally run over TCP. FTP commonly uses separate control and data connections; HTTP does not generally use two parallel TCP connections. Both still require a network connection.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Networking",
+            "subtopic": "Application Layer Protocols",
+            "difficulty": "INTERMEDIATE",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 42,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-043",
+          "q": "SNMP is a popular protocol for—",
+          "options": [
+            "Network management",
+            "Protocol management",
+            "Wave management",
+            "All of the above",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "Simple Network Management Protocol is used to monitor and manage network devices.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Networking",
+          "subtopic": "Network Management",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 43,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 43,
+          "sourceQuestion": "SNMP is a popular protocol for—",
+          "sourceOptions": {
+            "A": "Network management",
+            "B": "Protocol management",
+            "C": "Wave management",
+            "D": "All of the above",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Networking",
+          "sourceSubtopic": "Network Management",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-043",
+            "question": "SNMP is a popular protocol for—",
+            "options": {
+              "A": "Network management",
+              "B": "Protocol management",
+              "C": "Wave management",
+              "D": "All of the above",
+              "E": "None of these"
+            },
+            "correct_answer": "A",
+            "explanation": "Simple Network Management Protocol is used to monitor and manage network devices.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Networking",
+            "subtopic": "Network Management",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 43,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-045",
+          "q": "Which type of base-class member is not directly accessible to a derived class?",
+          "options": [
+            "Public",
+            "Private",
+            "Protected",
+            "Unique",
+            "All of the above"
+          ],
+          "answer": 1,
+          "explanation": "Private base-class members are not directly accessible in the derived class; protected and public members have different access rules.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Programming",
+          "subtopic": "OOP and Inheritance",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 45,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 45,
+          "sourceQuestion": "Which type of base-class member is not directly accessible to a derived class?",
+          "sourceOptions": {
+            "A": "Public",
+            "B": "Private",
+            "C": "Protected",
+            "D": "Unique",
+            "E": "All of the above"
+          },
+          "sourceCorrectAnswer": "B",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Programming",
+          "sourceSubtopic": "OOP and Inheritance",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-045",
+            "question": "Which type of base-class member is not directly accessible to a derived class?",
+            "options": {
+              "A": "Public",
+              "B": "Private",
+              "C": "Protected",
+              "D": "Unique",
+              "E": "All of the above"
+            },
+            "correct_answer": "B",
+            "explanation": "Private base-class members are not directly accessible in the derived class; protected and public members have different access rules.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Programming",
+            "subtopic": "OOP and Inheritance",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 45,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-047",
+          "q": "Which of the following is not a core concept of object-oriented programming?",
+          "options": [
+            "Inheritance",
+            "Polymorphism",
+            "Encapsulation",
+            "Global variables",
+            "None of these"
+          ],
+          "answer": 3,
+          "explanation": "Inheritance, polymorphism and encapsulation are core OOP concepts; global variables are not an OOP principle.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Programming",
+          "subtopic": "OOP Concepts",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 47,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 47,
+          "sourceQuestion": "Which of the following is not a core concept of object-oriented programming?",
+          "sourceOptions": {
+            "A": "Inheritance",
+            "B": "Polymorphism",
+            "C": "Encapsulation",
+            "D": "Global variables",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "D",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Programming",
+          "sourceSubtopic": "OOP Concepts",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-047",
+            "question": "Which of the following is not a core concept of object-oriented programming?",
+            "options": {
+              "A": "Inheritance",
+              "B": "Polymorphism",
+              "C": "Encapsulation",
+              "D": "Global variables",
+              "E": "None of these"
+            },
+            "correct_answer": "D",
+            "explanation": "Inheritance, polymorphism and encapsulation are core OOP concepts; global variables are not an OOP principle.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Programming",
+            "subtopic": "OOP Concepts",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 47,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-048",
+          "q": "In OSI network architecture, dialogue control and token management are responsibilities of the—",
+          "options": [
+            "Session layer",
+            "Network layer",
+            "Transport layer",
+            "Data Link layer",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "The Session layer manages dialogues and synchronization, including token management in the OSI model.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Networking",
+          "subtopic": "OSI Model",
+          "difficulty": "INTERMEDIATE",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 48,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 48,
+          "sourceQuestion": "In OSI network architecture, dialogue control and token management are responsibilities of the—",
+          "sourceOptions": {
+            "A": "Session layer",
+            "B": "Network layer",
+            "C": "Transport layer",
+            "D": "Data Link layer",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Networking",
+          "sourceSubtopic": "OSI Model",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "INTERMEDIATE",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-048",
+            "question": "In OSI network architecture, dialogue control and token management are responsibilities of the—",
+            "options": {
+              "A": "Session layer",
+              "B": "Network layer",
+              "C": "Transport layer",
+              "D": "Data Link layer",
+              "E": "None of these"
+            },
+            "correct_answer": "A",
+            "explanation": "The Session layer manages dialogues and synchronization, including token management in the OSI model.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Networking",
+            "subtopic": "OSI Model",
+            "difficulty": "INTERMEDIATE",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 48,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-049",
+          "q": "The startup diagnostic process in which BIOS/firmware checks hardware is called—",
+          "options": [
+            "Bootstrap",
+            "Power-On Self-Test (POST)",
+            "System configuration",
+            "Kernel loading",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "POST checks essential hardware during startup before the operating system loads.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Computer Fundamentals",
+          "subtopic": "BIOS and Booting",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 49,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 49,
+          "sourceQuestion": "The startup diagnostic process in which BIOS/firmware checks hardware is called—",
+          "sourceOptions": {
+            "A": "Bootstrap",
+            "B": "Power-On Self-Test (POST)",
+            "C": "System configuration",
+            "D": "Kernel loading",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "B",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Computer Fundamentals",
+          "sourceSubtopic": "BIOS and Booting",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-049",
+            "question": "The startup diagnostic process in which BIOS/firmware checks hardware is called—",
+            "options": {
+              "A": "Bootstrap",
+              "B": "Power-On Self-Test (POST)",
+              "C": "System configuration",
+              "D": "Kernel loading",
+              "E": "None of these"
+            },
+            "correct_answer": "B",
+            "explanation": "POST checks essential hardware during startup before the operating system loads.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Computer Fundamentals",
+            "subtopic": "BIOS and Booting",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 49,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-051",
+          "q": "Choose the syntactically incorrect statement in C/C++.",
+          "options": [
+            "/* Is /* this a valid */ comment */",
+            "for(;;);",
+            "return;",
+            "return(5+2);",
+            "All are correct"
+          ],
+          "answer": 0,
+          "explanation": "C and C++ comments do not nest. The first closing */ ends the comment, leaving trailing tokens that make the statement invalid in context.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Programming",
+          "subtopic": "C/C++ Basics",
+          "difficulty": "INTERMEDIATE",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 51,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 51,
+          "sourceQuestion": "Choose the syntactically incorrect statement in C/C++.",
+          "sourceOptions": {
+            "A": "/* Is /* this a valid */ comment */",
+            "B": "for(;;);",
+            "C": "return;",
+            "D": "return(5+2);",
+            "E": "All are correct"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Programming",
+          "sourceSubtopic": "C/C++ Basics",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "INTERMEDIATE",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-051",
+            "question": "Choose the syntactically incorrect statement in C/C++.",
+            "options": {
+              "A": "/* Is /* this a valid */ comment */",
+              "B": "for(;;);",
+              "C": "return;",
+              "D": "return(5+2);",
+              "E": "All are correct"
+            },
+            "correct_answer": "A",
+            "explanation": "C and C++ comments do not nest. The first closing */ ends the comment, leaving trailing tokens that make the statement invalid in context.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Programming",
+            "subtopic": "C/C++ Basics",
+            "difficulty": "INTERMEDIATE",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 51,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-052",
+          "q": "A constructor is called when—",
+          "options": [
+            "An object is created/declared",
+            "A class is declared",
+            "An object is used",
+            "A class is used",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "A constructor is invoked when an object is created, subject to the language and initialization rules.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Programming",
+          "subtopic": "Constructors",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 52,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 52,
+          "sourceQuestion": "A constructor is called when—",
+          "sourceOptions": {
+            "A": "An object is created/declared",
+            "B": "A class is declared",
+            "C": "An object is used",
+            "D": "A class is used",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Programming",
+          "sourceSubtopic": "Constructors",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-052",
+            "question": "A constructor is called when—",
+            "options": {
+              "A": "An object is created/declared",
+              "B": "A class is declared",
+              "C": "An object is used",
+              "D": "A class is used",
+              "E": "None of these"
+            },
+            "correct_answer": "A",
+            "explanation": "A constructor is invoked when an object is created, subject to the language and initialization rules.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Programming",
+            "subtopic": "Constructors",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 52,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-053",
+          "q": "The word meaning the ability to take many forms is—",
+          "options": [
+            "Polymorphism",
+            "Overloader",
+            "Overrider",
+            "Aggregation",
+            "Generalization"
+          ],
+          "answer": 0,
+          "explanation": "Polymorphism literally means many forms and is an OOP concept.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Programming",
+          "subtopic": "OOP Concepts",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 53,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 53,
+          "sourceQuestion": "The word meaning the ability to take many forms is—",
+          "sourceOptions": {
+            "A": "Polymorphism",
+            "B": "Overloader",
+            "C": "Overrider",
+            "D": "Aggregation",
+            "E": "Generalization"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Programming",
+          "sourceSubtopic": "OOP Concepts",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-053",
+            "question": "The word meaning the ability to take many forms is—",
+            "options": {
+              "A": "Polymorphism",
+              "B": "Overloader",
+              "C": "Overrider",
+              "D": "Aggregation",
+              "E": "Generalization"
+            },
+            "correct_answer": "A",
+            "explanation": "Polymorphism literally means many forms and is an OOP concept.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Programming",
+            "subtopic": "OOP Concepts",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 53,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-055",
+          "q": "A high-speed cache that holds recently referenced page-table entries in paged virtual memory is called—",
+          "options": [
+            "Translation Lookaside Buffer (TLB)",
+            "Segment table",
+            "Segmented page table",
+            "All of the above",
+            "None of the above"
+          ],
+          "answer": 0,
+          "explanation": "TLB stands for Translation Lookaside Buffer. The source option contains a typographical corruption ('look a side').",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "Operating Systems",
+          "subtopic": "Memory Management",
+          "difficulty": "INTERMEDIATE",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 55,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 55,
+          "sourceQuestion": "A high-speed cache that holds recently referenced page-table entries in paged virtual memory is called—",
+          "sourceOptions": {
+            "A": "Translation Lookaside Buffer (TLB)",
+            "B": "Segment table",
+            "C": "Segmented page table",
+            "D": "All of the above",
+            "E": "None of the above"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "Operating Systems",
+          "sourceSubtopic": "Memory Management",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "INTERMEDIATE",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-055",
+            "question": "A high-speed cache that holds recently referenced page-table entries in paged virtual memory is called—",
+            "options": {
+              "A": "Translation Lookaside Buffer (TLB)",
+              "B": "Segment table",
+              "C": "Segmented page table",
+              "D": "All of the above",
+              "E": "None of the above"
+            },
+            "correct_answer": "A",
+            "explanation": "TLB stands for Translation Lookaside Buffer. The source option contains a typographical corruption ('look a side').",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "Operating Systems",
+            "subtopic": "Memory Management",
+            "difficulty": "INTERMEDIATE",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 55,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-057",
+          "q": "Which database schema establishes a top-to-bottom relationship among items in a database structure?",
+          "options": [
+            "Hierarchical",
+            "Network",
+            "Relational",
+            "All of the above",
+            "None of these"
+          ],
+          "answer": 0,
+          "explanation": "The hierarchical database model organizes records in a tree-like parent-child structure.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "DBMS",
+          "subtopic": "Database Models",
+          "difficulty": "BASIC",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 57,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 57,
+          "sourceQuestion": "Which database schema establishes a top-to-bottom relationship among items in a database structure?",
+          "sourceOptions": {
+            "A": "Hierarchical",
+            "B": "Network",
+            "C": "Relational",
+            "D": "All of the above",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "A",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "DBMS",
+          "sourceSubtopic": "Database Models",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "BASIC",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-057",
+            "question": "Which database schema establishes a top-to-bottom relationship among items in a database structure?",
+            "options": {
+              "A": "Hierarchical",
+              "B": "Network",
+              "C": "Relational",
+              "D": "All of the above",
+              "E": "None of these"
+            },
+            "correct_answer": "A",
+            "explanation": "The hierarchical database model organizes records in a tree-like parent-child structure.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "DBMS",
+            "subtopic": "Database Models",
+            "difficulty": "BASIC",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 57,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        },
+        {
+          "id": "IBPS-SO-MAINS-MODEL-LL-059",
+          "q": "A relation with atomic values and no partial dependency is in—",
+          "options": [
+            "First Normal Form but not 2NF",
+            "Second Normal Form",
+            "Third Normal Form",
+            "Fourth Normal Form",
+            "None of these"
+          ],
+          "answer": 1,
+          "explanation": "Assuming the relation is in 1NF, absence of partial dependency satisfies 2NF. 3NF additionally requires absence of relevant transitive dependencies.",
+          "type": "MCQ",
+          "subject": "IBPS SO Mains - IT Officer",
+          "topic": "DBMS",
+          "subtopic": "Normalization",
+          "difficulty": "INTERMEDIATE",
+          "sourceType": "WEBSITE_COPIED_MODEL_PAPER",
+          "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+          "source": {
+            "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+            "question_number": 59,
+            "source_type": "user_provided_website_text",
+            "original_exam_year": null,
+            "official_previous_year_paper": false
+          },
+          "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+          "needs_review": false,
+          "sourceQuestionNumber": 59,
+          "sourceQuestion": "A relation with atomic values and no partial dependency is in—",
+          "sourceOptions": {
+            "A": "First Normal Form but not 2NF",
+            "B": "Second Normal Form",
+            "C": "Third Normal Form",
+            "D": "Fourth Normal Form",
+            "E": "None of these"
+          },
+          "sourceCorrectAnswer": "B",
+          "sourceSubject": "IBPS SO Mains - IT Officer",
+          "sourceTopic": "DBMS",
+          "sourceSubtopic": "Normalization",
+          "sourceQuestionType": "MCQ",
+          "sourceDifficulty": "INTERMEDIATE",
+          "sourceRecord": {
+            "id": "IBPS-SO-MAINS-MODEL-LL-059",
+            "question": "A relation with atomic values and no partial dependency is in—",
+            "options": {
+              "A": "First Normal Form but not 2NF",
+              "B": "Second Normal Form",
+              "C": "Third Normal Form",
+              "D": "Fourth Normal Form",
+              "E": "None of these"
+            },
+            "correct_answer": "B",
+            "explanation": "Assuming the relation is in 1NF, absence of partial dependency satisfies 2NF. 3NF additionally requires absence of relevant transitive dependencies.",
+            "question_type": "MCQ",
+            "subject": "IBPS SO Mains - IT Officer",
+            "topic": "DBMS",
+            "subtopic": "Normalization",
+            "difficulty": "INTERMEDIATE",
+            "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+            "source": {
+              "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+              "question_number": 59,
+              "source_type": "user_provided_website_text",
+              "original_exam_year": null,
+              "official_previous_year_paper": false
+            },
+            "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+            "needs_review": false
+          }
+        }
+      ]
+    }
+  ],
+  "reviewQuestions": [
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-010",
+      "question": "Which of the following is not a secondary storage device?",
+      "options": {
+        "A": "Pen drive",
+        "B": "Memory Stick",
+        "C": "Random Access Memory",
+        "D": "None of these",
+        "E": "—"
+      },
+      "correct_answer": "C",
+      "explanation": "RAM is primary, volatile memory; pen drives and memory sticks are secondary storage. Note: the source has four substantive options and a dash placeholder here.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Computer Fundamentals",
+      "subtopic": "Memory and Storage",
+      "difficulty": "BASIC",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 10,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "NEEDS_REVIEW",
+      "needs_review": true,
+      "excluded_from_active_reason": "needs_review"
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-018",
+      "question": "According to the source question, where can the main() function be written in a program?",
+      "options": {
+        "A": "As the first function",
+        "B": "As the second function",
+        "C": "As the last function",
+        "D": "Anywhere in the program, subject to language rules",
+        "E": "Before initializing a variable"
+      },
+      "correct_answer": "D",
+      "explanation": "In languages such as C/C++, main() need not be textually first or last; it must be defined according to the language's program-entry rules. The source does not specify a language, so this is somewhat broad.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Programming",
+      "subtopic": "Program Structure",
+      "difficulty": "INTERMEDIATE",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 18,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "NEEDS_REVIEW",
+      "needs_review": true,
+      "excluded_from_active_reason": "needs_review"
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-019",
+      "question": "Which security protocol was historically used with IEEE 802.11 wireless networks, including 802.11a?",
+      "options": {
+        "A": "WEP",
+        "B": "AES",
+        "C": "DES",
+        "D": "PPTP",
+        "E": "SSL"
+      },
+      "correct_answer": "A",
+      "explanation": "WEP was an original legacy Wi‑Fi security mechanism. The wording is imprecise: 802.11a specifies a PHY standard, not a security protocol, and later security standards can also be used.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Cybersecurity",
+      "subtopic": "Wireless Security",
+      "difficulty": "INTERMEDIATE",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 19,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "NEEDS_REVIEW",
+      "needs_review": true,
+      "excluded_from_active_reason": "needs_review"
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-030",
+      "question": "What does OCR stand for?",
+      "options": {
+        "A": "What does OCR stand for?",
+        "B": "Optical Character Recognition",
+        "C": "Operational Character Reader",
+        "D": "Only Character Reader",
+        "E": "Optical Comprehensive Research"
+      },
+      "correct_answer": "B",
+      "explanation": "OCR stands for Optical Character Recognition, which converts images of text into machine-readable text. Option 1 is a duplicated question stem, retained from the source.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Computer Fundamentals",
+      "subtopic": "Input and Output Devices",
+      "difficulty": "BASIC",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 30,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "NEEDS_REVIEW",
+      "needs_review": true,
+      "excluded_from_active_reason": "needs_review"
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-031",
+      "question": "A stack is an abstract data type that follows which principle?",
+      "options": {
+        "A": "FIFO",
+        "B": "LIFO",
+        "C": "FILO",
+        "D": "FCFS",
+        "E": "None of these"
+      },
+      "correct_answer": "B",
+      "explanation": "A stack follows Last In, First Out (LIFO); FILO is an equivalent description but the standard answer expected is LIFO. This item has two equivalent choices (B and C), so it needs review.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Data Structures and Algorithms",
+      "subtopic": "Stacks",
+      "difficulty": "BASIC",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 31,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "NEEDS_REVIEW",
+      "needs_review": true,
+      "excluded_from_active_reason": "needs_review"
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-033",
+      "question": "Which of the following does not reproduce by infecting other files or self-replicate?",
+      "options": {
+        "A": "Trojan Horse",
+        "B": "Blue c",
+        "C": "Cho bed",
+        "D": "Full hall",
+        "E": "None of these"
+      },
+      "correct_answer": "A",
+      "explanation": "A Trojan horse disguises itself as legitimate software and does not self-replicate like a virus or worm. The other options appear corrupted in the copied source.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Cybersecurity",
+      "subtopic": "Malware",
+      "difficulty": "INTERMEDIATE",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 33,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "NEEDS_REVIEW",
+      "needs_review": true,
+      "excluded_from_active_reason": "needs_review"
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-044",
+      "question": "A bridge operates at which OSI layer(s)?",
+      "options": {
+        "A": "Session",
+        "B": "Application",
+        "C": "Network",
+        "D": "Physical",
+        "E": "None of these"
+      },
+      "correct_answer": "E",
+      "explanation": "A network bridge operates at the Data Link layer (Layer 2), often with physical-layer interfaces. The copied question says 'Internet model' and its options omit Data Link, so none of the listed answers fully states the correct layer. Review the source wording.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Networking",
+      "subtopic": "Network Devices",
+      "difficulty": "INTERMEDIATE",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 44,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "NEEDS_REVIEW",
+      "needs_review": true,
+      "excluded_from_active_reason": "needs_review"
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-046",
+      "question": "A struct is similar to a ______ except that it cannot be used in an inheritance hierarchy (as stated in the source).",
+      "options": {
+        "A": "Object",
+        "B": "Class",
+        "C": "Entity",
+        "D": "Array",
+        "E": "None of these"
+      },
+      "correct_answer": "B",
+      "explanation": "In languages such as C++, a struct is essentially like a class but has different default access; the source's inheritance statement is not generally correct for C++ (structs can participate in inheritance). The intended answer is Class, but the wording is technically flawed.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Programming",
+      "subtopic": "OOP and Data Types",
+      "difficulty": "INTERMEDIATE",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 46,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "NEEDS_REVIEW",
+      "needs_review": true,
+      "excluded_from_active_reason": "needs_review"
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-050",
+      "question": "An inverted page-table scheme uses a table containing an entry for each—",
+      "options": {
+        "A": "Page table",
+        "B": "Inverse table",
+        "C": "Segmented table",
+        "D": "Look table",
+        "E": "None of the above"
+      },
+      "correct_answer": "A",
+      "explanation": "An inverted page table has one entry per physical frame (or physical page frame), rather than one per virtual page. The intended option is 'Page table', though the wording is imprecise.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "difficulty": "ADVANCED",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 50,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "NEEDS_REVIEW",
+      "needs_review": true,
+      "excluded_from_active_reason": "needs_review"
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-054",
+      "question": "Which statement about a pure virtual function is correct?",
+      "options": {
+        "A": "It has a complete function body in every case",
+        "B": "It will never be called",
+        "C": "It is called only to delete an object",
+        "D": "It is typically implemented/overridden in a derived concrete class",
+        "E": "None of these"
+      },
+      "correct_answer": "D",
+      "explanation": "A pure virtual function makes a C++ class abstract; a derived concrete class must provide an override. A pure virtual function can also have a definition in the base class, so the source wording is simplified.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Programming",
+      "subtopic": "OOP and Polymorphism",
+      "difficulty": "INTERMEDIATE",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 54,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "NEEDS_REVIEW",
+      "needs_review": true,
+      "excluded_from_active_reason": "needs_review"
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-056",
+      "question": "[Source item is malformed] The copied text gives a paragraph about TLB and inverted page tables, followed by the question options 'Three, Four, Five, Six, More than Six', but no intelligible question stem.",
+      "options": {
+        "A": "Three",
+        "B": "Four",
+        "C": "Five",
+        "D": "Six",
+        "E": "More than Six"
+      },
+      "correct_answer": null,
+      "explanation": "No answer assigned: the question stem is missing or corrupted in the supplied text. Recover the original page before using this item.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Operating Systems",
+      "subtopic": "Memory Management",
+      "difficulty": "REVIEW",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 56,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "NEEDS_REVIEW",
+      "needs_review": true,
+      "excluded_from_active_reason": "needs_review"
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-060",
+      "question": "Which technique allows I/O operations for one job to overlap with processor operations for another job?",
+      "options": {
+        "A": "Register",
+        "B": "Operating System",
+        "C": "Spooling",
+        "D": "Buffering",
+        "E": "None of these"
+      },
+      "correct_answer": "C",
+      "explanation": "Spooling queues I/O work, allowing the CPU and I/O devices to work on different jobs concurrently. Buffering can also support overlap in some contexts, but spooling is the intended answer.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Operating Systems",
+      "subtopic": "I/O Management",
+      "difficulty": "INTERMEDIATE",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 60,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "NEEDS_REVIEW",
+      "needs_review": true,
+      "excluded_from_active_reason": "needs_review"
+    }
+  ],
+  "outOfScopeQuestions": [
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-017",
+      "question": "A company changed its name to International Business Machines Corporation (IBM) in 1924. What was it called before 1924?",
+      "options": {
+        "A": "Computer Tabulators and Recorders Limited (CTR)",
+        "B": "International Tabulating and Recording Company (ITR)",
+        "C": "Computing-Tabulating-Recording Company (CTR)",
+        "D": "Computing Tabulating Recording",
+        "E": "None of these"
+      },
+      "correct_answer": "C",
+      "explanation": "The Computing-Tabulating-Recording Company (CTR) adopted the name International Business Machines in 1924.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "General Awareness",
+      "subtopic": "Technology Companies",
+      "difficulty": "INTERMEDIATE",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 17,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+      "needs_review": false,
+      "excluded_from_active_reason": "out_of_scope_general_awareness"
+    }
+  ],
+  "duplicateQuestions": [
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-004",
+      "question": "Which option correctly matches the encryption algorithms with the type of cryptography used?",
+      "options": {
+        "A": "DES and AES: private-key; RSA: public-key",
+        "B": "AES and RSA: private-key; DES: public-key",
+        "C": "DES and RSA: private-key; AES: public-key",
+        "D": "RSA: private-key; DES and AES: public-key",
+        "E": "None of these"
+      },
+      "correct_answer": "A",
+      "explanation": "DES and AES are symmetric (secret/private-key) algorithms; RSA is an asymmetric public-key algorithm.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Cybersecurity",
+      "subtopic": "Cryptography",
+      "difficulty": "INTERMEDIATE",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 4,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+      "needs_review": false,
+      "excluded_from_active_reason": "duplicate_of_existing_question",
+      "duplicate_matches": [
+        {
+          "paperId": "paper1",
+          "file": "data/paper1.json",
+          "section": "Information Security",
+          "questionNumberWithinSection": 2,
+          "questionId": null,
+          "question": "Which algorithm is symmetric encryption?"
+        },
+        {
+          "paperId": "paper1",
+          "file": "data/paper1.json",
+          "section": "Information Security",
+          "questionNumberWithinSection": 3,
+          "questionId": null,
+          "question": "RSA is based on:"
+        }
+      ]
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-013",
+      "question": "We can connect one table to another table by using a—",
+      "options": {
+        "A": "Foreign key",
+        "B": "Table key",
+        "C": "Primary key",
+        "D": "Unique key",
+        "E": "None of these"
+      },
+      "correct_answer": "A",
+      "explanation": "A foreign key references a key in another (or the same) table and establishes a relational link.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "DBMS",
+      "subtopic": "Keys",
+      "difficulty": "BASIC",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 13,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+      "needs_review": false,
+      "excluded_from_active_reason": "duplicate_of_existing_question",
+      "duplicate_matches": [
+        {
+          "paperId": "ibps-so-mains-2025-prepp-memory-based-it",
+          "file": "data/ibps-so-mains-2025-prepp-memory-based-it.json",
+          "section": "Professional Knowledge",
+          "questionNumberWithinSection": 1,
+          "questionId": "IBPS-SO-MAINS-2025-PREP-IT-001",
+          "question": "In the given schema, dept_id in EMPLOYEE is best described as:"
+        }
+      ]
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-014",
+      "question": "Which topology mainly uses a hub for interconnection of resources?",
+      "options": {
+        "A": "Ring topology",
+        "B": "Bus topology",
+        "C": "Tree topology",
+        "D": "Star topology",
+        "E": "Mesh topology"
+      },
+      "correct_answer": "D",
+      "explanation": "In a star topology, devices connect to a central hub or switch.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Networking",
+      "subtopic": "Network Topologies",
+      "difficulty": "BASIC",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 14,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+      "needs_review": false,
+      "excluded_from_active_reason": "duplicate_of_existing_question",
+      "duplicate_matches": [
+        {
+          "paperId": "bonus",
+          "file": "data/bonus.json",
+          "section": "Networks & Operating Systems (Misc.)",
+          "questionNumberWithinSection": 4,
+          "questionId": null,
+          "question": "Which network topology connects all devices to a central hub or switch?"
+        }
+      ]
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-024",
+      "question": "TCP is a ______-oriented protocol.",
+      "options": {
+        "A": "Data",
+        "B": "Network",
+        "C": "Session",
+        "D": "Connection",
+        "E": "Application"
+      },
+      "correct_answer": "D",
+      "explanation": "TCP is connection-oriented: it establishes a connection before reliable data transfer.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Networking",
+      "subtopic": "TCP and UDP",
+      "difficulty": "BASIC",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 24,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+      "needs_review": false,
+      "excluded_from_active_reason": "duplicate_of_existing_question",
+      "duplicate_matches": [
+        {
+          "paperId": "paper1",
+          "file": "data/paper1.json",
+          "section": "Computer Networks",
+          "questionNumberWithinSection": 2,
+          "questionId": null,
+          "question": "TCP provides:"
+        }
+      ]
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-032",
+      "question": "Which data structure is used by Breadth-First Search (BFS) of a graph?",
+      "options": {
+        "A": "Array",
+        "B": "Linked list",
+        "C": "Pointer",
+        "D": "Queue",
+        "E": "None of these"
+      },
+      "correct_answer": "D",
+      "explanation": "BFS uses a queue to visit vertices in first-in, first-out order.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Data Structures and Algorithms",
+      "subtopic": "Graph Algorithms",
+      "difficulty": "BASIC",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 32,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+      "needs_review": false,
+      "excluded_from_active_reason": "duplicate_of_existing_question",
+      "duplicate_matches": [
+        {
+          "paperId": "paper1",
+          "file": "data/paper1.json",
+          "section": "Data Structures & Algorithms",
+          "questionNumberWithinSection": 1,
+          "questionId": null,
+          "question": "Which data structure is used by BFS?"
+        }
+      ]
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-037",
+      "question": "Which protocol is connectionless, has low overhead and is generally faster than TCP in terms of protocol overhead?",
+      "options": {
+        "A": "ARP",
+        "B": "TCP and ARP",
+        "C": "ICMP",
+        "D": "UDP",
+        "E": "TCP"
+      },
+      "correct_answer": "D",
+      "explanation": "UDP is connectionless and has a small header and no built-in retransmission/connection setup.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Networking",
+      "subtopic": "TCP and UDP",
+      "difficulty": "BASIC",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 37,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+      "needs_review": false,
+      "excluded_from_active_reason": "duplicate_of_existing_question",
+      "duplicate_matches": [
+        {
+          "paperId": "paper1",
+          "file": "data/paper1.json",
+          "section": "Computer Networks",
+          "questionNumberWithinSection": 9,
+          "questionId": null,
+          "question": "Which protocol is connectionless and commonly used for low-overhead communication?"
+        }
+      ]
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-040",
+      "question": "Which is used as a synchronization tool in a multiprogramming environment?",
+      "options": {
+        "A": "Semaphore",
+        "B": "Address bus",
+        "C": "Integrated circuits",
+        "D": "Logic gate",
+        "E": "None of these"
+      },
+      "correct_answer": "A",
+      "explanation": "A semaphore is a synchronization primitive used to control access to shared resources.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "Operating Systems",
+      "subtopic": "Process Synchronization",
+      "difficulty": "INTERMEDIATE",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 40,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+      "needs_review": false,
+      "excluded_from_active_reason": "duplicate_of_existing_question",
+      "duplicate_matches": [
+        {
+          "paperId": "paper1",
+          "file": "data/paper1.json",
+          "section": "Operating System",
+          "questionNumberWithinSection": 8,
+          "questionId": null,
+          "question": "Which synchronization primitive is commonly used to control access to a critical section?"
+        }
+      ]
+    },
+    {
+      "id": "IBPS-SO-MAINS-MODEL-LL-058",
+      "question": "Which SQL command is used to change the structure of a table?",
+      "options": {
+        "A": "ALTER TABLE",
+        "B": "STRC TABLE",
+        "C": "MODIFY TABLE",
+        "D": "All of the above",
+        "E": "None of these"
+      },
+      "correct_answer": "A",
+      "explanation": "ALTER TABLE is used to add, modify or drop table columns and constraints.",
+      "question_type": "MCQ",
+      "subject": "IBPS SO Mains - IT Officer",
+      "topic": "DBMS",
+      "subtopic": "SQL Commands",
+      "difficulty": "BASIC",
+      "source_label": "WEBSITE_COPIED_MODEL_PAPER",
+      "source": {
+        "title": "Live Leak - IBPS SO Mains Model Question Paper for IT Officer (Based on New Pattern)",
+        "question_number": 58,
+        "source_type": "user_provided_website_text",
+        "original_exam_year": null,
+        "official_previous_year_paper": false
+      },
+      "verification_status": "ANSWER_INDEPENDENTLY_CHECKED",
+      "needs_review": false,
+      "excluded_from_active_reason": "duplicate_of_existing_question",
+      "duplicate_matches": [
+        {
+          "paperId": "paper1",
+          "file": "data/paper1.json",
+          "section": "DBMS & SQL",
+          "questionNumberWithinSection": 8,
+          "questionId": null,
+          "question": "Which command changes the definition of an existing table?"
+        }
+      ]
+    }
+  ]
+}

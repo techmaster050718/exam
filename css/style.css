@@ -768,6 +768,9 @@ img, svg { max-width: 100%; display: block; }
 .full-forms-filters input { min-height:40px; padding:8px 12px; border:1px solid var(--border); border-radius:var(--radius-md); background:var(--bg-surface); color:var(--text-primary); }
 .full-forms-filters input { min-width:min(320px, 100%); flex:1; }
 .full-forms-browser { margin-bottom:var(--space-lg); }
+.it-question-filters { display:flex; flex-wrap:wrap; gap:var(--space-sm); margin-bottom:var(--space-md); }
+.it-question-filters select { min-height:40px; padding:8px 12px; border:1px solid var(--border); border-radius:var(--radius-md); background:var(--bg-surface); color:var(--text-primary); }
+.it-question-bank { margin-bottom:var(--space-lg); }
 
 /* ── 8. TEST PAGE ─────────────────────────────────────────── */
 /* Timer bar */

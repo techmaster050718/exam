@@ -24,6 +24,7 @@
       document.title = `${subject.title} – ${site.name}`;
       const subjectPapers = papers.filter((p) => App.subjectIdFor(p, subjects) === subject.id);
       await render(subject, subjectPapers);
+      if (subject.id === 'ibps-so-it') await renderMainsITQuestionFilters(subjectPapers);
       if (['up-police-si', 'rrb-alp'].includes(subject.id)) await renderQuestionBankSearch(subject, subjectPapers);
       if (subject.id === 'full-forms') await renderFullFormsFilters(subject, subjectPapers);
       if (subject.id === 'economics-india-world-trade') await renderEconomicsFilters(subject, subjectPapers);
@@ -161,6 +162,86 @@
     const paperHeader = root.querySelector('.section-header');
     root.insertBefore(searchSection, paperHeader || null);
     filter();
+  }
+
+  async function renderMainsITQuestionFilters(papers) {
+    const groups = [
+      {
+        paperType: 'MEMORY_BASED_PAPER',
+        id: 'it-mains-memory-bank',
+        title: 'Browse Mains IT Officer Memory-Based Questions',
+        description: 'Memory-based paper; not an official IBPS question paper.',
+        filterLabel: 'Mains memory-based questions',
+      },
+      {
+        paperType: 'WEBSITE_COPIED_MODEL_PAPER',
+        id: 'it-mains-website-model-bank',
+        title: 'Browse Mains IT Officer Website-Copied Model Questions',
+        description: 'Website-copied model paper; not an official or verified IBPS exam paper.',
+        filterLabel: 'Mains website-copied model questions',
+      },
+    ];
+
+    for (const group of groups) {
+      const groupPapers = papers.filter((paper) =>
+        paper.examStage === 'MAINS' &&
+        paper.paperType === group.paperType &&
+        paper.file
+      );
+      if (!groupPapers.length) continue;
+
+      const indexedQuestions = (await Promise.all(groupPapers.map(async (paper) => {
+        const data = await App.loadPaper(paper.file);
+        return App.flattenQuestions(data).map((question) => ({ paper, question }));
+      }))).flat();
+      const topics = [...new Set(indexedQuestions.map(({ question }) => question.topic).filter(Boolean))].sort();
+      const difficulties = [...new Set(indexedQuestions.map(({ question }) => question.difficulty).filter(Boolean))].sort();
+      const controls = App.el('div', { className: 'it-question-filters' });
+      const topic = App.el('select', { 'aria-label': `Filter ${group.filterLabel} by topic` }, new Option('Topic: All', 'all'));
+      topics.forEach((value) => topic.add(new Option(value, value)));
+      const difficulty = App.el('select', { 'aria-label': `Filter ${group.filterLabel} by difficulty` }, new Option('Difficulty: All', 'all'));
+      difficulties.forEach((value) => difficulty.add(new Option(value, value)));
+      const status = App.el('p', { className: 'bank-search-status', role: 'status' });
+      const results = App.el('div', { className: 'bank-search-results' });
+      controls.append(topic, difficulty);
+
+      const filter = () => {
+        results.innerHTML = '';
+        const matches = indexedQuestions.filter(({ question }) =>
+          (topic.value === 'all' || question.topic === topic.value) &&
+          (difficulty.value === 'all' || question.difficulty === difficulty.value)
+        );
+        status.textContent = matches.length
+          ? `Showing ${matches.length} ${group.filterLabel}.`
+          : 'No questions match the selected topic and difficulty.';
+        matches.forEach(({ paper, question }) => {
+          const card = App.el('article', { className: 'bank-search-result' },
+            App.el('div', { className: 'bank-search-metadata' }, `${question.topic} · ${question.subtopic} · ${question.difficulty}`),
+            App.el('div', { className: 'bank-search-question' }, App.renderBilingualText(question.q)),
+            App.el('a', {
+              className: 'btn btn-primary btn-sm',
+              href: `test.html?paper=${encodeURIComponent(paper.id)}&question=${question.globalIndex}`,
+            }, 'Open question')
+          );
+          results.appendChild(card);
+        });
+      };
+
+      controls.addEventListener('change', filter);
+      const searchSection = App.el('section', {
+        className: 'bank-question-search glass it-question-bank',
+        'aria-labelledby': `${group.id}-title`,
+      },
+        App.el('h2', { id: `${group.id}-title`, className: 'section-title' }, group.title),
+        App.el('p', { className: 'text-muted' }, group.description),
+        controls,
+        status,
+        results
+      );
+      const paperHeader = root.querySelector('.section-header');
+      root.insertBefore(searchSection, paperHeader || null);
+      filter();
+    }
   }
 
   async function renderQuestionBankSearch(subject, papers) {
