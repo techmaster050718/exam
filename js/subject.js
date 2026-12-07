@@ -28,10 +28,85 @@
       if (['up-police-si', 'rrb-alp'].includes(subject.id)) await renderQuestionBankSearch(subject, subjectPapers);
       if (subject.id === 'full-forms') await renderFullFormsFilters(subject, subjectPapers);
       if (subject.id === 'economics-india-world-trade') await renderEconomicsFilters(subject, subjectPapers);
+      if (subject.id === 'geometry') await renderGeometryFilters(subject, subjectPapers);
     } catch (err) { App.showError(root, 'Could not load subject', err.message); }
     App.finishStartup();
   }
   async function render(subject, papers) { root.innerHTML = ''; root.append(App.el('nav', { className: 'breadcrumb', 'aria-label': 'Breadcrumb' }, App.el('a', { href: 'index.html' }, 'Home'), App.el('span', {}, '›'), App.el('span', {}, subject.title)), App.el('section', { className: 'subject-hero' }, App.el('span', { className: 'subject-icon' }, subject.icon || '📚'), App.el('div', {}, App.el('h1', {}, subject.title), App.el('p', {}, subject.description || 'Practice papers')))); const practicePapers = papers.filter((paper) => paper.contentMode !== 'EXTERNAL_SOURCE' && paper.file); const stats = getStats(practicePapers); root.appendChild(summary([[`${stats.completed}/${practicePapers.length}`, 'Papers completed'], [stats.avg === null ? '—' : `${stats.avg}%`, 'Average score'], [stats.best === null ? '—' : `${stats.best}%`, 'Best score']])); if (subject.id === 'cds') root.appendChild(renderCdsAnalysis(papers)); if (stats.completed) root.appendChild(await weakTopics(practicePapers));   root.appendChild(App.el('div', { className: 'section-header' }, App.el('h2', { className: 'section-title' }, 'Interactive practice papers and PYQ sources'))); if (['cds', 'capf-ac'].includes(subject.id)) root.appendChild(renderCdsFilters(papers)); const grid = App.el('div', { className: 'papers-grid', id: 'cds-papers-grid' }); papers.forEach((p) => grid.appendChild(paperCard(p))); if (!papers.length) grid.appendChild(App.el('p', { className: 'text-muted' }, 'Coming soon.')); root.appendChild(grid); }
+
+  async function renderGeometryFilters(subject, papers) {
+    const indexedQuestions = (await Promise.all(papers.map(async (paper) => {
+      const data = await App.loadPaper(paper.file);
+      return App.flattenQuestions(data).map((question) => ({ paper, question }));
+    }))).flat();
+    const topicFilters = [
+      { label: 'Basic Geometry', topics: ['Basic Geometrical Foundations'] },
+      { label: 'Lines and Angles', topics: ['Parallel Lines and Transversals'] },
+      { label: 'Triangles', topics: ['Triangles'] },
+      { label: 'Quadrilaterals', topics: ['Quadrilaterals'] },
+      { label: 'Polygons', topics: ['Polygons'] },
+      { label: 'Circles', topics: ['Circles'] },
+      { label: 'Coordinate Geometry', topics: ['Coordinate Geometry'] },
+      { label: '2D Mensuration', topics: ['2D Mensuration'] },
+      { label: '3D Mensuration', topics: ['3D Mensuration'] },
+      { label: 'Advanced Mixed Mensuration', topics: ['Advanced Mixed Mensuration'] },
+      { label: 'Mixed Advanced Geometry', topics: ['Mixed Advanced Geometry'] },
+    ];
+    const difficulties = [...new Set(indexedQuestions.map(({ question }) => question.difficulty).filter(Boolean))].sort();
+    const controls = App.el('div', { className: 'full-forms-filters' });
+    const topic = App.el('select', { 'aria-label': 'Filter by geometry topic' }, new Option('Topic: All', 'all'));
+    topicFilters.forEach(({ label, topics }) => topic.add(new Option(label, topics.join('|'))));
+    const difficulty = App.el('select', { 'aria-label': 'Filter by geometry difficulty' }, new Option('Difficulty: All', 'all'));
+    difficulties.forEach((value) => difficulty.add(new Option(value, value)));
+    const exam = App.el('select', { 'aria-label': 'Filter by exam relevance' }, new Option('Exam: All', 'all'));
+    ['CDS', 'CAPF AC', 'CDS + CAPF AC'].forEach((value) => exam.add(new Option(value, value)));
+    const search = App.el('input', {
+      type: 'search',
+      placeholder: 'Search geometry question or concept',
+      'aria-label': 'Search geometry question or concept',
+    });
+    const status = App.el('p', { className: 'bank-search-status', role: 'status' });
+    const results = App.el('div', { className: 'bank-search-results' });
+    controls.append(topic, difficulty, exam, search);
+    const filter = () => {
+      results.innerHTML = '';
+      const query = search.value.trim().toLocaleLowerCase();
+      const matches = indexedQuestions.filter(({ question }) =>
+        (topic.value === 'all' || topic.value.split('|').includes(question.topic)) &&
+        (difficulty.value === 'all' || question.difficulty === difficulty.value) &&
+        (exam.value === 'all' || (Array.isArray(question.examTags) && question.examTags.includes(exam.value))) &&
+        (!query || App.getQuestionSearchText(question, {}).includes(query))
+      );
+      status.textContent = matches.length
+        ? `Showing ${Math.min(matches.length, 50)} of ${matches.length} matching Geometry questions.`
+        : 'No Geometry questions match the selected filters.';
+      matches.slice(0, 50).forEach(({ paper, question }) => {
+        const card = App.el('article', { className: 'bank-search-result' },
+          App.el('div', { className: 'bank-search-metadata' }, `${question.topic} · ${question.subtopic} · ${question.difficulty}`),
+          App.el('div', { className: 'bank-search-question' }, App.renderBilingualText(question.q)),
+          App.el('a', {
+            className: 'btn btn-primary btn-sm',
+            href: `test.html?paper=${encodeURIComponent(paper.id)}&question=${question.globalIndex}`,
+          }, 'Open question')
+        );
+        results.appendChild(card);
+      });
+    };
+    controls.addEventListener('change', filter);
+    search.addEventListener('input', filter);
+    const section = App.el('section', {
+      className: 'glass full-forms-browser',
+      'aria-labelledby': 'geometry-browser-title',
+    },
+      App.el('h2', { id: 'geometry-browser-title', className: 'section-title' }, 'Browse Geometry'),
+      controls,
+      status,
+      results
+    );
+    const paperHeader = root.querySelector('.section-header');
+    root.insertBefore(section, paperHeader || null);
+    filter();
+  }
 
   async function renderEconomicsFilters(subject, papers) {
     const indexedQuestions = (await Promise.all(papers.map(async (paper) => {

@@ -7,6 +7,8 @@
   'use strict';
 
   const { App } = window;
+  const QUESTION_TIMER_DURATION_MS = 120_000;
+  const MATH_TOPIC_PATTERN = /\b(?:math(?:ematics|s)?|geometry|mensuration|arithmetic|quantitative aptitude|numerical ability|simplification|number system|number theory|algebra|trigonometry|probability|statistics|permutation|combination|data interpretation|percentage|profit|interest|ratio|proportion|time and work|time, speed|speed and distance|area and perimeter)\b/i;
   const themeToggle = App.qs('#theme-toggle');
   App.initTheme();
   App.initLanguageMode();
@@ -23,6 +25,11 @@
   let questions    = [];   // flat array
   let state        = null; // from localStorage
   let timerID      = null;
+  let questionTimerIntervalID = null;
+  let questionTimerAdvanceTimeoutID = null;
+  let autoSubmitTimeoutID = null;
+  let activeQuestionTimerIndex = null;
+  let renderedQuestionIndex = null;
   let currentIdx   = 0;
   let isSubmitted  = false;
 
@@ -76,17 +83,23 @@
       }
 
       isSubmitted = false;
+      const savedCurrentIdx = Number.isInteger(Number(state.currentQuestion))
+        ? Number(state.currentQuestion)
+        : 0;
       const requestedQuestion = App.getParam('question');
       const requestedIndex = requestedQuestion === null ? NaN : Number(requestedQuestion);
       currentIdx = Number.isInteger(requestedIndex) && requestedIndex >= 0 && requestedIndex < questions.length
         ? requestedIndex
-        : state.currentQuestion || 0;
+        : savedCurrentIdx;
 
       // Ensure required state arrays exist (for older/migrated states)
       if (!state.visited) state.visited = [];
       if (!state.marked)  state.marked  = [];
       if (!state.answers) state.answers = {};
       if (!state.attempts) state.attempts = [];
+      if (!state.questionTimers) state.questionTimers = {};
+      if (!state.questionStatuses) state.questionStatuses = {};
+      if (currentIdx !== savedCurrentIdx) pausePersistedQuestionTimer(savedCurrentIdx);
 
       // Update total questions in state (in case it changed)
       state.totalQuestions = questions.length;
@@ -98,6 +111,7 @@
       renderPalette();
       updateCounters();
       window.addEventListener(App.LANGUAGE_MODE_EVENT, () => renderQuestion(currentIdx));
+      document.addEventListener('visibilitychange', handleQuestionTimerVisibility);
 
       // Keyboard shortcuts
       document.addEventListener('keydown', handleKeyDown);
@@ -214,12 +228,236 @@
     else if (remaining <= 300) el.classList.add('warning');
   }
 
+  function isTimedMathQuestion(question) {
+    if (paperMeta.subject === 'geometry') return true;
+    const classifiedTopics = [question.topic, question.subtopic].filter(Boolean);
+    if (classifiedTopics.length) {
+      return classifiedTopics.some((topic) => MATH_TOPIC_PATTERN.test(String(topic)));
+    }
+    return MATH_TOPIC_PATTERN.test(String(question.sectionName || ''));
+  }
+
+  function isQuestionExpired(idx) {
+    if (state.questionStatuses?.[idx] === 'TIME_EXPIRED') return true;
+    const timer = state.questionTimers?.[idx];
+    if (timer?.status === 'expired') return true;
+    if (timer?.status === 'running' && Number.isFinite(timer.deadlineAt) && timer.deadlineAt <= Date.now()) {
+      expireQuestion(idx);
+      return true;
+    }
+    return false;
+  }
+
+  function pausePersistedQuestionTimer(idx) {
+    const timer = state.questionTimers[idx];
+    if (!timer || timer.status !== 'running' || !Number.isFinite(timer.deadlineAt)) return;
+    const remainingMs = timer.deadlineAt - Date.now();
+    delete timer.deadlineAt;
+    if (remainingMs <= 0) {
+      timer.status = 'expired';
+      timer.remainingMs = 0;
+      timer.expiredAt = Date.now();
+      state.questionStatuses[idx] = 'TIME_EXPIRED';
+    } else {
+      timer.status = 'paused';
+      timer.remainingMs = Math.min(QUESTION_TIMER_DURATION_MS, remainingMs);
+    }
+    App.savePaperState(paperMeta.id, state);
+  }
+
+  function formatQuestionTime(seconds) {
+    const minutes = Math.floor(seconds / 60);
+    const remainder = seconds % 60;
+    return `${String(minutes).padStart(2, '0')}:${String(remainder).padStart(2, '0')}`;
+  }
+
+  function updateQuestionTimerDisplay(seconds, expired = false) {
+    const timer = App.qs('#question-countdown');
+    const label = App.qs('#question-countdown-text');
+    const progress = App.qs('#question-countdown-progress');
+    if (!timer || !label || !progress) return;
+
+    label.textContent = formatQuestionTime(seconds);
+    timer.setAttribute('aria-label', expired ? 'Question time expired' : `${formatQuestionTime(seconds)} remaining for this question`);
+    timer.classList.toggle('warning', !expired && seconds <= 30 && seconds > 10);
+    timer.classList.toggle('danger', !expired && seconds <= 10);
+    timer.classList.toggle('expired', expired);
+    const circumference = 100.53;
+    const fraction = Math.max(0, Math.min(1, seconds / (QUESTION_TIMER_DURATION_MS / 1000)));
+    progress.style.strokeDashoffset = String(circumference * (1 - fraction));
+  }
+
+  function hideQuestionTimer() {
+    const timer = App.qs('#question-countdown');
+    if (timer) {
+      timer.hidden = true;
+      timer.classList.remove('warning', 'danger', 'expired');
+    }
+  }
+
+  function disableExpiredQuestionInputs(idx) {
+    if (idx !== currentIdx) return;
+    const input = App.qs('#nat-answer');
+    if (input) input.disabled = true;
+    App.qsa('#options-list .option-item').forEach((option) => {
+      option.setAttribute('aria-disabled', 'true');
+      option.setAttribute('tabindex', '-1');
+    });
+    const clearButton = App.qs('#btn-clear');
+    if (clearButton) clearButton.disabled = true;
+  }
+
+  function scheduleQuestionTimerAdvance(idx) {
+    if (idx !== currentIdx || questionTimerAdvanceTimeoutID !== null) return;
+    questionTimerAdvanceTimeoutID = window.setTimeout(() => {
+      questionTimerAdvanceTimeoutID = null;
+      if (isSubmitted || currentIdx !== idx) return;
+      const nextIdx = findNextUnexpiredQuestion(idx + 1);
+      if (nextIdx === -1) autoSubmit();
+      else renderQuestion(nextIdx);
+    }, 650);
+  }
+
+  function expireQuestion(idx) {
+    if (state.questionStatuses?.[idx] === 'TIME_EXPIRED') {
+      scheduleQuestionTimerAdvance(idx);
+      return;
+    }
+
+    const timer = state.questionTimers[idx] || {};
+    timer.status = 'expired';
+    timer.remainingMs = 0;
+    timer.expiredAt = Date.now();
+    delete timer.deadlineAt;
+    state.questionTimers[idx] = timer;
+    state.questionStatuses[idx] = 'TIME_EXPIRED';
+
+    if (activeQuestionTimerIndex === idx) {
+      window.clearInterval(questionTimerIntervalID);
+      questionTimerIntervalID = null;
+      activeQuestionTimerIndex = null;
+    }
+
+    saveState();
+    if (idx !== currentIdx) return;
+    updateQuestionTimerDisplay(0, true);
+    disableExpiredQuestionInputs(idx);
+    scheduleQuestionTimerAdvance(idx);
+  }
+
+  function findNextUnexpiredQuestion(startIdx) {
+    for (let idx = startIdx; idx < questions.length; idx += 1) {
+      if (!isQuestionExpired(idx)) return idx;
+    }
+    return -1;
+  }
+
+  function pauseQuestionTimer(idx) {
+    if (activeQuestionTimerIndex !== idx) return;
+    window.clearInterval(questionTimerIntervalID);
+    questionTimerIntervalID = null;
+    activeQuestionTimerIndex = null;
+
+    const timer = state.questionTimers[idx];
+    if (!timer || timer.status !== 'running') return;
+    const remainingMs = timer.deadlineAt - Date.now();
+    if (remainingMs <= 0) {
+      expireQuestion(idx);
+      return;
+    }
+    timer.status = 'paused';
+    timer.remainingMs = Math.min(QUESTION_TIMER_DURATION_MS, remainingMs);
+    delete timer.deadlineAt;
+    saveState();
+  }
+
+  function activateQuestionTimer(idx) {
+    const timerElement = App.qs('#question-countdown');
+    if (!isTimedMathQuestion(questions[idx])) {
+      hideQuestionTimer();
+      return;
+    }
+    timerElement.hidden = false;
+
+    if (isQuestionExpired(idx)) {
+      updateQuestionTimerDisplay(0, true);
+      disableExpiredQuestionInputs(idx);
+      scheduleQuestionTimerAdvance(idx);
+      return;
+    }
+    if (activeQuestionTimerIndex === idx && questionTimerIntervalID !== null) {
+      updateQuestionCountdown();
+      return;
+    }
+
+    const now = Date.now();
+    const timer = state.questionTimers[idx];
+    if (!timer) {
+      state.questionTimers[idx] = {
+        status: 'running',
+        remainingMs: QUESTION_TIMER_DURATION_MS,
+        deadlineAt: now + QUESTION_TIMER_DURATION_MS,
+      };
+    } else if (timer.status === 'paused' && Number.isFinite(timer.remainingMs)) {
+      timer.remainingMs = Math.max(0, Math.min(QUESTION_TIMER_DURATION_MS, timer.remainingMs));
+      timer.status = 'running';
+      timer.deadlineAt = now + timer.remainingMs;
+    } else if (timer.status === 'running' && Number.isFinite(timer.deadlineAt)) {
+      timer.deadlineAt = Math.min(timer.deadlineAt, now + QUESTION_TIMER_DURATION_MS);
+      if (timer.deadlineAt <= now) {
+        expireQuestion(idx);
+        return;
+      }
+    } else {
+      console.warn(`Invalid question timer state for question ${idx + 1}; expiring it to prevent a timer reset.`);
+      expireQuestion(idx);
+      return;
+    }
+
+    activeQuestionTimerIndex = idx;
+    updateQuestionCountdown();
+    if (activeQuestionTimerIndex === idx) {
+      questionTimerIntervalID = window.setInterval(updateQuestionCountdown, 250);
+    }
+    saveState();
+  }
+
+  function updateQuestionCountdown() {
+    const idx = activeQuestionTimerIndex;
+    if (idx === null || isSubmitted) return;
+    const timer = state.questionTimers[idx];
+    if (!timer || timer.status !== 'running' || !Number.isFinite(timer.deadlineAt)) {
+      console.warn(`Question timer stopped for question ${idx + 1} because its deadline is unavailable.`);
+      expireQuestion(idx);
+      return;
+    }
+    const remainingMs = timer.deadlineAt - Date.now();
+    if (remainingMs <= 0) {
+      expireQuestion(idx);
+      return;
+    }
+    updateQuestionTimerDisplay(Math.ceil(remainingMs / 1000));
+  }
+
+  function handleQuestionTimerVisibility() {
+    if (!document.hidden) updateQuestionCountdown();
+  }
+
   /* ── Render Question ────────────────────────────────────── */
   function renderQuestion(idx) {
     if (idx < 0 || idx >= questions.length) return;
+    if (renderedQuestionIndex !== null && renderedQuestionIndex !== idx) {
+      pauseQuestionTimer(renderedQuestionIndex);
+      if (questionTimerAdvanceTimeoutID !== null) {
+        window.clearTimeout(questionTimerAdvanceTimeoutID);
+        questionTimerAdvanceTimeoutID = null;
+      }
+    }
     currentIdx = idx;
+    renderedQuestionIndex = idx;
 
     const q = questions[idx];
+    const questionExpired = isQuestionExpired(idx);
 
     // Update question number label
     const marks = q.marks ?? paperMeta.correctMark ?? 1;
@@ -266,7 +504,9 @@
         autocomplete: 'off',
         'aria-label': 'Numerical answer',
       });
+      input.disabled = questionExpired;
       input.addEventListener('input', () => {
+        if (isQuestionExpired(idx)) return;
         if (input.value.trim()) state.answers[idx] = input.value;
         else {
           delete state.answers[idx];
@@ -296,7 +536,8 @@
           className: `option-item${isSelected ? ' selected' : ''}`,
           role: questionType === 'MSQ' ? 'checkbox' : 'radio',
           'aria-checked': isSelected ? 'true' : 'false',
-          tabindex: '0',
+          'aria-disabled': questionExpired ? 'true' : 'false',
+          tabindex: questionExpired ? '-1' : '0',
           dataset: { optIndex: oi }
         },
           App.el('span', { className: 'option-key' }, keys[oi]),
@@ -327,6 +568,7 @@
     App.qs('#btn-next').disabled = idx === questions.length - 1;
     App.qs('#btn-prev-sticky').disabled = idx === 0;
     App.qs('#btn-next-sticky').disabled = idx === questions.length - 1;
+    App.qs('#btn-clear').disabled = questionExpired;
 
     // Active section tab
     App.qsa('.section-tab').forEach((t) => {
@@ -348,11 +590,12 @@
     // Scroll palette to current
     const curBtn = App.qs(`.palette-btn[data-q-idx="${idx}"]`);
     if (curBtn) curBtn.scrollIntoView({ block: 'nearest' });
+    activateQuestionTimer(idx);
   }
 
   /* ── Option Selection ───────────────────────────────────── */
   function selectOption(optIdx) {
-    if (isSubmitted) return;
+    if (isSubmitted || isQuestionExpired(currentIdx)) return;
     const rawPrev = state.answers[currentIdx] ?? state.answers[String(currentIdx)];
     if (questions[currentIdx].type === 'MSQ') {
       const selected = Array.isArray(rawPrev) ? rawPrev.map(Number) : [];
@@ -387,7 +630,7 @@
   }
 
   function clearSelection() {
-    if (isSubmitted) return;
+    if (isSubmitted || isQuestionExpired(currentIdx)) return;
     delete state.answers[currentIdx];
     delete state.answers[String(currentIdx)];
     saveState();
@@ -522,8 +765,12 @@
   }
 
   function autoSubmit() {
+    if (isSubmitted || autoSubmitTimeoutID !== null) return;
     App.showToast('⏰ Time is up! Submitting your paper…', 'error', 3000);
-    setTimeout(submitPaper, 1200);
+    autoSubmitTimeoutID = window.setTimeout(() => {
+      autoSubmitTimeoutID = null;
+      submitPaper();
+    }, 1200);
   }
 
   function confirmSubmit() {
@@ -533,8 +780,16 @@
 
   function submitPaper() {
     if (isSubmitted) return;
+    if (activeQuestionTimerIndex !== null) pauseQuestionTimer(activeQuestionTimerIndex);
     isSubmitted = true;
     clearInterval(timerID);
+    clearInterval(questionTimerIntervalID);
+    questionTimerIntervalID = null;
+    activeQuestionTimerIndex = null;
+    window.clearTimeout(questionTimerAdvanceTimeoutID);
+    questionTimerAdvanceTimeoutID = null;
+    window.clearTimeout(autoSubmitTimeoutID);
+    autoSubmitTimeoutID = null;
 
     // Calculate time taken
     const startedAt    = new Date(state.startedAt).getTime();

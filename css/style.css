@@ -927,6 +927,56 @@ img, svg { max-width: 100%; display: block; }
 }
 body[data-page-title="Exam"] .question-wrapper { background: rgba(255, 255, 255, 0.65); }
 
+.question-header-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-md);
+  margin-bottom: var(--space-md);
+}
+.question-header-row .question-number { margin: 0; padding-top: 6px; }
+.question-countdown {
+  --countdown-colour: var(--accent);
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  flex: 0 0 auto;
+  min-width: 104px;
+  padding: 5px 10px 5px 6px;
+  border: 1px solid color-mix(in srgb, var(--countdown-colour) 28%, transparent);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--countdown-colour) 9%, transparent);
+  color: var(--countdown-colour);
+  font-variant-numeric: tabular-nums;
+  transition: color var(--trans-fast), background var(--trans-fast), border-color var(--trans-fast);
+}
+.question-countdown[hidden] { display: none; }
+.question-countdown.warning { --countdown-colour: var(--warning); animation: question-timer-pulse 1.2s ease-in-out infinite; }
+.question-countdown.danger { --countdown-colour: var(--danger); animation: question-timer-pulse 0.7s ease-in-out infinite; }
+.question-countdown.expired { --countdown-colour: var(--danger); }
+.question-countdown-ring { width: 30px; height: 30px; flex: 0 0 30px; transform: rotate(-90deg); }
+.question-countdown-track,
+.question-countdown-progress { fill: none; stroke-width: 3; }
+.question-countdown-track { stroke: color-mix(in srgb, var(--countdown-colour) 18%, transparent); }
+.question-countdown-progress {
+  stroke: var(--countdown-colour);
+  stroke-dasharray: 100.53;
+  stroke-dashoffset: 0;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 250ms linear, stroke 150ms ease;
+}
+.question-countdown-copy { display: flex; flex-direction: column; line-height: 1.1; }
+.question-countdown-label { font-size: 9px; font-weight: 650; letter-spacing: 0.04em; text-transform: uppercase; }
+.question-countdown-copy strong { font-size: 15px; font-weight: 800; letter-spacing: 0.035em; }
+@keyframes question-timer-pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.76; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .question-countdown { animation: none !important; transition: none; }
+  .question-countdown-progress { transition: none; }
+}
+
 .question-number {
   font-size: var(--text-xs);
   font-weight: 700;
@@ -1082,6 +1132,10 @@ body[data-page-title="Exam"] .question-wrapper { background: rgba(255, 255, 255,
   .language-mode-select { max-width: 132px; }
   .test-topbar { gap: var(--space-xs); padding: 0 8px; }
   .test-topbar .language-mode-select { max-width: 112px; }
+  .question-header-row { gap: var(--space-sm); align-items: center; }
+  .question-countdown { min-width: 94px; padding: 4px 8px 4px 5px; gap: 5px; }
+  .question-countdown-ring { width: 26px; height: 26px; flex-basis: 26px; }
+  .question-countdown-copy strong { font-size: 14px; }
   .sticky-nav-bottom {
     padding: var(--space-xs) 6px;
     gap: 4px;

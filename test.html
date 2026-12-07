@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261129-watermark16">
+  <link rel="stylesheet" href="css/style.css?v=20261208-question-timer">
 </head>
 <body class="startup-pending" data-page-title="Exam">
   <div class="startup-splash" id="startup-splash" role="status" aria-live="polite">
@@ -70,7 +70,19 @@
       <div id="question-area" class="question-area" aria-live="polite">
 
         <article class="question-wrapper glass" aria-labelledby="q-num">
-          <span class="question-number" id="q-num"></span>
+          <div class="question-header-row">
+            <span class="question-number" id="q-num"></span>
+            <div class="question-countdown" id="question-countdown" role="timer" aria-live="off" aria-label="Question time" hidden>
+              <svg class="question-countdown-ring" viewBox="0 0 40 40" aria-hidden="true">
+                <circle class="question-countdown-track" cx="20" cy="20" r="16"></circle>
+                <circle class="question-countdown-progress" id="question-countdown-progress" cx="20" cy="20" r="16"></circle>
+              </svg>
+              <span class="question-countdown-copy">
+                <span class="question-countdown-label">Question time</span>
+                <strong id="question-countdown-text">02:00</strong>
+              </span>
+            </div>
+          </div>
           <span style="font-size:var(--text-xs);color:var(--text-muted);display:block;margin-bottom:var(--space-sm)" id="q-section"></span>
           <div class="question-text" id="q-text"></div>
           <img class="question-image" id="q-image" alt="Question illustration" hidden>
@@ -184,6 +196,6 @@
   </div>
 
   <script src="js/app.js?v=20261128-fullforms"></script>
-  <script src="js/test.js?v=20261128-fullforms"></script>
+  <script src="js/test.js?v=20261208-question-timer-refreshfix"></script>
 </body>
 </html>

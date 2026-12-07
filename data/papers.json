@@ -1,5 +1,24 @@
 [
   {
+    "id": "geometry-cds-capf-180",
+    "subject": "geometry",
+    "title": "GEOMETRY — CDS + CAPF 220-Question Bank",
+    "subtitle": "220 original competitive-level MCQs covering geometry, 2D mensuration, 3D mensuration and mixed applications",
+    "file": "data/geometry-cds-capf-180.json",
+    "questionCount": 220,
+    "durationMin": 180,
+    "correctMark": 1,
+    "negativeMark": 0.25,
+    "exam": "CDS + CAPF AC",
+    "examName": "Combined Defence Services and UPSC CAPF Assistant Commandant",
+    "paperType": "PRACTICE",
+    "contentMode": "INTERNAL",
+    "sourceLabel": "ORIGINAL_ADVANCED_AND_PRACTICE",
+    "realPyqCount": 0,
+    "source": "Original CDS/CAPF-oriented practice questions; no claim of official UPSC PYQs",
+    "verificationStatus": "PRACTICE — original content; numerical answers and geometric properties independently checked"
+  },
+  {
     "id": "full-forms-master-001",
     "subject": "full-forms",
     "title": "FULL FORMS — Comprehensive Abbreviation Bank",

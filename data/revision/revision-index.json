@@ -2,10 +2,10 @@
   "title": "Lakshya Question Bank — Master Revision Encyclopedia",
   "description": "High-density exam revision materials covering all 79 papers and 21 exam subjects present in the question bank.",
   "version": "1.0",
-  "lastUpdated": "2026-11-15",
-  "totalModules": 68,
-  "totalLines": 15117,
-  "totalWords": 108124,
+  "lastUpdated": "2026-12-07",
+  "totalModules": 69,
+  "totalLines": 15474,
+  "totalWords": 110184,
   "categories": [
     {
       "id": "computer-science",
@@ -37,6 +37,15 @@
         "data/revision/aptitude/aptitude-revision.md",
         "data/revision/aptitude/number-tables.md",
         "data/revision/reasoning/reasoning-revision.md"
+      ]
+    },
+    {
+      "id": "geometry",
+      "name": "Geometry — CDS + CAPF",
+      "icon": "📐",
+      "description": "Lines and angles, triangles, quadrilaterals, polygons, circles, coordinate geometry, 2D and 3D mensuration",
+      "files": [
+        "data/revision/geometry/geometry-revision.md"
       ]
     },
     {
@@ -196,6 +205,28 @@
         "11. Pipes & Cisterns",
         "12. Time, Speed & Distance",
         "13. Boats & Streams"
+      ]
+    },
+    {
+      "id": "geometry-revision",
+      "title": "Geometry — CDS + CAPF Revision Notes",
+      "file": "data/revision/geometry/geometry-revision.md",
+      "category": "geometry",
+      "lineCount": 357,
+      "wordCount": 2060,
+      "estimatedReadMin": 13,
+      "subtopicsCount": 10,
+      "subtopics": [
+        "Geometry command map",
+        "1. Basic Geometry",
+        "2. Triangle Essentials",
+        "3. Quadrilaterals and Polygons",
+        "4. Circle Theorems",
+        "5. Coordinate Geometry",
+        "6. 2D Mensuration",
+        "7. 3D Mensuration — Formula Guide",
+        "8. Advanced Mixed Mensuration",
+        "9. Common CDS/CAPF Exam Traps"
       ]
     },
     {
