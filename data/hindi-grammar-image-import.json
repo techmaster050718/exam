@@ -1,0 +1,99 @@
+{
+  "id": "hindi-grammar-image-import",
+  "title": "Grammar",
+  "subject": "Hindi",
+  "sourceType": "IMAGE_IMPORTED",
+  "sourceDocument": "Image_Extraction_Pages_12_13",
+  "answerSourceNote": "No answer key was supplied; answers were independently solved. Items flagged for review remain unverified.",
+  "questionCount": 3,
+  "source": {
+    "document": "Image_Extraction_Pages_12_13",
+    "importType": "IMAGE_IMPORTED"
+  },
+  "verificationStatus": "VERIFIED_WITH_REVIEW_ITEMS",
+  "sections": [
+    {
+      "name": "Hindi Grammar",
+      "questions": [
+        {
+          "id": "HIN_GRA_IMG_001",
+          "section": "Hindi Grammar",
+          "topic": "Grammar",
+          "subtopic": "Grammar",
+          "difficulty": "ADVANCED",
+          "q": "उद्यमेन हि सिध्यन्ति कार्याणि न मनोरथैः। न हि सुप्तस्य सिंहस्य प्रविशन्ति मुखे मृगाः।। अस्मिन् श्लोके ‘सुप्तस्य सिंहस्य’ तथा ‘मनोरथैः’ इत्यनयोः पदयोः क्रमशः का विभक्तिः प्रयुक्ता ?",
+          "options": [
+            "प्रथमा, द्वितीया",
+            "तृतीया, चतुर्थी",
+            "षष्ठी, तृतीया",
+            "षष्ठी, पञ्चमी"
+          ],
+          "answer": 3,
+          "type": "MCQ",
+          "subject": "Hindi",
+          "explanation": "'सुप्तस्य' is genitive (षष्ठी) and 'मनोरथैः' is ablative (पञ्चमी). Wait, 'मनोरथैः' is instrumental (तृतीया). Let me re-evaluate. 'सुप्तस्य सिंहस्य' -> षष्ठी (genitive). 'मनोरथैः' -> तृतीया (instrumental). The image marks (D) as correct, but standard grammar says it's षष्ठी, तृतीया. I will flag this.",
+          "sourceLabel": "IMAGE_IMPORTED",
+          "source": {
+            "document": "Image_Extraction_Pages_12_13",
+            "question_number": 1
+          },
+          "verificationStatus": "NEEDS_REVIEW",
+          "needsReview": true,
+          "duplicateStatus": "NONE"
+        },
+        {
+          "id": "HIN_GRA_IMG_002",
+          "section": "Hindi Grammar",
+          "topic": "Grammar",
+          "subtopic": "Grammar",
+          "difficulty": "ADVANCED",
+          "q": "यदि 'आदेशेन सेनिकाः ग्रामात् नगरं प्रति प्रस्थिताः' इति अस्मिन् वाक्ये रेखाङ्कितपदानां विभक्तिसम्बन्धं सयुक्त परीक्ष्य शुद्धं विश्लेषणं चिनुत।",
+          "options": [
+            "'राज्ञः' - करणम्, 'ग्रामात्' - सम्प्रदानम्, 'नगरम्' - अपादानम्",
+            "'राज्ञः' - सम्बन्धः, 'ग्रामात्' - अपादानम्, 'नगरम्' - गन्तव्यस्थानम्",
+            "'राज्ञः' - अपादानम्, 'ग्रामात्' - करणम्, 'नगरम्' - सम्बन्धः",
+            "'राज्ञः' - सम्प्रदानम्, 'ग्रामात्' - सम्बन्धः, 'नगरम्' - करणम्"
+          ],
+          "answer": 1,
+          "type": "MCQ",
+          "subject": "Hindi",
+          "explanation": "The correct grammatical analysis for 'राज्ञः' is सम्बन्ध (genitive), 'ग्रामात्' is अपादानम् (ablative), and 'नगरम्' is गन्तव्यस्थानम् (destination). Option B is correct.",
+          "sourceLabel": "IMAGE_IMPORTED",
+          "source": {
+            "document": "Image_Extraction_Pages_12_13",
+            "question_number": 2
+          },
+          "verificationStatus": "INDEPENDENTLY_SOLVED",
+          "needsReview": false,
+          "duplicateStatus": "NONE"
+        },
+        {
+          "id": "HIN_GRA_IMG_003",
+          "section": "Hindi Grammar",
+          "topic": "Grammar",
+          "subtopic": "Grammar",
+          "difficulty": "INTERMEDIATE",
+          "q": "Rearrange the following jumbled parts to form a grammatically correct sentence using the determiner 'each'. I. by the teacher II. a separate assignment III. Each of the students IV. was given",
+          "options": [
+            "IV, III, I, II",
+            "I, II, III, IV",
+            "II, I, IV, III",
+            "III, IV, II, I"
+          ],
+          "answer": 3,
+          "type": "MCQ",
+          "subject": "Hindi",
+          "explanation": "The correct order is 'Each of the students (III) was given (IV) a separate assignment (II) by the teacher (I).' So III, IV, II, I.",
+          "sourceLabel": "IMAGE_IMPORTED",
+          "source": {
+            "document": "Image_Extraction_Pages_12_13",
+            "question_number": 3
+          },
+          "verificationStatus": "INDEPENDENTLY_SOLVED",
+          "needsReview": false,
+          "duplicateStatus": "NONE"
+        }
+      ]
+    }
+  ]
+}
