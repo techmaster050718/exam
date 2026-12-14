@@ -613,6 +613,24 @@
     "verificationStatus": "Website-copied model paper; review-flagged questions are excluded from active tests"
   },
   {
+    "id": "ssb-oir-practice-100",
+    "subject": "ssb-oir",
+    "title": "SSB OIR PRACTICE — 100 QUESTIONS",
+    "subtitle": "100 original verbal and non-verbal OIR-style questions across 19 topics",
+    "file": "data/ssb-oir-practice-100.json",
+    "questionCount": 100,
+    "durationMin": 60,
+    "timerOptional": true,
+    "correctMark": 1,
+    "negativeMark": 0,
+    "exam": "SSB OIR",
+    "paperType": "PRACTICE",
+    "contentMode": "INTERNAL",
+    "sourceLabel": "ORIGINAL_SSB_OIR_STYLE_PRACTICE",
+    "source": "Original SSB OIR-style practice content; not official SSB previous-year questions",
+    "verificationStatus": "Original practice bank with topic, difficulty, answer-key, and visual-diagram audits"
+  },
+  {
     "id": "oir-ssb-1",
     "subject": "ssb-oir",
     "title": "SSB OIR Reasoning - Set 1",

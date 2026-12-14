@@ -1,0 +1,1773 @@
+{
+  "id": "ssb-oir-practice-100",
+  "title": "SSB OIR PRACTICE — 100 QUESTIONS",
+  "source": "Original SSB OIR-style practice content; not official SSB previous-year questions.",
+  "sections": [
+    {
+      "name": "Verbal Reasoning — 50 Questions",
+      "questions": [
+        {
+          "id": "OIRV01",
+          "topic": "Number Series",
+          "difficulty": "Moderate",
+          "q": "3, 8, 15, 24, 35, ?",
+          "options": [
+            "46",
+            "48",
+            "47",
+            "49"
+          ],
+          "answer": 1,
+          "explanation": "The differences are +5, +7, +9, and +11; the next is +13, giving 48. Trick: inspect successive gaps rather than trying multiplication."
+        },
+        {
+          "id": "OIRV02",
+          "topic": "Number Series",
+          "difficulty": "Advanced",
+          "q": "7, 14, 28, 25, 50, 47, ?",
+          "options": [
+            "94",
+            "91",
+            "97",
+            "100"
+          ],
+          "answer": 0,
+          "explanation": "The operations alternate ×2 and −3: 7→14→28→25→50→47→94. Trick: test alternating operations when one common rule fails."
+        },
+        {
+          "id": "OIRV03",
+          "topic": "Number Series",
+          "difficulty": "Advanced",
+          "q": "4, 7, 13, 22, 34, ?",
+          "options": [
+            "45",
+            "46",
+            "48",
+            "49"
+          ],
+          "answer": 3,
+          "explanation": "The differences are +3, +6, +9, and +12. Add +15 next: 34 + 15 = 49. Trick: the gaps themselves form a simple series."
+        },
+        {
+          "id": "OIRV04",
+          "topic": "Number Series",
+          "difficulty": "Moderate",
+          "q": "121, 100, 81, 64, ?, 36",
+          "options": [
+            "42",
+            "51",
+            "49",
+            "56"
+          ],
+          "answer": 2,
+          "explanation": "These are descending squares: 11², 10², 9², 8², 7², 6². The missing term is 49."
+        },
+        {
+          "id": "OIRV05",
+          "topic": "Number Series",
+          "difficulty": "Advanced",
+          "q": "5, 12, 26, 54, 110, ?",
+          "options": [
+            "218",
+            "222",
+            "220",
+            "224"
+          ],
+          "answer": 1,
+          "explanation": "Each term is doubled and increased by 2: 5→12→26→54→110→222. Trick: test a consistent multiplier plus adjustment."
+        },
+        {
+          "id": "OIRV06",
+          "topic": "Alphabet Series",
+          "difficulty": "Moderate",
+          "q": "C, F, I, L, ?, R",
+          "options": [
+            "O",
+            "N",
+            "P",
+            "Q"
+          ],
+          "answer": 0,
+          "explanation": "Move forward three letters each time: C, F, I, L, O, R. Trick: convert letters to positions if the jump is unclear."
+        },
+        {
+          "id": "OIRV07",
+          "topic": "Alphabet Series",
+          "difficulty": "Moderate",
+          "q": "Z, W, S, N, ?",
+          "options": [
+            "I",
+            "J",
+            "K",
+            "H"
+          ],
+          "answer": 3,
+          "explanation": "The backward jumps are 3, 4, 5, then 6: Z→W→S→N→H. Trick: inspect changes in the gaps."
+        },
+        {
+          "id": "OIRV08",
+          "topic": "Alphabet Series",
+          "difficulty": "Advanced",
+          "q": "BC, FG, JK, NO, ?",
+          "options": [
+            "PQ",
+            "ST",
+            "RS",
+            "TU"
+          ],
+          "answer": 2,
+          "explanation": "Each pair has consecutive letters. The first letters advance by four positions: B, F, J, N, R; therefore the next pair is RS."
+        },
+        {
+          "id": "OIRV09",
+          "topic": "Alphabet Series",
+          "difficulty": "Advanced",
+          "q": "B, E, J, Q, ?",
+          "options": [
+            "X",
+            "Z",
+            "Y",
+            "A"
+          ],
+          "answer": 1,
+          "explanation": "Letter-position jumps are +3, +5, +7, +9. Q +9 = Z. Trick: odd-number jumps often increase by 2."
+        },
+        {
+          "id": "OIRV10",
+          "topic": "Alphabet Series",
+          "difficulty": "Moderate",
+          "q": "AX, CV, ET, GR, ?",
+          "options": [
+            "IP",
+            "IR",
+            "JP",
+            "IO"
+          ],
+          "answer": 0,
+          "explanation": "The first letter advances by two and the second moves backward by two: A/C/E/G/I and X/V/T/R/P. The next pair is IP."
+        },
+        {
+          "id": "OIRV11",
+          "topic": "Analogy",
+          "difficulty": "Easy",
+          "q": "Compass : Direction :: Thermometer : ?",
+          "options": [
+            "Weight",
+            "Speed",
+            "Distance",
+            "Temperature"
+          ],
+          "answer": 3,
+          "explanation": "A compass measures/shows direction; a thermometer measures temperature. Trick: identify the function of the first object."
+        },
+        {
+          "id": "OIRV12",
+          "topic": "Analogy",
+          "difficulty": "Moderate",
+          "q": "Calf : Cow :: Foal : ?",
+          "options": [
+            "Sheep",
+            "Goat",
+            "Horse",
+            "Deer"
+          ],
+          "answer": 2,
+          "explanation": "A calf is a young cow; a foal is a young horse. Match the young animal to its adult form."
+        },
+        {
+          "id": "OIRV13",
+          "topic": "Analogy",
+          "difficulty": "Moderate",
+          "q": "36 : 6 :: 81 : ?",
+          "options": [
+            "7",
+            "9",
+            "8",
+            "10"
+          ],
+          "answer": 1,
+          "explanation": "6 is the square root of 36; √81 = 9. Trick: for number analogies test square, cube and their roots."
+        },
+        {
+          "id": "OIRV14",
+          "topic": "Analogy",
+          "difficulty": "Advanced",
+          "q": "Army : Regiment :: Fleet : ?",
+          "options": [
+            "Squadron",
+            "Ship",
+            "Soldier",
+            "Harbour"
+          ],
+          "answer": 0,
+          "explanation": "A regiment is a unit of an army; a squadron is a unit of a fleet."
+        },
+        {
+          "id": "OIRV15",
+          "topic": "Analogy",
+          "difficulty": "Moderate",
+          "q": "14 : 182 :: 18 : ?",
+          "options": [
+            "288",
+            "324",
+            "342",
+            "306"
+          ],
+          "answer": 3,
+          "explanation": "182 = 14 × 13. Apply the same relation: 18 × 17 = 306. Trick: test n×(n−1) in number analogies."
+        },
+        {
+          "id": "OIRV16",
+          "topic": "Classification / Odd One Out",
+          "difficulty": "Easy",
+          "q": "Choose the odd one out.",
+          "options": [
+            "Copper",
+            "Iron",
+            "Coal",
+            "Silver"
+          ],
+          "answer": 2,
+          "explanation": "Copper, iron and silver are metals; coal is not."
+        },
+        {
+          "id": "OIRV17",
+          "topic": "Classification / Odd One Out",
+          "difficulty": "Advanced",
+          "q": "Choose the odd one out.",
+          "options": [
+            "27",
+            "144",
+            "64",
+            "125"
+          ],
+          "answer": 1,
+          "explanation": "27, 64 and 125 are perfect cubes: 3³, 4³ and 5³. 144 is not a cube."
+        },
+        {
+          "id": "OIRV18",
+          "topic": "Classification / Odd One Out",
+          "difficulty": "Moderate",
+          "q": "Choose the odd one out.",
+          "options": [
+            "June",
+            "January",
+            "March",
+            "May"
+          ],
+          "answer": 0,
+          "explanation": "January, March and May have 31 days. June has 30 days."
+        },
+        {
+          "id": "OIRV19",
+          "topic": "Classification / Odd One Out",
+          "difficulty": "Advanced",
+          "q": "Choose the odd one out.",
+          "options": [
+            "121",
+            "169",
+            "289",
+            "225"
+          ],
+          "answer": 3,
+          "explanation": "121=11², 169=13² and 289=17² are squares of primes; 225=15² is not."
+        },
+        {
+          "id": "OIRV20",
+          "topic": "Classification / Odd One Out",
+          "difficulty": "Easy",
+          "q": "Choose the odd one out.",
+          "options": [
+            "Triangle",
+            "Square",
+            "Sphere",
+            "Pentagon"
+          ],
+          "answer": 2,
+          "explanation": "Triangle, square, and pentagon are plane polygons; the sphere is a solid."
+        },
+        {
+          "id": "OIRV21",
+          "topic": "Coding-Decoding",
+          "difficulty": "Easy",
+          "q": "If TRAIN is coded as USBJO, how is PLANE coded?",
+          "options": [
+            "QLANE",
+            "QMBOF",
+            "QMBNF",
+            "PMANE"
+          ],
+          "answer": 1,
+          "explanation": "Every letter is shifted one forward: T→U, R→S. PLANE becomes QMBOF."
+        },
+        {
+          "id": "OIRV22",
+          "topic": "Coding-Decoding",
+          "difficulty": "Moderate",
+          "q": "In a code, MARCH is written as 13-1-18-3-8. How is JUNE written?",
+          "options": [
+            "10-21-14-5",
+            "11-21-14-5",
+            "10-22-14-5",
+            "10-21-15-5"
+          ],
+          "answer": 0,
+          "explanation": "Each letter is replaced by its alphabet position: J=10, U=21, N=14, E=5."
+        },
+        {
+          "id": "OIRV23",
+          "topic": "Coding-Decoding",
+          "difficulty": "Advanced",
+          "q": "If ROAD is coded as URDG, how is CAMP coded?",
+          "options": [
+            "FDPQ",
+            "ECPQ",
+            "FDMP",
+            "FDPS"
+          ],
+          "answer": 3,
+          "explanation": "Each letter moves three places forward: R→U, O→R, A→D, D→G. CAMP→FDPS."
+        },
+        {
+          "id": "OIRV24",
+          "topic": "Coding-Decoding",
+          "difficulty": "Moderate",
+          "q": "If SOUTH is written as HTUOS, how is ARMY written?",
+          "options": [
+            "YRAM",
+            "AMRY",
+            "YRMA",
+            "MAYR"
+          ],
+          "answer": 2,
+          "explanation": "The word is written in reverse order. ARMY becomes YRMA."
+        },
+        {
+          "id": "OIRV25",
+          "topic": "Coding-Decoding",
+          "difficulty": "Advanced",
+          "q": "In a code, RED = 27 and BLUE = 40. What is the code for GREEN?",
+          "options": [
+            "45",
+            "49",
+            "47",
+            "51"
+          ],
+          "answer": 1,
+          "explanation": "Add alphabet positions: G+R+E+E+N = 7+18+5+5+14 = 49."
+        },
+        {
+          "id": "OIRV26",
+          "topic": "Blood Relations",
+          "difficulty": "Easy",
+          "q": "Pointing to a woman, Amit says, ‘She is the mother of my mother’s only child.’ Who is the woman to Amit?",
+          "options": [
+            "Mother",
+            "Sister",
+            "Grandmother",
+            "Aunt"
+          ],
+          "answer": 0,
+          "explanation": "Amit is his mother’s only child; the woman is that child’s mother—Amit’s mother."
+        },
+        {
+          "id": "OIRV27",
+          "topic": "Blood Relations",
+          "difficulty": "Moderate",
+          "q": "P is the brother of Q. R is Q’s mother. S is R’s father. How is S related to P?",
+          "options": [
+            "Paternal grandfather",
+            "Uncle",
+            "Father",
+            "Maternal grandfather"
+          ],
+          "answer": 3,
+          "explanation": "R is P’s mother and S is R’s father, so S is P’s maternal grandfather."
+        },
+        {
+          "id": "OIRV28",
+          "topic": "Blood Relations",
+          "difficulty": "Advanced",
+          "q": "Asha says, “My maternal grandfather’s only daughter is my mother. The man is the son of that daughter.” How is the man related to Asha?",
+          "options": [
+            "Cousin",
+            "Uncle",
+            "Brother",
+            "Father"
+          ],
+          "answer": 2,
+          "explanation": "The only daughter is explicitly Asha’s mother, and her son is Asha’s brother. The maternal link removes ambiguity about which grandfather is meant."
+        },
+        {
+          "id": "OIRV29",
+          "topic": "Blood Relations",
+          "difficulty": "Moderate",
+          "q": "Mohan is the father of Ria. Ria is the sister of Kabir. How is Mohan related to Kabir?",
+          "options": [
+            "Brother",
+            "Father",
+            "Uncle",
+            "Grandfather"
+          ],
+          "answer": 1,
+          "explanation": "Ria and Kabir are siblings, so they share Mohan as father."
+        },
+        {
+          "id": "OIRV30",
+          "topic": "Blood Relations",
+          "difficulty": "Easy",
+          "q": "Neha is the daughter of Vikram. Vikram is the son of Hari. Hari is Neha’s ?",
+          "options": [
+            "Grandfather",
+            "Father",
+            "Uncle",
+            "Brother"
+          ],
+          "answer": 0,
+          "explanation": "Hari is Vikram’s father, therefore Neha’s grandfather."
+        },
+        {
+          "id": "OIRV31",
+          "topic": "Direction Sense",
+          "difficulty": "Moderate",
+          "q": "A cadet walks 6 km east and then 8 km north. What is the shortest distance from the start?",
+          "options": [
+            "12 km",
+            "14 km",
+            "2 km",
+            "10 km"
+          ],
+          "answer": 3,
+          "explanation": "Use the 6-8-10 right triangle: √(6²+8²)=10 km. Trick: remember 3-4-5 multiples."
+        },
+        {
+          "id": "OIRV32",
+          "topic": "Direction Sense",
+          "difficulty": "Moderate",
+          "q": "Facing west, Rohan turns left, then left again, and then right. Which direction does he face?",
+          "options": [
+            "North",
+            "East",
+            "South",
+            "West"
+          ],
+          "answer": 2,
+          "explanation": "West → left South → left East → right South."
+        },
+        {
+          "id": "OIRV33",
+          "topic": "Direction Sense",
+          "difficulty": "Advanced",
+          "q": "A person walks 4 km north, 3 km east, 4 km south and 2 km west. Where is the person from the start?",
+          "options": [
+            "1 km west",
+            "1 km east",
+            "2 km east",
+            "2 km west"
+          ],
+          "answer": 1,
+          "explanation": "North and south cancel. East 3 minus west 2 leaves 1 km east."
+        },
+        {
+          "id": "OIRV34",
+          "topic": "Direction Sense",
+          "difficulty": "Moderate",
+          "q": "At sunset, Meera faces her shadow. Which direction is she facing?",
+          "options": [
+            "East",
+            "West",
+            "North",
+            "South"
+          ],
+          "answer": 0,
+          "explanation": "At sunset the sun is west, so the shadow falls east. Facing the shadow means facing east."
+        },
+        {
+          "id": "OIRV35",
+          "topic": "Direction Sense",
+          "difficulty": "Moderate",
+          "q": "A person faces north and turns 135° clockwise. Which direction is now faced?",
+          "options": [
+            "North-east",
+            "South-west",
+            "North-west",
+            "South-east"
+          ],
+          "answer": 3,
+          "explanation": "90° clockwise gives east; another 45° gives south-east."
+        },
+        {
+          "id": "OIRV36",
+          "topic": "Mathematical Operations",
+          "difficulty": "Easy",
+          "q": "If + means ÷ and − means ×, find 18 + 3 − 2.",
+          "options": [
+            "3",
+            "6",
+            "12",
+            "18"
+          ],
+          "answer": 2,
+          "explanation": "Replace signs: 18 ÷ 3 × 2 = 6 × 2 = 12."
+        },
+        {
+          "id": "OIRV37",
+          "topic": "Mathematical Operations",
+          "difficulty": "Moderate",
+          "q": "If × means +, + means −, and − means ÷, find 20 × 5 + 3 − 2.",
+          "options": [
+            "21.5",
+            "23.5",
+            "22.5",
+            "24.5"
+          ],
+          "answer": 1,
+          "explanation": "Replace the signs first: 20 + 5 − 3 ÷ 2. Apply normal precedence: 20+5−1.5 = 23.5."
+        },
+        {
+          "id": "OIRV38",
+          "topic": "Mathematical Operations",
+          "difficulty": "Advanced",
+          "q": "If ÷ means +, + means × and × means −, find 8 ÷ 4 + 3 × 2.",
+          "options": [
+            "18",
+            "16",
+            "20",
+            "22"
+          ],
+          "answer": 0,
+          "explanation": "Replace symbols: 8 + 4 × 3 − 2 = 8+12−2=18."
+        },
+        {
+          "id": "OIRV39",
+          "topic": "Mathematical Operations",
+          "difficulty": "Moderate",
+          "q": "If # means ‘add 4’ and @ means ‘double’, what is @ (7 #)?",
+          "options": [
+            "18",
+            "20",
+            "24",
+            "22"
+          ],
+          "answer": 3,
+          "explanation": "First 7 # means 7+4=11. Applying @ doubles it: 22."
+        },
+        {
+          "id": "OIRV40",
+          "topic": "Mathematical Operations",
+          "difficulty": "Easy",
+          "q": "If $ means subtraction and % means addition, find 15 $ 6 % 4.",
+          "options": [
+            "5",
+            "11",
+            "13",
+            "25"
+          ],
+          "answer": 2,
+          "explanation": "Replace symbols: 15 − 6 + 4 = 13."
+        },
+        {
+          "id": "OIRV41",
+          "topic": "Ranking and Order",
+          "difficulty": "Moderate",
+          "q": "In a row of 18 cadets, Arjun is 7th from the left. What is his rank from the right?",
+          "options": [
+            "10th",
+            "12th",
+            "11th",
+            "13th"
+          ],
+          "answer": 1,
+          "explanation": "Right rank = total − left rank + 1 = 18−7+1=12."
+        },
+        {
+          "id": "OIRV42",
+          "topic": "Ranking and Order",
+          "difficulty": "Moderate",
+          "q": "P is taller than Q but shorter than R. S is shorter than Q. Who is tallest?",
+          "options": [
+            "R",
+            "P",
+            "Q",
+            "S"
+          ],
+          "answer": 0,
+          "explanation": "The order is R > P > Q > S, so R is tallest."
+        },
+        {
+          "id": "OIRV43",
+          "topic": "Ranking and Order",
+          "difficulty": "Advanced",
+          "q": "In a class, Kavya ranks 15th from top and 22nd from bottom. How many students are there?",
+          "options": [
+            "35",
+            "37",
+            "38",
+            "36"
+          ],
+          "answer": 3,
+          "explanation": "Total = 15+22−1 = 36. Do not count Kavya twice."
+        },
+        {
+          "id": "OIRV44",
+          "topic": "Ranking and Order",
+          "difficulty": "Moderate",
+          "q": "Five runners finish with A before B, C after D, and E before A. Which can be first?",
+          "options": [
+            "A",
+            "B",
+            "D",
+            "C"
+          ],
+          "answer": 2,
+          "explanation": "E must be before A before B. D must be before C. Of the listed choices only D can be first."
+        },
+        {
+          "id": "OIRV45",
+          "topic": "Ranking and Order",
+          "difficulty": "Easy",
+          "q": "Among P, Q, R and S, Q is older than P, R is older than Q, and S is younger than P. Who is youngest?",
+          "options": [
+            "P",
+            "S",
+            "Q",
+            "R"
+          ],
+          "answer": 1,
+          "explanation": "Order: R > Q > P > S. S is youngest."
+        },
+        {
+          "id": "OIRV46",
+          "topic": "Word Formation / Logical Reasoning",
+          "difficulty": "Easy",
+          "q": "Which word cannot be formed from the letters of ‘DEPARTMENT’?",
+          "options": [
+            "DREAM",
+            "PART",
+            "TAME",
+            "TEAM"
+          ],
+          "answer": 0,
+          "explanation": "DEPARTMENT has no letter R, so DREAM cannot be formed."
+        },
+        {
+          "id": "OIRV47",
+          "topic": "Word Formation / Logical Reasoning",
+          "difficulty": "Moderate",
+          "q": "All pilots are officers. Some officers are engineers. Which conclusion definitely follows?",
+          "options": [
+            "All engineers are pilots",
+            "Some pilots are engineers",
+            "No officer is an engineer",
+            "All pilots are officers"
+          ],
+          "answer": 3,
+          "explanation": "Only the stated universal relation is certain: every pilot is an officer."
+        },
+        {
+          "id": "OIRV48",
+          "topic": "Word Formation / Logical Reasoning",
+          "difficulty": "Advanced",
+          "q": "If yesterday was Friday, what day will it be 100 days from tomorrow?",
+          "options": [
+            "Sunday",
+            "Monday",
+            "Tuesday",
+            "Wednesday"
+          ],
+          "answer": 2,
+          "explanation": "Tomorrow is Sunday. 100 leaves remainder 2 when divided by 7, so move two days from Sunday: Tuesday."
+        },
+        {
+          "id": "OIRV49",
+          "topic": "Word Formation / Logical Reasoning",
+          "difficulty": "Moderate",
+          "q": "Arrange the letters of ‘SILENT’ alphabetically. Which letter is fourth?",
+          "options": [
+            "I",
+            "N",
+            "L",
+            "S"
+          ],
+          "answer": 1,
+          "explanation": "Alphabetical order is E, I, L, N, S, T. The fourth letter is N."
+        },
+        {
+          "id": "OIRV50",
+          "topic": "Word Formation / Logical Reasoning",
+          "difficulty": "Easy",
+          "q": "Statement: All roses are flowers. Some flowers fade quickly. Which conclusion follows?",
+          "options": [
+            "All roses are flowers",
+            "All flowers are roses",
+            "Some roses fade quickly",
+            "No rose fades quickly"
+          ],
+          "answer": 0,
+          "explanation": "The first statement itself definitely follows; nothing establishes which flowers fade."
+        }
+      ]
+    },
+    {
+      "name": "Non-Verbal Reasoning — 50 Questions",
+      "questions": [
+        {
+          "id": "OIRN01",
+          "topic": "Figure Series",
+          "difficulty": "Easy",
+          "q": "Choose the next figure in the rotation series.",
+          "visual": "A0,A1,A2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "A0",
+            "A3",
+            "T3",
+            "S3"
+          ],
+          "answer": 1,
+          "explanation": "The arrow rotates 90° clockwise at each step: up, right, down, then left. Trick: track one fixed feature as it turns."
+        },
+        {
+          "id": "OIRN02",
+          "topic": "Figure Series",
+          "difficulty": "Moderate",
+          "q": "Choose the next figure as the dot moves around the square.",
+          "visual": "S0,S1,S2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "S3",
+            "S1",
+            "S2",
+            "S0"
+          ],
+          "answer": 0,
+          "explanation": "The dot moves clockwise through the four corners; it next reaches the lower-left corner."
+        },
+        {
+          "id": "OIRN03",
+          "topic": "Figure Series",
+          "difficulty": "Moderate",
+          "q": "Choose the next figure in the alternating-shape series.",
+          "visual": "T0,C1,T2,C3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "C0",
+            "T1",
+            "S0",
+            "T0"
+          ],
+          "answer": 3,
+          "explanation": "Triangle and circle alternate while the internal mark advances one quarter-turn. The next is T0."
+        },
+        {
+          "id": "OIRN04",
+          "topic": "Figure Series",
+          "difficulty": "Moderate",
+          "q": "Choose the next figure in the growing-side series.",
+          "visual": "L1,L2,L3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "L2",
+            "L3",
+            "L4",
+            "L1"
+          ],
+          "answer": 2,
+          "explanation": "One side is added at every step: quadrilateral, pentagon, hexagon, then heptagon. The next figure has seven sides."
+        },
+        {
+          "id": "OIRN05",
+          "topic": "Figure Series",
+          "difficulty": "Moderate",
+          "q": "Choose the next figure in the clockwise-arrow series.",
+          "visual": "A0,A1,A2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "A2",
+            "A3",
+            "A1",
+            "A0"
+          ],
+          "answer": 1,
+          "explanation": "The arrow turns one right angle clockwise each time."
+        },
+        {
+          "id": "OIRN06",
+          "topic": "Figure Series",
+          "difficulty": "Advanced",
+          "q": "Choose the next figure where shape and shade alternate.",
+          "visual": "F0,U1,F2,U3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "F0",
+            "U0",
+            "F1",
+            "U2"
+          ],
+          "answer": 0,
+          "explanation": "Filled and unfilled shapes alternate; orientation advances clockwise. The next is filled at orientation 0."
+        },
+        {
+          "id": "OIRN07",
+          "topic": "Figure Series",
+          "difficulty": "Advanced",
+          "q": "Choose the next figure in the two-rule series.",
+          "visual": "D0,D2,D0,D2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "D1",
+            "D2",
+            "D3",
+            "D0"
+          ],
+          "answer": 3,
+          "explanation": "The diagonal alternates between the two displayed orientations, so D0 repeats."
+        },
+        {
+          "id": "OIRN08",
+          "topic": "Figure Series",
+          "difficulty": "Moderate",
+          "q": "Choose the next figure in the line-count series.",
+          "visual": "X1,X2,X3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "X2",
+            "X3",
+            "X4",
+            "X1"
+          ],
+          "answer": 2,
+          "explanation": "One radial line is added at each stage; choose four lines."
+        },
+        {
+          "id": "OIRN09",
+          "topic": "Figure Analogy",
+          "difficulty": "Moderate",
+          "q": "Complete the figure analogy: first figure changes to second as third changes to ?",
+          "visual": "A0>A1;T0>?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "T3",
+            "T1",
+            "T0",
+            "C1"
+          ],
+          "answer": 1,
+          "explanation": "The rule is a 90° clockwise rotation; apply it to the triangle."
+        },
+        {
+          "id": "OIRN10",
+          "topic": "Figure Analogy",
+          "difficulty": "Moderate",
+          "q": "Complete the figure analogy using the same reversal rule.",
+          "visual": "S0>S2;C1>?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "C3",
+            "C1",
+            "C2",
+            "T3"
+          ],
+          "answer": 0,
+          "explanation": "The mark moves to the opposite position (180°); C1 becomes C3."
+        },
+        {
+          "id": "OIRN11",
+          "topic": "Figure Analogy",
+          "difficulty": "Moderate",
+          "q": "Complete the figure analogy using the same fill change.",
+          "visual": "U0>F0;U2>?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "U2",
+            "F0",
+            "U0",
+            "F2"
+          ],
+          "answer": 3,
+          "explanation": "Only shading changes from unfilled to filled; orientation remains unchanged."
+        },
+        {
+          "id": "OIRN12",
+          "topic": "Figure Analogy",
+          "difficulty": "Advanced",
+          "q": "Complete the figure analogy using the same turn.",
+          "visual": "D0>D1;D2>?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "D0",
+            "D1",
+            "D3",
+            "D2"
+          ],
+          "answer": 2,
+          "explanation": "The diagonal rotates one quarter-turn; D2 becomes D3."
+        },
+        {
+          "id": "OIRN13",
+          "topic": "Figure Analogy",
+          "difficulty": "Moderate",
+          "q": "Complete the figure analogy using the same side addition.",
+          "visual": "L2>L3;L1>?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "L3",
+            "L2",
+            "L4",
+            "L1"
+          ],
+          "answer": 1,
+          "explanation": "The transformation adds one side; L1 becomes L2."
+        },
+        {
+          "id": "OIRN14",
+          "topic": "Figure Analogy",
+          "difficulty": "Moderate",
+          "q": "Complete the figure analogy using the same movement.",
+          "visual": "S0>S1;S2>?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "S3",
+            "S0",
+            "S1",
+            "S2"
+          ],
+          "answer": 0,
+          "explanation": "The dot moves one corner clockwise; from S2 it moves to S3."
+        },
+        {
+          "id": "OIRN15",
+          "topic": "Figure Analogy",
+          "difficulty": "Advanced",
+          "q": "Complete the figure analogy using the same two-step rotation.",
+          "visual": "T0>T2;C1>?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "C2",
+            "C1",
+            "T3",
+            "C3"
+          ],
+          "answer": 3,
+          "explanation": "The shape turns 180°, so C1 changes to C3."
+        },
+        {
+          "id": "OIRN16",
+          "topic": "Figure Classification",
+          "difficulty": "Easy",
+          "q": "Select the figure unlike the other three.",
+          "visual": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "C0",
+            "T0",
+            "F0",
+            "S0"
+          ],
+          "answer": 2,
+          "explanation": "Three figures are unfilled outline shapes; the filled figure is the odd one out."
+        },
+        {
+          "id": "OIRN17",
+          "topic": "Figure Classification",
+          "difficulty": "Moderate",
+          "q": "Select the figure unlike the other three.",
+          "visual": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "A0",
+            "F2",
+            "A1",
+            "A2"
+          ],
+          "answer": 1,
+          "explanation": "Three figures are arrows; the filled geometric shape is unlike them."
+        },
+        {
+          "id": "OIRN18",
+          "topic": "Figure Classification",
+          "difficulty": "Advanced",
+          "q": "Select the figure unlike the other three.",
+          "visual": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "C0",
+            "X1",
+            "X2",
+            "X3"
+          ],
+          "answer": 0,
+          "explanation": "The three line figures are open and enclose no area; the circle is closed."
+        },
+        {
+          "id": "OIRN19",
+          "topic": "Figure Classification",
+          "difficulty": "Advanced",
+          "q": "Select the figure unlike the other three.",
+          "visual": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "D0",
+            "D2",
+            "D1",
+            "S0"
+          ],
+          "answer": 3,
+          "explanation": "Three figures are diagonally directed arrows; the square is the unlike figure."
+        },
+        {
+          "id": "OIRN20",
+          "topic": "Figure Classification",
+          "difficulty": "Easy",
+          "q": "Select the figure unlike the other three.",
+          "visual": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "T0",
+            "T1",
+            "C2",
+            "T2"
+          ],
+          "answer": 2,
+          "explanation": "Three options are triangles; the remaining figure is a circle."
+        },
+        {
+          "id": "OIRN21",
+          "topic": "Figure Classification",
+          "difficulty": "Moderate",
+          "q": "Select the figure unlike the other three.",
+          "visual": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "S0",
+            "U2",
+            "S1",
+            "S2"
+          ],
+          "answer": 1,
+          "explanation": "Three figures are marked squares; the unfilled triangle is the odd one out."
+        },
+        {
+          "id": "OIRN22",
+          "topic": "Figure Classification",
+          "difficulty": "Advanced",
+          "q": "Select the figure unlike the other three.",
+          "visual": "",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "F1",
+            "X1",
+            "X2",
+            "X3"
+          ],
+          "answer": 0,
+          "explanation": "Three figures are open line-count patterns; the filled shape is unlike them."
+        },
+        {
+          "id": "OIRN23",
+          "topic": "Mirror Images",
+          "difficulty": "Moderate",
+          "q": "Choose the mirror image in a vertical mirror placed to the right of the figure.",
+          "visual": "A1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "A1",
+            "A2",
+            "A0",
+            "A3"
+          ],
+          "answer": 3,
+          "explanation": "A vertical mirror reverses left and right: the right-pointing arrow becomes left-pointing."
+        },
+        {
+          "id": "OIRN24",
+          "topic": "Mirror Images",
+          "difficulty": "Moderate",
+          "q": "Choose the vertical mirror image of the marked square.",
+          "visual": "S1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "S3",
+            "S1",
+            "S0",
+            "S2"
+          ],
+          "answer": 2,
+          "explanation": "The top-right mark moves to top-left after left-right reversal."
+        },
+        {
+          "id": "OIRN25",
+          "topic": "Mirror Images",
+          "difficulty": "Moderate",
+          "q": "Choose the vertical mirror image of the triangle.",
+          "visual": "T1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "T1",
+            "T3",
+            "T2",
+            "T0"
+          ],
+          "answer": 1,
+          "explanation": "Mirror reflection swaps right and left while keeping top and bottom unchanged."
+        },
+        {
+          "id": "OIRN26",
+          "topic": "Mirror Images",
+          "difficulty": "Advanced",
+          "q": "Choose the vertical mirror image of the diagonal figure.",
+          "visual": "D1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "D2",
+            "D3",
+            "D1",
+            "D0"
+          ],
+          "answer": 0,
+          "explanation": "A vertical mirror swaps left and right: the down-right diagonal arrow becomes a down-left arrow."
+        },
+        {
+          "id": "OIRN27",
+          "topic": "Mirror Images",
+          "difficulty": "Moderate",
+          "q": "Choose the vertical mirror image of the circle marker.",
+          "visual": "C1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "C1",
+            "C2",
+            "C0",
+            "C3"
+          ],
+          "answer": 3,
+          "explanation": "The marker shifts from right to left in a vertical mirror."
+        },
+        {
+          "id": "OIRN28",
+          "topic": "Mirror Images",
+          "difficulty": "Advanced",
+          "q": "Choose the vertical mirror image of the filled triangle.",
+          "visual": "F1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "F1",
+            "F2",
+            "F3",
+            "F0"
+          ],
+          "answer": 2,
+          "explanation": "The fill remains the same; only left and right are reversed."
+        },
+        {
+          "id": "OIRN29",
+          "topic": "Water Images",
+          "difficulty": "Easy",
+          "q": "Choose the water image of the upward arrow.",
+          "visual": "A0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "A0",
+            "A2",
+            "A1",
+            "A3"
+          ],
+          "answer": 1,
+          "explanation": "A water image reverses top and bottom: up becomes down."
+        },
+        {
+          "id": "OIRN30",
+          "topic": "Water Images",
+          "difficulty": "Moderate",
+          "q": "Choose the water image of the marked square.",
+          "visual": "S0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "S3",
+            "S2",
+            "S0",
+            "S1"
+          ],
+          "answer": 0,
+          "explanation": "The top marker moves to the corresponding bottom position."
+        },
+        {
+          "id": "OIRN31",
+          "topic": "Water Images",
+          "difficulty": "Moderate",
+          "q": "Choose the water image of the triangle.",
+          "visual": "T0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "T0",
+            "T1",
+            "T3",
+            "T2"
+          ],
+          "answer": 3,
+          "explanation": "A horizontal water line reverses vertical orientation, so the triangle points down."
+        },
+        {
+          "id": "OIRN32",
+          "topic": "Water Images",
+          "difficulty": "Advanced",
+          "q": "Choose the water image of the diagonal marker.",
+          "visual": "D0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "D1",
+            "D0",
+            "D2",
+            "D3"
+          ],
+          "answer": 0,
+          "explanation": "A water image swaps top and bottom: the up-right arrow D0 becomes the down-right arrow D1."
+        },
+        {
+          "id": "OIRN33",
+          "topic": "Water Images",
+          "difficulty": "Easy",
+          "q": "Choose the water image of the filled shape.",
+          "visual": "F0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "F0",
+            "F2",
+            "F1",
+            "F3"
+          ],
+          "answer": 1,
+          "explanation": "The figure remains filled; its vertical orientation is reversed."
+        },
+        {
+          "id": "OIRN34",
+          "topic": "Paper Folding and Cutting",
+          "difficulty": "Easy",
+          "q": "A square sheet is folded once vertically and one hole is punched. Choose the unfolded result.",
+          "visual": "PF1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "PO2",
+            "PO1",
+            "PO3",
+            "PO4"
+          ],
+          "answer": 0,
+          "explanation": "One vertical fold duplicates the punched hole symmetrically, making two holes."
+        },
+        {
+          "id": "OIRN35",
+          "topic": "Paper Folding and Cutting",
+          "difficulty": "Moderate",
+          "q": "A square is folded twice at right angles and punched once. Choose the unfolded result.",
+          "visual": "PF2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "PO2",
+            "PO3",
+            "PO1",
+            "PO4"
+          ],
+          "answer": 3,
+          "explanation": "Two perpendicular folds produce four symmetric holes when opened."
+        },
+        {
+          "id": "OIRN36",
+          "topic": "Paper Folding and Cutting",
+          "difficulty": "Moderate",
+          "q": "A folded sheet has two punches. Choose the result after one unfold.",
+          "visual": "PF12",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "PO3",
+            "PO2",
+            "PO4",
+            "PO1"
+          ],
+          "answer": 2,
+          "explanation": "Each punched position is reflected by the fold, giving the four-hole pattern."
+        },
+        {
+          "id": "OIRN37",
+          "topic": "Paper Folding and Cutting",
+          "difficulty": "Advanced",
+          "q": "A sheet is folded once and punched at the centre line. Choose the opened pattern.",
+          "visual": "PF1C",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "PO2",
+            "PO1",
+            "PO3",
+            "PO4"
+          ],
+          "answer": 1,
+          "explanation": "A punch on the fold line does not create a separate reflected hole; the central symmetric pattern remains."
+        },
+        {
+          "id": "OIRN38",
+          "topic": "Paper Folding and Cutting",
+          "difficulty": "Advanced",
+          "q": "A square is folded twice and punched away from the folds. Choose the unfolded pattern.",
+          "visual": "PF21",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "PO4",
+            "PO3",
+            "PO2",
+            "PO1"
+          ],
+          "answer": 0,
+          "explanation": "A point away from both fold lines appears once in each of four reflected quadrants."
+        },
+        {
+          "id": "OIRN39",
+          "topic": "Embedded Figures",
+          "difficulty": "Easy",
+          "q": "Which option contains the target triangle exactly?",
+          "visual": "T0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "ET1",
+            "ET2",
+            "ET3",
+            "ET0"
+          ],
+          "answer": 3,
+          "explanation": "The matching diagram contains the same upright triangle outline; the other options omit a side or change its orientation."
+        },
+        {
+          "id": "OIRN40",
+          "topic": "Embedded Figures",
+          "difficulty": "Moderate",
+          "q": "Which option contains the target diagonal shape?",
+          "visual": "D1",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "ED0",
+            "ED2",
+            "ED1",
+            "ED3"
+          ],
+          "answer": 2,
+          "explanation": "Match the down-right diagonal and its arrowhead; the correct diagram contains that exact direction."
+        },
+        {
+          "id": "OIRN41",
+          "topic": "Embedded Figures",
+          "difficulty": "Advanced",
+          "q": "Which option contains the target marked square?",
+          "visual": "S2",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "ES0",
+            "ES2",
+            "ES1",
+            "ES3"
+          ],
+          "answer": 1,
+          "explanation": "The target is a square with its marker at lower-right; the matching diagram preserves both the square and marker position."
+        },
+        {
+          "id": "OIRN42",
+          "topic": "Embedded Figures",
+          "difficulty": "Moderate",
+          "q": "Which option contains the target filled triangle?",
+          "visual": "F3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "EF3",
+            "EF1",
+            "EF2",
+            "EF0"
+          ],
+          "answer": 0,
+          "explanation": "The matching diagram preserves both the filled interior and left-pointing orientation of the target triangle."
+        },
+        {
+          "id": "OIRN43",
+          "topic": "Complete the Pattern",
+          "difficulty": "Easy",
+          "q": "Choose the missing tile that completes the rotation pattern.",
+          "visual": "A0,A1,?,A3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "A0",
+            "A1",
+            "A3",
+            "A2"
+          ],
+          "answer": 3,
+          "explanation": "The arrows rotate clockwise in 90° steps; the missing arrow points down."
+        },
+        {
+          "id": "OIRN44",
+          "topic": "Complete the Pattern",
+          "difficulty": "Moderate",
+          "q": "Choose the missing tile that completes the dot pattern.",
+          "visual": "S0,S1,?,S3",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "S0",
+            "S1",
+            "S2",
+            "S3"
+          ],
+          "answer": 2,
+          "explanation": "The dot advances around the corners; S2 completes the sequence."
+        },
+        {
+          "id": "OIRN45",
+          "topic": "Complete the Pattern",
+          "difficulty": "Advanced",
+          "q": "Choose the missing tile that completes the shape-and-shade pattern.",
+          "visual": "U0,F1,U2,?",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "U3",
+            "F3",
+            "F2",
+            "U1"
+          ],
+          "answer": 1,
+          "explanation": "Shading alternates and orientation turns clockwise, so the missing tile is F3."
+        },
+        {
+          "id": "OIRN46",
+          "topic": "Complete the Pattern",
+          "difficulty": "Moderate",
+          "q": "Choose the missing tile that completes the side-count pattern.",
+          "visual": "L1,L2,?,L4",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "L3",
+            "L1",
+            "L2",
+            "L4"
+          ],
+          "answer": 0,
+          "explanation": "The number of sides increases by one, so L3 is missing."
+        },
+        {
+          "id": "OIRN47",
+          "topic": "Spatial Reasoning",
+          "difficulty": "Easy",
+          "q": "Which arrow shows the result of rotating the figure 90° clockwise?",
+          "visual": "A0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "A2",
+            "A3",
+            "A0",
+            "A1"
+          ],
+          "answer": 3,
+          "explanation": "A 90° clockwise turn changes an upward arrow to a rightward arrow."
+        },
+        {
+          "id": "OIRN48",
+          "topic": "Spatial Reasoning",
+          "difficulty": "Moderate",
+          "q": "Which shape results after a 180° rotation?",
+          "visual": "T0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "T1",
+            "T3",
+            "T2",
+            "T0"
+          ],
+          "answer": 2,
+          "explanation": "A half-turn reverses the triangle’s direction from up to down."
+        },
+        {
+          "id": "OIRN49",
+          "topic": "Spatial Reasoning",
+          "difficulty": "Advanced",
+          "q": "Which figure results after rotating the diagonal figure 270° clockwise?",
+          "visual": "D0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "D1",
+            "D3",
+            "D2",
+            "D0"
+          ],
+          "answer": 1,
+          "explanation": "270° clockwise equals 90° anticlockwise; D0 becomes D3."
+        },
+        {
+          "id": "OIRN50",
+          "topic": "Spatial Reasoning",
+          "difficulty": "Moderate",
+          "q": "Which marked square results after one quarter-turn clockwise?",
+          "visual": "S0",
+          "options": [
+            "A",
+            "B",
+            "C",
+            "D"
+          ],
+          "optionVisuals": [
+            "S1",
+            "S2",
+            "S3",
+            "S0"
+          ],
+          "answer": 0,
+          "explanation": "The whole square rotates 90° clockwise, carrying the top marker to the right."
+        }
+      ]
+    }
+  ],
+  "difficultyDistribution": {
+    "Easy": 20,
+    "Moderate": 50,
+    "Advanced": 30
+  },
+  "visualFormat": "Inline SVG diagrams rendered from the visual and optionVisuals fields."
+}

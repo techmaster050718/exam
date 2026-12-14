@@ -24,6 +24,7 @@
       document.title = `${subject.title} – ${site.name}`;
       const subjectPapers = papers.filter((p) => App.subjectIdFor(p, subjects) === subject.id);
       await render(subject, subjectPapers);
+      if (subject.id === 'ssb-oir') await renderOirPracticeFilters(subjectPapers);
       if (subject.id === 'ibps-so-it') await renderMainsITQuestionFilters(subjectPapers);
       if (['up-police-si', 'rrb-alp'].includes(subject.id)) await renderQuestionBankSearch(subject, subjectPapers);
       if (subject.id === 'full-forms') await renderFullFormsFilters(subject, subjectPapers);
@@ -33,6 +34,71 @@
     App.finishStartup();
   }
   async function render(subject, papers) { root.innerHTML = ''; root.append(App.el('nav', { className: 'breadcrumb', 'aria-label': 'Breadcrumb' }, App.el('a', { href: 'index.html' }, 'Home'), App.el('span', {}, '›'), App.el('span', {}, subject.title)), App.el('section', { className: 'subject-hero' }, App.el('span', { className: 'subject-icon' }, subject.icon || '📚'), App.el('div', {}, App.el('h1', {}, subject.title), App.el('p', {}, subject.description || 'Practice papers')))); const practicePapers = papers.filter((paper) => paper.contentMode !== 'EXTERNAL_SOURCE' && paper.file); const stats = getStats(practicePapers); root.appendChild(summary([[`${stats.completed}/${practicePapers.length}`, 'Papers completed'], [stats.avg === null ? '—' : `${stats.avg}%`, 'Average score'], [stats.best === null ? '—' : `${stats.best}%`, 'Best score']])); if (subject.id === 'cds') root.appendChild(renderCdsAnalysis(papers)); if (stats.completed) root.appendChild(await weakTopics(practicePapers));   root.appendChild(App.el('div', { className: 'section-header' }, App.el('h2', { className: 'section-title' }, 'Interactive practice papers and PYQ sources'))); if (['cds', 'capf-ac'].includes(subject.id)) root.appendChild(renderCdsFilters(papers)); const grid = App.el('div', { className: 'papers-grid', id: 'cds-papers-grid' }); papers.forEach((p) => grid.appendChild(paperCard(p))); if (!papers.length) grid.appendChild(App.el('p', { className: 'text-muted' }, 'Coming soon.')); root.appendChild(grid); }
+
+  async function renderOirPracticeFilters(papers) {
+    const paper = papers.find((item) => item.id === 'ssb-oir-practice-100');
+    if (!paper) return;
+    const data = await App.loadPaper(paper.file);
+    const indexedQuestions = App.flattenQuestions(data);
+    const section = App.el('select', { 'aria-label': 'Choose OIR practice section' },
+      new Option('All questions · 100', 'all'),
+      new Option('Verbal Reasoning · 50', '0'),
+      new Option('Non-Verbal Reasoning · 50', '1')
+    );
+    const topic = App.el('select', { 'aria-label': 'Choose OIR practice topic' });
+    const status = App.el('p', { className: 'bank-search-status', role: 'status' });
+    const untimed = App.el('a', { className: 'btn btn-primary' }, 'Start selected practice · untimed');
+    const timed = App.el('a', { className: 'btn btn-secondary' }, 'Start selected practice · timed (60 min)');
+    const controls = App.el('div', { className: 'oir-practice-controls' }, section, topic);
+    const actions = App.el('div', { className: 'oir-practice-actions' }, untimed, timed);
+
+    function updateTopicOptions() {
+      topic.replaceChildren(new Option('All topics', 'all'));
+      const selectedSection = section.value === 'all' ? null : Number(section.value);
+      const topics = [...new Set(indexedQuestions
+        .filter(({ sectionIndex }) => selectedSection === null || sectionIndex === selectedSection)
+        .map((question) => question.topic)
+        .filter(Boolean))];
+      topics.forEach((name) => topic.add(new Option(name, name)));
+    }
+
+    function updatePracticeLinks() {
+      const selectedSection = section.value === 'all' ? null : Number(section.value);
+      const selectedTopic = topic.value === 'all' ? null : topic.value;
+      const matches = indexedQuestions.filter(({ sectionIndex, topic: questionTopic }) =>
+        (selectedSection === null || sectionIndex === selectedSection) &&
+        (selectedTopic === null || questionTopic === selectedTopic)
+      );
+      status.textContent = `${matches.length} question${matches.length === 1 ? '' : 's'} selected. Answers, explanations, incorrect-question review, and score tracking are available after submission.`;
+      const query = new URLSearchParams({ paper: paper.id });
+      if (selectedSection !== null) query.set('oir-section', String(selectedSection));
+      if (selectedTopic) query.set('oir-topic', selectedTopic);
+      untimed.href = `test.html?${query.toString()}`;
+      query.set('timed', '1');
+      timed.href = `test.html?${query.toString()}`;
+    }
+
+    section.addEventListener('change', () => {
+      updateTopicOptions();
+      updatePracticeLinks();
+    });
+    topic.addEventListener('change', updatePracticeLinks);
+    updateTopicOptions();
+    updatePracticeLinks();
+
+    const browser = App.el('section', {
+      className: 'glass oir-practice-browser',
+      'aria-labelledby': 'ssb-oir-practice-title',
+    },
+      App.el('h2', { id: 'ssb-oir-practice-title', className: 'section-title' }, 'SSB OIR PRACTICE — 100 QUESTIONS'),
+      App.el('p', { className: 'text-muted' }, 'Original SSB OIR-style practice questions, not official previous-year questions. Choose all 100 questions, Verbal or Non-Verbal Reasoning, or an individual topic. Timed mode is optional; normal practice leaves the examination timer unchanged.'),
+      controls,
+      status,
+      actions
+    );
+    const heading = root.querySelector('.section-header');
+    root.insertBefore(browser, heading || null);
+  }
 
   async function renderGeometryFilters(subject, papers) {
     const indexedQuestions = (await Promise.all(papers.map(async (paper) => {
@@ -451,7 +517,7 @@
       App.el('div', { className: 'card-subtitle' }, p.subtitle),
       App.el('div', { className: 'card-meta' },
         App.el('span', { className: 'meta-chip' }, p.paperType === 'REAL_PYQ' && p.sourceAuthority === 'UPSC' ? 'REAL UPSC PAPER' : p.paperType || 'Practice'),
-        ...(p.durationMin ? [App.el('span', { className: 'meta-chip' }, `⏱ ${p.durationMin} min`)] : []),
+        ...(p.durationMin ? [App.el('span', { className: 'meta-chip' }, `${p.timerOptional ? 'Optional ⏱ ' : '⏱ '}${p.durationMin} min`)] : []),
         ...(p.paperSubject ? [App.el('span', { className: 'meta-chip' }, p.paperSubject)] : []),
         ...(p.contentMode === 'EXTERNAL_SOURCE' ? [App.el('span', { className: 'meta-chip' }, 'External source · not in-app scored')] : []),
         ...(p.contentMode !== 'EXTERNAL_SOURCE' ? [App.el('span', { className: 'meta-chip' }, `+${p.correctMark} / −${p.negativeMark}`)] : [])

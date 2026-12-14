@@ -1005,6 +1005,17 @@ body[data-page-title="Exam"] .question-wrapper { background: rgba(255, 255, 255,
 .question-image { margin: 0 0 var(--space-lg); max-width: 100%; max-height: 420px; border-radius: var(--radius-md); object-fit: contain; }
 .question-image[hidden] { display: none; }
 .option-image { display: block; max-width: min(100%, 360px); max-height: 220px; margin-top: var(--space-sm); object-fit: contain; }
+.oir-visual { width: 100%; max-width: 680px; margin: var(--space-md) auto var(--space-lg); overflow-x: auto; }
+.oir-visual-svg { display: block; width: 100%; min-width: 360px; height: auto; color: var(--text-primary); }
+.oir-visual-cell { fill: var(--glass-bg); stroke: var(--text-muted); stroke-width: 1; }
+.oir-visual-figure { color: var(--text-primary); }
+.oir-visual-caption, .oir-visual-option-label { fill: var(--text-secondary); font: 600 12px var(--font); }
+.oir-visual-separator, .oir-visual-placeholder { fill: var(--text-secondary); font: 800 17px var(--font); }
+.oir-visual-option-label { font-size: 13px; font-weight: 800; }
+.oir-practice-browser { margin: var(--space-xl) 0; padding: var(--space-lg); }
+.oir-practice-controls, .oir-practice-actions { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-top: var(--space-md); }
+.oir-practice-controls select { min-width: min(100%, 230px); }
+.oir-practice-actions { align-items: center; }
 
 /* Options */
 .options-list {

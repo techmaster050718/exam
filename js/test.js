@@ -23,6 +23,9 @@
   let paperMeta    = null;
   let paperData    = null;
   let questions    = [];   // flat array
+  let paperStateKey = null;
+  let oirPracticeParams = null;
+  let timedMode = false;
   let state        = null; // from localStorage
   let timerID      = null;
   let questionTimerIntervalID = null;
@@ -55,9 +58,24 @@
         const answerKey = await App.loadAnswerKey(paperMeta.answerKey);
         App.mergeAnswerKey(paperData, answerKey);
       }
+      if (paperMeta.id === 'ssb-oir-practice-100') {
+        const sectionParam = App.getParam('oir-section');
+        const topicParam = App.getParam('oir-topic');
+        const sectionIndex = sectionParam === null ? null : Number(sectionParam);
+        timedMode = App.getParam('timed') === '1';
+        paperStateKey = App.getPracticeStateKey(paperId, sectionIndex, topicParam, timedMode);
+        oirPracticeParams = new URLSearchParams();
+        if (sectionIndex !== null) oirPracticeParams.set('oir-section', String(sectionIndex));
+        if (topicParam) oirPracticeParams.set('oir-topic', topicParam);
+        if (timedMode) oirPracticeParams.set('timed', '1');
+        paperData = App.filterQuestionSections(paperData, sectionIndex, topicParam);
+        if (!paperData.sections.length) throw new Error('No questions match the selected OIR practice filter.');
+      } else {
+        paperStateKey = paperId;
+      }
       questions = App.flattenQuestions(paperData);
 
-      state = App.getPaperState(paperId);
+      state = App.getPaperState(paperStateKey);
 
       // If not yet started, initialize fresh state for this paper
       if (!state) {
@@ -71,14 +89,15 @@
           totalQuestions: questions.length,
           attempts: [],
         };
-        App.savePaperState(paperId, state);
+        App.savePaperState(paperStateKey, state);
       }
 
       // If already submitted, redirect to result
       if (state.status === 'submitted') {
         const questionParam = App.getParam('question');
         const questionQuery = questionParam === null ? '' : `&question=${encodeURIComponent(questionParam)}`;
-        window.location.href = `result.html?paper=${paperId}${questionQuery}`;
+        const practiceQuery = oirPracticeParams?.toString();
+        window.location.href = `result.html?paper=${paperId}${questionQuery}${practiceQuery ? `&${practiceQuery}` : ''}`;
         return;
       }
 
@@ -103,7 +122,7 @@
 
       // Update total questions in state (in case it changed)
       state.totalQuestions = questions.length;
-      App.savePaperState(paperId, state);
+      App.savePaperState(paperStateKey, state);
 
       buildUI();
       startTimer();
@@ -192,6 +211,10 @@
 
   /* ── Timer ──────────────────────────────────────────────── */
   function startTimer() {
+    if (paperMeta.id === 'ssb-oir-practice-100' && !timedMode) {
+      updateTimerDisplayText('Untimed practice');
+      return;
+    }
     const durationSec = (paperMeta.durationMin || 60) * 60;
     const initialRemaining = getRemainingSeconds(durationSec);
     if (initialRemaining <= 0) {
@@ -209,6 +232,13 @@
         autoSubmit();
       }
     }, 500);
+  }
+
+  function updateTimerDisplayText(text) {
+    const timer = App.qs('#timer');
+    timer.textContent = `⏱ ${text}`;
+    timer.setAttribute('aria-label', text);
+    timer.classList.remove('warning', 'danger');
   }
 
   function getRemainingSeconds(durationSec) {
@@ -229,6 +259,7 @@
   }
 
   function isTimedMathQuestion(question) {
+    if (paperMeta.id === 'ssb-oir-practice-100' && !timedMode) return false;
     if (paperMeta.subject === 'geometry') return true;
     const classifiedTopics = [question.topic, question.subtopic].filter(Boolean);
     if (classifiedTopics.length) {
@@ -262,7 +293,7 @@
       timer.status = 'paused';
       timer.remainingMs = Math.min(QUESTION_TIMER_DURATION_MS, remainingMs);
     }
-    App.savePaperState(paperMeta.id, state);
+    App.savePaperState(paperStateKey, state);
   }
 
   function formatQuestionTime(seconds) {
@@ -482,6 +513,9 @@
       questionImage.hidden = true;
       questionImage.removeAttribute('src');
     }
+    App.qs('.oir-visual')?.remove();
+    const oirVisual = App.renderOirVisual(q);
+    if (oirVisual) questionImage.insertAdjacentElement('afterend', oirVisual);
 
     // Options
     const optList = App.qs('#options-list');
@@ -743,7 +777,7 @@
     const visited = new Set(state.visited || []);
     visited.add(currentIdx);
     state.visited = [...visited];
-    App.savePaperState(paperMeta.id, state);
+    App.savePaperState(paperStateKey, state);
   }
 
   /* ── Submit Flow ────────────────────────────────────────── */
@@ -828,10 +862,11 @@
       attempts,
     };
 
-    App.savePaperState(paperMeta.id, finalState);
+    App.savePaperState(paperStateKey, finalState);
     App.showToast('✅ Paper submitted! Redirecting…', 'success');
     setTimeout(() => {
-      window.location.href = `result.html?paper=${paperMeta.id}`;
+      const practiceQuery = oirPracticeParams?.toString();
+      window.location.href = `result.html?paper=${paperMeta.id}${practiceQuery ? `&${practiceQuery}` : ''}`;
     }, 1000);
   }
 

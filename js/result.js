@@ -9,6 +9,8 @@
   let paperMeta = null;
   let paperData = null;
   let questions = [];
+  let paperStateKey = null;
+  let practiceQuery = '';
   let state     = null;
   let activeFilter = 'all';
   let subjectId = 'general';
@@ -35,7 +37,21 @@
       paperMeta = papers.find((p) => p.id === paperId);
       if (!paperMeta) throw new Error(`Paper "${paperId}" not found`);
 
-      state = App.getPaperState(paperId);
+      if (paperMeta.id === 'ssb-oir-practice-100') {
+        const sectionParam = App.getParam('oir-section');
+        const topicParam = App.getParam('oir-topic');
+        const sectionIndex = sectionParam === null ? null : Number(sectionParam);
+        const timedMode = App.getParam('timed') === '1';
+        paperStateKey = App.getPracticeStateKey(paperId, sectionIndex, topicParam, timedMode);
+        const params = new URLSearchParams();
+        if (sectionIndex !== null) params.set('oir-section', String(sectionIndex));
+        if (topicParam) params.set('oir-topic', topicParam);
+        if (timedMode) params.set('timed', '1');
+        practiceQuery = params.toString();
+      } else {
+        paperStateKey = paperId;
+      }
+      state = App.getPaperState(paperStateKey);
       if (!state || state.status !== 'submitted') {
         // Not submitted — redirect home
         window.location.href = 'index.html';
@@ -46,6 +62,13 @@
       if (paperMeta.answerKey) {
         const answerKey = await App.loadAnswerKey(paperMeta.answerKey);
         App.mergeAnswerKey(paperData, answerKey);
+      }
+      if (paperMeta.id === 'ssb-oir-practice-100') {
+        paperData = App.filterQuestionSections(
+          paperData,
+          App.getParam('oir-section'),
+          App.getParam('oir-topic')
+        );
       }
       questions = App.flattenQuestions(paperData);
 
@@ -318,6 +341,9 @@
       qText.appendChild(App.renderBilingualText(q.q));
       card.appendChild(qText);
 
+      const oirVisual = App.renderOirVisual(q);
+      if (oirVisual) card.appendChild(oirVisual);
+
       if (q.explanation) {
         const explanation = App.el('div', { className: 'review-explanation' });
         explanation.append(
@@ -392,7 +418,7 @@
     retakeBtn.addEventListener('click', () => {
       if (!confirm(`Retake "${paperMeta.title}"? Your previous scores will remain safely saved in history.`)) return;
       const prevAttempts = [...(state.attempts || [])];
-      App.savePaperState(paperMeta.id, {
+      App.savePaperState(paperStateKey, {
         status: 'in_progress',
         answers: {},
         marked: [],
@@ -402,7 +428,7 @@
         totalQuestions: questions.length,
         attempts: prevAttempts,
       });
-      window.location.href = `test.html?paper=${paperMeta.id}`;
+      window.location.href = `test.html?paper=${paperMeta.id}${practiceQuery ? `&${practiceQuery}` : ''}`;
     });
     wrap.appendChild(retakeBtn);
 

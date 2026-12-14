@@ -180,6 +180,319 @@
     return flat;
   }
 
+  function filterQuestionSections(paperData, sectionIndex, topic) {
+    const selectedSection = sectionIndex === null || sectionIndex === undefined || sectionIndex === ''
+      ? null
+      : Number(sectionIndex);
+    const selectedTopic = typeof topic === 'string' && topic ? topic : null;
+    return {
+      ...paperData,
+      sections: paperData.sections
+        .map((section, index) => ({
+          ...section,
+          questions: section.questions.filter((question) =>
+            (selectedSection === null || index === selectedSection) &&
+            (selectedTopic === null || question.topic === selectedTopic)
+          ),
+        }))
+        .filter((section) => section.questions.length > 0),
+    };
+  }
+
+  function getPracticeStateKey(paperId, sectionIndex, topic, timed) {
+    if (sectionIndex === null && !topic && !timed) return paperId;
+    return `${paperId}::${sectionIndex ?? 'all'}::${topic || 'all'}::${timed ? 'timed' : 'practice'}`;
+  }
+
+  function svgNode(tag, attrs = {}) {
+    const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+    Object.entries(attrs).forEach(([name, value]) => node.setAttribute(name, String(value)));
+    return node;
+  }
+
+  function renderOirFigure(group, token, size) {
+    const prefix = token.slice(0, 1);
+    const variant = Number(token.slice(1)) || 0;
+    const center = size / 2;
+    const add = (tag, attrs) => {
+      const shape = svgNode(tag, attrs);
+      group.appendChild(shape);
+      return shape;
+    };
+    const polygon = (sides, filled = false, rotation = -90) => {
+      const radius = size * 0.32;
+      const points = Array.from({ length: sides }, (_, index) => {
+        const angle = ((rotation + index * 360 / sides) * Math.PI) / 180;
+        return `${center + radius * Math.cos(angle)},${center + radius * Math.sin(angle)}`;
+      }).join(' ');
+      add('polygon', {
+        points,
+        fill: filled ? 'currentColor' : 'none',
+        stroke: 'currentColor',
+        'stroke-width': 2.5,
+        'stroke-linejoin': 'round',
+      });
+    };
+    const markerPositions = [
+      [center - size * 0.15, center - size * 0.15],
+      [center + size * 0.15, center - size * 0.15],
+      [center + size * 0.15, center + size * 0.15],
+      [center - size * 0.15, center + size * 0.15],
+    ];
+    const marker = (point) => add('circle', {
+      cx: point[0], cy: point[1], r: 3.5, fill: 'currentColor',
+    });
+
+    if (prefix === 'A') {
+      const directions = [[0, -1], [1, 0], [0, 1], [-1, 0]];
+      const [dx, dy] = directions[variant % 4];
+      const startX = center - dx * size * 0.2;
+      const startY = center - dy * size * 0.2;
+      const endX = center + dx * size * 0.22;
+      const endY = center + dy * size * 0.22;
+      add('line', { x1: startX, y1: startY, x2: endX, y2: endY, stroke: 'currentColor', 'stroke-width': 3 });
+      add('polygon', {
+        points: dx === 0
+          ? `${endX},${endY + dy * 6} ${endX - 6},${endY - dy * 5} ${endX + 6},${endY - dy * 5}`
+          : `${endX + dx * 6},${endY} ${endX - dx * 5},${endY - 6} ${endX - dx * 5},${endY + 6}`,
+        fill: 'currentColor',
+      });
+    } else if (prefix === 'S') {
+      add('rect', {
+        x: size * 0.18, y: size * 0.18, width: size * 0.64, height: size * 0.64,
+        fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5,
+      });
+      marker(markerPositions[variant % 4]);
+    } else if (prefix === 'C') {
+      add('circle', {
+        cx: center, cy: center, r: size * 0.31,
+        fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5,
+      });
+      const positions = [[center, center - size * 0.16], [center + size * 0.16, center], [center, center + size * 0.16], [center - size * 0.16, center]];
+      marker(positions[variant % 4]);
+    } else if (prefix === 'T' || prefix === 'U' || prefix === 'F') {
+      const rotation = -90 + (variant % 4) * 90;
+      polygon(3, prefix === 'F', rotation);
+    } else if (prefix === 'D') {
+      const directions = [
+        [0.2, -0.2], [0.2, 0.2], [-0.2, 0.2], [-0.2, -0.2],
+      ];
+      const [dx, dy] = directions[variant % 4];
+      const startX = center - dx * size;
+      const startY = center - dy * size;
+      const endX = center + dx * size;
+      const endY = center + dy * size;
+      add('line', { x1: startX, y1: startY, x2: endX, y2: endY, stroke: 'currentColor', 'stroke-width': 3 });
+      add('polygon', {
+        points: `${endX},${endY} ${endX - dx * 7 - dy * 4},${endY - dy * 7 + dx * 4} ${endX - dx * 7 + dy * 4},${endY - dy * 7 - dx * 4}`,
+        fill: 'currentColor',
+      });
+    } else if (prefix === 'L') {
+      polygon(Math.min(3 + variant, 8));
+    } else if (prefix === 'X') {
+      const lineCount = Math.min(variant, 6);
+      for (let index = 0; index < lineCount; index++) {
+        const angle = (index * Math.PI) / lineCount;
+        const dx = Math.cos(angle) * size * 0.3;
+        const dy = Math.sin(angle) * size * 0.3;
+        add('line', {
+          x1: center - dx, y1: center - dy, x2: center + dx, y2: center + dy,
+          stroke: 'currentColor', 'stroke-width': 2.5,
+        });
+      }
+    } else if (token.startsWith('PF')) {
+      const pattern = token.slice(2);
+      const foldedTwice = pattern.startsWith('2');
+      const paperX = size * 0.24;
+      const paperY = size * (foldedTwice ? 0.24 : 0.13);
+      const paperWidth = size * 0.52;
+      const paperHeight = size * (foldedTwice ? 0.52 : 0.74);
+      add('rect', {
+        x: paperX, y: paperY, width: paperWidth, height: paperHeight,
+        fill: 'none', stroke: 'currentColor', 'stroke-width': 2,
+      });
+      add('line', {
+        x1: center, y1: paperY, x2: center, y2: paperY + paperHeight,
+        stroke: 'currentColor', 'stroke-width': 1.5, 'stroke-dasharray': '3 3',
+      });
+      if (foldedTwice) {
+        add('line', {
+          x1: paperX, y1: center, x2: paperX + paperWidth, y2: center,
+          stroke: 'currentColor', 'stroke-width': 1.5, 'stroke-dasharray': '3 3',
+        });
+      }
+      const holes = pattern === '12'
+        ? [[0.38, 0.36], [0.62, 0.64]]
+        : [[pattern === '1C' ? 0.5 : 0.62, pattern === '1C' ? 0.5 : 0.38]];
+      holes.forEach(([hx, hy]) => add('circle', {
+        cx: size * hx, cy: size * hy, r: 3, fill: 'currentColor',
+      }));
+    } else if (token.startsWith('PO')) {
+      const count = Number(token.slice(2)) || 1;
+      add('rect', {
+        x: size * 0.12, y: size * 0.12, width: size * 0.76, height: size * 0.76,
+        fill: 'none', stroke: 'currentColor', 'stroke-width': 2,
+      });
+      const layouts = {
+        1: [[0.5, 0.5]],
+        2: [[0.35, 0.5], [0.65, 0.5]],
+        3: [[0.3, 0.3], [0.7, 0.3], [0.5, 0.7]],
+        4: [[0.35, 0.35], [0.65, 0.35], [0.35, 0.65], [0.65, 0.65]],
+      };
+      (layouts[count] || layouts[1]).forEach(([hx, hy]) => add('circle', {
+        cx: size * hx, cy: size * hy, r: 3, fill: 'currentColor',
+      }));
+    } else if (/^E[TSDF]/.test(token)) {
+      const kind = token[1];
+      const variant = Number(token.slice(2)) || 0;
+      add('rect', {
+        x: size * 0.08, y: size * 0.08, width: size * 0.84, height: size * 0.84,
+        fill: 'none', stroke: 'currentColor', 'stroke-width': 1.5,
+      });
+      if (kind === 'T') {
+        add('path', {
+          d: variant === 0 ? 'M 12 38 L 32 8 L 52 38 Z M 22 38 L 32 23 L 42 38 Z' : variant === 1
+            ? 'M 12 38 L 32 8 L 52 38 M 12 38 L 42 38'
+            : variant === 2 ? 'M 12 10 L 52 10 L 32 38 Z' : 'M 12 10 L 32 38 L 52 10',
+          fill: 'none', stroke: 'currentColor', 'stroke-width': 2.4, transform: `scale(${size / 64})`,
+        });
+        return;
+      }
+      if (kind === 'D') {
+        const paths = ['M 12 40 L 40 12', 'M 12 12 L 40 40', 'M 12 32 L 48 32', 'M 32 12 L 32 48'];
+        add('path', {
+          d: paths[variant % paths.length], fill: 'none', stroke: 'currentColor', 'stroke-width': 3,
+          transform: `scale(${size / 64})`,
+        });
+        if (variant === 1) {
+          add('path', {
+            d: 'M 40 40 L 31 37 L 37 31 Z',
+            fill: 'currentColor',
+            transform: `scale(${size / 64})`,
+          });
+        }
+        return;
+      }
+      if (kind === 'S') {
+        add('rect', {
+          x: size * 0.24, y: size * 0.24, width: size * 0.52, height: size * 0.52,
+          fill: 'none', stroke: 'currentColor', 'stroke-width': 2,
+        });
+        marker(markerPositions[variant % 4]);
+        add('path', {
+          d: variant === 0 ? 'M 10 10 L 54 54' : variant === 1
+            ? 'M 10 54 L 54 10' : variant === 2 ? 'M 10 32 L 54 32' : 'M 32 10 L 32 54',
+          fill: 'none', stroke: 'currentColor', 'stroke-width': 1.4,
+        });
+        return;
+      }
+      polygon(3, true, -90 + variant * 90);
+    } else {
+      add('circle', { cx: center, cy: center, r: size * 0.27, fill: 'none', stroke: 'currentColor', 'stroke-width': 2.5 });
+    }
+  }
+
+  function renderOirVisual(question) {
+    if (!question?.visual && !Array.isArray(question?.optionVisuals)) return null;
+    const svg = svgNode('svg', {
+      class: 'oir-visual-svg',
+      viewBox: '0 0 640 174',
+      role: 'img',
+      'aria-label': 'Question figure followed by four visual answer choices',
+    });
+    const groups = [];
+    if (question.visual) {
+      const visual = String(question.visual);
+      if (visual.includes('>')) {
+        const items = [];
+        visual.split(';').forEach((relation, index) => {
+          const [left, right] = relation.split('>').map((token) => token.trim());
+          if (index) items.push({ text: '::' });
+          if (left) items.push({ token: left });
+          if (right !== undefined) {
+            items.push({ text: '→' });
+            items.push(right === '?' ? { placeholder: true } : { token: right });
+          }
+        });
+        groups.push({ label: 'Question figure', items });
+      } else {
+        groups.push({
+          label: 'Question figure',
+          items: visual.split(',').map((token) => ({ token: token.trim() })).filter((item) => item.token),
+        });
+      }
+    }
+    const choices = Array.isArray(question.optionVisuals) ? question.optionVisuals : [];
+    if (choices.length) groups.push({
+      label: 'Answer figures',
+      items: choices.map((token) => ({ token: String(token) })),
+    });
+
+    let y = 8;
+    groups.forEach((row) => {
+      const cellWidth = 72;
+      const gap = 12;
+      const widths = row.items.map((item) => item.token || item.placeholder ? cellWidth : 24);
+      const rowWidth = widths.reduce((total, width) => total + width, 0) + Math.max(0, widths.length - 1) * gap;
+      const startX = Math.max(8, (640 - rowWidth) / 2);
+      const title = svgNode('text', { x: 12, y: y + 12, class: 'oir-visual-caption' });
+      title.textContent = row.label;
+      svg.appendChild(title);
+      const itemY = y + 21;
+      let x = startX;
+      let figureIndex = 0;
+      row.items.forEach((item, index) => {
+        const width = widths[index];
+        if (item.text) {
+          const separator = svgNode('text', {
+            x: x + width / 2,
+            y: itemY + 36,
+            'text-anchor': 'middle',
+            class: 'oir-visual-separator',
+          });
+          separator.textContent = item.text;
+          svg.appendChild(separator);
+          x += width + gap;
+          return;
+        }
+        svg.appendChild(svgNode('rect', {
+          x, y: itemY, width, height: 58, rx: 8, class: 'oir-visual-cell',
+        }));
+        if (item.placeholder) {
+          const placeholder = svgNode('text', {
+            x: x + width / 2,
+            y: itemY + 38,
+            'text-anchor': 'middle',
+            class: 'oir-visual-placeholder',
+          });
+          placeholder.textContent = '?';
+          svg.appendChild(placeholder);
+        } else {
+          const figure = svgNode('g', {
+            transform: `translate(${x + 15},${itemY + 4})`,
+            class: 'oir-visual-figure',
+          });
+          renderOirFigure(figure, item.token, 42);
+          svg.appendChild(figure);
+        }
+        const label = svgNode('text', {
+          x: x + width / 2, y: itemY + 75, 'text-anchor': 'middle', class: 'oir-visual-option-label',
+        });
+        label.textContent = row.label === 'Answer figures'
+          ? String.fromCharCode(65 + figureIndex)
+          : item.placeholder ? '' : String(figureIndex + 1);
+        svg.appendChild(label);
+        figureIndex++;
+        x += width + gap;
+      });
+      y += 96;
+    });
+    svg.setAttribute('viewBox', `0 0 640 ${Math.max(110, y + 12)}`);
+    const wrapper = el('div', { className: 'oir-visual', 'aria-label': 'OIR visual reasoning diagram' });
+    wrapper.appendChild(svg);
+    return wrapper;
+  }
+
   function getQuestionSearchText(question, paperMeta = {}) {
     const values = [
       question.q,
@@ -626,7 +939,7 @@
     loadStore, saveStore, getPaperState, savePaperState, clearPaperState,
     resetAll,
     // Data
-    loadPapersList, loadPaper, loadSubjects, loadSite, loadAnswerKey, mergeAnswerKey, applyBranding, normaliseSubjects, subjectIdFor, flattenQuestions, getQuestionSearchText, questionVisibilityKey, filterGeneralQuestionPool,
+    loadPapersList, loadPaper, loadSubjects, loadSite, loadAnswerKey, mergeAnswerKey, applyBranding, normaliseSubjects, subjectIdFor, flattenQuestions, filterQuestionSections, getPracticeStateKey, renderOirVisual, getQuestionSearchText, questionVisibilityKey, filterGeneralQuestionPool,
     // Scoring
     computeScore, computeSectionStats, isAnswerCorrect,
     // Time
