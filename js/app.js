@@ -128,6 +128,8 @@
     localStorage.removeItem(STORAGE_KEY);
     localStorage.removeItem(THEME_KEY);
     localStorage.removeItem(LANGUAGE_MODE_KEY);
+    localStorage.removeItem(SOUND_ENABLED_KEY);
+    localStorage.removeItem(SOUND_VOLUME_KEY);
   }
 
   /* ── Paper Loader ───────────────────────────────────────── */
@@ -929,6 +931,284 @@
 
   function getTheme() { return document.documentElement.dataset.theme || 'light'; }
 
+  /* ── Centralized Sound Engine ───────────────────────────── */
+  const SOUND_ENABLED_KEY = 'ibps_mocktest_sound_v1';
+  const SOUND_VOLUME_KEY = 'ibps_mocktest_volume_v1';
+  let soundContext = null;
+  let masterGain = null;
+  let scrollNode = null;
+  let scrollStopTimer = null;
+  let soundEnabled = localStorage.getItem(SOUND_ENABLED_KEY) !== 'false';
+  let masterVolume = Math.max(0, Math.min(1, Number(localStorage.getItem(SOUND_VOLUME_KEY) ?? 0.42)));
+
+  function ensureSoundContext() {
+    if (!soundEnabled) return null;
+    if (!soundContext) {
+      const AudioContext = window.AudioContext || window.webkitAudioContext;
+      if (!AudioContext) return null;
+      soundContext = new AudioContext();
+      masterGain = soundContext.createGain();
+      masterGain.gain.value = masterVolume;
+      masterGain.connect(soundContext.destination);
+    }
+    if (soundContext.state === 'suspended') soundContext.resume().catch(() => {});
+    return soundContext;
+  }
+
+  function tone(frequency, duration, options = {}) {
+    const ctx = ensureSoundContext();
+    if (!ctx || !masterGain) return;
+    const oscillator = ctx.createOscillator();
+    const gain = ctx.createGain();
+    const start = ctx.currentTime + (options.delay || 0);
+    oscillator.type = options.type || 'triangle';
+    oscillator.frequency.setValueAtTime(frequency, start);
+    if (options.endFrequency) oscillator.frequency.exponentialRampToValueAtTime(options.endFrequency, start + duration);
+    gain.gain.setValueAtTime(0.0001, start);
+    gain.gain.exponentialRampToValueAtTime(options.gain || 0.11, start + 0.008);
+    gain.gain.exponentialRampToValueAtTime(0.0001, start + duration);
+    oscillator.connect(gain);
+    gain.connect(masterGain);
+    oscillator.start(start);
+    oscillator.stop(start + duration + 0.02);
+  }
+
+  function noise(duration = 0.08, gainValue = 0.035, cutoff = 900) {
+    const ctx = ensureSoundContext();
+    if (!ctx || !masterGain) return;
+    const length = Math.max(1, Math.floor(ctx.sampleRate * duration));
+    const buffer = ctx.createBuffer(1, length, ctx.sampleRate);
+    const data = buffer.getChannelData(0);
+    for (let i = 0; i < length; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / length);
+    const source = ctx.createBufferSource();
+    const filter = ctx.createBiquadFilter();
+    const gain = ctx.createGain();
+    filter.type = 'bandpass';
+    filter.frequency.value = cutoff;
+    gain.gain.value = gainValue;
+    source.buffer = buffer;
+    source.connect(filter);
+    filter.connect(gain);
+    gain.connect(masterGain);
+    source.start();
+  }
+
+  const soundProfiles = {
+    click: () => { noise(0.035, 0.018, 1500); tone(520, 0.045, { gain: 0.055, type: 'square', endFrequency: 430 }); },
+    navigation: () => { tone(330, 0.055, { gain: 0.065, type: 'square', endFrequency: 270 }); noise(0.03, 0.018, 1100); },
+    menuOpen: () => { tone(240, 0.09, { gain: 0.07, type: 'square', endFrequency: 430 }); },
+    menuClose: () => { tone(410, 0.065, { gain: 0.055, type: 'triangle', endFrequency: 220 }); },
+    answer: () => { noise(0.025, 0.024, 1800); tone(680, 0.035, { gain: 0.04, type: 'square', endFrequency: 620 }); },
+    change: () => { tone(480, 0.025, { gain: 0.055, type: 'triangle', endFrequency: 440 }); },
+    reset: () => { tone(210, 0.12, { gain: 0.075, type: 'sawtooth', endFrequency: 150 }); noise(0.07, 0.022, 700); },
+    modalOpen: () => { tone(310, 0.11, { gain: 0.05, type: 'triangle', endFrequency: 520 }); },
+    modalClose: () => { tone(390, 0.08, { gain: 0.045, type: 'triangle', endFrequency: 240 }); },
+    back: () => { tone(290, 0.08, { gain: 0.055, type: 'square', endFrequency: 180 }); },
+    expand: () => { tone(260, 0.09, { gain: 0.05, endFrequency: 390 }); noise(0.04, 0.014, 1300); },
+    collapse: () => { tone(380, 0.07, { gain: 0.045, endFrequency: 210 }); },
+    revisionOpen: () => { noise(0.12, 0.04, 1700); tone(220, 0.12, { gain: 0.035, endFrequency: 180 }); },
+    pageTurn: () => { noise(0.09, 0.028, 2200); },
+    paperOpen: () => { noise(0.08, 0.035, 1200); tone(260, 0.1, { gain: 0.04, endFrequency: 330 }); },
+    paperStart: () => { tone(300, 0.07, { gain: 0.06, type: 'square', endFrequency: 420 }); tone(520, 0.08, { gain: 0.04, delay: 0.07 }); },
+    mark: () => { tone(740, 0.055, { gain: 0.05, type: 'square', endFrequency: 620 }); },
+    unmark: () => { tone(620, 0.05, { gain: 0.045, type: 'triangle', endFrequency: 420 }); },
+    next: () => { tone(420, 0.045, { gain: 0.055, type: 'square', endFrequency: 520 }); },
+    previous: () => { tone(410, 0.05, { gain: 0.055, type: 'square', endFrequency: 300 }); },
+    paletteOpen: () => { tone(260, 0.06, { gain: 0.06, endFrequency: 380 }); tone(390, 0.08, { gain: 0.035, delay: 0.06 }); },
+    paletteClose: () => { tone(380, 0.06, { gain: 0.05, endFrequency: 230 }); },
+    timerStart: () => { tone(440, 0.06, { gain: 0.05 }); tone(660, 0.09, { gain: 0.04, delay: 0.055 }); },
+    timer5: () => { tone(520, 0.09, { gain: 0.055 }); },
+    timer1: () => { tone(620, 0.06, { gain: 0.065 }); tone(620, 0.06, { gain: 0.065, delay: 0.12 }); },
+    expired: () => { tone(260, 0.18, { gain: 0.07, type: 'square', endFrequency: 190 }); tone(210, 0.22, { gain: 0.05, type: 'triangle', delay: 0.14 }); },
+    submitSuccess: () => { tone(523.25, 0.14, { gain: 0.08, type: 'sine' }); tone(659.25, 0.16, { gain: 0.07, type: 'sine', delay: 0.08 }); tone(784, 0.18, { gain: 0.055, type: 'sine', delay: 0.16 }); },
+    excellent: () => { tone(523, 0.14, { gain: 0.07 }); tone(659, 0.14, { gain: 0.07, delay: 0.08 }); tone(880, 0.22, { gain: 0.06, delay: 0.16 }); },
+    good: () => { tone(440, 0.11, { gain: 0.06 }); tone(554, 0.16, { gain: 0.055, delay: 0.07 }); },
+    average: () => { tone(392, 0.15, { gain: 0.05, type: 'triangle', endFrequency: 330 }); },
+    poor: () => { tone(260, 0.3, { gain: 0.065, type: 'triangle', endFrequency: 220 }); tone(196, 0.42, { gain: 0.055, type: 'square', delay: 0.28, endFrequency: 175 }); },
+    error: () => { tone(190, 0.16, { gain: 0.07, type: 'square', endFrequency: 150 }); },
+    search: () => { tone(520, 0.04, { gain: 0.035, endFrequency: 620 }); },
+    filter: () => { tone(460, 0.045, { gain: 0.04, type: 'square' }); },
+    save: () => { tone(590, 0.08, { gain: 0.05 }); tone(740, 0.1, { gain: 0.04, delay: 0.05 }); },
+    bookmark: () => { tone(660, 0.06, { gain: 0.055, endFrequency: 820 }); },
+    removeBookmark: () => { tone(700, 0.06, { gain: 0.045, endFrequency: 430 }); },
+    cds: () => { tone(180, 0.09, { gain: 0.055, type: 'square', endFrequency: 150 }); tone(280, 0.07, { gain: 0.035, delay: 0.08 }); },
+    capf: () => { tone(150, 0.12, { gain: 0.075, type: 'square', endFrequency: 130 }); },
+    coastGuard: () => { tone(330, 0.09, { gain: 0.05, endFrequency: 440 }); tone(520, 0.06, { gain: 0.03, delay: 0.07 }); },
+    ssc: () => { noise(0.025, 0.022, 1900); tone(550, 0.05, { gain: 0.045, type: 'square' }); },
+    banking: () => { tone(620, 0.07, { gain: 0.05, type: 'sine', endFrequency: 780 }); },
+    ibpsSo: () => { tone(480, 0.07, { gain: 0.055, type: 'triangle', endFrequency: 680 }); },
+    sbiSo: () => { tone(600, 0.07, { gain: 0.06, type: 'sine', endFrequency: 840 }); tone(840, 0.08, { gain: 0.035, delay: 0.06 }); },
+    railway: () => { tone(210, 0.12, { gain: 0.06, type: 'sawtooth', endFrequency: 175 }); noise(0.04, 0.014, 800); },
+    upPolice: () => { tone(175, 0.11, { gain: 0.075, type: 'square', endFrequency: 145 }); }
+  };
+
+  function playSound(name, priority = 'normal') {
+    if (!soundEnabled) return;
+    ensureSoundContext();
+    const profile = soundProfiles[name] || soundProfiles.click;
+    try { profile(); } catch (error) { console.warn('Sound effect skipped:', error); }
+  }
+
+  function stopScrollSound() {
+    if (!scrollNode) return;
+    try { scrollNode.stop(); } catch (_) {}
+    scrollNode = null;
+  }
+
+  function startScrollSound(intensity = 1) {
+    if (!soundEnabled) return;
+    const ctx = ensureSoundContext();
+    if (!ctx || !masterGain) return;
+    if (scrollNode) return;
+    const length = Math.floor(ctx.sampleRate * 0.12);
+    const buffer = ctx.createBuffer(1, length, ctx.sampleRate);
+    const data = buffer.getChannelData(0);
+    for (let i = 0; i < length; i++) data[i] = (Math.random() * 2 - 1) * (1 - i / length);
+    const source = ctx.createBufferSource();
+    const filter = ctx.createBiquadFilter();
+    const gain = ctx.createGain();
+    filter.type = 'bandpass';
+    filter.frequency.value = 700 + intensity * 300;
+    gain.gain.value = Math.min(0.018, 0.006 + intensity * 0.004);
+    source.buffer = buffer;
+    source.loop = true;
+    source.connect(filter);
+    filter.connect(gain);
+    gain.connect(masterGain);
+    source.start();
+    scrollNode = source;
+  }
+
+  function setupScrollSound() {
+    let lastY = window.scrollY;
+    let lastScrollAt = 0;
+    const handleScroll = () => {
+      const now = performance.now();
+      const distance = Math.abs(window.scrollY - lastY);
+      lastY = window.scrollY;
+      if (now - lastScrollAt < 90) return;
+      lastScrollAt = now;
+      startScrollSound(Math.min(2, distance / 18));
+      window.clearTimeout(scrollStopTimer);
+      scrollStopTimer = window.setTimeout(stopScrollSound, 110);
+    };
+    window.addEventListener('scroll', handleScroll, { passive: true });
+  }
+
+  function examIdentity(title = '', id = '') {
+    const text = `${title} ${id}`.toLowerCase();
+    if (text.includes('cds')) return 'cds';
+    if (text.includes('capf')) return 'capf';
+    if (text.includes('coast guard')) return 'coastGuard';
+    if (text.includes('ssc cgl') || text.includes('cgl')) return 'ssc';
+    if (text.includes('ssc chsl') || text.includes('chsl')) return 'ssc';
+    if (text.includes('sbi') && text.includes('so')) return 'sbiSo';
+    if (text.includes('ibps') && text.includes('so')) return 'ibpsSo';
+    if (text.includes('bank') || text.includes('ibps') || text.includes('sbi')) return 'banking';
+    if (text.includes('railway') || text.includes('rrb') || text.includes('alp')) return 'railway';
+    if (text.includes('up police') || text.includes('police')) return 'upPolice';
+    return null;
+  }
+
+  function setupGlobalSoundUI() {
+    const navigation = document.querySelector('.topbar-actions, .test-topbar');
+    if (!navigation) return;
+
+    if (!document.getElementById('sound-settings')) {
+      const panel = document.createElement('div');
+      panel.id = 'sound-settings';
+      panel.className = 'sound-settings';
+      panel.setAttribute('aria-label', 'Sound settings');
+      panel.innerHTML = '<button type="button" id="sound-toggle" aria-label="Turn sound off" title="Sound"></button><input type="range" id="sound-volume" min="0" max="100" step="1" aria-label="Master sound volume"><button type="button" id="sound-preview" aria-label="Preview sound" title="Preview">♪</button>';
+      document.body.appendChild(panel);
+      const toggle = panel.querySelector('#sound-toggle');
+      const volume = panel.querySelector('#sound-volume');
+      const preview = panel.querySelector('#sound-preview');
+      const sync = () => {
+        toggle.textContent = soundEnabled ? '🔊' : '🔇';
+        toggle.setAttribute('aria-label', soundEnabled ? 'Turn sound off' : 'Turn sound on');
+        volume.value = String(Math.round(masterVolume * 100));
+      };
+      toggle.addEventListener('click', () => {
+        soundEnabled = !soundEnabled;
+        localStorage.setItem(SOUND_ENABLED_KEY, String(soundEnabled));
+        if (soundEnabled) ensureSoundContext();
+        else stopScrollSound();
+        sync();
+      });
+      volume.addEventListener('input', () => {
+        masterVolume = Number(volume.value) / 100;
+        localStorage.setItem(SOUND_VOLUME_KEY, String(masterVolume));
+        if (masterGain) masterGain.gain.setTargetAtTime(masterVolume, soundContext.currentTime, 0.01);
+      });
+      preview.addEventListener('click', () => { ensureSoundContext(); playSound('submitSuccess'); });
+      sync();
+    }
+
+    const panel = document.getElementById('sound-settings');
+    const revisionLink = navigation.querySelector('#revision-link, a[href="revision.html"]');
+    const themeToggle = navigation.querySelector('#theme-toggle');
+    if (revisionLink) revisionLink.insertAdjacentElement('afterend', panel);
+    else if (themeToggle) navigation.insertBefore(panel, themeToggle);
+    else navigation.appendChild(panel);
+
+    const header = navigation.closest('.topbar, .test-topbar');
+    header?.classList.add(navigation.classList.contains('test-topbar') ? 'test-topbar-with-sound' : 'topbar-with-sound');
+  }
+
+  function setupGlobalSoundListeners() {
+    document.addEventListener('pointerdown', ensureSoundContext, { passive: true, once: false });
+    document.addEventListener('keydown', ensureSoundContext, { once: false });
+    let searchSoundTimer = null;
+    document.addEventListener('input', (event) => {
+      if (!soundEnabled) return;
+      const target = event.target;
+      if (!target.matches('input[type="search"], input[aria-label*="search" i]')) return;
+      window.clearTimeout(searchSoundTimer);
+      searchSoundTimer = window.setTimeout(() => playSound('search'), 280);
+    }, true);
+    document.addEventListener('click', (event) => {
+      if (!soundEnabled) return;
+      const target = event.target.closest('button, a, select, input');
+      if (!target || target.id === 'sound-toggle' || target.id === 'sound-preview') return;
+      if (target.closest('#test-main, #palette-sidebar, #submit-modal, .sticky-nav-bottom, .section-tabs')) return;
+      const text = `${target.textContent || ''} ${target.getAttribute('aria-label') || ''}`.toLowerCase();
+      const href = target.getAttribute('href') || '';
+      if (target.matches('#theme-toggle')) playSound('change');
+      else if (target.matches('#palette-toggle-btn, #palette-open-btn, #btn-palette-open')) playSound('paletteOpen');
+      else if (target.matches('#palette-close-btn, #palette-overlay')) playSound('paletteClose');
+      else if (href.includes('revision.html')) playSound('revisionOpen');
+      else if (href.includes('contact.html')) playSound('modalOpen');
+      else if (href.includes('test.html')) playSound(text.includes('resume') ? 'paperOpen' : 'paperStart');
+      else if (target.tagName === 'SELECT') playSound('filter');
+      else if (text.includes('mark') || text.includes('review')) playSound('mark');
+      else if (text.includes('reset')) playSound('reset');
+      else if (text.includes('back') || text.includes('previous') || text.includes('prev')) playSound('back');
+      else if (text.includes('next')) playSound('next');
+      else if (text.includes('submit')) playSound('navigation');
+      else if (href.includes('subject.html') || target.classList.contains('subject-card')) {
+        const identity = examIdentity(target.textContent || '', href);
+        playSound(identity || 'navigation');
+      } else playSound('click');
+    }, true);
+    document.addEventListener('change', (event) => {
+      if (event.target.matches('select')) playSound('filter');
+    }, true);
+  }
+
+  function playResultSound(percentage) {
+    if (percentage >= 75) playSound('excellent');
+    else if (percentage >= 60) playSound('good');
+    else if (percentage >= 50) playSound('average');
+    else playSound('poor');
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    setupGlobalSoundUI();
+    setupGlobalSoundListeners();
+    setupScrollSound();
+  });
+
   function getLanguageMode() {
     const saved = localStorage.getItem(LANGUAGE_MODE_KEY);
     return LANGUAGE_MODES.includes(saved) ? saved : 'both';
@@ -1001,6 +1281,23 @@
     showToast,
     // Theme
     initTheme, toggleTheme, getTheme,
+    // Sound
+    Sound: {
+      play: playSound,
+      ensureContext: ensureSoundContext,
+      setEnabled(value) {
+        soundEnabled = Boolean(value);
+        localStorage.setItem(SOUND_ENABLED_KEY, String(soundEnabled));
+        if (soundEnabled) ensureSoundContext();
+        else stopScrollSound();
+      },
+      setVolume(value) {
+        masterVolume = Math.max(0, Math.min(1, Number(value)));
+        localStorage.setItem(SOUND_VOLUME_KEY, String(masterVolume));
+        if (masterGain && soundContext) masterGain.gain.setTargetAtTime(masterVolume, soundContext.currentTime, 0.01);
+      },
+      playResult: playResultSound,
+    },
     LANGUAGE_MODE_EVENT,
     // URL
     getParam,

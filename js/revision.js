@@ -151,6 +151,7 @@
       const res = await fetch('data/revision/revision-index.json');
       if (!res.ok) throw new Error('Could not load revision index');
       revisionIndex = await res.json();
+      App.Sound?.play('revisionOpen');
       renderSidebar();
       setupSearch();
 
@@ -314,7 +315,9 @@
   }
 
   async function loadModule(modId) {
+    const isSwitch = activeModuleId !== null && activeModuleId !== modId;
     activeModuleId = modId;
+    if (isSwitch) App.Sound?.play('pageTurn');
     const mod = revisionIndex.modules.find(m => m.id === modId);
     if (!mod) return;
 

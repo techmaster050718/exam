@@ -35,6 +35,8 @@
   let renderedQuestionIndex = null;
   let currentIdx   = 0;
   let isSubmitted  = false;
+  let timerFiveMinuteWarningPlayed = false;
+  let timerOneMinuteWarningPlayed = false;
 
   /* ── Boot ───────────────────────────────────────────────── */
   document.addEventListener('DOMContentLoaded', async () => {
@@ -150,6 +152,7 @@
 
       buildUI();
       startTimer();
+      App.Sound?.play('timerStart');
       renderQuestion(currentIdx);
       renderPalette();
       updateCounters();
@@ -278,8 +281,19 @@
     el.setAttribute('aria-label', 'Time remaining: ' + text);
 
     el.classList.remove('warning', 'danger');
-    if (remaining <= 60)   el.classList.add('danger');
-    else if (remaining <= 300) el.classList.add('warning');
+    if (remaining <= 60) {
+      el.classList.add('danger');
+      if (!timerOneMinuteWarningPlayed) {
+        timerOneMinuteWarningPlayed = true;
+        App.Sound?.play('timer1', 'high');
+      }
+    } else if (remaining <= 300) {
+      el.classList.add('warning');
+      if (!timerFiveMinuteWarningPlayed) {
+        timerFiveMinuteWarningPlayed = true;
+        App.Sound?.play('timer5', 'high');
+      }
+    }
   }
 
   function isTimedMathQuestion(question) {
@@ -571,6 +585,7 @@
           delete state.answers[String(idx)];
         }
         saveState();
+        App.Sound?.play('change');
         updatePaletteBtn(idx);
         updateCounters();
       });
@@ -655,6 +670,7 @@
   function selectOption(optIdx) {
     if (isSubmitted || isQuestionExpired(currentIdx)) return;
     const rawPrev = state.answers[currentIdx] ?? state.answers[String(currentIdx)];
+    const hadAnswer = rawPrev !== undefined && rawPrev !== null && rawPrev !== '';
     if (questions[currentIdx].type === 'MSQ') {
       const selected = Array.isArray(rawPrev) ? rawPrev.map(Number) : [];
       const updated = selected.includes(optIdx)
@@ -666,6 +682,7 @@
         delete state.answers[String(currentIdx)];
       }
       saveState();
+      App.Sound?.play(hadAnswer ? 'change' : 'answer');
       renderQuestion(currentIdx);
       updatePaletteBtn(currentIdx);
       updateCounters();
@@ -677,8 +694,10 @@
       // Deselect (unattempt)
       delete state.answers[currentIdx];
       delete state.answers[String(currentIdx)];
+      App.Sound?.play('unmark');
     } else {
       state.answers[currentIdx] = optIdx;
+      App.Sound?.play(prev === null ? 'answer' : 'change');
     }
 
     saveState();
@@ -689,6 +708,7 @@
 
   function clearSelection() {
     if (isSubmitted || isQuestionExpired(currentIdx)) return;
+    App.Sound?.play('reset');
     delete state.answers[currentIdx];
     delete state.answers[String(currentIdx)];
     saveState();
@@ -704,8 +724,10 @@
     const pos = marked.indexOf(currentIdx);
     if (pos === -1) {
       marked.push(currentIdx);
+      App.Sound?.play('mark');
     } else {
       marked.splice(pos, 1);
+      App.Sound?.play('unmark');
     }
     state.marked = marked;
     saveState();
@@ -718,16 +740,18 @@
   function navigate(delta) {
     const next = currentIdx + delta;
     if (next >= 0 && next < questions.length) {
+      App.Sound?.play(delta > 0 ? 'next' : 'previous');
       renderQuestion(next);
     }
   }
 
   function jumpToSection(sectionIndex) {
     const q = questions.find((q) => q.sectionIndex === sectionIndex);
-    if (q) { renderQuestion(q.globalIndex); closePalette(); }
+    if (q) { App.Sound?.play('navigation'); renderQuestion(q.globalIndex); closePalette(); }
   }
 
   function jumpToQuestion(idx) {
+    App.Sound?.play('navigation');
     renderQuestion(idx);
     closePalette();
   }
@@ -815,15 +839,18 @@
     App.qs('#modal-stat-marked').textContent     = marked;
 
     App.qs('#submit-modal').classList.add('show');
+    App.Sound?.play('modalOpen');
     App.qs('#modal-confirm').focus();
   }
 
   function closeSubmitModal() {
     App.qs('#submit-modal').classList.remove('show');
+    App.Sound?.play('modalClose');
   }
 
   function autoSubmit() {
     if (isSubmitted || autoSubmitTimeoutID !== null) return;
+    App.Sound?.play('expired', 'high');
     App.showToast('⏰ Time is up! Submitting your paper…', 'error', 3000);
     autoSubmitTimeoutID = window.setTimeout(() => {
       autoSubmitTimeoutID = null;
@@ -887,6 +914,7 @@
     };
 
     App.savePaperState(paperStateKey, finalState);
+    App.Sound?.play('submitSuccess', 'high');
     App.showToast('✅ Paper submitted! Redirecting…', 'success');
     setTimeout(() => {
       const practiceQuery = oirPracticeParams?.toString();
@@ -922,11 +950,13 @@
     App.qs('#palette-sidebar').classList.add('open');
     App.qs('#palette-overlay').classList.add('show');
     document.body.style.overflow = 'hidden';
+    App.Sound?.play('paletteOpen');
   }
 
   function closePalette() {
     App.qs('#palette-sidebar').classList.remove('open');
     App.qs('#palette-overlay').classList.remove('show');
     document.body.style.overflow = '';
+    App.Sound?.play('paletteClose');
   }
 })();

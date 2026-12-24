@@ -79,6 +79,7 @@
       const nextP = papers.find((p) => p.file && paperSubject(p) === subjectId && p.id !== paperId && App.getPaperState(p.id)?.status !== 'submitted') || null;
 
       render(root, nextP, papers);
+      App.Sound?.playResult(Number(state.percentage) || 0);
       window.addEventListener(App.LANGUAGE_MODE_EVENT, () => render(root, nextP, papers));
       const questionParam = App.getParam('question');
       const questionIndex = questionParam === null ? NaN : Number(questionParam);

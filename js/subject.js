@@ -615,6 +615,25 @@
           ? '↩ Resume'
           : p.exam === 'GATE CSE' ? 'Attempt Interactive Test' : '▶ Start')
     );
+    actions.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        const identity = (() => {
+          const text = `${p.title || ''} ${p.exam || ''} ${p.subject || ''}`.toLowerCase();
+          if (text.includes('cds')) return 'cds';
+          if (text.includes('capf')) return 'capf';
+          if (text.includes('coast guard')) return 'coastGuard';
+          if (text.includes('ssc cgl') || text.includes('cgl')) return 'ssc';
+          if (text.includes('ssc chsl') || text.includes('chsl')) return 'ssc';
+          if (text.includes('sbi') && text.includes('so')) return 'sbiSo';
+          if (text.includes('ibps') && text.includes('so')) return 'ibpsSo';
+          if (text.includes('bank') || text.includes('ibps') || text.includes('sbi')) return 'banking';
+          if (text.includes('railway') || text.includes('rrb') || text.includes('alp')) return 'railway';
+          if (text.includes('up police') || text.includes('police')) return 'upPolice';
+          return 'paperStart';
+        })();
+        App.Sound?.play(state?.status === 'submitted' ? 'navigation' : identity);
+      });
+    });
     if (p.patternUrl && p.syllabusUrl) {
       actions.append(
         App.el('a', { className: 'btn btn-secondary', href: p.patternUrl, target: '_blank', rel: 'noopener noreferrer' }, 'Official Pattern'),
