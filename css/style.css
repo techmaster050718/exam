@@ -747,6 +747,122 @@ img, svg { max-width: 100%; display: block; }
 .page-footer, .test-footer { padding: var(--space-lg); text-align: center; color: var(--text-secondary); font-size: var(--text-sm); }
 .test-footer { padding-bottom: 96px; }
 
+/* Premium signature footer */
+.signature-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-md);
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  min-height: 48px;
+  margin-top: var(--space-lg);
+  padding: 10px clamp(10px, 2vw, 24px);
+  overflow: hidden;
+  border-top: 1px solid rgba(200, 157, 83, 0.48);
+  border-bottom: 1px solid rgba(200, 157, 83, 0.16);
+  background:
+    linear-gradient(90deg, rgba(184, 134, 54, 0.07), transparent 22%, transparent 78%, rgba(184, 134, 54, 0.07)),
+    linear-gradient(110deg, #10110e, #1a1812 48%, #11120f);
+  color: #ead9b5;
+}
+.signature-footer.test-footer { padding-bottom: 96px; }
+.signature-marquee {
+  flex: 1 1 0;
+  min-width: 0;
+  overflow: hidden;
+  overflow: clip;
+  white-space: nowrap;
+}
+.signature-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: signature-marquee-scroll 46s linear infinite;
+  will-change: transform;
+}
+.signature-marquee-group {
+  display: flex;
+  flex: none;
+  align-items: center;
+  width: max-content;
+  padding-right: 42px;
+}
+.signature-marquee-message {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  padding: 0 21px;
+  color: #e9d29d;
+  background: linear-gradient(105deg, #9e6d32 0%, #e8cf96 26%, #fff3d4 48%, #bc8a45 72%, #f0dda9 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: "Bodoni 72", Didot, "Times New Roman", Georgia, serif;
+  font-size: clamp(0.8rem, 1.18vw, 0.98rem);
+  font-weight: 600;
+  letter-spacing: 0.15em;
+  line-height: 1.35;
+  text-shadow: 0 0 16px rgba(226, 190, 119, 0.12);
+}
+.signature-marquee-message:not(:last-child)::after {
+  content: "◆";
+  margin-left: 42px;
+  color: #b89357;
+  font-size: 0.55em;
+  -webkit-text-fill-color: #b89357;
+}
+.home-footer.signature-footer {
+  position: fixed;
+  inset-inline: 0;
+  bottom: 0;
+  z-index: 80;
+  width: 100%;
+  margin-top: 0;
+  padding-bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+  justify-content: space-between;
+}
+.has-fixed-signature-footer #app { padding-bottom: var(--home-signature-footer-space, 0px); }
+.home-footer.signature-footer .signature-marquee { flex-basis: 700px; }
+.signature-footer-actions { display: flex; flex: none; align-items: center; gap: var(--space-sm); }
+.signature-contact-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding-inline: 10px;
+  border: 1px solid rgba(236, 207, 151, 0.68);
+  background: linear-gradient(135deg, #f0dfb8 0%, #c39b5d 54%, #a8793e 100%);
+  box-shadow: 0 2px 10px rgba(193, 148, 79, 0.2);
+  color: #281d10;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.035em;
+  text-decoration: none;
+}
+.signature-contact-btn:hover {
+  background: linear-gradient(135deg, #f7e9c9 0%, #d2ae73 54%, #b6874e 100%);
+  color: #21170d;
+  box-shadow: 0 4px 14px rgba(193, 148, 79, 0.3);
+}
+@keyframes signature-marquee-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@media (max-width: 560px) {
+  .home-footer.signature-footer .signature-marquee { flex-basis: 100%; }
+  .home-footer.signature-footer .signature-footer-actions { margin-inline: auto; }
+}
+@media (max-width: 360px) {
+  .signature-contact-btn { gap: 3px; padding-inline: 6px; font-size: 0.55rem; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .signature-marquee-track { animation: none; transform: none; }
+  .signature-marquee-group:not(:first-child) { display: none; }
+  .signature-marquee-message:not(:first-child) { display: none; }
+  .signature-marquee-group:first-child { width: 100%; justify-content: center; padding-right: 0; }
+}
+
 /* Subject navigation and subject cards */
 .subjects-grid { display: grid; grid-template-columns: 1fr; gap: var(--space-lg); margin-bottom: var(--space-xl); }
 @media (min-width: 640px) { .subjects-grid { grid-template-columns: repeat(2, 1fr); } }

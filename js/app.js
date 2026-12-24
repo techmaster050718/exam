@@ -40,6 +40,54 @@
   const LANGUAGE_MODE_KEY = 'ibps_mocktest_language_mode';
   const LANGUAGE_MODE_EVENT = 'app:language-mode-change';
   const LANGUAGE_MODES = ['hi', 'en', 'both'];
+  const SIGNATURE_TEXT = 'OWNED AND MANAGED BY ABHAY OJHA';
+
+  function createSignatureMarquee() {
+    const marquee = document.createElement('div');
+    marquee.className = 'signature-marquee';
+    marquee.setAttribute('aria-hidden', 'true');
+
+    const track = document.createElement('div');
+    track.className = 'signature-marquee-track';
+    for (let groupIndex = 0; groupIndex < 2; groupIndex++) {
+      const group = document.createElement('div');
+      group.className = 'signature-marquee-group';
+      for (let messageIndex = 0; messageIndex < 6; messageIndex++) {
+        const message = document.createElement('span');
+        message.className = 'signature-marquee-message';
+        message.textContent = SIGNATURE_TEXT;
+        group.appendChild(message);
+      }
+      track.appendChild(group);
+    }
+    marquee.appendChild(track);
+    return marquee;
+  }
+
+  function setSignatureFooter(footer, preservedChildren = []) {
+    footer.removeAttribute('style');
+    footer.classList.add('signature-footer');
+    footer.setAttribute('aria-label', SIGNATURE_TEXT);
+    footer.replaceChildren(createSignatureMarquee(), ...preservedChildren);
+    if (footer.classList.contains('home-footer')) {
+      document.body.classList.add('has-fixed-signature-footer');
+      const reserveFooterSpace = () => {
+        document.documentElement.style.setProperty(
+          '--home-signature-footer-space',
+          `${footer.getBoundingClientRect().height}px`
+        );
+      };
+      new ResizeObserver(reserveFooterSpace).observe(footer);
+      requestAnimationFrame(reserveFooterSpace);
+    }
+  }
+
+  document.querySelectorAll('[data-site-footer]').forEach((footer) => setSignatureFooter(footer));
+  if (!document.querySelector('[data-site-footer]') && !document.querySelector('#app')) {
+    const footer = document.createElement('footer');
+    setSignatureFooter(footer);
+    document.body.appendChild(footer);
+  }
 
   /* ── Storage Helpers ────────────────────────────────────── */
   function loadStore() {
@@ -109,7 +157,6 @@
     const site = await loadSite();
     document.querySelectorAll('[data-site-name]').forEach((el) => { el.textContent = site.name; });
     document.querySelectorAll('[data-site-tagline]').forEach((el) => { el.textContent = site.tagline; });
-    document.querySelectorAll('[data-site-footer]').forEach((el) => { el.textContent = site.footer; });
     const prefix = document.body.dataset.pageTitle;
     document.title = prefix ? `${prefix} – ${site.name}` : site.name;
     return site;
@@ -948,6 +995,7 @@
     renderText, renderBilingualText, getLanguageMode, initLanguageMode,
     // DOM
     qs, qsa, el, showError, showLoading,
+    setSignatureFooter,
     finishStartup,
     // Toast
     showToast,

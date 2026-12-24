@@ -23,7 +23,7 @@
     root.appendChild(summary([[`${overall.completed}/${overall.total}`, 'Papers completed'], [overall.completed ? `${overall.avg}%` : '—', 'Average score'], [overall.bestPaper ? `${overall.bestPaper.pct}%` : '—', 'Best score'], [overall.bestPaper ? overall.bestPaper.title : '—', 'Best paper']]));
     root.appendChild(App.el('div', { className: 'section-header' }, App.el('h2', { className: 'section-title' }, 'Choose a subject'), App.el('span', { className: 'text-muted' }, `${subjects.length} subjects`)));
     const grid = App.el('div', { className: 'subjects-grid' }); subjects.forEach((s) => grid.appendChild(subjectCard(s, papers.filter((p) => App.subjectIdFor(p, subjects) === s.id)))); root.appendChild(grid);
-    root.appendChild(footer(site.footer));
+    root.appendChild(footer());
   }
   function summary(stats) { const wrap = App.el('div', { className: 'summary-strip glass' }); stats.forEach(([v, l]) => wrap.appendChild(App.el('div', { className: 'summary-stat' }, App.el('span', { className: 'summary-stat-value' }, v), App.el('span', { className: 'summary-stat-label' }, l)))); return wrap; }
   function subjectCard(s, papers) {
@@ -46,7 +46,7 @@
     );
     return card;
   }
-  function footer(message) {
+  function footer() {
     const f = App.el('footer', { className: 'home-footer' });
     const reset = App.el('button', { className: 'btn btn-danger btn-sm reset-data-btn' }, '🗑 Reset All Data');
     reset.onclick = () => {
@@ -55,7 +55,13 @@
         location.reload();
       }
     };
-    f.append(App.el('p', { className: 'footer-message' }, message), reset);
+    const contact = App.el('a', {
+      className: 'btn btn-sm signature-contact-btn',
+      href: 'contact.html',
+      'aria-label': 'Contact Developer',
+    }, App.el('span', { 'aria-hidden': 'true' }, '✉'), 'CONTACT DEVELOPER');
+    const actions = App.el('div', { className: 'signature-footer-actions' }, reset, contact);
+    App.setSignatureFooter(f, [actions]);
     return f;
   }
 })();
