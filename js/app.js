@@ -939,7 +939,7 @@
     loadStore, saveStore, getPaperState, savePaperState, clearPaperState,
     resetAll,
     // Data
-    loadPapersList, loadPaper, loadSubjects, loadSite, loadAnswerKey, mergeAnswerKey, applyBranding, normaliseSubjects, subjectIdFor, flattenQuestions, filterQuestionSections, getPracticeStateKey, renderOirVisual, getQuestionSearchText, questionVisibilityKey, filterGeneralQuestionPool,
+    loadPapersList, loadPaper, loadSubjects, loadSite, loadAnswerKey, mergeAnswerKey, fetchJSON, applyBranding, normaliseSubjects, subjectIdFor, flattenQuestions, filterQuestionSections, getPracticeStateKey, renderOirVisual, getQuestionSearchText, questionVisibilityKey, filterGeneralQuestionPool,
     // Scoring
     computeScore, computeSectionStats, isAnswerCorrect,
     // Time
