@@ -1,0 +1,34 @@
+#!/usr/bin/env node
+const fs = require('fs'); const path = require('path');
+const sources = {
+  mpc: 'https://rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=64220',
+  erupee: 'https://rbi.org.in/SCRIPTs/FAQDisplay.aspx?Id=169',
+  payments: 'https://rbi.org.in/scripts/BS_ViewMasterDirections.aspx',
+  trade: 'https://www.commerce.gov.in/files/2026-12/PIB%20Release_14.12.2026.pdf',
+  cpi: 'https://mospi.gov.in/uploads/latestreleasesfiles/1797245162241-Press%20Release%20of%20CPI%20for%20November%202026.pdf',
+  sebi: 'https://www.sebi.gov.in/web/?file=https%3A%2F%2Fwww.sebi.gov.in%2Fsebi_data%2Fattachdocs%2Fdec-2026%2F1797592530615.pdf',
+};
+const opts = ['1 only', '2 only', 'Both 1 and 2', 'Neither 1 nor 2'];
+function statement(id, topic, subtopic, a, b, answer, explanation, source_url) { return { id, type:'MCQ', q:`Consider the following statements regarding <strong>${subtopic}</strong>:<br>1. ${a}<br>2. ${b}<br><br>Which of the statements given above is/are correct?`, options:opts, answer:opts.indexOf(answer), explanation, topic, subtopic, difficulty:'MODERATE_TO_DIFFICULT', examTags:['CDS','CAPF AC','SSC CGL','IBPS SO','SBI SO'], sourceType:'PRIMARY_SOURCE_VERIFIED', source_name:'RBI / Government of India / SEBI', source_url, event_date:'2026', verification_date:'2026-12-24' }; }
+const banking = [
+  ['Monetary Policy','December 2026 MPC','The MPC raised the policy repo rate by 50 basis points to 6.00% in December 2026.','The MPC retained the stance of calibrated tightening.','Both 1 and 2','RBI’s December resolution records both the 50-basis-point increase and the retained calibrated-tightening stance.',sources.mpc],
+  ['Monetary Policy','Policy corridor','After the December 2026 decision, the Standing Deposit Facility rate was 5.75%.','The MSF rate and Bank Rate were 6.25%.','Both 1 and 2','The RBI resolution sets the SDF at 5.75% and both MSF and Bank Rate at 6.25%.',sources.mpc],
+  ['Monetary Policy','MPC meeting','The 64th MPC meeting was held from 2 to 4 December 2026.','The next MPC meeting was scheduled for 3 to 5 February 2027.','Both 1 and 2','Both meeting windows are stated in the RBI resolution.',sources.mpc],
+  ['Digital Banking','Digital Rupee','e₹ is India’s CBDC and is issued by RBI in digital form.','e₹ is at par with physical currency and is legal tender.','Both 1 and 2','RBI describes e₹ as central-bank digital currency, at par with cash and legal tender.',sources.erupee],
+  ['Digital Banking','CBDC use','e₹ can be used through wallets for P2P and P2M transactions.','RBI’s October 2026 FAQ said both retail and wholesale e₹ usage were in pilot.','Both 1 and 2','The FAQ explicitly supports both propositions.',sources.erupee],
+  ['Digital Banking','RBI directions','RBI listed Digital Payments–Customer Protection Directions, 2026 among its master directions.','RBI’s payment-system directions are issued by SEBI.','1 only','RBI lists the directions; SEBI is a securities-market regulator, not the issuer of RBI directions.',sources.payments],
+  ['Financial Markets','SEBI regulation','SEBI’s Common Advertisement Code circular of 18 December 2026 covers specified SEBI-regulated entities.','The circular includes mutual funds and asset management companies among the named entities.','Both 1 and 2','The SEBI circular names these entities and consolidates advertising frameworks.',sources.sebi],
+  ['Banking Soundness','RBI policy rationale','The December 2026 MPC resolution identified elevated inflation expectations as an upside risk.','It projected real GDP growth for FY 2026–27 at 7.5%.','Both 1 and 2','RBI’s resolution gives both the risk assessment and the revised growth projection.',sources.mpc],
+];
+const economics = [
+  ['Inflation','CPI, November 2026','All-India headline CPI inflation for November 2026 was reported as 6.17% year-on-year.','The November 2026 CPI figure was marked provisional.','Both 1 and 2','MoSPI’s November CPI release reports 6.17% year-on-year inflation and labels it provisional.',sources.cpi],
+  ['External Trade','November 2026 trade','Combined merchandise and services exports in November 2026 were estimated at US$79.48 billion.','Combined imports were estimated at US$113.02 billion.','Both 1 and 2','The Department of Commerce release provides both estimates.',sources.trade],
+  ['External Trade','April–November 2026–27 merchandise exports','Cumulative merchandise exports were US$350.85 billion.','This was reported as 20.47% growth over April–November 2025–26.','Both 1 and 2','Both the value and comparison are in the Commerce Ministry release.',sources.trade],
+  ['External Trade','Trade composition','Petroleum products and electronic goods were among the stated drivers of merchandise-export growth in November 2026.','The release described gold as a merchandise-export driver in that list.','1 only','The official list includes petroleum products and electronics; it does not list gold as an export-growth driver.',sources.trade],
+  ['Growth and Monetary Policy','RBI forecast','RBI’s December 2026 resolution revised FY 2026–27 growth to 7.5%.','The resolution said the October projection had been 7.1%.','Both 1 and 2','The resolution describes a 40-basis-point upward revision from 7.1% to 7.5%.',sources.mpc],
+  ['Monetary Transmission','Policy rates','A 50-basis-point increase is equal to 0.50 percentage points.','The December 2026 policy action raised the repo rate from 5.50% to 6.00%.','Both 1 and 2','One basis point is one-hundredth of a percentage point; the RBI decision moved the rate by 50 bps.',sources.mpc],
+  ['Trade Data','Reference periods','The April–November merchandise-export figure is a cumulative financial-year-to-date measure.','It should be treated as identical to a calendar-year total.','1 only','The official release identifies the April–November FY 2026–27 period; it is not a calendar-year total.',sources.trade],
+  ['Inflation concepts','CPI release','CPI tracks retail-price changes for household consumption.','A CPI reading labelled provisional should be presented as a final revised figure without qualification.','1 only','MoSPI describes CPI as a retail-price indicator and labels the November figure provisional.',sources.cpi],
+];
+function build(rows, id, title, file) { const qs=rows.map((r,i)=>statement(`${id}-${String(i+1).padStart(3,'0')}`,...r)); const sections=[...new Set(qs.map(q=>q.topic))].map(name=>({name,questions:qs.filter(q=>q.topic===name)})); fs.writeFileSync(path.join('data',file),JSON.stringify({id,title,sourceType:'PRIMARY_SOURCE_VERIFIED',sections},null,2)+'\n'); return qs.length; }
+console.log(`Built ${build(banking,'banking-finance-2026','Banking & Financial Awareness — Verified to 24 Dec 2026','banking-financial-awareness-2026.json')} banking and ${build(economics,'economics-update-2026','Economics — Verified 2026 Update','economics-2026-update.json')} economics questions.`);

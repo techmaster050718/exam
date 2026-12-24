@@ -1,5 +1,37 @@
 [
   {
+    "id": "banking-financial-awareness-2026",
+    "subject": "banking-financial-awareness",
+    "title": "BANKING & FINANCIAL AWARENESS — Verified 2026",
+    "subtitle": "RBI monetary policy, CBDC, payments and securities-market developments verified to 24 December 2026",
+    "file": "data/banking-financial-awareness-2026.json",
+    "questionCount": 8,
+    "durationMin": 15,
+    "correctMark": 1,
+    "negativeMark": 0.25,
+    "exam": "IBPS SO / SBI SO / CDS / CAPF AC",
+    "paperType": "PRACTICE",
+    "contentMode": "INTERNAL",
+    "source": "RBI and SEBI primary sources",
+    "verificationStatus": "PRIMARY_SOURCE_VERIFIED"
+  },
+  {
+    "id": "economics-2026-update",
+    "subject": "economics-india-world-trade",
+    "title": "ECONOMICS — Verified 2026 Update",
+    "subtitle": "Inflation, monetary policy and external-trade developments through 24 December 2026",
+    "file": "data/economics-2026-update.json",
+    "questionCount": 8,
+    "durationMin": 15,
+    "correctMark": 1,
+    "negativeMark": 0.25,
+    "exam": "UPSC / CDS / CAPF AC / Banking",
+    "paperType": "PRACTICE",
+    "contentMode": "INTERNAL",
+    "source": "RBI, MoSPI and Department of Commerce primary sources",
+    "verificationStatus": "PRIMARY_SOURCE_VERIFIED"
+  },
+  {
     "id": "current-affairs-2026-verified",
     "subject": "general-awareness",
     "title": "CURRENT AFFAIRS & MISCELLANEOUS GK — Verified 2026",

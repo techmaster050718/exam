@@ -1,0 +1,2 @@
+#!/usr/bin/env node
+const fs=require('fs'); for(const f of ['data/banking-financial-awareness-2026.json','data/economics-2026-update.json']) { const x=JSON.parse(fs.readFileSync(f)); const q=x.sections.flatMap(s=>s.questions); if(new Set(q.map(v=>v.id)).size!==q.length||q.some(v=>v.options.length!==4||v.answer<0||v.answer>3||!v.explanation||!v.source_url)) throw Error(`Invalid ${f}`); console.log(`${f}: ${q.length} validated questions`); }
