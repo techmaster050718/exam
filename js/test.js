@@ -70,6 +70,30 @@
         if (timedMode) oirPracticeParams.set('timed', '1');
         paperData = App.filterQuestionSections(paperData, sectionIndex, topicParam);
         if (!paperData.sections.length) throw new Error('No questions match the selected OIR practice filter.');
+      } else if (paperMeta.id === 'master-aptitude-reasoning-science') {
+        const filters = {
+          category: App.getParam('master-category'),
+          topic: App.getParam('master-topic'),
+          difficulty: App.getParam('master-difficulty'),
+          exam: App.getParam('master-exam'),
+          format: App.getParam('master-format'),
+        };
+        timedMode = App.getParam('timed') === '1';
+        paperStateKey = `${paperId}::master::${JSON.stringify(filters)}::${timedMode ? 'timed' : 'practice'}`;
+        paperData = {
+          ...paperData,
+          sections: paperData.sections.map((section) => ({
+            ...section,
+            questions: section.questions.filter((question) =>
+              (!filters.category || (question.category || section.name) === filters.category) &&
+              (!filters.topic || question.topic === filters.topic) &&
+              (!filters.difficulty || question.difficulty === filters.difficulty) &&
+              (!filters.exam || (Array.isArray(question.examTags) && question.examTags.includes(filters.exam))) &&
+              (!filters.format || (question.questionType || question.formatTag) === filters.format)
+            ),
+          })).filter((section) => section.questions.length),
+        };
+        if (!paperData.sections.length) throw new Error('No questions match the selected Master Practice filters.');
       } else {
         paperStateKey = paperId;
       }

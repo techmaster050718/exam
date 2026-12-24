@@ -30,6 +30,7 @@
       if (subject.id === 'full-forms') await renderFullFormsFilters(subject, subjectPapers);
       if (subject.id === 'economics-india-world-trade') await renderEconomicsFilters(subject, subjectPapers);
       if (subject.id === 'geometry') await renderGeometryFilters(subject, subjectPapers);
+      if (subject.id === 'master-aptitude-reasoning-science') await renderMasterPracticeFilters(subjectPapers);
     } catch (err) { App.showError(root, 'Could not load subject', err.message); }
     App.finishStartup();
   }
@@ -98,6 +99,71 @@
     );
     const heading = root.querySelector('.section-header');
     root.insertBefore(browser, heading || null);
+  }
+
+  async function renderMasterPracticeFilters(papers) {
+    const paper = papers.find((item) => item.id === 'master-aptitude-reasoning-science');
+    if (!paper) return;
+    const data = await App.loadPaper(paper.file);
+    const indexedQuestions = App.flattenQuestions(data);
+    const categories = [...new Set(indexedQuestions.map(({ category, sectionName }) => category || sectionName).filter(Boolean))];
+    const topics = [...new Set(indexedQuestions.map(({ topic }) => topic).filter(Boolean))].sort();
+    const difficulties = [...new Set(indexedQuestions.map(({ difficulty }) => difficulty).filter(Boolean))];
+    const exams = [...new Set(indexedQuestions.flatMap(({ examTags }) => Array.isArray(examTags) ? examTags : []))].sort();
+    const formats = [...new Set(indexedQuestions.map(({ questionType, formatTag }) => questionType || formatTag).filter(Boolean))].sort();
+
+    const category = App.el('select', { 'aria-label': 'Filter by category' }, new Option('Category: All', 'all'));
+    categories.forEach((value) => category.add(new Option(value, value)));
+    const topic = App.el('select', { 'aria-label': 'Filter by topic' }, new Option('Topic: All', 'all'));
+    topics.forEach((value) => topic.add(new Option(value, value)));
+    const difficulty = App.el('select', { 'aria-label': 'Filter by difficulty' }, new Option('Difficulty: All', 'all'));
+    difficulties.forEach((value) => difficulty.add(new Option(value, value)));
+    const exam = App.el('select', { 'aria-label': 'Filter by examination' }, new Option('Exam: All', 'all'));
+    exams.forEach((value) => exam.add(new Option(value, value)));
+    const format = App.el('select', { 'aria-label': 'Filter by question format' }, new Option('Format: All', 'all'));
+    formats.forEach((value) => format.add(new Option(value, value)));
+    const search = App.el('input', { type: 'search', placeholder: 'Search master question bank', 'aria-label': 'Search master question bank' });
+    const status = App.el('p', { className: 'bank-search-status', role: 'status' });
+    const action = App.el('a', { className: 'btn btn-primary' }, 'Start selected practice');
+    const actionTimed = App.el('a', { className: 'btn btn-secondary' }, 'Start selected timed practice');
+    const controls = App.el('div', { className: 'full-forms-filters' }, category, topic, difficulty, exam, format, search);
+    const actions = App.el('div', { className: 'oir-practice-actions' }, action, actionTimed);
+
+    const matchesFor = () => indexedQuestions.filter(({ category: questionCategory, sectionName, topic: questionTopic, difficulty: questionDifficulty, examTags, questionType, formatTag }) =>
+      (category.value === 'all' || (questionCategory || sectionName) === category.value) &&
+      (topic.value === 'all' || questionTopic === topic.value) &&
+      (difficulty.value === 'all' || questionDifficulty === difficulty.value) &&
+      (exam.value === 'all' || (Array.isArray(examTags) && examTags.includes(exam.value))) &&
+      (format.value === 'all' || (questionType || formatTag) === format.value)
+    );
+
+    const update = () => {
+      const query = search.value.trim().toLocaleLowerCase();
+      const matches = matchesFor().filter((question) => !query || App.getQuestionSearchText(question, paper).includes(query));
+      status.textContent = `${matches.length} question${matches.length === 1 ? '' : 's'} selected.`;
+      const params = new URLSearchParams({ paper: paper.id });
+      if (category.value !== 'all') params.set('master-category', category.value);
+      if (topic.value !== 'all') params.set('master-topic', topic.value);
+      if (difficulty.value !== 'all') params.set('master-difficulty', difficulty.value);
+      if (exam.value !== 'all') params.set('master-exam', exam.value);
+      if (format.value !== 'all') params.set('master-format', format.value);
+      action.href = `test.html?${params.toString()}`;
+      actionTimed.href = `test.html?${params.toString()}&timed=1`;
+      action.toggleAttribute('aria-disabled', matches.length === 0);
+      actionTimed.toggleAttribute('aria-disabled', matches.length === 0);
+    };
+    controls.addEventListener('change', update);
+    search.addEventListener('input', update);
+    const browser = App.el('section', { className: 'glass full-forms-browser', 'aria-labelledby': 'master-practice-title' },
+      App.el('h2', { id: 'master-practice-title', className: 'section-title' }, 'MASTER PRACTICE — Browse by Category and Topic'),
+      App.el('p', { className: 'text-muted' }, '1,200 Quantitative Aptitude · 1,000 Logical Reasoning · 600 NCERT & competitive Physics questions. Every set uses original syllabus-based practice and the 20% Easy / 40% Moderate / 40% Hard distribution.'),
+      controls,
+      status,
+      actions
+    );
+    const heading = root.querySelector('.section-header');
+    root.insertBefore(browser, heading || null);
+    update();
   }
 
   async function renderGeometryFilters(subject, papers) {

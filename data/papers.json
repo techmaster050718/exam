@@ -720,6 +720,24 @@
     "negativeMark": 0.25
   },
   {
+    "id": "master-aptitude-reasoning-science",
+    "subject": "master-aptitude-reasoning-science",
+    "title": "MASTER APTITUDE, REASONING & SCIENCE",
+    "subtitle": "2,800 original questions · Quantitative Aptitude, Logical Reasoning and NCERT Physics",
+    "file": "data/master-aptitude-reasoning-science.json",
+    "questionCount": 2800,
+    "durationMin": 240,
+    "correctMark": 1,
+    "negativeMark": 0.25,
+    "exam": "CDS / CAPF AC / Coast Guard AC / SSC / Banking / Railway",
+    "paperType": "MASTER PRACTICE",
+    "contentMode": "INTERNAL",
+    "source": "Original syllabus-based competitive-examination practice",
+    "sourceLabel": "ORIGINAL_COMPETITIVE_PRACTICE",
+    "realPyqCount": 0,
+    "verificationStatus": "ORIGINAL_PRACTICE_REVIEWED"
+  },
+  {
     "id": "psychology-1",
     "subject": "psychology",
     "title": "Psychology Self-Assessment - Set 1",
