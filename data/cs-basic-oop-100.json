@@ -1,0 +1,544 @@
+{
+  "id": "cs-basic-oop-100",
+  "title": "Object-Oriented Programming Practice",
+  "subtitle": "25 original practice questions",
+  "sourceType": "ORIGINAL_PRACTICE",
+  "exam": "Object-Oriented Programming",
+  "paperType": "PRACTICE",
+  "contentMode": "INTERNAL",
+  "sourceLabel": "ORIGINAL_PRACTICE",
+  "realPyqCount": 0,
+  "verificationStatus": "PRACTICE_PENDING_FULL_TECHNICAL_AUDIT",
+  "sections": [
+    {
+      "name": "Object-Oriented Programming",
+      "questions": [
+        {
+          "id": "cs-basic-oop-100-001",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "Encapsulation mainly means:",
+          "options": [
+            "using only global variables",
+            "bundling data and behavior while restricting direct access",
+            "making every field public",
+            "avoiding all classes"
+          ],
+          "answer": 1,
+          "explanation": "Encapsulation bundles state and behavior and protects invariants.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-002",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "Abstraction hides:",
+          "options": [
+            "public APIs",
+            "implementation details behind essential interfaces",
+            "all user interaction",
+            "source files"
+          ],
+          "answer": 1,
+          "explanation": "Abstraction exposes essential behavior while hiding implementation complexity.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-003",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "Inheritance represents which relationship?",
+          "options": [
+            "has-a",
+            "is-a",
+            "uses-a",
+            "depends-on-everything"
+          ],
+          "answer": 1,
+          "explanation": "Inheritance models an is-a relationship.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-004",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "Composition represents which relationship?",
+          "options": [
+            "is-a",
+            "has-a",
+            "must-not-use",
+            "compile-time-only"
+          ],
+          "answer": 1,
+          "explanation": "Composition models a has-a relationship and is usually preferred for flexible reuse.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-005",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "Compile-time polymorphism in Java commonly uses:",
+          "options": [
+            "method overriding",
+            "method overloading",
+            "garbage collection",
+            "serialization"
+          ],
+          "answer": 1,
+          "explanation": "Overloading selects a method from parameter signatures at compile time.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-006",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "Runtime polymorphism commonly uses:",
+          "options": [
+            "method overloading",
+            "dynamic method dispatch",
+            "static variables",
+            "final fields"
+          ],
+          "answer": 1,
+          "explanation": "An overridden child method is selected according to the runtime object.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-007",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "The S in SOLID means:",
+          "options": [
+            "Single Responsibility",
+            "System Responsibility",
+            "Shared Resources",
+            "Simple Reuse"
+          ],
+          "answer": 0,
+          "explanation": "A class should have one focused reason to change.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-008",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "The O in SOLID means:",
+          "options": [
+            "Open/Closed",
+            "Object/Compile",
+            "Overridden/Created",
+            "Optional/Closed"
+          ],
+          "answer": 0,
+          "explanation": "Software entities should be open for extension and closed for modification.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-009",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "Liskov substitution requires:",
+          "options": [
+            "derived objects replace base objects without breaking behavior",
+            "derived classes have no methods",
+            "base classes inherit from derived classes",
+            "all fields are public"
+          ],
+          "answer": 0,
+          "explanation": "A subtype must preserve the behavioral contract of its base type.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-010",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "Interface segregation prefers:",
+          "options": [
+            "one huge interface",
+            "small client-specific interfaces",
+            "no interfaces",
+            "public inheritance only"
+          ],
+          "answer": 1,
+          "explanation": "Clients should not depend on methods they do not use.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-011",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "Dependency inversion depends on:",
+          "options": [
+            "concrete classes only",
+            "abstractions",
+            "global variables",
+            "copying implementations"
+          ],
+          "answer": 1,
+          "explanation": "High-level modules depend on interfaces or abstractions rather than concrete details.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-012",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "An abstract class can usually contain:",
+          "options": [
+            "no implementation",
+            "state and abstract or concrete methods",
+            "only static constants",
+            "only constructor calls"
+          ],
+          "answer": 1,
+          "explanation": "Abstract classes may hold fields and provide partial implementation.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-013",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "An interface in modern Java commonly defines:",
+          "options": [
+            "a concrete object instance",
+            "abstract and default method contracts",
+            "heap storage",
+            "only constructors"
+          ],
+          "answer": 1,
+          "explanation": "Interfaces declare contracts and may provide default/static behavior.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-014",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "A Singleton pattern ensures:",
+          "options": [
+            "many instances",
+            "exactly one instance for a scoped use case",
+            "inheritance without classes",
+            "global code execution"
+          ],
+          "answer": 1,
+          "explanation": "Singleton controls construction to provide one instance where appropriate.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-015",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "The Factory pattern primarily separates:",
+          "options": [
+            "network protocols",
+            "object creation from client use",
+            "SQL and JSON",
+            "testing and deployment"
+          ],
+          "answer": 1,
+          "explanation": "Factories centralize creation and hide implementation choices.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-016",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "The Observer pattern establishes:",
+          "options": [
+            "one-to-many notifications",
+            "database sharding",
+            "inheritance for every class",
+            "a stack only"
+          ],
+          "answer": 0,
+          "explanation": "Observers receive updates from a subject on state changes.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-017",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "The Strategy pattern enables:",
+          "options": [
+            "runtime interchangeable algorithms",
+            "one fixed if-chain",
+            "direct database writes",
+            "object duplication"
+          ],
+          "answer": 0,
+          "explanation": "Strategy encapsulates algorithms behind a common interface.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-018",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "The Decorator pattern adds behavior:",
+          "options": [
+            "by altering base source code",
+            "by wrapping objects dynamically",
+            "only at compile time",
+            "through global variables"
+          ],
+          "answer": 1,
+          "explanation": "Decorators compose additional behavior around existing objects.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-019",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "Coupling should generally be:",
+          "options": [
+            "as high as possible",
+            "low and explicit",
+            "hidden globally",
+            "dependent on every class"
+          ],
+          "answer": 1,
+          "explanation": "Low coupling reduces unintended changes between components.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-020",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "Cohesion refers to:",
+          "options": [
+            "how unrelated a class is",
+            "how focused a module is on one responsibility",
+            "object count",
+            "inheritance depth"
+          ],
+          "answer": 1,
+          "explanation": "High cohesion means members support one clear responsibility.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-021",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "UML class diagrams mainly show:",
+          "options": [
+            "runtime network packets",
+            "classes, attributes and relationships",
+            "only deployment hardware",
+            "database rows"
+          ],
+          "answer": 1,
+          "explanation": "Class diagrams describe structure and relationships.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-022",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "A has-a relationship is most directly modeled by:",
+          "options": [
+            "composition or aggregation",
+            "inheritance only",
+            "multiple static fields",
+            "copying source"
+          ],
+          "answer": 0,
+          "explanation": "Composition or aggregation represents ownership or inclusion.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-023",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "The Diamond Problem in multiple inheritance concerns:",
+          "options": [
+            "multiple copies or ambiguous base methods",
+            "heap overflow",
+            "network loops",
+            "exception chaining"
+          ],
+          "answer": 0,
+          "explanation": "It involves ambiguity when a derived class receives common base behavior through multiple paths.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-024",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "An immutable object does not:",
+          "options": [
+            "provide getters",
+            "expose mutable state or permit state changes",
+            "contain fields",
+            "use constructors"
+          ],
+          "answer": 1,
+          "explanation": "Immutable objects cannot change after construction.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-oop-100-025",
+          "type": "MCQ",
+          "section": "Object-Oriented Programming",
+          "topic": "Object-Oriented Programming",
+          "subtopic": "Object-Oriented Programming",
+          "q": "Dependency injection improves testability because:",
+          "options": [
+            "dependencies become global",
+            "implementations can be supplied and replaced",
+            "objects need no interfaces",
+            "constructors are removed"
+          ],
+          "answer": 1,
+          "explanation": "Injected dependencies can be replaced with test doubles or alternate implementations.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Object-Oriented Programming",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,544 @@
+{
+  "id": "cs-basic-devops-100",
+  "title": "DevOps Practice",
+  "subtitle": "25 original practice questions",
+  "sourceType": "ORIGINAL_PRACTICE",
+  "exam": "DevOps",
+  "paperType": "PRACTICE",
+  "contentMode": "INTERNAL",
+  "sourceLabel": "ORIGINAL_PRACTICE",
+  "realPyqCount": 0,
+  "verificationStatus": "PRACTICE_PENDING_FULL_TECHNICAL_AUDIT",
+  "sections": [
+    {
+      "name": "DevOps",
+      "questions": [
+        {
+          "id": "cs-basic-devops-100-001",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "CI primarily means:",
+          "options": [
+            "continuous integration",
+            "continuous intrusion",
+            "code installation",
+            "container inspection"
+          ],
+          "answer": 0,
+          "explanation": "Continuous integration repeatedly builds and tests merged changes.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-002",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "CD can mean continuous delivery or:",
+          "options": [
+            "continuous deployment",
+            "continuous design",
+            "code duplication",
+            "container deletion"
+          ],
+          "answer": 0,
+          "explanation": "CD commonly means delivery or deployment to environments.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-003",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "Git tracks:",
+          "options": [
+            "server hardware",
+            "source-code history",
+            "DNS records only",
+            "CPU temperature only"
+          ],
+          "answer": 1,
+          "explanation": "Git records snapshots and metadata for versioned files.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-004",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "A Git branch is:",
+          "options": [
+            "a movable pointer to a commit",
+            "a remote server",
+            "a compiled binary",
+            "a Docker image"
+          ],
+          "answer": 0,
+          "explanation": "A branch references a commit and advances with new commits.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-005",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "Docker images are best described as:",
+          "options": [
+            "mutable running servers",
+            "immutable layered packages",
+            "virtual machines",
+            "source repositories"
+          ],
+          "answer": 1,
+          "explanation": "Images contain immutable filesystem and configuration layers.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-006",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "Docker containers are:",
+          "options": [
+            "running isolated processes created from images",
+            "Git branches",
+            "CI test reports",
+            "virtual machines only"
+          ],
+          "answer": 0,
+          "explanation": "Containers are runtime instances of images using operating-system isolation.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-007",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "Docker Compose is useful for:",
+          "options": [
+            "multi-container local applications",
+            "kernel compilation only",
+            "DNS ownership",
+            "Git history"
+          ],
+          "answer": 0,
+          "explanation": "Compose defines and starts related containers and their networks.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-008",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "A Kubernetes Pod contains:",
+          "options": [
+            "one or more co-located containers",
+            "only a Dockerfile",
+            "a Git repository",
+            "a cloud region"
+          ],
+          "answer": 0,
+          "explanation": "Pods group containers that share network and storage context.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-009",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "A Kubernetes Service provides:",
+          "options": [
+            "stable network discovery for Pods",
+            "source compilation",
+            "a virtual machine",
+            "a database schema"
+          ],
+          "answer": 0,
+          "explanation": "Services provide stable endpoints that select and route to Pods.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-010",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "A Deployment primarily manages:",
+          "options": [
+            "desired replica state for Pods",
+            "DNS zone files",
+            "Git commits",
+            "host BIOS"
+          ],
+          "answer": 0,
+          "explanation": "Deployments maintain and update replica Pods.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-011",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "A liveness probe detects:",
+          "options": [
+            "whether a container should be restarted",
+            "CPU cache misses",
+            "Git conflicts",
+            "DNS TTL"
+          ],
+          "answer": 0,
+          "explanation": "Liveness probes determine whether a container process is healthy enough to continue.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-012",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "A readiness probe detects:",
+          "options": [
+            "whether a Pod should receive traffic",
+            "whether the host has internet",
+            "whether Git is installed",
+            "whether logs are deleted"
+          ],
+          "answer": 0,
+          "explanation": "Readiness controls traffic routing to a Pod.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-013",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "Terraform is primarily:",
+          "options": [
+            "an infrastructure-as-code tool",
+            "a log viewer",
+            "a programming language runtime",
+            "a container scanner"
+          ],
+          "answer": 0,
+          "explanation": "Terraform declares infrastructure and reconciles state.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-014",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "Terraform state records:",
+          "options": [
+            "tracked resource mappings and metadata",
+            "only shell history",
+            "application test cases",
+            "Docker image source only"
+          ],
+          "answer": 0,
+          "explanation": "State connects configuration to real managed infrastructure.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-015",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "Ansible is primarily:",
+          "options": [
+            "agentless configuration automation",
+            "a database engine",
+            "a container runtime",
+            "a monitoring agent"
+          ],
+          "answer": 0,
+          "explanation": "Ansible uses modules and SSH or other connections without an agent.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-016",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "Idempotency means:",
+          "options": [
+            "an operation is faster each time",
+            "repeat execution does not change final state again",
+            "errors are hidden",
+            "code is encrypted"
+          ],
+          "answer": 1,
+          "explanation": "An idempotent operation remains in the same final state after repeated application.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-017",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "Prometheus mainly:",
+          "options": [
+            "scrapes and stores time-series metrics",
+            "compiles Docker images",
+            "manages Git branches",
+            "creates Kubernetes nodes"
+          ],
+          "answer": 0,
+          "explanation": "Prometheus scrapes metric endpoints and evaluates rules.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-018",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "Grafana mainly:",
+          "options": [
+            "visualizes observability data",
+            "replaces Linux",
+            "stores source code",
+            "builds Terraform state"
+          ],
+          "answer": 0,
+          "explanation": "Grafana provides dashboards and alerts over connected data sources.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-019",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "A blue-green deployment keeps:",
+          "options": [
+            "two environments and switches traffic",
+            "no rollback target",
+            "one container with no health check",
+            "only documentation"
+          ],
+          "answer": 0,
+          "explanation": "Blue-green maintains separate environments for low-downtime release and rollback.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-020",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "A canary release exposes:",
+          "options": [
+            "new behavior to a small subset before wider rollout",
+            "all users at once",
+            "no users",
+            "only administrators without metrics"
+          ],
+          "answer": 0,
+          "explanation": "Canary rollout sends limited traffic to the new version and evaluates it.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-021",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "Infrastructure secrets should be stored:",
+          "options": [
+            "in Git only",
+            "in a managed secrets system with access control",
+            "in public README files",
+            "inside container Dockerfile layers"
+          ],
+          "answer": 1,
+          "explanation": "Secrets should use controlled storage and runtime injection.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-022",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "A load balancer mainly:",
+          "options": [
+            "distributes traffic across healthy targets",
+            "stores source code",
+            "runs compiler phases",
+            "formats JSON"
+          ],
+          "answer": 0,
+          "explanation": "Load balancers improve capacity and availability through health-aware distribution.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-023",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "Horizontal scaling means:",
+          "options": [
+            "adding or removing instances",
+            "adding only CPU to one instance",
+            "decreasing disk only",
+            "changing DPI"
+          ],
+          "answer": 0,
+          "explanation": "Horizontal scaling changes the number of instances.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-024",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "An immutable deployment artifact should:",
+          "options": [
+            "be rebuilt for each environment",
+            "remain unchanged while configuration varies",
+            "contain environment secrets",
+            "be edited after deployment"
+          ],
+          "answer": 1,
+          "explanation": "The same verified build is promoted while external configuration differs.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-devops-100-025",
+          "type": "MCQ",
+          "section": "DevOps",
+          "topic": "DevOps",
+          "subtopic": "DevOps",
+          "q": "Which Linux command changes file permissions?",
+          "options": [
+            "chmod",
+            "grep",
+            "pwd",
+            "top"
+          ],
+          "answer": 0,
+          "explanation": "chmod modifies Unix file mode permissions.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "DevOps",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        }
+      ]
+    }
+  ]
+}

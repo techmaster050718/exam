@@ -32,10 +32,53 @@
       if (subject.id === 'geometry') await renderGeometryFilters(subject, subjectPapers);
       if (subject.id === 'master-aptitude-reasoning-science') await renderMasterPracticeFilters(subjectPapers);
       if (subject.id === 'indian-coast-guard-cgcat') await renderCgcatPracticeFilters(subjectPapers);
+      if (subject.id === 'computer-science-basic') await renderComputerScienceBasic(subject, subjectPapers);
     } catch (err) { App.showError(root, 'Could not load subject', err.message); }
     App.finishStartup();
   }
   async function render(subject, papers) { root.innerHTML = ''; root.append(App.el('nav', { className: 'breadcrumb', 'aria-label': 'Breadcrumb' }, App.el('a', { href: 'index.html' }, 'Home'), App.el('span', {}, '›'), App.el('span', {}, subject.title)), App.el('section', { className: 'subject-hero' }, App.el('span', { className: 'subject-icon' }, subject.icon || '📚'), App.el('div', {}, App.el('h1', {}, subject.title), App.el('p', {}, subject.description || 'Practice papers')))); const practicePapers = papers.filter((paper) => paper.contentMode !== 'EXTERNAL_SOURCE' && paper.file); const stats = getStats(practicePapers); root.appendChild(summary([[`${stats.completed}/${practicePapers.length}`, 'Papers completed'], [stats.avg === null ? '—' : `${stats.avg}%`, 'Average score'], [stats.best === null ? '—' : `${stats.best}%`, 'Best score']])); if (subject.id === 'cds') root.appendChild(renderCdsAnalysis(papers)); if (stats.completed) root.appendChild(await weakTopics(practicePapers));   root.appendChild(App.el('div', { className: 'section-header' }, App.el('h2', { className: 'section-title' }, 'Interactive practice papers and PYQ sources'))); if (['cds', 'capf-ac'].includes(subject.id)) root.appendChild(renderCdsFilters(papers)); const grid = App.el('div', { className: 'papers-grid', id: 'cds-papers-grid' }); papers.forEach((p) => grid.appendChild(paperCard(p))); if (!papers.length) grid.appendChild(App.el('p', { className: 'text-muted' }, 'Coming soon.')); root.appendChild(grid); }
+
+  async function renderComputerScienceBasic(subject, papers) {
+    const subjects = [
+      ['Operating Systems', 'Processes, scheduling, synchronization, memory, filesystems', 'os-revision'],
+      ['Computer Networks', 'OSI, TCP/IP, routing, switching, security and devices', 'networks-revision'],
+      ['Database Management', 'SQL, normalization, transactions, indexing and recovery', 'dbms-revision'],
+      ['Data Structures', 'Arrays, trees, graphs, hashing and advanced structures', 'data-structures-revision'],
+      ['Algorithms', 'Analysis, sorting, greedy, dynamic programming and graphs', 'algorithms-revision'],
+      ['Computer Architecture', 'CPU, pipeline, cache, memory hierarchy and ISA', 'architecture-revision'],
+      ['Digital Logic', 'Boolean algebra, K-maps, adders and sequential circuits', 'architecture-revision'],
+      ['Theory of Computation', 'Automata, grammars, decidability and complexity', 'complexity-revision'],
+      ['Compiler Design', 'Lexing, parsing, intermediate code and optimization', 'programming-revision'],
+      ['Software Engineering', 'SDLC, UML, testing, Git and quality', 'software-engineering-revision'],
+      ['System Design', 'Scalability, availability, databases, queues and architecture', 'advanced-system-design-revision'],
+      ['Computer Hardware', 'Components, boot process, troubleshooting and diagnostics', 'cs-fundamentals-revision'],
+      ['Programming Fundamentals', 'Variables, functions, pointers, files and outputs', 'programming-revision'],
+      ['Discrete Mathematics', 'Logic, sets, relations, graphs and combinatorics', 'complexity-revision'],
+      ['Java', 'JVM, classes, collections, streams and exceptions', 'java-revision'],
+      ['Python', 'Syntax, OOP, asyncio, generators and backend', 'python-backend-revision'],
+      ['Object-Oriented Programming', 'Pillars, SOLID, inheritance, polymorphism and patterns', 'oop-revision'],
+      ['DevOps', 'Linux, Git, Docker, Kubernetes, CI/CD and IaC', 'devops-revision']
+    ];
+    const grid = App.el('div', { className: 'papers-grid cs-basic-grid' });
+    subjects.forEach(([title, description, module]) => {
+      const card = App.el('article', { className: 'glass paper-card cs-basic-card' },
+        App.el('h3', {}, title),
+        App.el('p', { className: 'text-muted' }, description),
+        App.el('div', { className: 'paper-actions' },
+          App.el('a', { className: 'btn btn-primary', href: `revision.html?module=${encodeURIComponent(module)}` }, 'Revision Notes'),
+          App.el('a', { className: 'btn btn-outline', href: `test.html?paper=${encodeURIComponent(papers[0]?.id || 'cs-basic-foundations-100')}&topic=${encodeURIComponent(title)}` }, 'Practice')
+        )
+      );
+      grid.appendChild(card);
+    });
+    const browser = App.el('section', { className: 'glass cs-basic-browser', 'aria-labelledby': 'cs-basic-title' },
+      App.el('h2', { id: 'cs-basic-title', className: 'section-title' }, 'COMPUTER SCIENCE BASIC — Subject Dashboard'),
+      App.el('p', { className: 'text-muted' }, 'B.Tech CSE, GATE CS, programming, technical interview and DevOps foundation modules. Revision modules marked separately are pending in this batch.'),
+      grid
+    );
+    const heading = root.querySelector('.section-header');
+    root.insertBefore(browser, heading || null);
+  }
 
   async function renderCgcatPracticeFilters(papers) {
     const paper = papers.find((item) => item.id === 'cgcat-topic-bank');

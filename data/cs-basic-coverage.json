@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-12-25",
+  "section": "COMPUTER SCIENCE BASIC",
+  "status": "PARTIAL_PHASE_1",
+  "subjects": [
+    {"name":"Operating Systems","revisionStatus":"Existing module reused","revisionModule":"os-revision"},
+    {"name":"Computer Networks","revisionStatus":"Existing module reused","revisionModule":"networks-revision"},
+    {"name":"Database Management","revisionStatus":"Existing module reused","revisionModule":"dbms-revision"},
+    {"name":"Data Structures","revisionStatus":"Existing module reused","revisionModule":"data-structures-revision"},
+    {"name":"Algorithms","revisionStatus":"Existing module reused","revisionModule":"algorithms-revision"},
+    {"name":"Computer Architecture","revisionStatus":"Existing module reused","revisionModule":"architecture-revision"},
+    {"name":"Digital Logic","revisionStatus":"Mapped to architecture module","revisionModule":"architecture-revision"},
+    {"name":"Theory of Computation","revisionStatus":"Mapped to complexity module","revisionModule":"complexity-revision"},
+    {"name":"Compiler Design","revisionStatus":"Mapped to programming module","revisionModule":"programming-revision"},
+    {"name":"Software Engineering","revisionStatus":"Existing module reused","revisionModule":"software-engineering-revision"},
+    {"name":"System Design","revisionStatus":"Existing module reused","revisionModule":"advanced-system-design-revision"},
+    {"name":"Computer Hardware","revisionStatus":"Mapped to architecture module","revisionModule":"architecture-revision"},
+    {"name":"Programming Fundamentals","revisionStatus":"Existing module reused","revisionModule":"programming-revision"},
+    {"name":"Discrete Mathematics","revisionStatus":"Mapped to complexity module","revisionModule":"complexity-revision"},
+    {"name":"Java","revisionStatus":"Dedicated module added","revisionModule":"java-revision"},
+    {"name":"Python","revisionStatus":"Existing advanced module reused","revisionModule":"python-backend-revision"},
+    {"name":"Object-Oriented Programming","revisionStatus":"Dedicated module added","revisionModule":"oop-revision"},
+    {"name":"DevOps","revisionStatus":"Existing module reused","revisionModule":"devops-revision"}
+  ],
+  "practice": {
+    "foundations": 110,
+    "java": 25,
+    "python": 25,
+    "oop": 25,
+    "devops": 25
+  },
+  "pending": [
+    "At least 25 questions for every core subject",
+    "At least 20 questions per important subtopic",
+    "Dedicated detailed notes for all 14 base subjects",
+    "Numerical, SQL, output, statement, assertion-reason and GATE-style verification",
+    "Duplicate and answer-key audit",
+    "Subject-specific topic filter integration"
+  ]
+}

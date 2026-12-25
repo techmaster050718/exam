@@ -1,0 +1,544 @@
+{
+  "id": "cs-basic-java-100",
+  "title": "Java Practice",
+  "subtitle": "25 original practice questions",
+  "sourceType": "ORIGINAL_PRACTICE",
+  "exam": "Java",
+  "paperType": "PRACTICE",
+  "contentMode": "INTERNAL",
+  "sourceLabel": "ORIGINAL_PRACTICE",
+  "realPyqCount": 0,
+  "verificationStatus": "PRACTICE_PENDING_FULL_TECHNICAL_AUDIT",
+  "sections": [
+    {
+      "name": "Java",
+      "questions": [
+        {
+          "id": "cs-basic-java-100-001",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Java source code is compiled primarily to:",
+          "options": [
+            "machine code for one CPU",
+            "bytecode executed by the JVM",
+            "HTML",
+            "SQL"
+          ],
+          "answer": 1,
+          "explanation": "javac compiles Java source into bytecode, which the JVM executes.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-002",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which component loads Java classes and manages runtime execution?",
+          "options": [
+            "JVM",
+            "JDK only",
+            "javac only",
+            "IDE"
+          ],
+          "answer": 0,
+          "explanation": "The Java Virtual Machine loads bytecode, verifies and executes it.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-003",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which keyword prevents a class from being subclassed?",
+          "options": [
+            "static",
+            "final",
+            "abstract",
+            "synchronized"
+          ],
+          "answer": 1,
+          "explanation": "A final class cannot be extended.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-004",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which method is the Java application entry point?",
+          "options": [
+            "public void start()",
+            "public static void main(String[] args)",
+            "public static run()",
+            "init(String[] args)"
+          ],
+          "answer": 1,
+          "explanation": "The standard entry point receives command-line arguments in a String array.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-005",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "A checked exception must generally be:",
+          "options": [
+            "ignored",
+            "declared or handled",
+            "converted to an error",
+            "removed by JVM"
+          ],
+          "answer": 1,
+          "explanation": "Checked exceptions must be handled or declared by a method.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-006",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which collection guarantees insertion order and permits duplicate elements?",
+          "options": [
+            "HashSet",
+            "ArrayList",
+            "TreeSet",
+            "PriorityQueue"
+          ],
+          "answer": 1,
+          "explanation": "ArrayList maintains insertion order and allows duplicate values.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-007",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which collection stores unique elements and no defined iteration order in plain HashSet?",
+          "options": [
+            "HashSet",
+            "ArrayList",
+            "LinkedList",
+            "ArrayDeque"
+          ],
+          "answer": 0,
+          "explanation": "HashSet does not permit duplicates and HashSet iteration has no insertion-order guarantee.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-008",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which Map implementation commonly provides sorted keys?",
+          "options": [
+            "HashMap",
+            "LinkedHashMap",
+            "TreeMap",
+            "IdentityHashMap"
+          ],
+          "answer": 2,
+          "explanation": "TreeMap maintains keys according to natural ordering or a comparator.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-009",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which keyword refers to the current object?",
+          "options": [
+            "super",
+            "this",
+            "self",
+            "current"
+          ],
+          "answer": 1,
+          "explanation": "this references the current instance.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-010",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which keyword refers to a parent-class object?",
+          "options": [
+            "this",
+            "base",
+            "super",
+            "parent"
+          ],
+          "answer": 2,
+          "explanation": "super refers to the superclass implementation or constructor.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-011",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which block always executes after try/catch unless the JVM terminates?",
+          "options": [
+            "final",
+            "finally",
+            "finalize",
+            "throws"
+          ],
+          "answer": 1,
+          "explanation": "finally normally runs for cleanup after try/catch execution.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-012",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which Java 8 feature represents zero or one value safely?",
+          "options": [
+            "Optional",
+            "Stream only",
+            "Future",
+            "Atomic"
+          ],
+          "answer": 0,
+          "explanation": "Optional represents a possible absence of a value.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-013",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which Stream terminal operation produces a single summary result?",
+          "options": [
+            "map",
+            "filter",
+            "reduce",
+            "peek"
+          ],
+          "answer": 2,
+          "explanation": "reduce combines stream elements into a single result.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-014",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which access modifier makes a member accessible only within the same class?",
+          "options": [
+            "public",
+            "protected",
+            "private",
+            "package-private"
+          ],
+          "answer": 2,
+          "explanation": "private restricts access to the declaring class.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-015",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which concept allows a variable of a parent type to refer to a child object?",
+          "options": [
+            "overloading",
+            "polymorphism",
+            "serialization",
+            "boxing"
+          ],
+          "answer": 1,
+          "explanation": "Reference polymorphism allows parent references to hold child objects.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-016",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Method overriding requires:",
+          "options": [
+            "same name and incompatible parameters",
+            "same signature and covariant compatible result",
+            "different name",
+            "a private parent method"
+          ],
+          "answer": 1,
+          "explanation": "An overriding method has the same signature and a valid compatible return type.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-017",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which keyword makes a method implementation unavailable for overriding?",
+          "options": [
+            "static",
+            "volatile",
+            "final",
+            "native"
+          ],
+          "answer": 2,
+          "explanation": "final prevents a method from being overridden.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-018",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Autoboxing converts:",
+          "options": [
+            "object to primitive",
+            "primitive to wrapper object",
+            "class to interface",
+            "bytecode to source"
+          ],
+          "answer": 1,
+          "explanation": "Autoboxing wraps primitive values in corresponding wrapper objects.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-019",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which interface is implemented by a lambda expression in Java?",
+          "options": [
+            "Any class",
+            "A functional interface",
+            "A checked exception",
+            "A thread"
+          ],
+          "answer": 1,
+          "explanation": "A lambda supplies implementation for a functional interface with one abstract method.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-020",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which exception is thrown when code attempts to divide an integer by zero?",
+          "options": [
+            "IOException",
+            "ArithmeticException",
+            "NullPointerException",
+            "NumberFormatException"
+          ],
+          "answer": 1,
+          "explanation": "Integer division by zero raises ArithmeticException.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-021",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which memory area stores Java object instances?",
+          "options": [
+            "stack",
+            "heap",
+            "register file only",
+            "class file"
+          ],
+          "answer": 1,
+          "explanation": "Object instances are allocated on the heap.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-022",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Java local variables are normally stored in:",
+          "options": [
+            "the heap",
+            "thread stack frames",
+            "PermGen",
+            "the method area only"
+          ],
+          "answer": 1,
+          "explanation": "Local variables and frame state are stored in thread stacks.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-023",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which modern Java memory area replaces PermGen?",
+          "options": [
+            "Eden",
+            "Metaspace",
+            "Survivor",
+            "Native stack"
+          ],
+          "answer": 1,
+          "explanation": "Java 8 replaced PermGen with Metaspace.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-024",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which interface represents a task submitted to an ExecutorService?",
+          "options": [
+            "Runnable or Callable",
+            "Scanner",
+            "Iterable",
+            "Serializable only"
+          ],
+          "answer": 0,
+          "explanation": "ExecutorService accepts Runnable or Callable tasks.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-java-100-025",
+          "type": "MCQ",
+          "section": "Java",
+          "topic": "Java",
+          "subtopic": "Java",
+          "q": "Which annotation is commonly used to indicate method override correctness?",
+          "options": [
+            "@Deprecated",
+            "@Override",
+            "@SuppressWarnings",
+            "@SafeVarargs"
+          ],
+          "answer": 1,
+          "explanation": "The @Override annotation lets the compiler verify a true override.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Java",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        }
+      ]
+    }
+  ]
+}

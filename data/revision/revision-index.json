@@ -1625,6 +1625,28 @@
       ]
     },
     {
+      "id": "java-revision",
+      "title": "Java Revision",
+      "file": "data/revision/programming/java-revision.md",
+      "category": "computer-science",
+      "lineCount": 66,
+      "wordCount": 700,
+      "estimatedReadMin": 5,
+      "subtopicsCount": 6,
+      "subtopics": ["Java Fundamentals","Object Model","Collections","Exceptions","Streams and Concurrency","Short Revision"]
+    },
+    {
+      "id": "oop-revision",
+      "title": "Object-Oriented Programming Revision",
+      "file": "data/revision/programming/oop-revision.md",
+      "category": "computer-science",
+      "lineCount": 58,
+      "wordCount": 600,
+      "estimatedReadMin": 5,
+      "subtopicsCount": 7,
+      "subtopics": ["Core Pillars","Relationships","SOLID","Polymorphism","Design Patterns","Quality","Short Revision"]
+    },
+    {
       "id": "sre-revision",
       "title": "DevOps Advanced / SRE Revision",
       "file": "data/revision/technical/sre-revision.md",

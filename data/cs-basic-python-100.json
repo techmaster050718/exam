@@ -1,0 +1,544 @@
+{
+  "id": "cs-basic-python-100",
+  "title": "Python Practice",
+  "subtitle": "25 original practice questions",
+  "sourceType": "ORIGINAL_PRACTICE",
+  "exam": "Python",
+  "paperType": "PRACTICE",
+  "contentMode": "INTERNAL",
+  "sourceLabel": "ORIGINAL_PRACTICE",
+  "realPyqCount": 0,
+  "verificationStatus": "PRACTICE_PENDING_FULL_TECHNICAL_AUDIT",
+  "sections": [
+    {
+      "name": "Python",
+      "questions": [
+        {
+          "id": "cs-basic-python-100-001",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which keyword defines a function in Python?",
+          "options": [
+            "function",
+            "def",
+            "func",
+            "lambda only"
+          ],
+          "answer": 1,
+          "explanation": "The def keyword begins a function definition.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-002",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which type represents a mutable ordered sequence?",
+          "options": [
+            "tuple",
+            "list",
+            "set",
+            "frozenset"
+          ],
+          "answer": 1,
+          "explanation": "A list is mutable and preserves insertion order.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-003",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which type represents an immutable sequence?",
+          "options": [
+            "list",
+            "dict",
+            "tuple",
+            "set"
+          ],
+          "answer": 2,
+          "explanation": "A tuple cannot change after creation.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-004",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "What is the output of len({1,2,2,3})?",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "1"
+          ],
+          "answer": 1,
+          "explanation": "Sets contain unique values; this set has three elements.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-005",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which method adds one element to a list?",
+          "options": [
+            "push",
+            "append",
+            "insertAll",
+            "add"
+          ],
+          "answer": 1,
+          "explanation": "list.append(x) adds x at the end.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-006",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which construct creates a lazy iterable sequence?",
+          "options": [
+            "generator",
+            "list literal",
+            "set literal",
+            "dict literal"
+          ],
+          "answer": 0,
+          "explanation": "A generator yields values lazily through yield.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-007",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which keyword is used to handle exceptions?",
+          "options": [
+            "catch",
+            "except",
+            "error",
+            "rescue"
+          ],
+          "answer": 1,
+          "explanation": "Python uses try followed by except blocks.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-008",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which block runs whether or not an exception occurred?",
+          "options": [
+            "else",
+            "finally",
+            "catch",
+            "throw"
+          ],
+          "answer": 1,
+          "explanation": "finally is used for cleanup and runs on normal or exceptional exit.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-009",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "What does is compare?",
+          "options": [
+            "value equality",
+            "object identity",
+            "string length",
+            "hash only"
+          ],
+          "answer": 1,
+          "explanation": "is tests whether two names refer to the same object.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-010",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "What does == compare by default?",
+          "options": [
+            "identity only",
+            "value through equality implementation",
+            "memory address",
+            "type name"
+          ],
+          "answer": 1,
+          "explanation": "== invokes equality behavior, which classes may customize.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-011",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which data structure stores key-value pairs?",
+          "options": [
+            "set",
+            "dict",
+            "tuple",
+            "list"
+          ],
+          "answer": 1,
+          "explanation": "A dict maps keys to values.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-012",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which special method implements object string representation?",
+          "options": [
+            "__str__",
+            "__call__",
+            "__iter__",
+            "__next__"
+          ],
+          "answer": 0,
+          "explanation": "__str__ is used to create a human-readable string.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-013",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which keyword creates a class?",
+          "options": [
+            "object",
+            "class",
+            "def",
+            "struct"
+          ],
+          "answer": 1,
+          "explanation": "The class keyword defines a Python class.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-014",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "What is self in an instance method?",
+          "options": [
+            "a global object",
+            "the current instance",
+            "the parent class",
+            "a metaclass"
+          ],
+          "answer": 1,
+          "explanation": "self conventionally refers to the instance receiving the call.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-015",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which decorator creates a static method?",
+          "options": [
+            "@classmethod",
+            "@staticmethod",
+            "@property",
+            "@abstractmethod"
+          ],
+          "answer": 1,
+          "explanation": "@staticmethod declares a method that does not receive self or cls.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-016",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which decorator turns a method into a property?",
+          "options": [
+            "@staticmethod",
+            "@property",
+            "@classmethod",
+            "@abstractmethod"
+          ],
+          "answer": 1,
+          "explanation": "@property exposes a method as an attribute.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-017",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "What does asyncio.gather primarily do?",
+          "options": [
+            "sorts files",
+            "runs awaitables concurrently",
+            "creates threads for every call",
+            "compiles Python"
+          ],
+          "answer": 1,
+          "explanation": "gather schedules and aggregates multiple awaitable operations.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-018",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which coroutine function has an awaitable sleep?",
+          "options": [
+            "time.sleep",
+            "asyncio.sleep",
+            "thread.sleep",
+            "select.sleep"
+          ],
+          "answer": 1,
+          "explanation": "asyncio.sleep is non-blocking within an async event loop.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-019",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "The CPython GIL primarily limits:",
+          "options": [
+            "all I/O operations",
+            "parallel Python bytecode execution by threads",
+            "disk storage",
+            "network address resolution"
+          ],
+          "answer": 1,
+          "explanation": "The GIL prevents multiple native threads executing Python bytecode simultaneously.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-020",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Python processes are preferable for:",
+          "options": [
+            "CPU-bound work",
+            "only static configuration",
+            "network DNS caching",
+            "simple string constants"
+          ],
+          "answer": 0,
+          "explanation": "Multiple processes bypass thread-bound bytecode execution limits.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-021",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which library is commonly used for data validation in FastAPI?",
+          "options": [
+            "Pydantic",
+            "NumPy",
+            "Celery",
+            "Redis"
+          ],
+          "answer": 0,
+          "explanation": "Pydantic validates and serializes typed Python data.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-022",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which FastAPI object declares a reusable request dependency?",
+          "options": [
+            "Depends",
+            "DependsOnly",
+            "Inject",
+            "Provider"
+          ],
+          "answer": 0,
+          "explanation": "Depends declares dependency resolution for a path operation.",
+          "difficulty": "MODERATE",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-023",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which SQLAlchemy concept represents a database transaction session?",
+          "options": [
+            "Session",
+            "Cursor only",
+            "Table only",
+            "Engine only"
+          ],
+          "answer": 0,
+          "explanation": "A Session manages ORM objects and database transactions.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-024",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which mechanism avoids loading a complete CSV into memory?",
+          "options": [
+            "generator over lines",
+            "global list",
+            "recursive copy",
+            "dict comprehension"
+          ],
+          "answer": 0,
+          "explanation": "A generator yields records incrementally rather than constructing a full collection.",
+          "difficulty": "ADVANCED",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        },
+        {
+          "id": "cs-basic-python-100-025",
+          "type": "MCQ",
+          "section": "Python",
+          "topic": "Python",
+          "subtopic": "Python",
+          "q": "Which keyword transfers control to a caller in a generator?",
+          "options": [
+            "yield",
+            "await",
+            "pass",
+            "break"
+          ],
+          "answer": 0,
+          "explanation": "yield pauses a generator and returns the next value lazily.",
+          "difficulty": "EASY",
+          "sourceType": "ORIGINAL_PRACTICE",
+          "exam": "Python",
+          "sourceLabel": "ORIGINAL_PRACTICE",
+          "realPyqCount": 0
+        }
+      ]
+    }
+  ]
+}
