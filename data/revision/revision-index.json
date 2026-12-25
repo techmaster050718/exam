@@ -126,6 +126,17 @@
   ],
   "modules": [
     {
+      "id": "upsc-cse-foundations-revision",
+      "title": "UPSC CSE — Foundation Revision",
+      "file": "data/revision/upsc-cse/upsc-cse-foundations-revision.md",
+      "category": "general-studies",
+      "lineCount": 60,
+      "wordCount": 700,
+      "estimatedReadMin": 6,
+      "subtopicsCount": 8,
+      "subtopics": ["Indian Polity","Indian Economy","Geography","Environment","Science and Technology","International Relations","Ethics","Prelims Revision Takeaway"]
+    },
+    {
       "id": "ai-ml-revision",
       "title": "Artificial Intelligence, Machine Learning & Big Data Revision Notes",
       "file": "data/revision/ai-ml/ai-ml-revision.md",

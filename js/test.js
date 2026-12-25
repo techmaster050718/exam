@@ -565,6 +565,14 @@
     App.qs('#q-section').textContent = sectorText;
 
     // Question text (safe render)
+    App.qs('.cgcat-passage')?.remove();
+    if (q.passage) {
+      const passageBlock = App.el('section', { className: 'cgcat-passage', 'aria-label': 'Reading passage' },
+        App.el('h3', {}, q.passageTitle || 'Reading Passage'),
+        App.renderBilingualText(q.passage)
+      );
+      App.qs('#q-text').insertAdjacentElement('beforebegin', passageBlock);
+    }
     App.qs('#q-text').replaceChildren(App.renderBilingualText(q.q));
     const questionImage = App.qs('#q-image');
     if (q.img) {
@@ -616,6 +624,34 @@
       answerEntry.append(
         App.el('label', { htmlFor: 'nat-answer' }, 'Enter numerical answer'),
         input
+      );
+    } else if (questionType === 'DESCRIPTIVE') {
+      optList.hidden = true;
+      const textarea = App.el('textarea', {
+        className: 'upsc-descriptive-answer',
+        id: 'descriptive-answer',
+        rows: '10',
+        value: rawSelected ?? '',
+        placeholder: 'Write your structured answer here…',
+        autocomplete: 'off',
+        'aria-label': 'Descriptive answer',
+      });
+      textarea.disabled = questionExpired;
+      textarea.addEventListener('input', () => {
+        if (isQuestionExpired(idx)) return;
+        if (textarea.value.trim()) state.answers[idx] = textarea.value;
+        else {
+          delete state.answers[idx];
+          delete state.answers[String(idx)];
+        }
+        saveState();
+        updatePaletteBtn(idx);
+        updateCounters();
+      });
+      answerEntry.append(
+        App.el('label', { htmlFor: 'descriptive-answer' }, 'Answer in your own words'),
+        textarea,
+        App.el('p', { className: 'text-muted upsc-answer-guidance' }, q.answerFramework || 'Use the syllabus dimensions and include definitions, examples and a balanced conclusion.')
       );
     } else {
       optList.hidden = false;

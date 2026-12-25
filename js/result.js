@@ -368,6 +368,22 @@
       card.appendChild(header);
 
       // Question text
+      if (q.type === 'DESCRIPTIVE') {
+        card.appendChild(App.el('div', { className: 'review-q-text upsc-descriptive-answer-text' },
+          App.el('strong', {}, 'Your answer'),
+          App.el('p', {}, typeof chosen === 'string' && chosen.trim() ? chosen : 'No answer recorded.')
+        ));
+        if (q.answerFramework) card.appendChild(App.el('div', { className: 'review-explanation' },
+          App.el('strong', {}, 'Answer framework'),
+          App.el('p', {}, q.answerFramework.join(' · '))
+        ));
+      }
+      if (q.passage) {
+        card.appendChild(App.el('section', { className: 'cgcat-passage', 'aria-label': 'Reading passage' },
+          App.el('h3', {}, q.passageTitle || 'Reading Passage'),
+          App.renderBilingualText(q.passage)
+        ));
+      }
       const qText = App.el('div', { className: 'review-q-text' });
       qText.appendChild(App.renderBilingualText(q.q));
       card.appendChild(qText);

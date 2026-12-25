@@ -1,0 +1,38 @@
+{
+  "checkedAt": "2026-12-25",
+  "status": "PARTIAL_IMPLEMENTATION",
+  "officialSyllabusUrl": "https://upsc.gov.in/examinations/Civil%20Services%20(Preliminary)",
+  "officialQuestionPaperUrl": "https://upsc.gov.in/examinations/previous-question-papers",
+  "actualVerifiedPYQs": 0,
+  "aiGeneratedMCQ": 180,
+  "mainsPractice": 20,
+  "essayTopics": 20,
+  "ethicsCases": 20,
+  "revisionModules": 1,
+  "subjects": [
+    {"name":"Indian History","coverage":"Initial AI-generated practice","status":"Partial"},
+    {"name":"Indian Polity","coverage":"Initial AI-generated practice","status":"Partial"},
+    {"name":"Geography","coverage":"Initial AI-generated practice","status":"Partial"},
+    {"name":"Economy","coverage":"Initial AI-generated practice","status":"Partial"},
+    {"name":"Environment","coverage":"Initial AI-generated practice","status":"Partial"},
+    {"name":"Science and Technology","coverage":"Initial AI-generated practice","status":"Partial"},
+    {"name":"International Relations","coverage":"Initial AI-generated practice","status":"Partial"},
+    {"name":"Society and Governance","coverage":"Initial AI-generated practice","status":"Partial"},
+    {"name":"Current Affairs","coverage":"Initial AI-generated practice","status":"Partial"},
+    {"name":"Indian Heritage and Culture","coverage":"Initial AI-generated practice","status":"Partial"},
+    {"name":"CSAT","coverage":"Reading comprehension, numeracy and reasoning","status":"Partial"},
+    {"name":"Mains GS I–IV","coverage":"20 descriptive prompts","status":"Partial"},
+    {"name":"Essay","coverage":"20 topics","status":"Partial"},
+    {"name":"Ethics","coverage":"20 case studies","status":"Partial"}
+  ],
+  "remaining": [
+    "Complete subject-by-subject syllabus coverage",
+    "Verified authentic CSE PYQ collection and answer-key audit",
+    "Year-wise and topic-wise PYQ distribution",
+    "Higher-difficulty Mains model answers",
+    "Map and visual stimulus support",
+    "Full 100-question GS I and 80-question CSAT mocks",
+    "Expert technical/factual verification",
+    "Essay and ethics evaluation workflow"
+  ]
+}

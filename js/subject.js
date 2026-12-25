@@ -33,10 +33,55 @@
       if (subject.id === 'master-aptitude-reasoning-science') await renderMasterPracticeFilters(subjectPapers);
       if (subject.id === 'indian-coast-guard-cgcat') await renderCgcatPracticeFilters(subjectPapers);
       if (subject.id === 'computer-science-basic') await renderComputerScienceBasic(subject, subjectPapers);
+      if (subject.id === 'upsc-cse') await renderUpscCse(subject, subjectPapers);
     } catch (err) { App.showError(root, 'Could not load subject', err.message); }
     App.finishStartup();
   }
   async function render(subject, papers) { root.innerHTML = ''; root.append(App.el('nav', { className: 'breadcrumb', 'aria-label': 'Breadcrumb' }, App.el('a', { href: 'index.html' }, 'Home'), App.el('span', {}, '›'), App.el('span', {}, subject.title)), App.el('section', { className: 'subject-hero' }, App.el('span', { className: 'subject-icon' }, subject.icon || '📚'), App.el('div', {}, App.el('h1', {}, subject.title), App.el('p', {}, subject.description || 'Practice papers')))); const practicePapers = papers.filter((paper) => paper.contentMode !== 'EXTERNAL_SOURCE' && paper.file); const stats = getStats(practicePapers); root.appendChild(summary([[`${stats.completed}/${practicePapers.length}`, 'Papers completed'], [stats.avg === null ? '—' : `${stats.avg}%`, 'Average score'], [stats.best === null ? '—' : `${stats.best}%`, 'Best score']])); if (subject.id === 'cds') root.appendChild(renderCdsAnalysis(papers)); if (stats.completed) root.appendChild(await weakTopics(practicePapers));   root.appendChild(App.el('div', { className: 'section-header' }, App.el('h2', { className: 'section-title' }, 'Interactive practice papers and PYQ sources'))); if (['cds', 'capf-ac'].includes(subject.id)) root.appendChild(renderCdsFilters(papers)); const grid = App.el('div', { className: 'papers-grid', id: 'cds-papers-grid' }); papers.forEach((p) => grid.appendChild(paperCard(p))); if (!papers.length) grid.appendChild(App.el('p', { className: 'text-muted' }, 'Coming soon.')); root.appendChild(grid); }
+
+  async function renderUpscCse(subject, papers) {
+    const modes = [
+      ['Prelims GS I', 'upsc-cse-prelims-gs-100', '100 AI-generated UPSC-level questions across history, polity, economy, geography, environment and science'],
+      ['CSAT Paper II', 'upsc-cse-csat-80', '80 quantitative, logical, reading-comprehension and data-interpretation questions'],
+      ['Mains GS I–IV', 'upsc-cse-mains-practice', 'Descriptive questions with marks, word limits and answer frameworks'],
+      ['Essay Practice', 'upsc-cse-essay-practice', 'Contemporary essay topics with dimensions, examples and conclusion frameworks'],
+      ['Ethics Case Studies', 'upsc-cse-ethics-cases', 'Administrative dilemmas with stakeholders, options and ethical principles'],
+      ['Revision Notes', 'revision', 'UPSC-focused concepts, constitutional articles, reports, indices and revision maps']
+    ];
+    const grid = App.el('div', { className: 'papers-grid upsc-cse-grid' });
+    modes.forEach(([title, paperId, description]) => {
+      const actions = [];
+      if (paperId === 'revision') {
+        actions.push(App.el('a', { className: 'btn btn-primary', href: 'revision.html?module=upsc-cse-foundations-revision' }, 'Open Revision Notes'));
+      } else {
+        const paper = papers.find((item) => item.id === paperId);
+        if (paper) actions.push(App.el('a', { className: 'btn btn-primary', href: `test.html?paper=${encodeURIComponent(paperId)}&upsc-mode=1` }, 'Start Practice'));
+      }
+      const card = App.el('article', { className: 'glass paper-card upsc-cse-card' },
+        App.el('h3', {}, title),
+        App.el('p', { className: 'text-muted' }, description),
+        App.el('div', { className: 'paper-actions' }, ...actions)
+      );
+      grid.appendChild(card);
+    });
+    const officialPyqs = App.el('section', { className: 'glass upsc-pyq-section', 'aria-labelledby': 'upsc-pyq-title' },
+      App.el('h2', { id: 'upsc-pyq-title', className: 'section-title' }, 'Verified UPSC PYQ Sources'),
+      App.el('p', { className: 'text-muted' }, 'Actual CSE question papers remain clearly separated from AI-generated practice. The first batch links official UPSC sources rather than fabricating an original PYQ bank.'),
+      App.el('div', { className: 'paper-actions' },
+        App.el('a', { className: 'btn btn-secondary', href: 'https://upsc.gov.in/examinations/previous-question-papers', target: '_blank', rel: 'noopener' }, 'Official Previous Question Papers'),
+        App.el('a', { className: 'btn btn-outline', href: 'https://upsc.gov.in/examinations/Civil%20Services%20(Preliminary)', target: '_blank', rel: 'noopener' }, 'Civil Services Preliminary'),
+        App.el('a', { className: 'btn btn-outline', href: 'https://upsc.gov.in/examinations/Civil%20Services%20(Mains)', target: '_blank', rel: 'noopener' }, 'Civil Services Mains')
+      )
+    );
+    const browser = App.el('section', { className: 'glass upsc-cse-browser', 'aria-labelledby': 'upsc-cse-title' },
+      App.el('h2', { id: 'upsc-cse-title', className: 'section-title' }, 'UPSC CSE — Civil Services Examination'),
+      App.el('p', { className: 'text-muted' }, 'Separate Prelims, CSAT, Mains, Essay and Ethics modes. Practice content is explicitly labelled AI_GENERATED or PYQ_PATTERN; no question is claimed as an authentic PYQ unless its original source is verified.'),
+      grid,
+      officialPyqs
+    );
+    const heading = root.querySelector('.section-header');
+    root.insertBefore(browser, heading || null);
+  }
 
   async function renderComputerScienceBasic(subject, papers) {
     const subjects = [
