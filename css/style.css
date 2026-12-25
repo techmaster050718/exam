@@ -2634,6 +2634,14 @@ body[data-page-title="Exam"] .question-wrapper { background: rgba(255, 255, 255,
 /* ── Study & Fear ─────────────────────────────────────────── */
 .study-fear-page { padding-bottom: var(--space-xl); }
 .sf-hero { margin-bottom: var(--space-md); }
+.sf-test-section { margin-bottom: var(--space-xl); }
+.sf-test-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md); }
+.sf-test-card { display: grid; grid-template-columns: auto 1fr; gap: var(--space-sm) var(--space-md); align-items: center; padding: var(--space-md); }
+.sf-test-card .subject-icon { grid-row: 1 / 3; }
+.sf-test-copy h3 { margin: 0 0 4px; }
+.sf-test-copy p { margin: 0; }
+.sf-test-card .btn { grid-column: 1 / -1; justify-self: start; margin-top: var(--space-xs); }
+@media (max-width: 900px) { .sf-test-grid { grid-template-columns: 1fr; } }
 .sf-tabs, .sf-controls { display: flex; flex-wrap: wrap; gap: var(--space-sm); margin-bottom: var(--space-md); }
 .sf-tab { border: 1px solid var(--border, var(--glass-border)); border-radius: 999px; background: var(--glass-bg); color: var(--text-primary); cursor: pointer; font: inherit; font-weight: 700; padding: 9px 16px; }
 .sf-tab.is-active { background: var(--accent); color: var(--text-on-gold); border-color: var(--accent); }

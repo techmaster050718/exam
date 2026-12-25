@@ -8,8 +8,28 @@
   }
   const matches = () => terms.filter((item) => item.section === section && (subsection === 'all' || item.subsection === subsection));
   function tab(label) { const button = App.el('button', { className: `sf-tab${!mixedQuiz && section === label ? ' is-active' : ''}` }, label); button.onclick = () => { section = label; subsection = 'all'; mixedQuiz = false; wrong = []; render(); }; return button; }
+  function testCard(title, subtitle, paperId, icon) {
+    const card = App.el('article', { className: 'glass sf-test-card' },
+      App.el('div', { className: 'subject-icon' }, icon),
+      App.el('div', { className: 'sf-test-copy' },
+        App.el('h3', {}, title),
+        App.el('p', { className: 'text-muted' }, subtitle)
+      ),
+      App.el('a', { className: 'btn btn-primary', href: `test.html?paper=${encodeURIComponent(paperId)}` }, 'Open 100-question test')
+    );
+    return card;
+  }
   function render() { root.replaceChildren(App.el('nav', { className: 'breadcrumb' }, App.el('a', { href: 'index.html' }, 'Home'), App.el('span', {}, '›'), App.el('span', {}, 'Study & Fear')),
     App.el('section', { className: 'subject-hero sf-hero' }, App.el('span', { className: 'subject-icon' }, '🧠'), App.el('div', {}, App.el('h1', {}, 'Study & Fear'), App.el('p', {}, '260 bilingual terms · 520 instant-feedback practice questions'))),
+    App.el('section', { className: 'sf-test-section', 'aria-labelledby': 'sf-test-heading' },
+      App.el('h2', { id: 'sf-test-heading', className: 'section-title' }, 'Examination Tests'),
+      App.el('p', { className: 'text-muted' }, 'Three independent 100-question exams with +1 marks, −0.25 negative marking and detailed answer analysis.'),
+      App.el('div', { className: 'sf-test-grid' },
+        testCard('Phobias', 'Names of Fears', 'study-fear-phobias-100', '😨'),
+        testCard('Philias', 'Names of Interests and Attractions', 'study-fear-philias-100', '📚'),
+        testCard('Branches of Study', 'Scientific and Academic Terms', 'study-fear-branches-100', '🔬')
+      )
+    ),
     App.el('div', { className: 'sf-tabs', role: 'tablist' }, tab('Phobia'), tab('Philia'), tab('Studies')), controls(), mode === 'learn' ? learn() : practice()); }
   function controls() { const select = App.el('select', { className: 'sf-select', 'aria-label': 'Filter subsection' }, new Option(mixedQuiz ? 'All topics (mixed)' : 'All subsections', 'all')); [...new Set(terms.filter((item) => item.section === section).map((item) => item.subsection))].forEach((name) => select.add(new Option(name, name))); select.value = subsection; select.disabled = mixedQuiz; select.onchange = () => { subsection = select.value; wrong = []; render(); }; const learnButton = App.el('button', { className: `btn ${mode === 'learn' ? 'btn-primary' : 'btn-outline'}` }, 'Learn'); learnButton.onclick = () => { mode = 'learn'; mixedQuiz = false; render(); }; const practiceButton = App.el('button', { className: `btn ${mode === 'practice' ? 'btn-primary' : 'btn-outline'}` }, 'Practice'); practiceButton.onclick = () => { mode = 'practice'; mixedQuiz = false; begin(false); }; const mixedButton = App.el('button', { className: 'btn btn-outline' }, 'Mixed quiz'); mixedButton.onclick = () => { mode = 'practice'; subsection = 'all'; mixedQuiz = true; begin(false); }; return App.el('div', { className: 'sf-controls' }, select, learnButton, practiceButton, mixedButton); }
   function learn() { const search = App.el('input', { type: 'search', className: 'sf-search', placeholder: 'Search term or meaning…', 'aria-label': 'Search Study & Fear terms' }); const grid = App.el('div', { className: 'sf-term-grid' }); const draw = () => { const q = search.value.trim().toLowerCase(); grid.replaceChildren(...matches().filter((item) => !q || `${item.term} ${item.english_meaning} ${item.hindi_meaning}`.toLowerCase().includes(q)).map((item) => App.el('article', { className: 'glass sf-term' }, App.el('small', {}, item.subsection), App.el('h3', {}, item.term), App.el('p', {}, item.english_meaning), App.el('p', { className: 'sf-hindi' }, item.hindi_meaning)))); }; search.oninput = draw; draw(); return App.el('section', {}, search, App.el('p', { className: 'text-muted sf-count' }, `${matches().length} terms`), grid); }

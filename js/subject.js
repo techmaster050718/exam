@@ -31,10 +31,71 @@
       if (subject.id === 'economics-india-world-trade') await renderEconomicsFilters(subject, subjectPapers);
       if (subject.id === 'geometry') await renderGeometryFilters(subject, subjectPapers);
       if (subject.id === 'master-aptitude-reasoning-science') await renderMasterPracticeFilters(subjectPapers);
+      if (subject.id === 'indian-coast-guard-cgcat') await renderCgcatPracticeFilters(subjectPapers);
     } catch (err) { App.showError(root, 'Could not load subject', err.message); }
     App.finishStartup();
   }
   async function render(subject, papers) { root.innerHTML = ''; root.append(App.el('nav', { className: 'breadcrumb', 'aria-label': 'Breadcrumb' }, App.el('a', { href: 'index.html' }, 'Home'), App.el('span', {}, '›'), App.el('span', {}, subject.title)), App.el('section', { className: 'subject-hero' }, App.el('span', { className: 'subject-icon' }, subject.icon || '📚'), App.el('div', {}, App.el('h1', {}, subject.title), App.el('p', {}, subject.description || 'Practice papers')))); const practicePapers = papers.filter((paper) => paper.contentMode !== 'EXTERNAL_SOURCE' && paper.file); const stats = getStats(practicePapers); root.appendChild(summary([[`${stats.completed}/${practicePapers.length}`, 'Papers completed'], [stats.avg === null ? '—' : `${stats.avg}%`, 'Average score'], [stats.best === null ? '—' : `${stats.best}%`, 'Best score']])); if (subject.id === 'cds') root.appendChild(renderCdsAnalysis(papers)); if (stats.completed) root.appendChild(await weakTopics(practicePapers));   root.appendChild(App.el('div', { className: 'section-header' }, App.el('h2', { className: 'section-title' }, 'Interactive practice papers and PYQ sources'))); if (['cds', 'capf-ac'].includes(subject.id)) root.appendChild(renderCdsFilters(papers)); const grid = App.el('div', { className: 'papers-grid', id: 'cds-papers-grid' }); papers.forEach((p) => grid.appendChild(paperCard(p))); if (!papers.length) grid.appendChild(App.el('p', { className: 'text-muted' }, 'Coming soon.')); root.appendChild(grid); }
+
+  async function renderCgcatPracticeFilters(papers) {
+    const paper = papers.find((item) => item.id === 'cgcat-topic-bank');
+    if (!paper) return;
+    const data = await App.loadPaper(paper.file);
+    const indexed = App.flattenQuestions(data);
+    const section = App.el('select', { 'aria-label': 'Choose CGCAT section' }, new Option('All sections', 'all'));
+    [...new Set(indexed.map(({ sectionName }) => sectionName).filter(Boolean))].forEach((name) => section.add(new Option(name, name)));
+    const topic = App.el('select', { 'aria-label': 'Choose CGCAT topic' }, new Option('All topics', 'all'));
+    const subtopic = App.el('select', { 'aria-label': 'Choose CGCAT subtopic' }, new Option('All subtopics', 'all'));
+    const status = App.el('p', { className: 'bank-search-status', role: 'status' });
+    const untimed = App.el('a', { className: 'btn btn-primary' }, 'Start topic practice');
+    const timed = App.el('a', { className: 'btn btn-secondary' }, 'Start timed topic test');
+
+    const refreshStatus = () => {
+      const sectionName = section.value === 'all' ? null : section.value;
+      const sectionMatches = indexed.filter((q) => !sectionName || q.sectionName === sectionName);
+      const topicName = topic.value === 'all' ? null : topic.value;
+      const topicMatches = sectionMatches.filter((q) => !topicName || q.topic === topicName);
+      const subtopicName = subtopic.value === 'all' ? null : subtopic.value;
+      const matches = topicMatches.filter((q) => !subtopicName || q.subtopic === subtopicName);
+      status.textContent = `${matches.length} unique practice questions selected.`;
+      const params = new URLSearchParams({ paper: paper.id });
+      if (sectionName) params.set('cgcat-section', sectionName);
+      if (topicName) params.set('cgcat-topic', topicName);
+      if (subtopicName) params.set('cgcat-subtopic', subtopicName);
+      untimed.href = `test.html?${params.toString()}`;
+      timed.href = `test.html?${params.toString()}&timed=1`;
+    };
+    section.addEventListener('change', () => {
+      const sectionName = section.value === 'all' ? null : section.value;
+      const sectionMatches = indexed.filter((q) => !sectionName || q.sectionName === sectionName);
+      topic.replaceChildren(new Option('All topics', 'all'));
+      [...new Set(sectionMatches.map((q) => q.topic).filter(Boolean))].sort().forEach((name) => topic.add(new Option(name, name)));
+      subtopic.replaceChildren(new Option('All subtopics', 'all'));
+      refreshStatus();
+    });
+    topic.addEventListener('change', () => {
+      const sectionName = section.value === 'all' ? null : section.value;
+      const sectionMatches = indexed.filter((q) => !sectionName || q.sectionName === sectionName);
+      const topicName = topic.value === 'all' ? null : topic.value;
+      const topicMatches = sectionMatches.filter((q) => !topicName || q.topic === topicName);
+      subtopic.replaceChildren(new Option('All subtopics', 'all'));
+      [...new Set(topicMatches.map((q) => q.subtopic).filter(Boolean))].sort().forEach((name) => subtopic.add(new Option(name, name)));
+      refreshStatus();
+    });
+    subtopic.addEventListener('change', refreshStatus);
+    [...new Set(indexed.map((q) => q.topic).filter(Boolean))].sort().forEach((name) => topic.add(new Option(name, name)));
+    [...new Set(indexed.map((q) => q.subtopic).filter(Boolean))].sort().forEach((name) => subtopic.add(new Option(name, name)));
+    refreshStatus();
+    const browser = App.el('section', { className: 'glass full-forms-browser', 'aria-labelledby': 'cgcat-topic-title' },
+      App.el('h2', { id: 'cgcat-topic-title', className: 'section-title' }, 'CGCAT — Topic-wise Practice'),
+      App.el('p', { className: 'text-muted' }, 'Select a section, topic or subtopic. Topic tests use the CGCAT +4/−1/0 scoring convention and offer an optional timer.'),
+      App.el('div', { className: 'full-forms-filters' }, section, topic, subtopic),
+      status,
+      App.el('div', { className: 'oir-practice-actions' }, untimed, timed)
+    );
+    const heading = root.querySelector('.section-header');
+    root.insertBefore(browser, heading || null);
+  }
 
   async function renderOirPracticeFilters(papers) {
     const paper = papers.find((item) => item.id === 'ssb-oir-practice-100');

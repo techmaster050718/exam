@@ -72,6 +72,30 @@
         if (timedMode) oirPracticeParams.set('timed', '1');
         paperData = App.filterQuestionSections(paperData, sectionIndex, topicParam);
         if (!paperData.sections.length) throw new Error('No questions match the selected OIR practice filter.');
+      } else if (paperMeta.id === 'cgcat-topic-bank') {
+        const sectionParam = App.getParam('cgcat-section');
+        const topicParam = App.getParam('cgcat-topic');
+        const subtopicParam = App.getParam('cgcat-subtopic');
+        timedMode = App.getParam('timed') === '1';
+        paperStateKey = `${paperId}::cgcat::${sectionParam || 'all'}::${topicParam || 'all'}::${subtopicParam || 'all'}::${timedMode ? 'timed' : 'practice'}`;
+        oirPracticeParams = new URLSearchParams();
+        if (sectionParam) oirPracticeParams.set('cgcat-section', sectionParam);
+        if (topicParam) oirPracticeParams.set('cgcat-topic', topicParam);
+        if (subtopicParam) oirPracticeParams.set('cgcat-subtopic', subtopicParam);
+        if (timedMode) oirPracticeParams.set('timed', '1');
+        paperData = {
+          ...paperData,
+          sections: paperData.sections.map((section) => ({
+            ...section,
+            questions: section.questions.filter((question) =>
+              (!sectionParam || section.name === sectionParam) &&
+              (!topicParam || question.topic === topicParam) &&
+              (!subtopicParam || question.subtopic === subtopicParam)
+            ),
+          })).filter((section) => section.questions.length),
+        };
+        if (!paperData.sections.length) throw new Error('No CGCAT questions match the selected topic filters.');
+          if (timedMode) paperMeta.durationMin = Math.max(10, Math.ceil(paperData.sections.reduce((n, section) => n + section.questions.length, 0) / 2));
       } else if (paperMeta.id === 'master-aptitude-reasoning-science') {
         const filters = {
           category: App.getParam('master-category'),
@@ -238,7 +262,7 @@
 
   /* ── Timer ──────────────────────────────────────────────── */
   function startTimer() {
-    if (paperMeta.id === 'ssb-oir-practice-100' && !timedMode) {
+    if ((paperMeta.id === 'ssb-oir-practice-100' || paperMeta.id === 'cgcat-topic-bank') && !timedMode) {
       updateTimerDisplayText('Untimed practice');
       return;
     }

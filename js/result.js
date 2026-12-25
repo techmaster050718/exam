@@ -48,6 +48,18 @@
         if (topicParam) params.set('oir-topic', topicParam);
         if (timedMode) params.set('timed', '1');
         practiceQuery = params.toString();
+      } else if (paperMeta.id === 'cgcat-topic-bank') {
+        const sectionParam = App.getParam('cgcat-section');
+        const topicParam = App.getParam('cgcat-topic');
+        const subtopicParam = App.getParam('cgcat-subtopic');
+        const timedMode = App.getParam('timed') === '1';
+        paperStateKey = `${paperId}::cgcat::${sectionParam || 'all'}::${topicParam || 'all'}::${subtopicParam || 'all'}::${timedMode ? 'timed' : 'practice'}`;
+        const params = new URLSearchParams();
+        if (sectionParam) params.set('cgcat-section', sectionParam);
+        if (topicParam) params.set('cgcat-topic', topicParam);
+        if (subtopicParam) params.set('cgcat-subtopic', subtopicParam);
+        if (timedMode) params.set('timed', '1');
+        practiceQuery = params.toString();
       } else {
         paperStateKey = paperId;
       }
@@ -69,6 +81,21 @@
           App.getParam('oir-section'),
           App.getParam('oir-topic')
         );
+      } else if (paperMeta.id === 'cgcat-topic-bank') {
+        const sectionParam = App.getParam('cgcat-section');
+        const topicParam = App.getParam('cgcat-topic');
+        const subtopicParam = App.getParam('cgcat-subtopic');
+        paperData = {
+          ...paperData,
+          sections: paperData.sections.map((section) => ({
+            ...section,
+            questions: section.questions.filter((question) =>
+              (!sectionParam || section.name === sectionParam) &&
+              (!topicParam || question.topic === topicParam) &&
+              (!subtopicParam || question.subtopic === subtopicParam)
+            ),
+          })).filter((section) => section.questions.length),
+        };
       }
       questions = App.flattenQuestions(paperData);
 
@@ -128,7 +155,10 @@
 
     // Stats grid
     const grid = App.el('div', { className: 'result-stats-grid' });
+    const positiveMarks = Math.round((state.correct * (paperMeta.correctMark ?? 1)) * 100) / 100;
     const stats = [
+      { cls: 'stat-correct',  val: questions.length,                    lbl: 'Total Questions' },
+      { cls: 'stat-correct',  val: positiveMarks,                       lbl: 'Positive Marks' },
       { cls: 'stat-correct',  val: state.correct,                    lbl: 'Correct' },
       { cls: 'stat-wrong',    val: state.wrong,                      lbl: 'Wrong' },
       { cls: 'stat-unatt',    val: state.unattempted,                lbl: 'Unattempted' },
@@ -351,6 +381,17 @@
           App.el('strong', {}, 'Explanation'),
           App.renderBilingualText(q.explanation)
         );
+        if (wrong) {
+          const selectedText = Array.isArray(chosen)
+            ? chosen.map((index) => q.options?.[index]).filter(Boolean).join(', ')
+            : q.options?.[chosen];
+          const correctText = Array.isArray(q.answer)
+            ? q.answer.map((index) => q.options?.[index]).filter(Boolean).join(', ')
+            : q.options?.[q.answer];
+          explanation.appendChild(App.el('p', { className: 'text-danger', style: { marginTop: 'var(--space-sm)' } },
+            `Why your answer was wrong: “${selectedText || 'Selected option'}” does not match the correct meaning. The correct choice is “${correctText || 'the correct option'}”.`
+          ));
+        }
         card.appendChild(explanation);
       }
 
