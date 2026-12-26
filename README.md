@@ -1,142 +1,142 @@
-# Lakshya mock-test platform
+# Lakshya — Competitive Exam Mock Test & Preparation Platform
 
-A static, multi-subject MCQ practice site built with HTML, CSS, and vanilla JavaScript. It has no build step or backend. All progress stays in the browser under the existing `ibps_mocktest_v1` localStorage key.
+A fast, static, multi-subject MCQ practice, revision, and SSB preparation platform built with **HTML, CSS, and vanilla JavaScript**.  
+There is **no build step and no backend** — all progress, bookmarks, theme, language, and audio preferences stay safely in the browser via `localStorage`.
 
-## Run locally
+> For the complete rebuild blueprint, JSON schemas, `localStorage` keys, and AI-agent rules, see [README_FOR_AGENT.md](README_FOR_AGENT.md).
 
-The JSON files require a local HTTP server:
+---
+
+## Platform Snapshot
+
+- **41** Subjects
+- **234** Registered Papers (**216** in-app interactive papers, **18** official external PYQ PDF links)
+- **14,263** Registered Questions (**12,903** internal in-app questions)
+- **29** Revision Note modules (`data/revision/`)
+- **22** SSB Preparation datasets (`data/ssb/`, **4,447** validated items)
+
+### Featured Sections
+- **Latest Papers** — 10 full-length CDS English papers (1,200 Qs) + Quantitative Aptitude & Reasoning Mastery Workbook (500 Qs: 125 Easy / 150 Medium / 225 Hard)
+- **Defence & CAPF** — CDS, CAPF AC, Indian Coast Guard (CGCAT), SSB Practice (`ssb.html`), SSB 6-Month Target (`ssb-target.html`)
+- **Banking & SSC / Railways** — IBPS SO IT, IBPS Aptitude & Reasoning, SBI SO IT, UP Police SI, RRB ALP
+- **Engineering & Civil Services** — UPSC CSE, GATE CSE, ISRO ICRB, NIC, DRDO, BARC, POWERGRID, Cloud Computing, AI/ML & Big Data
+- **Core Subjects & Skills** — English Language & Advanced, Geometry, Polity, History, Geography, Economics, Biology, General Science, Current Affairs, Study & Fear (`study-fear.html`), Full Forms
+
+---
+
+## Run Locally
+
+Because the app fetches JSON files from `data/`, run a local HTTP server instead of opening HTML files directly with `file://`:
 
 ```bash
 cd /path/to/Exam
 python3 -m http.server 8000
 ```
 
-Open `http://localhost:8000`. Do not open the HTML files directly with `file://`.
+Then open `http://localhost:8000`.
 
-## Structure
+---
 
-```
-index.html          subject dashboard
-subject.html        papers for one subject
-test.html           timer-based exam screen
-result.html         score, section analysis, and answer review
-data/site.json      platform branding
-data/subjects.json  subject directory
-data/papers.json    paper directory and marking rules
-data/*.json         question files
-images/             optional question and option images
-js/                 application code
-css/style.css       responsive styles
-```
+## Project Structure
 
-## Content formats
+```text
+index.html              Subject dashboard
+subject.html            Papers & weak-section analytics for one subject
+test.html               Timed exam engine (MCQ, MSQ, NAT, Descriptive)
+result.html             Score, section analysis, and answer review
+revision.html           Revision notes viewer (data/revision/)
+ssb.html                SSB Practice workspace (data/ssb/)
+ssb-target.html         6-month SSB preparation roadmap
+study-fear.html         Bilingual Phobia, Philia & Studies module
+contact.html            Contact page
 
-`data/site.json` controls the name, tagline, and footer everywhere:
+data/site.json          Platform branding (name, tagline, footer)
+data/subjects.json      Subject cards directory (41 subjects)
+data/papers.json        Paper catalog & marking rules (234 papers)
+data/*.json             Question banks
+data/revision/          Revision note JSON modules (29)
+data/ssb/               SSB practice datasets (22)
 
-```json
-{"name":"Lakshya","tagline":"Mock tests for IBPS, CDS & SSB","footer":"Practice smart. Aim higher."}
-```
-
-`data/subjects.json` is an array of subject cards:
-
-```json
-[{"id":"ibps-aptitude","title":"IBPS - Aptitude & Reasoning","description":"Practice sets","icon":"🧮"}]
-```
-
-Register each paper in `data/papers.json`:
-
-```json
-{
-  "id":"my-paper",
-  "subject":"ibps-aptitude",
-  "title":"My Practice Paper",
-  "subtitle":"Topic description",
-  "file":"data/my-paper.json",
-  "durationMin":45,
-  "correctMark":1,
-  "negativeMark":0.25
-}
+images/                 Icons, favicons, splash art, optional question images
+js/                     Vanilla JS modules (no framework/bundler)
+css/                    Stylesheets (style.css, ssb.css, contact.css)
+scripts/                Content builders, importers & validators
+tests/                  Automated verification tests
+research/               Exam blueprints & quality audits
+audit-reports/          Generated audit reports
 ```
 
-Papers without a valid `subject` are safely shown under **General**. A subject with no papers displays as “Coming soon.”
+---
 
-Each question file contains sections and questions:
+## Content Formats & Scoring
 
-```json
-{
-  "id":"my-paper",
-  "sections":[{
-    "name":"Arithmetic",
-    "questions":[{
-      "q":{
-        "hi":"दो और दो कितने होते हैं?",
-        "en":"What is two plus two?"
-      },
-      "options":[
-        {"hi":"एक","en":"One"},
-        {"hi":"तीन","en":"Three"},
-        {"hi":"चार","en":"Four"},
-        {"hi":"पाँच","en":"Five"}
-      ],
-      "answer":2,
-      "explanation":{
-        "hi":"दो और दो का योग चार होता है।",
-        "en":"Two plus two equals four."
-      },
-      "img":"images/my-paper/q1.png",
-      "optionImgs":["images/my-paper/a.png",null,null,null]
-    }]
-  }]
-}
+### Adding a Paper
+1. Put your question file at `data/<paper-id>.json`.
+2. Register it in `data/papers.json` with `subject` matching an ID in `data/subjects.json`.
+3. To create a new category on the homepage, add an entry to `data/subjects.json`.
+4. Place any optional images under `images/` and reference them with **relative paths**.
+
+No HTML, CSS, or JavaScript edits are needed to add new subjects or papers.
+
+### Question Format
+Questions default to `type: "MCQ"` (`answer` is a 0-based index). Supported formats also include:
+- `type: "MSQ"` — `answer` is an array of correct 0-based option indices
+- `type: "NAT"` — numeric `answer` with optional `tolerance`
+- `responseMode: "DESCRIPTIVE"` — paper-level mode for Mains, Essay, and Ethics practice
+
+For **bilingual** content, use `{ "hi": "...", "en": "..." }` on `q`, each option in `options`, and `explanation` (never duplicate a question just to add a second language). The language selector on practice, test, and result pages supports **English**, **Hindi**, or **Hindi + English**.
+
+### Scoring Formula
+For every objective paper:
+
+```
+score = (correct × correctMark) − (wrong × negativeMark)
 ```
 
-Use `{ "hi": "...", "en": "..." }` for bilingual question text, each option, and any explanation. Keep both languages on the same question; do not duplicate a question to represent another language. Existing string-valued questions and options remain readable and are marked as awaiting translation. Questions default to `type: "MCQ"`; MCQ `answer` is the zero-based option index. GATE papers may also use `type: "MSQ"` with an array of correct option indexes, or `type: "NAT"` with a numeric `answer` and optional numeric `tolerance`. Per-question `marks` and `negativeMark` override the paper-level defaults. `img` and `optionImgs` are optional; omit them for normal text questions. Image paths are relative to the site root.
+Unattempted questions score `0`. Per-question `marks` and `negativeMark` override paper-level defaults when specified.
 
-GATE CSE includes a 65-question full-length paper and a focused 30-question practice set. CDS has an original, interactive 300-question composite practice set covering English, General Knowledge, and Elementary Mathematics, plus shorter cross-subject practice sets. CAPF AC Paper I has interactive MCQ practice sets covering core General Ability and Intelligence syllabus areas; shorter sets are identified as practice, not full-length papers or official PYQs. Official source-linked papers remain clearly marked as external and are not represented as in-app tests.
+---
 
-## Import an authorized bilingual dataset
-
-The importer changes only `q` and `options`; it verifies question identity, option order/count, answer, provenance, and dataset order before writing. It does not generate or rewrite question content.
+## Import & Validation Scripts
 
 ```bash
+# Validate SSB datasets (22 files / 4,447 items)
+node scripts/validate_content.js
+
+# Bilingual dataset audit / template / dry-run / apply
 python3 scripts/import_bilingual_dataset.py audit
 python3 scripts/import_bilingual_dataset.py template --output /path/to/authorized-bilingual.json
 python3 scripts/import_bilingual_dataset.py import /path/to/authorized-bilingual.json
 python3 scripts/import_bilingual_dataset.py import /path/to/authorized-bilingual.json --apply
+
+# Rebuild latest papers (CDS English + Quant & Reasoning 500)
+python3 scripts/latest_papers/build_quant_reasoning_500.py
 ```
 
-The template contains blank `hi`/`en` fields, stable IDs or section/question locations, fingerprints, answers, and provenance metadata; it does not duplicate original question wording. Fill only its language fields from an authorized source, retain the identifiers and metadata, and keep source statuses as `complete`, `needs-review`, `unmatched`, or `rejected`. Import runs are dry-run by default; `--apply` writes only when validation and integrity checks pass. Use `audit --inventory <file>` for a metadata-only inventory of existing records.
+---
 
-The language selector on practice, test, and result pages supports Hindi, English, or Hindi + English. The preference is saved locally; records with only one language continue to display their available text.
+## Browser Storage
 
-## Add content
+All user data stays local in the browser:
+- `ibps_mocktest_v1` — attempts, saved state, history
+- `ibps_mocktest_theme` — light/dark mode
+- `ibps_mocktest_language_mode` — language preference
+- `ibps_mocktest_sound_v1` & `ibps_mocktest_volume_v1` — sound preferences
+- `lakshay_ssb_progress` — SSB practice sessions & module completion
 
-1. Add the question JSON file in `data/`.
-2. Add its entry in `data/papers.json`, setting `subject` to an existing subject ID.
-3. For a new category, add one entry in `data/subjects.json`.
-4. Put any optional visual assets under `images/` and reference their relative paths in questions.
-
-No HTML, CSS, or JavaScript edits are needed to add future subjects or papers.
-
-## Scoring
-
-For each paper, the score is:
-
-`(correct × correctMark) − (wrong × negativeMark)`
-
-Unattempted questions score zero. The percentage is score divided by total available marks. `negativeMark` may be `0`, and marking values can be fractional. Results preserve section-wise marks; the subject page aggregates the weakest completed sections.
+---
 
 ## Deploy to GitHub Pages
 
-All internal paths are relative, and `.nojekyll` is included for GitHub Pages sub-path hosting.
+All internal paths are relative, and `.nojekyll` is included for sub-path hosting (`https://<username>.github.io/<repo-name>/`).
 
 ```bash
 git init
 git add .
-git commit -m "Initial commit"
+git commit -m "Update Lakshya platform"
 git branch -M main
 git remote add origin https://github.com/<username>/<repo>.git
 git push -u origin main
 ```
 
-In the GitHub repository, open **Settings → Pages**, choose **Deploy from a branch**, then select `main` and `/ (root)`.
+In GitHub: **Settings → Pages → Deploy from a branch → `main` / `/ (root)`**.
