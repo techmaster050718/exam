@@ -12,9 +12,9 @@ This document is the single source of truth for any AI agent or developer workin
 | --- | --- |
 | Brand (`data/site.json`) | `Lakshya` — *"Mock tests for IBPS, CDS & SSB"* |
 | Subjects (`data/subjects.json`) | **41** subjects |
-| Registered Papers (`data/papers.json`) | **234** papers (**216** `INTERNAL`, **18** `EXTERNAL_SOURCE`) |
-| Registered Question Count | **14,263** total (**12,903** internal in-app Qs) |
-| Paper Types | `PRACTICE` (103), `REAL_PYQ` (18), `IMPORTED_SOURCE_PAPER` (14), `SPECIAL` (5), `AI_GENERATED` (5), `MEMORY_BASED_PAPER` (2), `PREDICTED_PRACTICE` (2), `PREDICTED` (1), `MASTER PRACTICE` (1), `WEBSITE_COPIED_MODEL_PAPER` (1), legacy/unspecified (82) |
+| Registered Papers (`data/papers.json`) | **235** papers (**217** `INTERNAL`, **18** `EXTERNAL_SOURCE`) |
+| Registered Question Count | **14,813** total (**13,453** internal in-app Qs) |
+| Paper Types | `PRACTICE` (103), `REAL_PYQ` (18), `IMPORTED_SOURCE_PAPER` (15), `SPECIAL` (5), `AI_GENERATED` (5), `MEMORY_BASED_PAPER` (2), `PREDICTED_PRACTICE` (2), `PREDICTED` (1), `MASTER PRACTICE` (1), `WEBSITE_COPIED_MODEL_PAPER` (1), legacy/unspecified (82) |
 | Revision Modules (`data/revision/`) | **29** JSON files / entries |
 | SSB Datasets (`data/ssb/`) | **22** JSON datasets (**4,447** validated items) |
 | HTML Pages | **9** (`index.html`, `subject.html`, `test.html`, `result.html`, `revision.html`, `ssb.html`, `ssb-target.html`, `study-fear.html`, `contact.html`) |
@@ -23,7 +23,7 @@ This document is the single source of truth for any AI agent or developer workin
 | Build Step | **None** (`.nojekyll` in repo root) |
 
 ### Largest / Key Subject Buckets
-- `latest-papers` — 11 papers (**10** full-length CDS English papers · 1,200 Qs + **1** Quant & Reasoning Mastery Workbook · 500 Qs)
+- `latest-papers` — 12 papers (**10** full-length CDS English papers · 1,200 Qs + **1** Quant & Reasoning Mastery Workbook · 500 Qs + **1** CGCAT 550-Question Advanced Practice Paper · 550 Qs)
 - `english-language` (26), `english-advanced` (23)
 - `up-police-si` (18), `cds` (15), `rrb-alp` (15)
 - `indian-coast-guard-cgcat` (11), `ibps-so-it` (10), `capf-ac` (9)
@@ -84,7 +84,7 @@ Exam/
 ├── data/
 │   ├── site.json                  # Branding: { name, tagline, footer }
 │   ├── subjects.json              # Ordered array of 41 subject cards
-│   ├── papers.json                # Master catalog of 234 papers + marking rules
+│   ├── papers.json                # Master catalog of 235 papers + marking rules
 │   ├── *.json                     # Question banks (1 file per internal paper)
 │   ├── revision/                  # 29 revision note JSON files + index
 │   └── ssb/                       # 22 SSB dataset JSON files (4,447 items)
@@ -94,7 +94,9 @@ Exam/
 │   │   ├── common.py              # Shared schema/validation helpers for 120-Q CDS English papers
 │   │   ├── build_paper_01.py..10  # 10 full-length CDS English papers (1,200 Qs)
 │   │   ├── build_quant_reasoning_500.py
-│   │   └── qr500/                 # Modular data: sec_a_b.py, sec_c_d_e.py, sec_f_g.py
+│   │   ├── qr500/                 # Modular data: sec_a_b.py, sec_c_d_e.py, sec_f_g.py
+│   │   ├── build_cgcat_550.py     # CGCAT 550-Q Advanced Practice Paper builder
+│   │   └── cgcat550/              # Modular data: sec1_english.py..sec4_gk.py
 │   ├── import_bilingual_dataset.py # Safe bilingual updater (audit / template / import --apply)
 │   ├── import_cgcat_papers.py     # CGCAT user-text importer
 │   ├── validate_content.js        # Validates all 22 data/ssb/*.json datasets
@@ -132,7 +134,7 @@ Array of subject card objects (order = homepage card order):
 {
   "id": "latest-papers",
   "title": "Latest Papers",
-  "description": "Recently added full-length CDS English papers (10 papers · 1,200 Qs) and Quant & Reasoning Mastery Workbook (500 Qs)",
+  "description": "Recently added CDS English papers (10 papers · 1,200 Qs), Quant & Reasoning Mastery (500 Qs) & CGCAT Advanced (550 Qs)",
   "icon": "🆕",
   "href": "optional-custom-page.html"
 }
@@ -293,6 +295,7 @@ python3 scripts/validate_master_practice_bank.py
 2. **Latest Papers `reviewRequired` items:**
    - **15 items** across the 10 CDS English papers (`latest-cds-*.json`) flagged for PDF scan typos / missing ideal ordering options.
    - **10 items** in `latest-quant-reasoning-mastery-500.json` (Q236, Q237, Q255, Q256, Q406, Q424, Q439, Q440, Q442 missing diagrams; Q400 option mismatch).
+   - **4 items** in `latest-cgcat-advanced-550.json` (Q121 blank alignment, Q342 Q3/Q4 tie, Q481 & Q483 time-sensitive 2026 sports/award facts).
 3. **Legacy catalog cleanup:** 82 older entries in `data/papers.json` still lack an explicit `paperType` field; standardize gradually if touching those papers.
 4. **No automated CI yet:** Consider adding a lightweight GitHub Action running the Python + Node validation commands above on push.
 

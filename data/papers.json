@@ -1,5 +1,27 @@
 [
   {
+    "id": "latest-cgcat-advanced-550",
+    "subject": "latest-papers",
+    "paperSubject": "CGCAT Full Practice",
+    "title": "Indian Coast Guard (CGCAT) — 550-Question Advanced Practice Paper",
+    "subtitle": "English (100) · Reasoning & Numerical Ability (150) · Maths Aptitude (100) · General Science (100) · GK & Current Affairs (100)",
+    "file": "data/latest-cgcat-advanced-550.json",
+    "questionCount": 550,
+    "durationMin": 330,
+    "correctMark": 4,
+    "negativeMark": 1,
+    "exam": "Indian Coast Guard (CGCAT) / CDS / AFCAT / SSC & Defence Exams",
+    "paperType": "IMPORTED_SOURCE_PAPER",
+    "contentMode": "INTERNAL",
+    "sourceType": "PDF_IMPORTED",
+    "sourceLabel": "USER_PROVIDED_PDF",
+    "realPyqCount": 0,
+    "source": "User-provided 34-page CGCAT 550-Question Advanced Practice Paper (No Answers / Practice Copy)",
+    "sourceAnswerKeyProvided": false,
+    "verificationStatus": "PDF_IMPORTED_SOLVED_NO_OFFICIAL_KEY",
+    "sourceNote": "Source PDF contains Questions Only (no official answer key). Answers and concise explanations were derived independently; ambiguous or time-sensitive items are marked reviewRequired=true."
+  },
+  {
     "id": "latest-quant-reasoning-mastery-500",
     "subject": "latest-papers",
     "paperSubject": "Quantitative Aptitude & Reasoning",

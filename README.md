@@ -10,13 +10,13 @@ There is **no build step and no backend** — all progress, bookmarks, theme, la
 ## Platform Snapshot
 
 - **41** Subjects
-- **234** Registered Papers (**216** in-app interactive papers, **18** official external PYQ PDF links)
-- **14,263** Registered Questions (**12,903** internal in-app questions)
+- **235** Registered Papers (**217** in-app interactive papers, **18** official external PYQ PDF links)
+- **14,813** Registered Questions (**13,453** internal in-app questions)
 - **29** Revision Note modules (`data/revision/`)
 - **22** SSB Preparation datasets (`data/ssb/`, **4,447** validated items)
 
 ### Featured Sections
-- **Latest Papers** — 10 full-length CDS English papers (1,200 Qs) + Quantitative Aptitude & Reasoning Mastery Workbook (500 Qs: 125 Easy / 150 Medium / 225 Hard)
+- **Latest Papers** — 10 full-length CDS English papers (1,200 Qs) + Quantitative Aptitude & Reasoning Mastery Workbook (500 Qs: 125 Easy / 150 Medium / 225 Hard) + Indian Coast Guard (CGCAT) 550-Question Advanced Practice Paper (550 Qs)
 - **Defence & CAPF** — CDS, CAPF AC, Indian Coast Guard (CGCAT), SSB Practice (`ssb.html`), SSB 6-Month Target (`ssb-target.html`)
 - **Banking & SSC / Railways** — IBPS SO IT, IBPS Aptitude & Reasoning, SBI SO IT, UP Police SI, RRB ALP
 - **Engineering & Civil Services** — UPSC CSE, GATE CSE, ISRO ICRB, NIC, DRDO, BARC, POWERGRID, Cloud Computing, AI/ML & Big Data
@@ -52,7 +52,7 @@ contact.html            Contact page
 
 data/site.json          Platform branding (name, tagline, footer)
 data/subjects.json      Subject cards directory (41 subjects)
-data/papers.json        Paper catalog & marking rules (234 papers)
+data/papers.json        Paper catalog & marking rules (235 papers)
 data/*.json             Question banks
 data/revision/          Revision note JSON modules (29)
 data/ssb/               SSB practice datasets (22)
@@ -109,8 +109,9 @@ python3 scripts/import_bilingual_dataset.py template --output /path/to/authorize
 python3 scripts/import_bilingual_dataset.py import /path/to/authorized-bilingual.json
 python3 scripts/import_bilingual_dataset.py import /path/to/authorized-bilingual.json --apply
 
-# Rebuild latest papers (CDS English + Quant & Reasoning 500)
+# Rebuild latest papers (CDS English + Quant & Reasoning 500 + CGCAT 550)
 python3 scripts/latest_papers/build_quant_reasoning_500.py
+python3 scripts/latest_papers/build_cgcat_550.py
 ```
 
 ---
