@@ -66,11 +66,11 @@ Exam/
 ├── ssb.html                       # SSB Practice workspace (data/ssb/)
 ├── ssb-target.html                # Dedicated 6-month SSB roadmap
 ├── study-fear.html                # Bilingual Phobia / Philia / Studies module
-├── contact.html                   # Contact page
+├── contact.html                   # Contact Developer page (avatar + Gemini-style liquid glow, Mobile, Email, GitHub, Portfolio)
 ├── css/
 │   ├── style.css                  # Main design system, themes, responsive UI, startup splash
 │   ├── ssb.css                    # SSB workspace styles
-│   └── contact.css                # Contact page styles
+│   └── contact.css                # Contact Developer styles (circular avatar, 3-layer flowing gradient glow, responsive cards)
 ├── js/
 │   ├── app.js                     # window.App: storage, theme, sound, language mode, branding, fetch helpers, toast, startup splash
 │   ├── home.js                    # Renders subject cards from data/subjects.json + stats
@@ -88,7 +88,7 @@ Exam/
 │   ├── *.json                     # Question banks (1 file per internal paper)
 │   ├── revision/                  # 29 revision note JSON files + index
 │   └── ssb/                       # 22 SSB dataset JSON files (4,447 items)
-├── images/                        # Favicons, PWA icons, soldier-run.svg, optional question images
+├── images/                        # Favicons, PWA icons, soldier-run.svg, developer.jpg, optional question images
 ├── scripts/
 │   ├── latest_papers/             # Builders for latest-papers (CDS English 01–10 + QR 500 workbook)
 │   │   ├── common.py              # Shared schema/validation helpers for 120-Q CDS English papers
@@ -247,7 +247,7 @@ If you ever need to reconstruct the platform from zero using only this document:
    - `ssb.html` + `js/ssb.js` → reads `data/ssb/`, saves to `lakshay_ssb_progress`
    - `ssb-target.html` + `js/ssb-target.js` → 6-month roadmap
    - `study-fear.html` + `js/study-fear.js` → bilingual Phobia/Philia/Studies quiz
-   - `contact.html` → static info
+   - `contact.html` + `css/contact.css` + `images/developer.jpg` → Contact Developer page featuring circular portrait (`object-position: center 22%`) with a 3-layer Gemini-style flowing gradient glow (`.contact-avatar-glow`, `.contact-avatar-ring`, `::after` shimmer with `prefers-reduced-motion` support) and uniform `.contact-detail` cards for Mobile, Email, GitHub (`https://github.com/techmaster050718`), and Portfolio (`https://motionportfolio-wine.vercel.app/`).
 5. **Restore or regenerate `data/`:**
    - Seed `data/site.json`, `data/subjects.json`, `data/papers.json`.
    - Run the generator scripts under `scripts/` (including `scripts/latest_papers/build_paper_01.py..10.py`, `scripts/latest_papers/build_quant_reasoning_500.py`, `scripts/generate_ssb_datasets.js`, etc.) to recreate datasets.
