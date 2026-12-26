@@ -27,3 +27,15 @@ The supplied baseline is used provisionally until an official notification PDF i
 - Pattern, section names and marks: Medium
 - Scoring and 120-minute duration: Medium
 - Exact topic weights: Low until the official notification PDF and model paper are available
+## Quality-Audit Sources Checked on 25 December 2026
+
+- Official CGCAT portal: https://joinindiancoastguard.cdac.in/cgcat/ (registration/pattern link; no official model paper exposed)
+- Indian Coast Guard official portal: https://joinindiancoastguard.cdac.in/
+- ISRO official news and missions: https://www.isro.gov.in/
+- ISRO Gaganyaan: https://www.isro.gov.in/Gaganyaan.html
+- ISRO NVS-03 mission: https://www.isro.gov.in/NVS03_Mission.html
+- Indian Ministry of Defence: https://mod.gov.in/
+- DGCA official portal: https://www.dgca.gov.in/
+- WHO official portal: https://www.who.int/
+
+Sources are used for verification metadata; questions remain explicitly labelled original practice and are not PYQ.

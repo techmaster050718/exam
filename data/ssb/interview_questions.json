@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "IO_001",
+      "category": "Personal",
+      "question": "Tell me about yourself, your family background, and upbringing.",
+      "guidance": "Keep it concise (60-90 seconds). Cover full name, native place, parents' profession, sibling details, and core values imbibed at home.",
+      "savedAnswer": ""
+    },
+    {
+      "id": "IO_002",
+      "category": "Academic",
+      "question": "What were your favorite subjects in school/college and why? Explain any academic performance dips.",
+      "guidance": "Be honest about grades. Show genuine curiosity for subjects you enjoyed and explain how you overcame challenges during low periods.",
+      "savedAnswer": ""
+    },
+    {
+      "id": "IO_003",
+      "category": "Family",
+      "question": "Whom do you admire most in your family and why?",
+      "guidance": "Pick a specific family member and cite a concrete incident where their conduct, resilience, or integrity inspired you.",
+      "savedAnswer": ""
+    },
+    {
+      "id": "IO_004",
+      "category": "Hobbies",
+      "question": "What are your hobbies and extracurricular interests? Give specific details.",
+      "guidance": "Avoid superficial answers like 'listening to music'. Discuss depth of knowledge, frequency, achievements, or what you learn from your hobby.",
+      "savedAnswer": ""
+    },
+    {
+      "id": "IO_005",
+      "category": "Strengths & Weaknesses",
+      "question": "What are your major strengths and genuine weaknesses? How are you working to improve your shortcomings?",
+      "guidance": "Back strengths with past incidents. State authentic weaknesses without sounding defensive, and outline actionable self-correction habits.",
+      "savedAnswer": ""
+    },
+    {
+      "id": "IO_006",
+      "category": "Defence Awareness",
+      "question": "Why do you want to join the Armed Forces specifically? Why not civil services or corporate career?",
+      "guidance": "Articulate a calling for service, uniform camaraderie, adventure, and operational leadership. Align your answer with your PIQ form.",
+      "savedAnswer": ""
+    },
+    {
+      "id": "IO_007",
+      "category": "Current Affairs",
+      "question": "What is your assessment of India's recent defence modernisation and geopolitical role?",
+      "guidance": "Maintain a balanced perspective. Cite indigenisation (Atmanirbhar Bharat), strategic partnerships, and regional security responsibilities.",
+      "savedAnswer": ""
+    },
+    {
+      "id": "IO_008",
+      "category": "Situational",
+      "question": "If you are ordered to lead a high-risk patrol where intelligence is incomplete, how will you approach it?",
+      "guidance": "Emphasize tactical caution, thorough briefing of subordinates, trust in team members, and decisive leadership under uncertainty.",
+      "savedAnswer": ""
+    },
+    {
+      "id": "IO_009",
+      "category": "Life Experiences",
+      "question": "Describe a significant failure or crisis in your life and how you handled it.",
+      "guidance": "Demonstrate accountability, emotional stability, problem-solving agility, and the constructive lessons learned from the setback.",
+      "savedAnswer": ""
+    }
+  ]
+}

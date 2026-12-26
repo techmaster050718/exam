@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "questions": [
+    {
+      "id": "GA_001",
+      "question": "Which Article of the Indian Constitution guarantees the Right to Equality before Law?",
+      "options": ["Article 14", "Article 19", "Article 21", "Article 32"],
+      "correctAnswerIndex": 0,
+      "explanation": "Article 14 of the Constitution of India provides for equality before the law and equal protection of the laws.",
+      "category": "Indian Polity",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "GA_002",
+      "question": "Who was the first Chief of Defence Staff (CDS) of India?",
+      "options": ["General Bipin Rawat", "General Manoj Mukund Naravane", "Admiral Karambir Singh", "Air Chief Marshal R.K.S. Bhadauria"],
+      "correctAnswerIndex": 0,
+      "explanation": "General Bipin Rawat took charge as India's first Chief of Defence Staff on January 1, 2020.",
+      "category": "Defence Awareness",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "GA_003",
+      "question": "Where is the headquarters of the International Court of Justice (ICJ) located?",
+      "options": ["Geneva", "New York", "The Hague", "Vienna"],
+      "correctAnswerIndex": 2,
+      "explanation": "The International Court of Justice is located at the Peace Palace in The Hague, Netherlands.",
+      "category": "Important Organisations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "GA_004",
+      "question": "Which of the following planets has the maximum number of natural satellites (moons)?",
+      "options": ["Jupiter", "Saturn", "Uranus", "Neptune"],
+      "correctAnswerIndex": 1,
+      "explanation": "Saturn holds the record for having the largest number of confirmed moons in our solar system.",
+      "category": "General Science",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "GA_005",
+      "question": "The 'Panchsheel Agreement' was signed between India and which country in 1954?",
+      "options": ["Pakistan", "China", "Nepal", "Bangladesh"],
+      "correctAnswerIndex": 1,
+      "explanation": "The Five Principles of Peaceful Coexistence (Panchsheel) were signed between India and China on April 29, 1954.",
+      "category": "History",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "GA_006",
+      "question": "What is India's rank in the Global Innovation Index (latest assessment reference)?",
+      "options": ["38th", "40th", "46th", "52nd"],
+      "correctAnswerIndex": 1,
+      "explanation": "India steadily climbed to rank 40th in the Global Innovation Index published by WIPO.",
+      "category": "Current Affairs",
+      "difficulty": "Moderate",
+      "source": "WIPO Report",
+      "date": "2024-09-15"
+    },
+    {
+      "id": "GA_007",
+      "question": "Which river is known as the 'Sorrow of Bihar' due to its annual devastating floods?",
+      "options": ["Son", "Kosi", "Gandak", "Bagmati"],
+      "correctAnswerIndex": 1,
+      "explanation": "The Kosi River is known as the 'Sorrow of Bihar' because of its frequent changes in course and severe flooding.",
+      "category": "Geography",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "GA_008",
+      "question": "What is the primary objective of 'Project 75 India' (P-75I) by the Indian Navy?",
+      "options": ["Building nuclear aircraft carriers", "Constructing advanced conventional submarines with Air Independent Propulsion", "Developing hypersonic cruise missiles", "Deploying quantum communication satellites"],
+      "correctAnswerIndex": 1,
+      "explanation": "P-75I aims to build six modern conventional submarines equipped with Air-Independent Propulsion (AIP) systems.",
+      "category": "Defence Awareness",
+      "difficulty": "Hard"
+    }
+  ]
+}

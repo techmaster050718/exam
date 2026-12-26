@@ -1,0 +1,1205 @@
+{
+  "schemaVersion": 1,
+  "situations": [
+    {
+      "id": "SRT_001",
+      "situation": "He faces a sudden financial crunch just before his semester exams. He",
+      "category": "Personal Life",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_002",
+      "situation": "His younger brother is refusing to prepare for his exams and spending all time gaming. He",
+      "category": "Personal Life",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_003",
+      "situation": "His parents want him to join family business but he wants to serve in the Armed Forces. He",
+      "category": "Personal Life",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_004",
+      "situation": "He loses his wallet and train ticket while traveling to a new city. He",
+      "category": "Personal Life",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_005",
+      "situation": "He is accused by a relative of neglecting family duties due to his study schedule. He",
+      "category": "Personal Life",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_006",
+      "situation": "His friend asks to borrow his notes a day before the final examination. He",
+      "category": "Personal Life",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_007",
+      "situation": "He finds his close friend smoking in the hostel room despite strict rules. He",
+      "category": "Personal Life",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_008",
+      "situation": "He receives news of a minor family accident while preparing for an important interview. He",
+      "category": "Personal Life",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_009",
+      "situation": "His roommate does not clean his side of the room and creates noise late at night. He",
+      "category": "Personal Life",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_010",
+      "situation": "He is unable to clear his SSB attempt in his first try. He",
+      "category": "Personal Life",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_011",
+      "situation": "He notices his house roof leaking heavily during a midnight rainstorm. He",
+      "category": "Personal Life",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_012",
+      "situation": "His laptop crashes right before his project submission deadline. He",
+      "category": "Personal Life",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_013",
+      "situation": "He receives an unexpected bill exceeding his monthly budget. He",
+      "category": "Personal Life",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_014",
+      "situation": "His parents disagree on his higher education choices. He",
+      "category": "Personal Life",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_015",
+      "situation": "He misses his morning alarm on the day of an important seminar. He",
+      "category": "Personal Life",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_016",
+      "situation": "He gets lost in an unfamiliar city at night with a low phone battery. He",
+      "category": "Personal Life",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_017",
+      "situation": "His landlord suddenly asks him to vacate the flat within three days. He",
+      "category": "Personal Life",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_018",
+      "situation": "He loses his original educational certificates while commuting. He",
+      "category": "Personal Life",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_019",
+      "situation": "His elder brother falls ill on the day of his competitive exam. He",
+      "category": "Personal Life",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_020",
+      "situation": "He receives conflicting advice from two respected mentors regarding his career. He",
+      "category": "Personal Life",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_021",
+      "situation": "He is handed responsibility to organise the college annual fest with a tight budget. He",
+      "category": "Responsibility",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_022",
+      "situation": "He notices a street light pole sparking near a busy marketplace. He",
+      "category": "Responsibility",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_023",
+      "situation": "He finds an unattended briefcase near a metro station platform. He",
+      "category": "Responsibility",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_024",
+      "situation": "He is appointed as the hostel warden's assistant to manage mess discipline. He",
+      "category": "Responsibility",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_025",
+      "situation": "His team member falls ill right before the final presentation to campus recruiters. He",
+      "category": "Responsibility",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_026",
+      "situation": "He spots a gas leakage smell coming from his neighbour's house while they are away. He",
+      "category": "Responsibility",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_027",
+      "situation": "He is tasked with managing logistics for a 100-participant NCC blood donation camp. He",
+      "category": "Responsibility",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_028",
+      "situation": "He notices water overflowing continuously from the main residential tank. He",
+      "category": "Responsibility",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_029",
+      "situation": "He witnesses a fellow student cheating in the semester laboratory exam. He",
+      "category": "Responsibility",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_030",
+      "situation": "He is left in charge of his company's office during a minor server outage. He",
+      "category": "Responsibility",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_031",
+      "situation": "He sees a small child wandering alone near a heavy traffic intersection. He",
+      "category": "Responsibility",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_032",
+      "situation": "His group's project report has several data errors right before printing. He",
+      "category": "Responsibility",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_033",
+      "situation": "He is given charge of managing security arrangements for a college VIP visit. He",
+      "category": "Responsibility",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_034",
+      "situation": "He notices broken glass and sharp debris on a sports ground before a tournament. He",
+      "category": "Responsibility",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_035",
+      "situation": "He discovers an overcharge error on his sports club's official accounts. He",
+      "category": "Responsibility",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_036",
+      "situation": "He is made mess secretary and students complain about food quality. He",
+      "category": "Responsibility",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_037",
+      "situation": "He finds confidential exam papers left unattended on a staff room table. He",
+      "category": "Responsibility",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_038",
+      "situation": "He notices an old bridge handrail broken near his village school. He",
+      "category": "Responsibility",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_039",
+      "situation": "He is asked to handle a customer grievance escalation while his senior is absent. He",
+      "category": "Responsibility",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_040",
+      "situation": "He sees an open manhole cover on a poorly lit street. He",
+      "category": "Responsibility",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_041",
+      "situation": "His team members are arguing over task allocation during a project phase. He",
+      "category": "Leadership",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_042",
+      "situation": "He is leading a trekking expedition when two members get exhausted and slow down. He",
+      "category": "Leadership",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_043",
+      "situation": "His team faces consecutive defeats in an inter-college debate competition. He",
+      "category": "Leadership",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_044",
+      "situation": "He is chosen as captain of a newly formed football team with mixed skill levels. He",
+      "category": "Leadership",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_045",
+      "situation": "During a group discussion, two aggressive participants monopolise the talk. He",
+      "category": "Leadership",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_046",
+      "situation": "His group is tasked to build a temporary bridge in GPE with limited materials. He",
+      "category": "Leadership",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_047",
+      "situation": "His sub-ordinates express lack of confidence in a new operational plan. He",
+      "category": "Leadership",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_048",
+      "situation": "He leads a team assigned to clean and renovate a local community library. He",
+      "category": "Leadership",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_049",
+      "situation": "His team's main presenter loses his voice right before the final competition stage. He",
+      "category": "Leadership",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_050",
+      "situation": "He notices low morale in his team after a harsh critique from the instructor. He",
+      "category": "Leadership",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_051",
+      "situation": "His team receives conflicting instructions from two different project coordinators. He",
+      "category": "Leadership",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_052",
+      "situation": "He is leading a village survey team when local residents express initial hesitation. He",
+      "category": "Leadership",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_053",
+      "situation": "His team member makes a critical error during a live drill demonstration. He",
+      "category": "Leadership",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_054",
+      "situation": "He leads a group of volunteers during an emergency food distribution drive. He",
+      "category": "Leadership",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_055",
+      "situation": "He is elected student representative and needs to negotiate mess rates with college admin. He",
+      "category": "Leadership",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_056",
+      "situation": "His team is falling behind schedule on a major engineering project deadline. He",
+      "category": "Leadership",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_057",
+      "situation": "He leads a team where one senior member resists taking instructions from him. He",
+      "category": "Leadership",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_058",
+      "situation": "His team wins a championship trophy after months of rigorous training under his guidance. He",
+      "category": "Leadership",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_059",
+      "situation": "He is asked to choose between two equally qualified candidates for a key leadership role. He",
+      "category": "Leadership",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_060",
+      "situation": "His team encounters unexpected harsh weather during a mountain trek. He",
+      "category": "Leadership",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_061",
+      "situation": "His team member is struggling to complete his assigned module on time. He",
+      "category": "Teamwork",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_062",
+      "situation": "His group is assigned a complex problem requiring multi-disciplinary inputs. He",
+      "category": "Teamwork",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_063",
+      "situation": "His classmate is hesitant to speak during group discussion practice. He",
+      "category": "Teamwork",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_064",
+      "situation": "His team member disagrees with the majority opinion on a project strategy. He",
+      "category": "Teamwork",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_065",
+      "situation": "His group receives praise for a successful event organised jointly. He",
+      "category": "Teamwork",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_066",
+      "situation": "His partner forgets his part of the dialogue during a college play performance. He",
+      "category": "Teamwork",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_067",
+      "situation": "His team is falling short of one member for a relay race competition. He",
+      "category": "Teamwork",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_068",
+      "situation": "His group needs to coordinate with another reluctant club for a joint cultural event. He",
+      "category": "Teamwork",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_069",
+      "situation": "His project partner takes all credit during the preliminary evaluation. He",
+      "category": "Teamwork",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_070",
+      "situation": "His team member is feeling homesick and demoralised during a outdoor camp. He",
+      "category": "Teamwork",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_071",
+      "situation": "His team has to complete a manual digging task before sunset. He",
+      "category": "Teamwork",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_072",
+      "situation": "His group member arrives late for morning practice sessions regularly. He",
+      "category": "Teamwork",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_073",
+      "situation": "His team needs to prepare a 50-page presentation within 24 hours. He",
+      "category": "Teamwork",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_074",
+      "situation": "His group mate loses his registration card at the venue desk. He",
+      "category": "Teamwork",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_075",
+      "situation": "His team member is injured during a tug-of-war practice match. He",
+      "category": "Teamwork",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_076",
+      "situation": "His group faces tough opposition in an inter-departmental quiz final. He",
+      "category": "Teamwork",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_077",
+      "situation": "His partner's solution to a lab problem is different from his own tested method. He",
+      "category": "Teamwork",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_078",
+      "situation": "His group is asked to improvise a skit with only 10 minutes preparation. He",
+      "category": "Teamwork",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_079",
+      "situation": "His team member's family emergency requires him to leave mid-project. He",
+      "category": "Teamwork",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_080",
+      "situation": "His group is assigned an unpopular topic for a seminar presentation. He",
+      "category": "Teamwork",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_081",
+      "situation": "He witnesses a major road accident on a highway with no hospital nearby. He",
+      "category": "Emergencies",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_082",
+      "situation": "Fire breaks out in the adjacent apartment building at 2 AM. He",
+      "category": "Emergencies",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_083",
+      "situation": "A sudden flash flood hits his village while he is at home. He",
+      "category": "Emergencies",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_084",
+      "situation": "He sees a person drowning in a fast-flowing river while standing on the bank. He",
+      "category": "Emergencies",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_085",
+      "situation": "An earthquake shock occurs while he is on the fourth floor of a library. He",
+      "category": "Emergencies",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_086",
+      "situation": "He hears loud cries for help from a locked house down the street. He",
+      "category": "Emergencies",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_087",
+      "situation": "A co-passenger on his bus suffers a cardiac arrest midway on a remote highway. He",
+      "category": "Emergencies",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_088",
+      "situation": "He notices short-circuit smoke rising from a transformer near a school yard. He",
+      "category": "Emergencies",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_089",
+      "situation": "A major cylinder gas leak occurs in his college hostel kitchen. He",
+      "category": "Emergencies",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_090",
+      "situation": "His friend gets bitten by a snake while trekking in a dense forest. He",
+      "category": "Emergencies",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_091",
+      "situation": "He witnesses a robbery attempt on an elderly woman in an alley. He",
+      "category": "Emergencies",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_092",
+      "situation": "A stray bull charges toward a group of school children on the road. He",
+      "category": "Emergencies",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_093",
+      "situation": "He notices an unplotted railway track fracture while walking near the lines. He",
+      "category": "Emergencies",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_094",
+      "situation": "A storm knocks down live power cables across his neighbourhood street. He",
+      "category": "Emergencies",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_095",
+      "situation": "A child falls into an open borewell in his locality. He",
+      "category": "Emergencies",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_096",
+      "situation": "A boat carrying tourists capsizes near the river bank where he is standing. He",
+      "category": "Emergencies",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_097",
+      "situation": "He sees a shop catching fire near a crowded petrol pump. He",
+      "category": "Emergencies",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_098",
+      "situation": "A fellow traveler faints due to heatstroke on a crowded railway platform. He",
+      "category": "Emergencies",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_099",
+      "situation": "He spots an abandoned newborn infant near a park bench at night. He",
+      "category": "Emergencies",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_100",
+      "situation": "His house chimney catches fire during winter heating. He",
+      "category": "Emergencies",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_101",
+      "situation": "He has to choose between attending an SSB interview and his final semester exam. He",
+      "category": "Decision-Making",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_102",
+      "situation": "He receives job offers from a high-paying corporate firm and a core defence role. He",
+      "category": "Decision-Making",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_103",
+      "situation": "He notices his senior supervisor making an unethical decision on project expenditure. He",
+      "category": "Decision-Making",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_104",
+      "situation": "He has limited time to study two equally important subjects before exams. He",
+      "category": "Decision-Making",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_105",
+      "situation": "He is offered a shortcut method to clear a difficult certification exam. He",
+      "category": "Decision-Making",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_106",
+      "situation": "He must decide whether to report a friend's minor rule violation to the authority. He",
+      "category": "Decision-Making",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_107",
+      "situation": "He has to select between two different tactical routes during a field exercise. He",
+      "category": "Decision-Making",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_108",
+      "situation": "His sports team coach asks him to play in a position he has never practiced. He",
+      "category": "Decision-Making",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_109",
+      "situation": "He is asked to invest his savings in a high-risk startup by an acquaintance. He",
+      "category": "Decision-Making",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_110",
+      "situation": "He has to decide whether to cancel an outdoor event due to unpredictable weather. He",
+      "category": "Decision-Making",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_111",
+      "situation": "He must choose between buying expensive equipment or using a refurbished alternative. He",
+      "category": "Decision-Making",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_112",
+      "situation": "He is asked to sign a petition against a college rule he partially agrees with. He",
+      "category": "Decision-Making",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_113",
+      "situation": "He must allocate a limited emergency grant between two urgent community needs. He",
+      "category": "Decision-Making",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_114",
+      "situation": "He has to select a project topic that is safe versus one that is innovative but risky. He",
+      "category": "Decision-Making",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_115",
+      "situation": "He receives an invitation to a family event on his crucial exam preparation day. He",
+      "category": "Decision-Making",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_116",
+      "situation": "He must decide whether to confront a colleague directly or report through channels. He",
+      "category": "Decision-Making",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_117",
+      "situation": "He has to choose between staying in his hometown or relocating for a better growth role. He",
+      "category": "Decision-Making",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_118",
+      "situation": "He is asked to lead a project outside his core domain expertise. He",
+      "category": "Decision-Making",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_119",
+      "situation": "He must decide how to handle a customer demanding an immediate illegal refund. He",
+      "category": "Decision-Making",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_120",
+      "situation": "He has to pick between two different sports tournaments happening on the same weekend. He",
+      "category": "Decision-Making",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_121",
+      "situation": "He finds a cashier giving him extra change at a busy super market counter. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_122",
+      "situation": "His close friend asks him to mark proxy attendance in a lecture class. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_123",
+      "situation": "He spots a dropped envelope containing cash outside an ATM booth. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_124",
+      "situation": "His teammate suggests copying open-source code without proper attribution. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_125",
+      "situation": "He witnesses a traffic cop demanding an unofficial fine from a poor farmer. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_126",
+      "situation": "He finds a lost smartphone with no password lock on a park bench. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_127",
+      "situation": "His employer asks him to inflate travel expenses to save company tax. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_128",
+      "situation": "He sees a candidate using unfair means during a competitive written examination. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_129",
+      "situation": "His relative offers to use political influence to get his file processed faster. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_130",
+      "situation": "He notices an error in his favour in his official salary credit. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_131",
+      "situation": "His friend asks him to lie to his parents about his whereabouts last night. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_132",
+      "situation": "He discovers a flaw in a product his company is about to launch publicly. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_133",
+      "situation": "He sees a shopkeeper using faulty weighing scales in a village market. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_134",
+      "situation": "His colleague takes credit for an idea originally proposed by a junior staff member. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_135",
+      "situation": "He is pressured by peers to join a boycott of a strict professor's class. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_136",
+      "situation": "He finds a laptop left behind in a taxi cab he just hired. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_137",
+      "situation": "He witnesses a hit-and-run incident involving a luxury car. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_138",
+      "situation": "His friend asks him to share confidential project files from his company. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_139",
+      "situation": "He notices a vendor selling expired medicines at a discounted rate. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_140",
+      "situation": "He is offered an advance leak of an upcoming competitive paper for money. He",
+      "category": "Ethical Dilemmas",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_141",
+      "situation": "He attends a social gathering where he knows nobody present. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_142",
+      "situation": "His neighbours are playing loud music late at night during his exam week. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_143",
+      "situation": "He sees an elderly person struggling to carry heavy luggage at the station. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_144",
+      "situation": "He witnesses a heated argument between two commuters in a packed bus. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_145",
+      "situation": "His friend is feeling depressed due to poor academic marks. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_146",
+      "situation": "He notices a newcomer in his apartment building struggling to find local services. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_147",
+      "situation": "His local youth club is planning a tree plantation drive in the town. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_148",
+      "situation": "He spots a group of teenagers harassing stray animals in the street. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_149",
+      "situation": "His friend is hesitant to give a speech at a farewell ceremony. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_150",
+      "situation": "He notices a visually impaired person trying to cross a busy road intersection. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_151",
+      "situation": "His society committee is reluctant to adopt waste segregation practices. He",
+      "category": "Social Situations",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_152",
+      "situation": "He sees a fellow passenger being denied a seat despite having a valid reservation. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_153",
+      "situation": "His local sports club lacks funds to buy basic sports gear for kids. He",
+      "category": "Social Situations",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_154",
+      "situation": "He notices children in his village skipping school to work at a tea stall. He",
+      "category": "Social Situations",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_155",
+      "situation": "His friend gets angry over a minor joke made in a casual group conversation. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_156",
+      "situation": "He witnesses an argument over parking space in his residential colony. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_157",
+      "situation": "His college batchmates plan an unapproved trip without informing parents. He",
+      "category": "Social Situations",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_158",
+      "situation": "He sees an illiterate woman struggling to fill out a bank deposit slip. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_159",
+      "situation": "His local area faces frequent street dog menace during late hours. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_160",
+      "situation": "His friends urge him to join a late-night party night before an exam. He",
+      "category": "Social Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_161",
+      "situation": "He fails in one subject in his mid-term examinations despite hard work. He",
+      "category": "Academic Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_162",
+      "situation": "His professor assigns a difficult research topic with very little reference material. He",
+      "category": "Academic Situations",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_163",
+      "situation": "His lab group's experiment fails three times continuously. He",
+      "category": "Academic Situations",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_164",
+      "situation": "He is asked to present a seminar on short notice due to a speaker's absence. He",
+      "category": "Academic Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_165",
+      "situation": "His college library lacks the required books for his major project assignment. He",
+      "category": "Academic Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_166",
+      "situation": "He receives low marks in an internal assessment he felt he did well in. He",
+      "category": "Academic Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_167",
+      "situation": "His group project submission link closes in 15 minutes and internet is slow. He",
+      "category": "Academic Situations",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_168",
+      "situation": "His professor criticises his presentation style in front of the entire class. He",
+      "category": "Academic Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_169",
+      "situation": "He misses important lectures due to a week-long viral fever illness. He",
+      "category": "Academic Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_170",
+      "situation": "His academic supervisor demands weekly progress reports exceeding original plan. He",
+      "category": "Academic Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_171",
+      "situation": "He finds a key formula error in the textbook right before his end-term exam. He",
+      "category": "Academic Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_172",
+      "situation": "His department organises a national conference and needs student coordinators. He",
+      "category": "Academic Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_173",
+      "situation": "His study group loses focus and drifts into casual chatting during exam week. He",
+      "category": "Academic Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_174",
+      "situation": "He is selected to represent his college at an inter-university science symposium. He",
+      "category": "Academic Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_175",
+      "situation": "His elective course schedule conflicts with his SSB coaching workshop timings. He",
+      "category": "Academic Situations",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_176",
+      "situation": "His lab partner accidentally damages an expensive microscope instrument. He",
+      "category": "Academic Situations",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_177",
+      "situation": "He is asked to mentor junior students struggling with basic mathematics. He",
+      "category": "Academic Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_178",
+      "situation": "His exam centre is changed to a distant venue two days before the test date. He",
+      "category": "Academic Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_179",
+      "situation": "He finds the question paper pattern entirely changed from previous years. He",
+      "category": "Academic Situations",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_180",
+      "situation": "His final degree transcript contains a spelling error in his name. He",
+      "category": "Academic Situations",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_181",
+      "situation": "During a border patrol, his unit spots suspicious movement in thick fog. He",
+      "category": "Defence-Related",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_182",
+      "situation": "His convoy encounters a sudden landslide blocking a narrow mountain pass. He",
+      "category": "Defence-Related",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_183",
+      "situation": "He is assigned night guard duty in sub-zero temperature conditions. He",
+      "category": "Defence-Related",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_184",
+      "situation": "His radio communication set malfunctions during a tactical exercise. He",
+      "category": "Defence-Related",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_185",
+      "situation": "He spots an unexploded mortar shell in a field near a village boundary. He",
+      "category": "Defence-Related",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_186",
+      "situation": "His unit commander is incapacitated during an operational movement. He",
+      "category": "Defence-Related",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_187",
+      "situation": "He notices a drone flying over a restricted military installation perimeter. He",
+      "category": "Defence-Related",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_188",
+      "situation": "His team is tasked with setting up a temporary observation post under heavy rain. He",
+      "category": "Defence-Related",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_189",
+      "situation": "He receives a distress call from a remote forward post short on supplies. He",
+      "category": "Defence-Related",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_190",
+      "situation": "His patrolling team member sprains his ankle on a steep rocky ridge. He",
+      "category": "Defence-Related",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_191",
+      "situation": "He spots unauthorized civilian movement near a ammunition depot fence. He",
+      "category": "Defence-Related",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_192",
+      "situation": "His unit is preparing for an operational readiness inspection on short notice. He",
+      "category": "Defence-Related",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_193",
+      "situation": "He finds a breach in the perimeter barbed wire fence during morning rounds. He",
+      "category": "Defence-Related",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_194",
+      "situation": "His team has to cross an obstacle course within a strict time limit. He",
+      "category": "Defence-Related",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_195",
+      "situation": "He is tasked with instructing new recruits on weapon safety protocols. He",
+      "category": "Defence-Related",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SRT_196",
+      "situation": "His unit is deployed for flood relief operations in a remote district. He",
+      "category": "Defence-Related",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_197",
+      "situation": "He notices an unidentified vehicle parked near the garrison gate for hours. He",
+      "category": "Defence-Related",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_198",
+      "situation": "His squad faces a water shortage during a 3-day tactical survival exercise. He",
+      "category": "Defence-Related",
+      "difficulty": "Moderate"
+    },
+    {
+      "id": "SRT_199",
+      "situation": "He is assigned to lead a night navigation exercise in unfamiliar jungle terrain. He",
+      "category": "Defence-Related",
+      "difficulty": "Advanced"
+    },
+    {
+      "id": "SRT_200",
+      "situation": "His post receives news of an approaching severe cyclone warning. He",
+      "category": "Defence-Related",
+      "difficulty": "Moderate"
+    }
+  ]
+}

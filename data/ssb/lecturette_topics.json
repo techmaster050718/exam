@@ -1,0 +1,2205 @@
+{
+  "schemaVersion": 1,
+  "topics": [
+    {
+      "id": "LECTURETTE_001",
+      "title": "Atmanirbhar Bharat in Defence Manufacturing",
+      "category": "Defence and National Security",
+      "difficulty": "Moderate",
+      "hints": [
+        "Import dependency history",
+        "Indigenisation platforms & private sector",
+        "Exports and R&D bottlenecks"
+      ]
+    },
+    {
+      "id": "LECTURETTE_002",
+      "title": "Theaterisation of the Indian Armed Forces",
+      "category": "Defence and National Security",
+      "difficulty": "Advanced",
+      "hints": [
+        "Jointness concept vs tri-service silos",
+        "Command coordination benefits",
+        "Transition and doctrinal challenges"
+      ]
+    },
+    {
+      "id": "LECTURETTE_003",
+      "title": "Agnipath Scheme: Long-Term Assessment",
+      "category": "Defence and National Security",
+      "difficulty": "Moderate",
+      "hints": [
+        "Youth profile and pension reform goals",
+        "Training and cohesion concerns",
+        "Post-service absorption pathways"
+      ]
+    },
+    {
+      "id": "LECTURETTE_004",
+      "title": "Border Infrastructure Development",
+      "category": "Defence and National Security",
+      "difficulty": "Moderate",
+      "hints": [
+        "BRO roads, tunnels and dual-use airfields",
+        "Logistics speed in high altitude",
+        "Local community and ecological balance"
+      ]
+    },
+    {
+      "id": "LECTURETTE_005",
+      "title": "Cyber Warfare and Critical Infrastructure",
+      "category": "Defence and National Security",
+      "difficulty": "Advanced",
+      "hints": [
+        "Power grids, finance and defence networks",
+        "Attribution and deterrence limits",
+        "CERT readiness and cyber hygiene"
+      ]
+    },
+    {
+      "id": "LECTURETTE_006",
+      "title": "Role of Drones in Modern Warfare",
+      "category": "Defence and National Security",
+      "difficulty": "Moderate",
+      "hints": [
+        "ISR, swarm tactics and cost asymmetry",
+        "Counter-UAS defence layers",
+        "Domestic drone ecosystem"
+      ]
+    },
+    {
+      "id": "LECTURETTE_007",
+      "title": "Indian Navy and Indo-Pacific Security",
+      "category": "Defence and National Security",
+      "difficulty": "Advanced",
+      "hints": [
+        "SLOC protection and choke points",
+        "Blue-water capability and maritime diplomacy",
+        "Quad and regional HADR role"
+      ]
+    },
+    {
+      "id": "LECTURETTE_008",
+      "title": "Coastal Security After 26/11",
+      "category": "Defence and National Security",
+      "difficulty": "Moderate",
+      "hints": [
+        "Layered coordination: Navy, Coast Guard, Police",
+        "MDA radar chain and fishing community",
+        "Remaining inter-agency gaps"
+      ]
+    },
+    {
+      "id": "LECTURETTE_009",
+      "title": "Nuclear Deterrence and No First Use",
+      "category": "Defence and National Security",
+      "difficulty": "Advanced",
+      "hints": [
+        "Credible minimum deterrence logic",
+        "Debate on strategic flexibility",
+        "Triad maturity and regional stability"
+      ]
+    },
+    {
+      "id": "LECTURETTE_010",
+      "title": "Counter-Insurgency and Hearts-and-Minds",
+      "category": "Defence and National Security",
+      "difficulty": "Advanced",
+      "hints": [
+        "Kinetic vs civic action balance",
+        "Intelligence and local policing",
+        "Rehabilitation and lasting peace"
+      ]
+    },
+    {
+      "id": "LECTURETTE_011",
+      "title": "Space Militarisation and Defence Space Agency",
+      "category": "Defence and National Security",
+      "difficulty": "Advanced",
+      "hints": [
+        "Satellite dependency in modern ops",
+        "ASAT capability and debris concerns",
+        "Dual-use constellation resilience"
+      ]
+    },
+    {
+      "id": "LECTURETTE_012",
+      "title": "Role of Paramilitary Forces in Internal Security",
+      "category": "Defence and National Security",
+      "difficulty": "Easy",
+      "hints": [
+        "Distinct mandates: BSF, CRPF, ITBP, CISF",
+        "Support to civil administration",
+        "Welfare and modernisation priorities"
+      ]
+    },
+    {
+      "id": "LECTURETTE_013",
+      "title": "Defence Exports and Strategic Diplomacy",
+      "category": "Defence and National Security",
+      "difficulty": "Moderate",
+      "hints": [
+        "Export milestones and partner nations",
+        "After-sales support and financing",
+        "Soft-power leverage via hardware"
+      ]
+    },
+    {
+      "id": "LECTURETTE_014",
+      "title": "Hybrid Warfare and Information Operations",
+      "category": "Defence and National Security",
+      "difficulty": "Advanced",
+      "hints": [
+        "Disinformation, proxies and economic pressure",
+        "Psychological resilience of citizens",
+        "Whole-of-government response"
+      ]
+    },
+    {
+      "id": "LECTURETTE_015",
+      "title": "Ex-Servicemen Welfare and Rehabilitation",
+      "category": "Defence and National Security",
+      "difficulty": "Easy",
+      "hints": [
+        "Skill transition to civilian sectors",
+        "Healthcare and ECHS accessibility",
+        "Honouring veterans in local communities"
+      ]
+    },
+    {
+      "id": "LECTURETTE_016",
+      "title": "Role of NCC in Nation Building",
+      "category": "Defence and National Security",
+      "difficulty": "Easy",
+      "hints": [
+        "Discipline, unity and civic service",
+        "Exposure to adventure and leadership",
+        "Expanding reach to rural colleges"
+      ]
+    },
+    {
+      "id": "LECTURETTE_017",
+      "title": "India's Neighbourhood First Policy",
+      "category": "International Relations",
+      "difficulty": "Moderate",
+      "hints": [
+        "Connectivity, trade and people ties",
+        "Managing political shifts nearby",
+        "Competition with external powers"
+      ]
+    },
+    {
+      "id": "LECTURETTE_018",
+      "title": "India-US Strategic Partnership",
+      "category": "International Relations",
+      "difficulty": "Moderate",
+      "hints": [
+        "Defence, iCET tech and diaspora links",
+        "Strategic autonomy expectations",
+        "Trade friction and tariffs"
+      ]
+    },
+    {
+      "id": "LECTURETTE_019",
+      "title": "India-Russia Ties in a Changing World",
+      "category": "International Relations",
+      "difficulty": "Advanced",
+      "hints": [
+        "Legacy defence and energy cooperation",
+        "Balancing West and Moscow",
+        "Supply-chain diversification needs"
+      ]
+    },
+    {
+      "id": "LECTURETTE_020",
+      "title": "India-China Relations: Cooperation and Competition",
+      "category": "International Relations",
+      "difficulty": "Advanced",
+      "hints": [
+        "Border peace as prerequisite",
+        "Trade deficit and critical imports",
+        "Multilateral forums like BRICS & SCO"
+      ]
+    },
+    {
+      "id": "LECTURETTE_021",
+      "title": "Role of QUAD in the Indo-Pacific",
+      "category": "International Relations",
+      "difficulty": "Moderate",
+      "hints": [
+        "Free and open maritime order",
+        "Non-military public goods agenda",
+        "ASEAN centrality perception"
+      ]
+    },
+    {
+      "id": "LECTURETTE_022",
+      "title": "Global South Leadership by India",
+      "category": "International Relations",
+      "difficulty": "Moderate",
+      "hints": [
+        "Voice on debt, climate and health equity",
+        "African Union G20 inclusion",
+        "Translating rhetoric into delivery"
+      ]
+    },
+    {
+      "id": "LECTURETTE_023",
+      "title": "BRICS Expansion and Multipolarity",
+      "category": "International Relations",
+      "difficulty": "Advanced",
+      "hints": [
+        "New members and geoeconomic weight",
+        "Local-currency trade ambitions",
+        "Internal alignment challenges"
+      ]
+    },
+    {
+      "id": "LECTURETTE_024",
+      "title": "United Nations Reforms and India's UNSC Bid",
+      "category": "International Relations",
+      "difficulty": "Moderate",
+      "hints": [
+        "Post-1945 structure mismatch",
+        "Veto deadlock on crises",
+        "Coalition building for reform"
+      ]
+    },
+    {
+      "id": "LECTURETTE_025",
+      "title": "India-West Asia Strategic Corridor",
+      "category": "International Relations",
+      "difficulty": "Advanced",
+      "hints": [
+        "Energy, remittances and diaspora safety",
+        "IMEC connectivity vision",
+        "Navigating regional conflicts"
+      ]
+    },
+    {
+      "id": "LECTURETTE_026",
+      "title": "India and Africa Partnership",
+      "category": "International Relations",
+      "difficulty": "Moderate",
+      "hints": [
+        "Development lines and digital public goods",
+        "Critical minerals and maritime reach",
+        "Capacity building over extraction"
+      ]
+    },
+    {
+      "id": "LECTURETTE_027",
+      "title": "Act East Policy and ASEAN Connectivity",
+      "category": "International Relations",
+      "difficulty": "Moderate",
+      "hints": [
+        "Northeast gateway potential",
+        "Trade and cultural linkages",
+        "Completing delayed corridors"
+      ]
+    },
+    {
+      "id": "LECTURETTE_028",
+      "title": "Soft Power and Cultural Diplomacy",
+      "category": "International Relations",
+      "difficulty": "Easy",
+      "hints": [
+        "Yoga, cinema, cuisine and Ayurveda",
+        "Education exchanges and tourism",
+        "Pairing soft power with hard capacity"
+      ]
+    },
+    {
+      "id": "LECTURETTE_029",
+      "title": "Water Diplomacy and Transboundary Rivers",
+      "category": "International Relations",
+      "difficulty": "Advanced",
+      "hints": [
+        "Indus, Teesta and Brahmaputra sensitivities",
+        "Hydro-data sharing and climate stress",
+        "Treaty resilience over politics"
+      ]
+    },
+    {
+      "id": "LECTURETTE_030",
+      "title": "India's Diaspora as a Strategic Asset",
+      "category": "International Relations",
+      "difficulty": "Easy",
+      "hints": [
+        "Remittances, innovation and goodwill",
+        "Evacuation operations in crises",
+        "Avoiding over-politicisation abroad"
+      ]
+    },
+    {
+      "id": "LECTURETTE_031",
+      "title": "Nuclear Non-Proliferation Treaties Today",
+      "category": "International Relations",
+      "difficulty": "Advanced",
+      "hints": [
+        "NPT equity debate and erosion risks",
+        "Verification and regional flashpoints",
+        "India's responsible track record"
+      ]
+    },
+    {
+      "id": "LECTURETTE_032",
+      "title": "Federalism in India: Cooperative vs Competitive",
+      "category": "Indian Politics and Constitution",
+      "difficulty": "Moderate",
+      "hints": [
+        "Centre-state fiscal and policy balance",
+        "Role of GST Council and NITI Aayog",
+        "Managing regional aspirations"
+      ]
+    },
+    {
+      "id": "LECTURETTE_033",
+      "title": "Judicial Activism vs Judicial Overreach",
+      "category": "Indian Politics and Constitution",
+      "difficulty": "Advanced",
+      "hints": [
+        "PILs protecting rights and environment",
+        "Separation of powers boundaries",
+        "Impact on executive accountability"
+      ]
+    },
+    {
+      "id": "LECTURETTE_034",
+      "title": "One Nation, One Election",
+      "category": "Indian Politics and Constitution",
+      "difficulty": "Advanced",
+      "hints": [
+        "Governance continuity and cost claims",
+        "Constitutional and federal hurdles",
+        "Voter accountability nuances"
+      ]
+    },
+    {
+      "id": "LECTURETTE_035",
+      "title": "Anti-Defection Law: Need for Reform",
+      "category": "Indian Politics and Constitution",
+      "difficulty": "Moderate",
+      "hints": [
+        "Preventing instability and horse-trading",
+        "Curbing dissent inside parties",
+        "Role of Speaker's neutrality"
+      ]
+    },
+    {
+      "id": "LECTURETTE_036",
+      "title": "Electoral Reforms for Transparent Democracy",
+      "category": "Indian Politics and Constitution",
+      "difficulty": "Moderate",
+      "hints": [
+        "Campaign finance transparency",
+        "Criminalisation of politics deterrence",
+        "Voter roll accuracy and turnout"
+      ]
+    },
+    {
+      "id": "LECTURETTE_037",
+      "title": "Fundamental Rights and Fundamental Duties",
+      "category": "Indian Politics and Constitution",
+      "difficulty": "Easy",
+      "hints": [
+        "Mutual link between liberty and duty",
+        "Reasonable restrictions framework",
+        "Civic awareness in daily life"
+      ]
+    },
+    {
+      "id": "LECTURETTE_038",
+      "title": "Panchayati Raj and Grassroots Governance",
+      "category": "Indian Politics and Constitution",
+      "difficulty": "Easy",
+      "hints": [
+        "73rd Amendment empowerment vision",
+        "Funds, functions and functionaries gap",
+        "Women leadership in gram sabhas"
+      ]
+    },
+    {
+      "id": "LECTURETTE_039",
+      "title": "Role of Free Press in a Democracy",
+      "category": "Indian Politics and Constitution",
+      "difficulty": "Moderate",
+      "hints": [
+        "Fourth pillar accountability function",
+        "Revenue pressures and polarisation",
+        "Digital regulation vs press freedom"
+      ]
+    },
+    {
+      "id": "LECTURETTE_040",
+      "title": "Uniform Civil Code: Constitutional Perspective",
+      "category": "Indian Politics and Constitution",
+      "difficulty": "Advanced",
+      "hints": [
+        "Article 44 directive intent",
+        "Gender justice vs cultural pluralism",
+        "Consensus-driven codification path"
+      ]
+    },
+    {
+      "id": "LECTURETTE_041",
+      "title": "Decline of Parliamentary Debate Quality",
+      "category": "Indian Politics and Constitution",
+      "difficulty": "Moderate",
+      "hints": [
+        "Disruptions reducing scrutiny time",
+        "Weakening of standing committees",
+        "Measures to restore deliberative norms"
+      ]
+    },
+    {
+      "id": "LECTURETTE_042",
+      "title": "Reservation Policy: Equity and Periodic Review",
+      "category": "Indian Politics and Constitution",
+      "difficulty": "Advanced",
+      "hints": [
+        "Historical representation mandate",
+        "Sub-categorisation and creamy layer",
+        "Balancing opportunity with merit"
+      ]
+    },
+    {
+      "id": "LECTURETTE_043",
+      "title": "Right to Privacy in the Digital Age",
+      "category": "Indian Politics and Constitution",
+      "difficulty": "Moderate",
+      "hints": [
+        "Puttaswamy judgment foundations",
+        "Data protection law compliance",
+        "Surveillance vs national security"
+      ]
+    },
+    {
+      "id": "LECTURETTE_044",
+      "title": "Importance of Voting and Civic Participation",
+      "category": "Indian Politics and Constitution",
+      "difficulty": "Easy",
+      "hints": [
+        "Beyond elections: local budgeting & RTIs",
+        "Urban voter apathy factors",
+        "Informed electorate as safeguard"
+      ]
+    },
+    {
+      "id": "LECTURETTE_045",
+      "title": "India's Journey Toward a $5 Trillion Economy",
+      "category": "Economy and Development",
+      "difficulty": "Moderate",
+      "hints": [
+        "Manufacturing, services and capex engines",
+        "Jobs elasticity and rural demand",
+        "External shock resilience"
+      ]
+    },
+    {
+      "id": "LECTURETTE_046",
+      "title": "Digital Public Infrastructure: UPI and Beyond",
+      "category": "Economy and Development",
+      "difficulty": "Easy",
+      "hints": [
+        "Scale of instant zero-cost payments",
+        "Financial inclusion for small vendors",
+        "Global adoption and cyber safeguards"
+      ]
+    },
+    {
+      "id": "LECTURETTE_047",
+      "title": "Make in India: Achievements and Hurdles",
+      "category": "Economy and Development",
+      "difficulty": "Moderate",
+      "hints": [
+        "Electronics and defence bright spots",
+        "Logistics, land and power costs",
+        "Deepening domestic value addition"
+      ]
+    },
+    {
+      "id": "LECTURETTE_048",
+      "title": "Agricultural Reforms and Doubling Farmer Income",
+      "category": "Economy and Development",
+      "difficulty": "Moderate",
+      "hints": [
+        "Diversification, FPOs and cold chains",
+        "MSP fiscal vs market efficiency",
+        "Water-wise cropping incentives"
+      ]
+    },
+    {
+      "id": "LECTURETTE_049",
+      "title": "MSME Sector: Backbone of Indian Growth",
+      "category": "Economy and Development",
+      "difficulty": "Easy",
+      "hints": [
+        "Employment and export contribution",
+        "Delayed payments and credit access",
+        "Formalisation and digital tools"
+      ]
+    },
+    {
+      "id": "LECTURETTE_050",
+      "title": "Unemployment and the Skills Gap",
+      "category": "Economy and Development",
+      "difficulty": "Moderate",
+      "hints": [
+        "Employability vs degree proliferation",
+        "Apprenticeships and vocational esteem",
+        "Services vs labour-intensive manufacturing"
+      ]
+    },
+    {
+      "id": "LECTURETTE_051",
+      "title": "Inflation Management and Monetary Policy",
+      "category": "Economy and Development",
+      "difficulty": "Advanced",
+      "hints": [
+        "Food supply volatility impacts",
+        "RBI rate-growth balancing act",
+        "Targeting core inflation expectations"
+      ]
+    },
+    {
+      "id": "LECTURETTE_052",
+      "title": "Urban Infrastructure and Smart Cities",
+      "category": "Economy and Development",
+      "difficulty": "Moderate",
+      "hints": [
+        "Transit, drainage and affordable housing",
+        "Municipal finance empowerment",
+        "Lessons from Tier-2 growth hubs"
+      ]
+    },
+    {
+      "id": "LECTURETTE_053",
+      "title": "Gig Economy: Flexibility vs Social Security",
+      "category": "Economy and Development",
+      "difficulty": "Moderate",
+      "hints": [
+        "Platform jobs absorbing urban youth",
+        "Algorithmic pay and burnout risks",
+        "Portable welfare frameworks"
+      ]
+    },
+    {
+      "id": "LECTURETTE_054",
+      "title": "Startup Ecosystem Beyond Metro Cities",
+      "category": "Economy and Development",
+      "difficulty": "Easy",
+      "hints": [
+        "Tier-2/3 founders solving local needs",
+        "Deep-tech patience vs quick commerce",
+        "Governance and unit economics"
+      ]
+    },
+    {
+      "id": "LECTURETTE_055",
+      "title": "Public-Private Partnerships in Infrastructure",
+      "category": "Economy and Development",
+      "difficulty": "Moderate",
+      "hints": [
+        "Risk allocation and contract clarity",
+        "Successes in airports and highways",
+        "Preventing stalled project disputes"
+      ]
+    },
+    {
+      "id": "LECTURETTE_056",
+      "title": "Blue Economy and Maritime Trade",
+      "category": "Economy and Development",
+      "difficulty": "Moderate",
+      "hints": [
+        "Port efficiency and coastal shipping",
+        "Sustainable fisheries and aquaculture",
+        "Offshore energy potential"
+      ]
+    },
+    {
+      "id": "LECTURETTE_057",
+      "title": "Cashless Economy and Financial Literacy",
+      "category": "Economy and Development",
+      "difficulty": "Easy",
+      "hints": [
+        "Fraud prevention for new users",
+        "Savings vs predatory loan apps",
+        "School-level money basics"
+      ]
+    },
+    {
+      "id": "LECTURETTE_058",
+      "title": "Global Supply Chain Shifts and India's Opportunity",
+      "category": "Economy and Development",
+      "difficulty": "Advanced",
+      "hints": [
+        "China+1 diversification drivers",
+        "Trade agreements and customs ease",
+        "Competing with Vietnam and Mexico"
+      ]
+    },
+    {
+      "id": "LECTURETTE_059",
+      "title": "ISRO's Low-Cost Space Exploration Model",
+      "category": "Science and Technology",
+      "difficulty": "Easy",
+      "hints": [
+        "Chandrayaan and Aditya achievements",
+        "Frugal engineering and domestic design",
+        "Inspirational STEM dividend"
+      ]
+    },
+    {
+      "id": "LECTURETTE_060",
+      "title": "Private Space Sector in India",
+      "category": "Science and Technology",
+      "difficulty": "Moderate",
+      "hints": [
+        "IN-SPACe and NewSpace startups",
+        "Launch vehicles and EO imagery",
+        "Global commercial market share"
+      ]
+    },
+    {
+      "id": "LECTURETTE_061",
+      "title": "India's Semiconductor Mission",
+      "category": "Science and Technology",
+      "difficulty": "Moderate",
+      "hints": [
+        "Chip supply as strategic vulnerability",
+        "ATMP assembly vs leading-edge fabs",
+        "Power, water and talent prerequisites"
+      ]
+    },
+    {
+      "id": "LECTURETTE_062",
+      "title": "5G and 6G Rollout in India",
+      "category": "Science and Technology",
+      "difficulty": "Moderate",
+      "hints": [
+        "Enterprise use cases beyond video",
+        "Rural connectivity and tower fiberisation",
+        "Indigenous telecom standards"
+      ]
+    },
+    {
+      "id": "LECTURETTE_063",
+      "title": "Quantum Computing: Promise and Security Risk",
+      "category": "Science and Technology",
+      "difficulty": "Advanced",
+      "hints": [
+        "Breakthroughs in chemistry and optimisation",
+        "Post-quantum cryptography urgency",
+        "National Quantum Mission milestones"
+      ]
+    },
+    {
+      "id": "LECTURETTE_064",
+      "title": "Biotechnology and Vaccine Diplomacy",
+      "category": "Science and Technology",
+      "difficulty": "Easy",
+      "hints": [
+        "India's global manufacturing capacity",
+        "Genomics and personalised medicine",
+        "Regulatory speed with safety"
+      ]
+    },
+    {
+      "id": "LECTURETTE_065",
+      "title": "Nuclear Energy for Clean Baseload Power",
+      "category": "Science and Technology",
+      "difficulty": "Advanced",
+      "hints": [
+        "Small modular reactors potential",
+        "Waste management and public trust",
+        "Role alongside solar and wind"
+      ]
+    },
+    {
+      "id": "LECTURETTE_066",
+      "title": "Digital Health Mission and Telemedicine",
+      "category": "Science and Technology",
+      "difficulty": "Easy",
+      "hints": [
+        "ABHA records interoperability",
+        "Reaching remote primary centres",
+        "Data privacy and doctor adoption"
+      ]
+    },
+    {
+      "id": "LECTURETTE_067",
+      "title": "Renewable Storage and Grid Stabilisation",
+      "category": "Science and Technology",
+      "difficulty": "Moderate",
+      "hints": [
+        "Pumped hydro and battery chemistry",
+        "Intermittency management costs",
+        "Critical mineral recycling chains"
+      ]
+    },
+    {
+      "id": "LECTURETTE_068",
+      "title": "Electric Vehicles: Infrastructure Reality",
+      "category": "Science and Technology",
+      "difficulty": "Moderate",
+      "hints": [
+        "Two-wheeler adoption leadership",
+        "Charging density and battery safety",
+        "Localising rare-earth components"
+      ]
+    },
+    {
+      "id": "LECTURETTE_069",
+      "title": "Ocean Exploration and Deep Ocean Mission",
+      "category": "Science and Technology",
+      "difficulty": "Advanced",
+      "hints": [
+        "Polymetallic nodules and biodiversity",
+        "Samudrayaan submersible capability",
+        "Environmental impact governance"
+      ]
+    },
+    {
+      "id": "LECTURETTE_070",
+      "title": "STEM Research Culture in Indian Universities",
+      "category": "Science and Technology",
+      "difficulty": "Moderate",
+      "hints": [
+        "Patent quality vs publication count",
+        "Industry-academia collaboration gaps",
+        "Retaining top doctoral talent"
+      ]
+    },
+    {
+      "id": "LECTURETTE_071",
+      "title": "Cybersecurity for Everyday Citizens",
+      "category": "Science and Technology",
+      "difficulty": "Easy",
+      "hints": [
+        "Phishing, OTP scams and deepfake calls",
+        "Two-factor habits and updates",
+        "Fast reporting via 1930 helpline"
+      ]
+    },
+    {
+      "id": "LECTURETTE_072",
+      "title": "Artificial Intelligence: Opportunity or Threat?",
+      "category": "AI and Emerging Technologies",
+      "difficulty": "Easy",
+      "hints": [
+        "Productivity across health, coding, farming",
+        "Bias, misuse and deskilling concerns",
+        "Human oversight as guardrail"
+      ]
+    },
+    {
+      "id": "LECTURETTE_073",
+      "title": "AI Impact on Employment and Reskilling",
+      "category": "AI and Emerging Technologies",
+      "difficulty": "Moderate",
+      "hints": [
+        "Routine white-collar task automation",
+        "Rise of AI-augmented roles",
+        "Lifelong learning necessity"
+      ]
+    },
+    {
+      "id": "LECTURETTE_074",
+      "title": "Deepfakes and Synthetic Media Governance",
+      "category": "AI and Emerging Technologies",
+      "difficulty": "Moderate",
+      "hints": [
+        "Election, fraud and defamation hazards",
+        "Watermarking and detection limits",
+        "Media literacy as first defence"
+      ]
+    },
+    {
+      "id": "LECTURETTE_075",
+      "title": "AI in Defence and Autonomous Weapons",
+      "category": "AI and Emerging Technologies",
+      "difficulty": "Advanced",
+      "hints": [
+        "ISR speed and decision support",
+        "Human-in-the-loop ethical line",
+        "Global arms-control deadlock"
+      ]
+    },
+    {
+      "id": "LECTURETTE_076",
+      "title": "Ethical AI and Algorithmic Bias",
+      "category": "AI and Emerging Technologies",
+      "difficulty": "Advanced",
+      "hints": [
+        "Skewed training data consequences",
+        "Explainability in credit and policing",
+        "Independent audit standards"
+      ]
+    },
+    {
+      "id": "LECTURETTE_077",
+      "title": "Sovereign AI and Regional Language Models",
+      "category": "AI and Emerging Technologies",
+      "difficulty": "Moderate",
+      "hints": [
+        "Local cultural and legal context",
+        "Compute clusters and energy demand",
+        "Digital inclusion via voice AI"
+      ]
+    },
+    {
+      "id": "LECTURETTE_078",
+      "title": "Generative AI in Education",
+      "category": "AI and Emerging Technologies",
+      "difficulty": "Easy",
+      "hints": [
+        "Personalised tutoring and curiosity",
+        "Plagiarism and critical-thinking risk",
+        "Designing authentic assessments"
+      ]
+    },
+    {
+      "id": "LECTURETTE_079",
+      "title": "Data Privacy vs AI Innovation",
+      "category": "AI and Emerging Technologies",
+      "difficulty": "Advanced",
+      "hints": [
+        "Consent fatigue and scraping disputes",
+        "Privacy-enhancing tech options",
+        "Balanced regulatory sandboxes"
+      ]
+    },
+    {
+      "id": "LECTURETTE_080",
+      "title": "Blockchain Beyond Cryptocurrency",
+      "category": "AI and Emerging Technologies",
+      "difficulty": "Moderate",
+      "hints": [
+        "Supply-chain provenance and land records",
+        "Smart contracts legal clarity",
+        "Energy and interoperability limits"
+      ]
+    },
+    {
+      "id": "LECTURETTE_081",
+      "title": "Internet of Things in Smart Agriculture",
+      "category": "AI and Emerging Technologies",
+      "difficulty": "Easy",
+      "hints": [
+        "Soil moisture and precision irrigation",
+        "Affordability for smallholders",
+        "Cooperative leasing models"
+      ]
+    },
+    {
+      "id": "LECTURETTE_082",
+      "title": "Robotics and Industrial Automation",
+      "category": "AI and Emerging Technologies",
+      "difficulty": "Moderate",
+      "hints": [
+        "Precision manufacturing gains",
+        "Safety in hazardous operations",
+        "Workforce transition planning"
+      ]
+    },
+    {
+      "id": "LECTURETTE_083",
+      "title": "Augmented and Virtual Reality in Training",
+      "category": "AI and Emerging Technologies",
+      "difficulty": "Easy",
+      "hints": [
+        "Flight, surgical and combat simulation",
+        "Lower risk and repeatable drills",
+        "Hardware cost barriers"
+      ]
+    },
+    {
+      "id": "LECTURETTE_084",
+      "title": "AI Regulation: Global Approaches Compared",
+      "category": "AI and Emerging Technologies",
+      "difficulty": "Advanced",
+      "hints": [
+        "EU risk-based vs US market-led",
+        "India's pro-innovation stance",
+        "Avoiding fragmented compliance"
+      ]
+    },
+    {
+      "id": "LECTURETTE_085",
+      "title": "Digital Twin Technology in City Planning",
+      "category": "AI and Emerging Technologies",
+      "difficulty": "Advanced",
+      "hints": [
+        "Simulating floods, traffic and heat",
+        "Live sensor integration needs",
+        "Data ownership and upkeep"
+      ]
+    },
+    {
+      "id": "LECTURETTE_086",
+      "title": "Net Zero 2070: India's Roadmap",
+      "category": "Environment and Climate Change",
+      "difficulty": "Moderate",
+      "hints": [
+        "Balancing growth with decarbonisation",
+        "Grid transition and green hydrogen",
+        "Climate finance commitments"
+      ]
+    },
+    {
+      "id": "LECTURETTE_087",
+      "title": "Air Pollution in North India",
+      "category": "Environment and Climate Change",
+      "difficulty": "Easy",
+      "hints": [
+        "Multiple drivers: stubble, dust, traffic",
+        "Year-round action vs winter panic",
+        "Public transport and enforcement"
+      ]
+    },
+    {
+      "id": "LECTURETTE_088",
+      "title": "Water Scarcity and Groundwater Depletion",
+      "category": "Environment and Climate Change",
+      "difficulty": "Easy",
+      "hints": [
+        "Over-extraction in agri-belts",
+        "Rainwater harvesting and watershed care",
+        "Reuse of treated urban sewage"
+      ]
+    },
+    {
+      "id": "LECTURETTE_089",
+      "title": "Plastic Pollution and Circular Economy",
+      "category": "Environment and Climate Change",
+      "difficulty": "Easy",
+      "hints": [
+        "Single-use bans vs practical substitutes",
+        "Segregation at source habit",
+        "Extended producer responsibility"
+      ]
+    },
+    {
+      "id": "LECTURETTE_090",
+      "title": "Deforestation and Biodiversity Loss",
+      "category": "Environment and Climate Change",
+      "difficulty": "Moderate",
+      "hints": [
+        "Habitat fragmentation pressures",
+        "Human-wildlife conflict mitigation",
+        "Community-led forest stewardship"
+      ]
+    },
+    {
+      "id": "LECTURETTE_091",
+      "title": "Melting Himalayan Glaciers and GLOF Risk",
+      "category": "Environment and Climate Change",
+      "difficulty": "Advanced",
+      "hints": [
+        "River basin water security threat",
+        "Early-warning sensors and zoning",
+        "Trans-Himalayan research sharing"
+      ]
+    },
+    {
+      "id": "LECTURETTE_092",
+      "title": "Climate Change and Food Security",
+      "category": "Environment and Climate Change",
+      "difficulty": "Moderate",
+      "hints": [
+        "Heatwaves affecting wheat and rice",
+        "Climate-resilient seed varieties",
+        "Reducing post-harvest waste"
+      ]
+    },
+    {
+      "id": "LECTURETTE_093",
+      "title": "E-Waste Management Challenges",
+      "category": "Environment and Climate Change",
+      "difficulty": "Moderate",
+      "hints": [
+        "Fast device turnover volumes",
+        "Informal recycling health hazards",
+        "Urban mining of precious metals"
+      ]
+    },
+    {
+      "id": "LECTURETTE_094",
+      "title": "Carbon Markets and Green Finance",
+      "category": "Environment and Climate Change",
+      "difficulty": "Advanced",
+      "hints": [
+        "Cap-and-trade integrity issues",
+        "Preventing greenwashing claims",
+        "Access for developing economies"
+      ]
+    },
+    {
+      "id": "LECTURETTE_095",
+      "title": "Urban Heat Islands and Green Cover",
+      "category": "Environment and Climate Change",
+      "difficulty": "Easy",
+      "hints": [
+        "Concrete retention of summer heat",
+        "Cool roofs, shade trees and lakes",
+        "Protecting outdoor workers"
+      ]
+    },
+    {
+      "id": "LECTURETTE_096",
+      "title": "Wetlands Conservation and Urban Floods",
+      "category": "Environment and Climate Change",
+      "difficulty": "Moderate",
+      "hints": [
+        "Natural sponges destroyed by encroachment",
+        "Ramsar site protection efforts",
+        "Zoning reform and enforcement"
+      ]
+    },
+    {
+      "id": "LECTURETTE_097",
+      "title": "Sustainable Tourism in Hill States",
+      "category": "Environment and Climate Change",
+      "difficulty": "Easy",
+      "hints": [
+        "Carrying-capacity limits",
+        "Waste management in eco-zones",
+        "Livelihoods without overbuilding"
+      ]
+    },
+    {
+      "id": "LECTURETTE_098",
+      "title": "Green Hydrogen Mission Prospects",
+      "category": "Environment and Climate Change",
+      "difficulty": "Advanced",
+      "hints": [
+        "Hard-to-abate steel and fertiliser uses",
+        "Electrolyser cost and water needs",
+        "Export corridor ambitions"
+      ]
+    },
+    {
+      "id": "LECTURETTE_099",
+      "title": "Mission LiFE: Individual Climate Action",
+      "category": "Environment and Climate Change",
+      "difficulty": "Easy",
+      "hints": [
+        "Daily consumption mindfulness",
+        "Repair, reuse and public transit",
+        "Scaling habits through communities"
+      ]
+    },
+    {
+      "id": "LECTURETTE_100",
+      "title": "Mental Health Awareness in India",
+      "category": "Social Issues",
+      "difficulty": "Easy",
+      "hints": [
+        "Breaking stigma in families and campuses",
+        "Counsellor shortage reality",
+        "Preventive digital-free routines"
+      ]
+    },
+    {
+      "id": "LECTURETTE_101",
+      "title": "Social Media: Connection or Polarisation?",
+      "category": "Social Issues",
+      "difficulty": "Easy",
+      "hints": [
+        "Community building and rapid aid",
+        "Outrage algorithms and echo chambers",
+        "Healthy screen discipline"
+      ]
+    },
+    {
+      "id": "LECTURETTE_102",
+      "title": "Drug Abuse Among Indian Youth",
+      "category": "Social Issues",
+      "difficulty": "Moderate",
+      "hints": [
+        "Border trafficking and peer pressure",
+        "Rehabilitation vs pure policing",
+        "Early school and family intervention"
+      ]
+    },
+    {
+      "id": "LECTURETTE_103",
+      "title": "Ageing Population and Elder Care",
+      "category": "Social Issues",
+      "difficulty": "Moderate",
+      "hints": [
+        "Shifting family structures",
+        "Geriatric healthcare infrastructure",
+        "Active ageing and pension coverage"
+      ]
+    },
+    {
+      "id": "LECTURETTE_104",
+      "title": "Road Safety and Traffic Discipline",
+      "category": "Social Issues",
+      "difficulty": "Easy",
+      "hints": [
+        "Human error and drunk driving",
+        "Helmet/seatbelt compliance culture",
+        "Engineering safer intersections"
+      ]
+    },
+    {
+      "id": "LECTURETTE_105",
+      "title": "Urban-Rural Migration Pressures",
+      "category": "Social Issues",
+      "difficulty": "Moderate",
+      "hints": [
+        "Remittances vs overcrowded slums",
+        "Creating dignified rural jobs",
+        "Portable ration and housing rights"
+      ]
+    },
+    {
+      "id": "LECTURETTE_106",
+      "title": "Caste Discrimination in Modern Society",
+      "category": "Social Issues",
+      "difficulty": "Moderate",
+      "hints": [
+        "Constitutional equality mandate",
+        "Subtle exclusion in campuses and jobs",
+        "Education and empathy as catalysts"
+      ]
+    },
+    {
+      "id": "LECTURETTE_107",
+      "title": "Child Labour and Right to Education",
+      "category": "Social Issues",
+      "difficulty": "Easy",
+      "hints": [
+        "Poverty and informal-sector roots",
+        "Tracking school dropouts",
+        "Community monitoring importance"
+      ]
+    },
+    {
+      "id": "LECTURETTE_108",
+      "title": "Fake News and Misinformation Crisis",
+      "category": "Social Issues",
+      "difficulty": "Moderate",
+      "hints": [
+        "WhatsApp forwards causing real harm",
+        "Fact-checking ecosystem limits",
+        "Pause-verify-share habit"
+      ]
+    },
+    {
+      "id": "LECTURETTE_109",
+      "title": "Digital Divide Between Urban and Rural India",
+      "category": "Social Issues",
+      "difficulty": "Easy",
+      "hints": [
+        "Device, bandwidth and language gaps",
+        "Unequal access to online learning",
+        "Shared community digital hubs"
+      ]
+    },
+    {
+      "id": "LECTURETTE_110",
+      "title": "Organ Donation Awareness in India",
+      "category": "Social Issues",
+      "difficulty": "Easy",
+      "hints": [
+        "Acute gap between demand and donors",
+        "Myths and family consent hesitancy",
+        "Streamlined hospital protocols"
+      ]
+    },
+    {
+      "id": "LECTURETTE_111",
+      "title": "Civic Sense and Public Cleanliness",
+      "category": "Social Issues",
+      "difficulty": "Easy",
+      "hints": [
+        "Swachh Bharat behavioural shift",
+        "Personal accountability in shared spaces",
+        "Consistent municipal waste pickup"
+      ]
+    },
+    {
+      "id": "LECTURETTE_112",
+      "title": "Work-Life Balance and Burnout Culture",
+      "category": "Social Issues",
+      "difficulty": "Moderate",
+      "hints": [
+        "Always-on connectivity pressures",
+        "Productivity vs long hours myth",
+        "Organisational empathy and norms"
+      ]
+    },
+    {
+      "id": "LECTURETTE_113",
+      "title": "Disability Inclusion and Accessibility",
+      "category": "Social Issues",
+      "difficulty": "Easy",
+      "hints": [
+        "Physical ramps and digital screen readers",
+        "Workplace reasonable accommodation",
+        "Moving from charity to rights"
+      ]
+    },
+    {
+      "id": "LECTURETTE_114",
+      "title": "National Education Policy 2020 in Practice",
+      "category": "Education and Youth",
+      "difficulty": "Moderate",
+      "hints": [
+        "Multidisciplinary flexibility vision",
+        "Teacher training and funding gaps",
+        "Equitable rollout across states"
+      ]
+    },
+    {
+      "id": "LECTURETTE_115",
+      "title": "Rote Learning vs Critical Thinking",
+      "category": "Education and Youth",
+      "difficulty": "Easy",
+      "hints": [
+        "Exam pressure rewarding memorisation",
+        "Project-based inquiry benefits",
+        "Reforming evaluation rubrics"
+      ]
+    },
+    {
+      "id": "LECTURETTE_116",
+      "title": "Brain Drain vs Brain Gain",
+      "category": "Education and Youth",
+      "difficulty": "Moderate",
+      "hints": [
+        "Global careers sending capital and ideas",
+        "Research ecosystem retention factors",
+        "Circular talent partnerships"
+      ]
+    },
+    {
+      "id": "LECTURETTE_117",
+      "title": "Vocational Education and Dignity of Labour",
+      "category": "Education and Youth",
+      "difficulty": "Easy",
+      "hints": [
+        "Skill mismatch with industry demand",
+        "Challenging white-collar-only mindset",
+        "Hands-on apprenticeships early"
+      ]
+    },
+    {
+      "id": "LECTURETTE_118",
+      "title": "Coaching Culture and Student Stress",
+      "category": "Education and Youth",
+      "difficulty": "Moderate",
+      "hints": [
+        "High-stakes exam bottlenecks",
+        "Commercial pressure on teenagers",
+        "Diversifying career awareness"
+      ]
+    },
+    {
+      "id": "LECTURETTE_119",
+      "title": "Role of Youth in Nation Building",
+      "category": "Education and Youth",
+      "difficulty": "Easy",
+      "hints": [
+        "Innovation, volunteering and civic vigilance",
+        "Channelising demographic dividend",
+        "Consistency over viral outrage"
+      ]
+    },
+    {
+      "id": "LECTURETTE_120",
+      "title": "Online Learning vs Classroom Education",
+      "category": "Education and Youth",
+      "difficulty": "Easy",
+      "hints": [
+        "Self-paced reach of digital courses",
+        "Peer learning and mentorship loss",
+        "Blended model advantages"
+      ]
+    },
+    {
+      "id": "LECTURETTE_121",
+      "title": "Financial Education in Schools",
+      "category": "Education and Youth",
+      "difficulty": "Easy",
+      "hints": [
+        "Budgeting, compounding and credit traps",
+        "Safe UPI and online habits",
+        "Preparing independent young adults"
+      ]
+    },
+    {
+      "id": "LECTURETTE_122",
+      "title": "Decline of Reading Habits Among Youth",
+      "category": "Education and Youth",
+      "difficulty": "Easy",
+      "hints": [
+        "Short-form video attention fragmentation",
+        "Deep focus and vocabulary benefits",
+        "Building daily print-reading rituals"
+      ]
+    },
+    {
+      "id": "LECTURETTE_123",
+      "title": "Campus Democracy and Student Responsibility",
+      "category": "Education and Youth",
+      "difficulty": "Moderate",
+      "hints": [
+        "Constructive debate vs disruption",
+        "Representing genuine student welfare",
+        "Training future public leaders"
+      ]
+    },
+    {
+      "id": "LECTURETTE_124",
+      "title": "Language Medium Debate in Education",
+      "category": "Education and Youth",
+      "difficulty": "Moderate",
+      "hints": [
+        "Mother tongue comprehension early",
+        "Global English mobility needs",
+        "Multilingual practical balance"
+      ]
+    },
+    {
+      "id": "LECTURETTE_125",
+      "title": "Importance of NCC, NSS and Scouting",
+      "category": "Education and Youth",
+      "difficulty": "Easy",
+      "hints": [
+        "Field teamwork and disaster service",
+        "Social empathy across backgrounds",
+        "Credit incentives in colleges"
+      ]
+    },
+    {
+      "id": "LECTURETTE_126",
+      "title": "Demographic Dividend: Boon or Risk?",
+      "category": "Education and Youth",
+      "difficulty": "Moderate",
+      "hints": [
+        "Working-age window closing in decades",
+        "Health, nutrition and skill urgency",
+        "Job creation imperative"
+      ]
+    },
+    {
+      "id": "LECTURETTE_127",
+      "title": "Women in Combat Roles in the Armed Forces",
+      "category": "Women Empowerment",
+      "difficulty": "Moderate",
+      "hints": [
+        "Merit-based opportunity and readiness",
+        "Unit cohesion and physical standards",
+        "Expanding leadership trajectories"
+      ]
+    },
+    {
+      "id": "LECTURETTE_128",
+      "title": "Women's Workforce Participation Rate",
+      "category": "Women Empowerment",
+      "difficulty": "Moderate",
+      "hints": [
+        "Care-work burden and commute safety",
+        "Flexible policies and crèche support",
+        "Economic boost of equal participation"
+      ]
+    },
+    {
+      "id": "LECTURETTE_129",
+      "title": "Women's Reservation Act: Implementation Outlook",
+      "category": "Women Empowerment",
+      "difficulty": "Moderate",
+      "hints": [
+        "Representation milestone in legislatures",
+        "Delimitation and timeline conditions",
+        "Empowering genuine grassroots voices"
+      ]
+    },
+    {
+      "id": "LECTURETTE_130",
+      "title": "Financial Independence for Women",
+      "category": "Women Empowerment",
+      "difficulty": "Easy",
+      "hints": [
+        "Self-help groups and micro-enterprises",
+        "Control over earned income",
+        "Property and inheritance awareness"
+      ]
+    },
+    {
+      "id": "LECTURETTE_131",
+      "title": "Girls' Education and STEM Representation",
+      "category": "Women Empowerment",
+      "difficulty": "Easy",
+      "hints": [
+        "Closing secondary-school dropout gaps",
+        "Mentorship and visible role models",
+        "Converting degrees into STEM careers"
+      ]
+    },
+    {
+      "id": "LECTURETTE_132",
+      "title": "Workplace Safety and POSH Compliance",
+      "category": "Women Empowerment",
+      "difficulty": "Moderate",
+      "hints": [
+        "Internal committee effectiveness",
+        "Bystander accountability culture",
+        "Extending protection to informal work"
+      ]
+    },
+    {
+      "id": "LECTURETTE_133",
+      "title": "Gender Equality Starts at Home",
+      "category": "Women Empowerment",
+      "difficulty": "Easy",
+      "hints": [
+        "Equal sharing of domestic chores",
+        "Challenging stereotypes in childhood",
+        "Boys as partners in change"
+      ]
+    },
+    {
+      "id": "LECTURETTE_134",
+      "title": "Maternal Health and Nutrition",
+      "category": "Women Empowerment",
+      "difficulty": "Easy",
+      "hints": [
+        "Anaemia and rural clinic access",
+        "Institutional delivery gains",
+        "Postnatal family support"
+      ]
+    },
+    {
+      "id": "LECTURETTE_135",
+      "title": "Digital Safety for Women Online",
+      "category": "Women Empowerment",
+      "difficulty": "Moderate",
+      "hints": [
+        "Cyber-harassment and image abuse",
+        "Platform response speed",
+        "Legal literacy and support helplines"
+      ]
+    },
+    {
+      "id": "LECTURETTE_136",
+      "title": "Rural Women Entrepreneurs and SHGs",
+      "category": "Women Empowerment",
+      "difficulty": "Easy",
+      "hints": [
+        "Lakhpati Didi collective momentum",
+        "Market linkage and branding gaps",
+        "Digital payments empowerment"
+      ]
+    },
+    {
+      "id": "LECTURETTE_137",
+      "title": "Work-From-Home and Gender Equity",
+      "category": "Women Empowerment",
+      "difficulty": "Moderate",
+      "hints": [
+        "Higher retention for mothers",
+        "Hidden promotion and visibility bias",
+        "Hybrid policies for all genders"
+      ]
+    },
+    {
+      "id": "LECTURETTE_138",
+      "title": "Media Portrayal of Women",
+      "category": "Women Empowerment",
+      "difficulty": "Easy",
+      "hints": [
+        "Moving past tropes to nuanced stories",
+        "Representation behind the camera",
+        "Impact on adolescent aspirations"
+      ]
+    },
+    {
+      "id": "LECTURETTE_139",
+      "title": "India's Olympic Ambitions: Grassroots Roadmap",
+      "category": "Sports",
+      "difficulty": "Moderate",
+      "hints": [
+        "District-level scouting and coaching",
+        "Long-term athlete funding stability",
+        "Sports science and injury care"
+      ]
+    },
+    {
+      "id": "LECTURETTE_140",
+      "title": "Cricket Dominance vs Multi-Sport Culture",
+      "category": "Sports",
+      "difficulty": "Easy",
+      "hints": [
+        "Revenue and media visibility imbalance",
+        "Rise of athletics, badminton, shooting",
+        "School-level multi-sport exposure"
+      ]
+    },
+    {
+      "id": "LECTURETTE_141",
+      "title": "Sports as a Career Option in India",
+      "category": "Sports",
+      "difficulty": "Easy",
+      "hints": [
+        "Financial security fears for parents",
+        "Public-sector quotas and leagues",
+        "Sports management and physio roles"
+      ]
+    },
+    {
+      "id": "LECTURETTE_142",
+      "title": "Importance of Physical Fitness in Daily Life",
+      "category": "Sports",
+      "difficulty": "Easy",
+      "hints": [
+        "Lifestyle diseases among young adults",
+        "Mental clarity and sleep gains",
+        "Accessible walking and calisthenics"
+      ]
+    },
+    {
+      "id": "LECTURETTE_143",
+      "title": "Esports: Competitive Mind Sport Debate",
+      "category": "Sports",
+      "difficulty": "Easy",
+      "hints": [
+        "Strategy, reflexes and global events",
+        "Sedentary health and addiction risks",
+        "Balanced regulation and moderation"
+      ]
+    },
+    {
+      "id": "LECTURETTE_144",
+      "title": "Role of Sports in Building Character",
+      "category": "Sports",
+      "difficulty": "Easy",
+      "hints": [
+        "Handling defeat without bitterness",
+        "Team trust over ego",
+        "Discipline through repetition"
+      ]
+    },
+    {
+      "id": "LECTURETTE_145",
+      "title": "Women Athletes Transforming Indian Sports",
+      "category": "Sports",
+      "difficulty": "Easy",
+      "hints": [
+        "Breaking barriers in wrestling, boxing, cricket",
+        "Equal pay and media coverage progress",
+        "Inspiring small-town academies"
+      ]
+    },
+    {
+      "id": "LECTURETTE_146",
+      "title": "Doping Ethics and Fair Play",
+      "category": "Sports",
+      "difficulty": "Moderate",
+      "hints": [
+        "Shortcuts eroding integrity and health",
+        "Testing awareness for young athletes",
+        "Strict coach accountability"
+      ]
+    },
+    {
+      "id": "LECTURETTE_147",
+      "title": "Hosting Global Sporting Events: Value Check",
+      "category": "Sports",
+      "difficulty": "Moderate",
+      "hints": [
+        "Tourism, pride and infrastructure upgrades",
+        "Cost overruns and white-elephant venues",
+        "Legacy use for community athletes"
+      ]
+    },
+    {
+      "id": "LECTURETTE_148",
+      "title": "Indigenous Indian Games Revival",
+      "category": "Sports",
+      "difficulty": "Easy",
+      "hints": [
+        "Kabaddi, Kho-Kho and Mallakhamb appeal",
+        "Low-cost fitness for rural schools",
+        "Franchise leagues modernising format"
+      ]
+    },
+    {
+      "id": "LECTURETTE_149",
+      "title": "Sports Psychology and Pressure Handling",
+      "category": "Sports",
+      "difficulty": "Moderate",
+      "hints": [
+        "Focus routines in clutch moments",
+        "Visualisation and recovery balance",
+        "Normalising mental coaches"
+      ]
+    },
+    {
+      "id": "LECTURETTE_150",
+      "title": "Para-Athletes and Inclusive Excellence",
+      "category": "Sports",
+      "difficulty": "Easy",
+      "hints": [
+        "Remarkable Paralympic medal momentum",
+        "Accessible training venues needed",
+        "Equal celebration and sponsorship"
+      ]
+    },
+    {
+      "id": "LECTURETTE_151",
+      "title": "Qualities of an Effective Leader",
+      "category": "Leadership and Personality",
+      "difficulty": "Easy",
+      "hints": [
+        "Leading by example under stress",
+        "Decisive action with empathy",
+        "Accountability for team outcomes"
+      ]
+    },
+    {
+      "id": "LECTURETTE_152",
+      "title": "Emotional Intelligence Over Pure IQ",
+      "category": "Leadership and Personality",
+      "difficulty": "Moderate",
+      "hints": [
+        "Self-regulation in tense rooms",
+        "Reading team morale accurately",
+        "Sustained trust beats cleverness"
+      ]
+    },
+    {
+      "id": "LECTURETTE_153",
+      "title": "Power of Self-Discipline Over Motivation",
+      "category": "Leadership and Personality",
+      "difficulty": "Easy",
+      "hints": [
+        "Mood fluctuates, habits endure",
+        "Small daily standards compounding",
+        "Managing distractions deliberately"
+      ]
+    },
+    {
+      "id": "LECTURETTE_154",
+      "title": "Time Management and Prioritisation",
+      "category": "Leadership and Personality",
+      "difficulty": "Easy",
+      "hints": [
+        "Urgent vs important distinction",
+        "Single-task focus over multitasking",
+        "Reviewing wasted hours honestly"
+      ]
+    },
+    {
+      "id": "LECTURETTE_155",
+      "title": "Listening: The Underrated Leadership Skill",
+      "category": "Leadership and Personality",
+      "difficulty": "Easy",
+      "hints": [
+        "Hearing quiet contributors",
+        "Clarifying before responding",
+        "Reducing avoidable team friction"
+      ]
+    },
+    {
+      "id": "LECTURETTE_156",
+      "title": "Handling Failure and Setbacks",
+      "category": "Leadership and Personality",
+      "difficulty": "Easy",
+      "hints": [
+        "Separating mistake from identity",
+        "Objective debrief without excuses",
+        "Returning with sharper preparation"
+      ]
+    },
+    {
+      "id": "LECTURETTE_157",
+      "title": "Communication Clarity and Body Language",
+      "category": "Leadership and Personality",
+      "difficulty": "Easy",
+      "hints": [
+        "Simple structured speech over jargon",
+        "Eye contact and calm posture",
+        "Conciseness under time limits"
+      ]
+    },
+    {
+      "id": "LECTURETTE_158",
+      "title": "Teamwork vs Individual Brilliance",
+      "category": "Leadership and Personality",
+      "difficulty": "Easy",
+      "hints": [
+        "Collective resilience beats lone stars",
+        "Clear role ownership and backup",
+        "Sharing credit generously"
+      ]
+    },
+    {
+      "id": "LECTURETTE_159",
+      "title": "Crisis Decision-Making Under Uncertainty",
+      "category": "Leadership and Personality",
+      "difficulty": "Moderate",
+      "hints": [
+        "Acting with 70% information",
+        "Prioritising lives and core mission",
+        "Adjusting calmly as facts evolve"
+      ]
+    },
+    {
+      "id": "LECTURETTE_160",
+      "title": "Role of Habits in Personal Growth",
+      "category": "Leadership and Personality",
+      "difficulty": "Easy",
+      "hints": [
+        "Environment shaping daily choices",
+        "Consistency over dramatic bursts",
+        "Tracking honest weekly progress"
+      ]
+    },
+    {
+      "id": "LECTURETTE_161",
+      "title": "Adaptability in a Fast-Changing World",
+      "category": "Leadership and Personality",
+      "difficulty": "Easy",
+      "hints": [
+        "Unlearning outdated methods",
+        "Staying curious across disciplines",
+        "Calmness during unexpected change"
+      ]
+    },
+    {
+      "id": "LECTURETTE_162",
+      "title": "Confidence vs Arrogance",
+      "category": "Leadership and Personality",
+      "difficulty": "Easy",
+      "hints": [
+        "Quiet self-belief respects others",
+        "Arrogance resists useful feedback",
+        "Humility enables constant learning"
+      ]
+    },
+    {
+      "id": "LECTURETTE_163",
+      "title": "Moral Courage in Peer Pressure",
+      "category": "Leadership and Personality",
+      "difficulty": "Moderate",
+      "hints": [
+        "Speaking up when group drifts wrong",
+        "Accepting short-term unpopularity",
+        "Setting standards by quiet conduct"
+      ]
+    },
+    {
+      "id": "LECTURETTE_164",
+      "title": "Integrity: Doing Right When Unwatched",
+      "category": "Ethics and Values",
+      "difficulty": "Easy",
+      "hints": [
+        "Consistency between private and public self",
+        "Small compromises eroding character",
+        "Foundation of institutional trust"
+      ]
+    },
+    {
+      "id": "LECTURETTE_165",
+      "title": "Corruption: Legal vs Cultural Challenge",
+      "category": "Ethics and Values",
+      "difficulty": "Moderate",
+      "hints": [
+        "Service delays breeding bribery",
+        "Digital transparency curbing discretion",
+        "Citizen refusal to cut queues"
+      ]
+    },
+    {
+      "id": "LECTURETTE_166",
+      "title": "Accountability in Public Service",
+      "category": "Ethics and Values",
+      "difficulty": "Moderate",
+      "hints": [
+        "Ownership of results and errors",
+        "Citizen charters and social audits",
+        "Rewards linked to measurable service"
+      ]
+    },
+    {
+      "id": "LECTURETTE_167",
+      "title": "Duty Before Self in Daily Life",
+      "category": "Ethics and Values",
+      "difficulty": "Easy",
+      "hints": [
+        "Beyond uniforms: teachers, doctors, citizens",
+        "Balancing family and civic duty",
+        "Quiet reliability during emergencies"
+      ]
+    },
+    {
+      "id": "LECTURETTE_168",
+      "title": "Empathy in an Increasingly Competitive World",
+      "category": "Ethics and Values",
+      "difficulty": "Easy",
+      "hints": [
+        "Winning without crushing others",
+        "Understanding unseen struggles",
+        "Building humane workplaces"
+      ]
+    },
+    {
+      "id": "LECTURETTE_169",
+      "title": "Ends Justifying Means: Ethical Dilemma",
+      "category": "Ethics and Values",
+      "difficulty": "Advanced",
+      "hints": [
+        "Short-term efficiency vs lasting harm",
+        "Institutional precedents set by shortcuts",
+        "Principles guiding tough trade-offs"
+      ]
+    },
+    {
+      "id": "LECTURETTE_170",
+      "title": "Respect for Diversity and Tolerance",
+      "category": "Ethics and Values",
+      "difficulty": "Easy",
+      "hints": [
+        "Pluralism as national strength",
+        "Disagreeing firmly without hostility",
+        "Everyday curiosity across cultures"
+      ]
+    },
+    {
+      "id": "LECTURETTE_171",
+      "title": "Honesty vs Tact in Communication",
+      "category": "Ethics and Values",
+      "difficulty": "Moderate",
+      "hints": [
+        "Kindness without hiding hard truth",
+        "Delivering constructive critique privately",
+        "Avoiding flattery that misleads"
+      ]
+    },
+    {
+      "id": "LECTURETTE_172",
+      "title": "Environmental Ethics and Future Generations",
+      "category": "Ethics and Values",
+      "difficulty": "Moderate",
+      "hints": [
+        "Stewardship rather than ownership",
+        "Restraint in resource consumption",
+        "Intergenerational fairness"
+      ]
+    },
+    {
+      "id": "LECTURETTE_173",
+      "title": "Digital Ethics and Responsible Content",
+      "category": "Ethics and Values",
+      "difficulty": "Easy",
+      "hints": [
+        "Giving credit and avoiding piracy",
+        "Protecting others' private moments",
+        "Constructive tone online"
+      ]
+    },
+    {
+      "id": "LECTURETTE_174",
+      "title": "Whistleblowing and Institutional Courage",
+      "category": "Ethics and Values",
+      "difficulty": "Advanced",
+      "hints": [
+        "Exposing harm versus loyalty tension",
+        "Legal protections against retaliation",
+        "Strengthening internal reporting channels"
+      ]
+    },
+    {
+      "id": "LECTURETTE_175",
+      "title": "Patriotism vs Jingoism",
+      "category": "Ethics and Values",
+      "difficulty": "Moderate",
+      "hints": [
+        "Constructive love improving the nation",
+        "Accepting critique to grow stronger",
+        "Respecting others while standing firm"
+      ]
+    },
+    {
+      "id": "LECTURETTE_176",
+      "title": "Disaster Management and Early Warning",
+      "category": "Important National Issues",
+      "difficulty": "Easy",
+      "hints": [
+        "NDMA and NDRF rapid response",
+        "Community preparedness drills",
+        "Climate-resilient building codes"
+      ]
+    },
+    {
+      "id": "LECTURETTE_177",
+      "title": "Healthcare Access in Rural India",
+      "category": "Important National Issues",
+      "difficulty": "Moderate",
+      "hints": [
+        "Primary centre staffing shortages",
+        "Preventive care over tertiary overload",
+        "Insurance awareness and quality audits"
+      ]
+    },
+    {
+      "id": "LECTURETTE_178",
+      "title": "Food Waste vs Hunger Paradox",
+      "category": "Important National Issues",
+      "difficulty": "Easy",
+      "hints": [
+        "Supply-chain cold storage gaps",
+        "Household and event waste habits",
+        "Redistribution network coordination"
+      ]
+    },
+    {
+      "id": "LECTURETTE_179",
+      "title": "Northeast India: Integration and Potential",
+      "category": "Important National Issues",
+      "difficulty": "Moderate",
+      "hints": [
+        "Connectivity, tourism and Act East hub",
+        "Cultural representation in mainstream",
+        "Sustained peace and local jobs"
+      ]
+    },
+    {
+      "id": "LECTURETTE_180",
+      "title": "River Cleaning and Wastewater Treatment",
+      "category": "Important National Issues",
+      "difficulty": "Moderate",
+      "hints": [
+        "Namami Gange momentum and gaps",
+        "Industrial effluent enforcement",
+        "Decentralised sewage plants"
+      ]
+    },
+    {
+      "id": "LECTURETTE_181",
+      "title": "Internal Migration and Migrant Welfare",
+      "category": "Important National Issues",
+      "difficulty": "Moderate",
+      "hints": [
+        "Seasonal labour realities",
+        "One Nation One Ration Card impact",
+        "Affordable rental housing needs"
+      ]
+    },
+    {
+      "id": "LECTURETTE_182",
+      "title": "Road and Railway Modernisation",
+      "category": "Important National Issues",
+      "difficulty": "Easy",
+      "hints": [
+        "Vande Bharat, freight corridors, Kavach",
+        "Safety priority alongside speed",
+        "Last-mile station accessibility"
+      ]
+    },
+    {
+      "id": "LECTURETTE_183",
+      "title": "Population Stabilisation: Regional Contrasts",
+      "category": "Important National Issues",
+      "difficulty": "Moderate",
+      "hints": [
+        "Replacement fertility milestone reached",
+        "Divergent needs of north vs south",
+        "Education and health over coercion"
+      ]
+    },
+    {
+      "id": "LECTURETTE_184",
+      "title": "Affordable Housing for Urban Poor",
+      "category": "Important National Issues",
+      "difficulty": "Moderate",
+      "hints": [
+        "Transit-linked housing placement",
+        "Slum upgrading with livelihoods",
+        "Rental market formalisation"
+      ]
+    },
+    {
+      "id": "LECTURETTE_185",
+      "title": "Left-Wing Extremism: Security and Development",
+      "category": "Important National Issues",
+      "difficulty": "Advanced",
+      "hints": [
+        "Coordinated policing and roads",
+        "Tribal rights and forest livelihoods",
+        "Closing trust deficits steadily"
+      ]
+    },
+    {
+      "id": "LECTURETTE_186",
+      "title": "Judicial Pendency and Case Backlogs",
+      "category": "Important National Issues",
+      "difficulty": "Moderate",
+      "hints": [
+        "Vacancies and adjournment culture",
+        "Mediation and e-Courts expansion",
+        "Government reducing frivolous appeals"
+      ]
+    },
+    {
+      "id": "LECTURETTE_187",
+      "title": "Tourism Potential of Incredible India",
+      "category": "Important National Issues",
+      "difficulty": "Easy",
+      "hints": [
+        "Heritage upkeep and clean hygiene",
+        "Regional circuits beyond golden triangle",
+        "Skilled hospitality and tourist safety"
+      ]
+    },
+    {
+      "id": "LECTURETTE_188",
+      "title": "Tourism Safety and Infrastructure Standards",
+      "category": "Important National Issues",
+      "difficulty": "Easy",
+      "hints": [
+        "Reliable signage and verified guides",
+        "Emergency helpline visibility",
+        "Responsible visitor etiquette"
+      ]
+    },
+    {
+      "id": "LECTURETTE_189",
+      "title": "Supply Chain Resilience After Global Disruptions",
+      "category": "Current Affairs and Global Developments",
+      "difficulty": "Moderate",
+      "hints": [
+        "Just-in-case vs just-in-time",
+        "Diversifying energy, pharma and chips",
+        "Strategic domestic reserves"
+      ]
+    },
+    {
+      "id": "LECTURETTE_190",
+      "title": "Red Sea Disruptions and Maritime Trade",
+      "category": "Current Affairs and Global Developments",
+      "difficulty": "Advanced",
+      "hints": [
+        "Insurance and freight cost spikes",
+        "Naval escorts protecting merchant ships",
+        "Alternative overland route impetus"
+      ]
+    },
+    {
+      "id": "LECTURETTE_191",
+      "title": "Global Debt Crisis in Developing Nations",
+      "category": "Current Affairs and Global Developments",
+      "difficulty": "Advanced",
+      "hints": [
+        "Post-pandemic borrowing overhang",
+        "Climate shocks compounding defaults",
+        "Fair multilateral restructuring"
+      ]
+    },
+    {
+      "id": "LECTURETTE_192",
+      "title": "Future of Energy Security",
+      "category": "Current Affairs and Global Developments",
+      "difficulty": "Moderate",
+      "hints": [
+        "Balancing oil stability with renewables",
+        "Critical mineral supply concentration",
+        "Grid interconnections across regions"
+      ]
+    },
+    {
+      "id": "LECTURETTE_193",
+      "title": "Arctic Routes and Geopolitical Competition",
+      "category": "Current Affairs and Global Developments",
+      "difficulty": "Advanced",
+      "hints": [
+        "Ice melt opening shorter shipping lanes",
+        "Research presence and resource claims",
+        "Fragile polar ecosystem protection"
+      ]
+    },
+    {
+      "id": "LECTURETTE_194",
+      "title": "Space Race 2.0: Moon and Beyond",
+      "category": "Current Affairs and Global Developments",
+      "difficulty": "Moderate",
+      "hints": [
+        "Artemis Accords and rival alliances",
+        "South pole water-ice strategic value",
+        "Need for peaceful space norms"
+      ]
+    },
+    {
+      "id": "LECTURETTE_195",
+      "title": "Global Demographic Divergence",
+      "category": "Current Affairs and Global Developments",
+      "difficulty": "Advanced",
+      "hints": [
+        "Ageing East Asia and Europe",
+        "Youthful South Asia and Africa",
+        "Migration, automation and growth shifts"
+      ]
+    },
+    {
+      "id": "LECTURETTE_196",
+      "title": "Rise of Protectionism and Trade Tariffs",
+      "category": "Current Affairs and Global Developments",
+      "difficulty": "Advanced",
+      "hints": [
+        "Fragmenting globalisation model",
+        "Domestic job protection vs inflation",
+        "Resilient bilateral trade pacts"
+      ]
+    },
+    {
+      "id": "LECTURETTE_197",
+      "title": "Water-Food-Energy Nexus Worldwide",
+      "category": "Current Affairs and Global Developments",
+      "difficulty": "Moderate",
+      "hints": [
+        "Interlinked scarcity multiplying shocks",
+        "Integrated policy over siloed fixes",
+        "Efficient pricing and tech adoption"
+      ]
+    },
+    {
+      "id": "LECTURETTE_198",
+      "title": "Global Health Preparedness After Pandemics",
+      "category": "Current Affairs and Global Developments",
+      "difficulty": "Moderate",
+      "hints": [
+        "Surveillance sharing and rapid labs",
+        "Equitable vaccine supply chains",
+        "Strengthening local hospitals"
+      ]
+    },
+    {
+      "id": "LECTURETTE_199",
+      "title": "Regulating Big Tech Platforms Globally",
+      "category": "Current Affairs and Global Developments",
+      "difficulty": "Advanced",
+      "hints": [
+        "Antitrust, privacy and content harms",
+        "Innovation vs democratic accountability",
+        "Cross-border enforcement limits"
+      ]
+    },
+    {
+      "id": "LECTURETTE_200",
+      "title": "Migration and Refugee Challenges Globally",
+      "category": "Current Affairs and Global Developments",
+      "difficulty": "Advanced",
+      "hints": [
+        "Conflict and climate displacement drivers",
+        "Humanitarian duty vs host capacity",
+        "Addressing root causes diplomatically"
+      ]
+    }
+  ]
+}

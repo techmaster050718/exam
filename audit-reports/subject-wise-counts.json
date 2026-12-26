@@ -1,0 +1,309 @@
+{
+  "project": "LAKSHYA",
+  "generatedAt": "2026-12-09T16:55:58.290684+00:00",
+  "countBasis": "Every active file-backed question is assigned to its indexed subject. Unique counts use normalized question prompt text within subject.",
+  "totals": {
+    "activeQuestionEntries": 15811,
+    "globalNormalizedUniqueQuestions": 11917,
+    "registeredSubjects": 33
+  },
+  "subjects": [
+    {
+      "subject": "AI, ML & Big Data",
+      "totalQuestions": 790,
+      "uniqueQuestions": 789,
+      "duplicateQuestions": 1,
+      "missingOrInvalidQuestionRecords": 760,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "Assistant Loco Pilot",
+      "totalQuestions": 1265,
+      "uniqueQuestions": 125,
+      "duplicateQuestions": 1140,
+      "missingOrInvalidQuestionRecords": 1235,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "BARC OCES / DGFS",
+      "totalQuestions": 70,
+      "uniqueQuestions": 70,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 40,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "BIOLOGY",
+      "totalQuestions": 200,
+      "uniqueQuestions": 200,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 0,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "CAPF AC — Assistant Commandants",
+      "totalQuestions": 135,
+      "uniqueQuestions": 135,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 0,
+      "externalSourceLinks": 6,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "CDS — Combined Defence Services",
+      "totalQuestions": 383,
+      "uniqueQuestions": 382,
+      "duplicateQuestions": 1,
+      "missingOrInvalidQuestionRecords": 2,
+      "externalSourceLinks": 12,
+      "externalDeclaredQuestions": 1360
+    },
+    {
+      "subject": "Cloud Computing",
+      "totalQuestions": 733,
+      "uniqueQuestions": 733,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 703,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "DRDO RAC Scientist-B",
+      "totalQuestions": 70,
+      "uniqueQuestions": 70,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 40,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "ECONOMICS – INDIA & WORLD TRADE",
+      "totalQuestions": 100,
+      "uniqueQuestions": 100,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 0,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "ENGLISH ADVANCED",
+      "totalQuestions": 240,
+      "uniqueQuestions": 240,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 0,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "English Language",
+      "totalQuestions": 1912,
+      "uniqueQuestions": 1676,
+      "duplicateQuestions": 236,
+      "missingOrInvalidQuestionRecords": 503,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "English Vocabulary",
+      "totalQuestions": 1330,
+      "uniqueQuestions": 1330,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 1300,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "FULL FORMS",
+      "totalQuestions": 216,
+      "uniqueQuestions": 215,
+      "duplicateQuestions": 1,
+      "missingOrInvalidQuestionRecords": 186,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "Fundamentals CSE",
+      "totalQuestions": 140,
+      "uniqueQuestions": 140,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 100,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "GATE CSE",
+      "totalQuestions": 134,
+      "uniqueQuestions": 133,
+      "duplicateQuestions": 1,
+      "missingOrInvalidQuestionRecords": 0,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "GEOGRAPHY",
+      "totalQuestions": 430,
+      "uniqueQuestions": 250,
+      "duplicateQuestions": 180,
+      "missingOrInvalidQuestionRecords": 200,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "GEOMETRY",
+      "totalQuestions": 220,
+      "uniqueQuestions": 220,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 0,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "General Science",
+      "totalQuestions": 230,
+      "uniqueQuestions": 230,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 200,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "HISTORY",
+      "totalQuestions": 1010,
+      "uniqueQuestions": 830,
+      "duplicateQuestions": 180,
+      "missingOrInvalidQuestionRecords": 0,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "Hindi Language",
+      "totalQuestions": 3,
+      "uniqueQuestions": 3,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 0,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "IBPS - Aptitude & Reasoning",
+      "totalQuestions": 264,
+      "uniqueQuestions": 264,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 100,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "IBPS SO - IT Officer",
+      "totalQuestions": 711,
+      "uniqueQuestions": 706,
+      "duplicateQuestions": 5,
+      "missingOrInvalidQuestionRecords": 451,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "ISRO ICRB Scientist/Engineer — CSE",
+      "totalQuestions": 35,
+      "uniqueQuestions": 35,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 5,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "Indian Polity",
+      "totalQuestions": 680,
+      "uniqueQuestions": 404,
+      "duplicateQuestions": 276,
+      "missingOrInvalidQuestionRecords": 300,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "Miscellaneous GK & Current Affairs",
+      "totalQuestions": 570,
+      "uniqueQuestions": 566,
+      "duplicateQuestions": 4,
+      "missingOrInvalidQuestionRecords": 161,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "NIC Scientist-B",
+      "totalQuestions": 80,
+      "uniqueQuestions": 80,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 50,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "POWERGRID Executive Trainee",
+      "totalQuestions": 80,
+      "uniqueQuestions": 80,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 50,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "Psychology",
+      "totalQuestions": 310,
+      "uniqueQuestions": 310,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 200,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "SBI SO — IT / Systems",
+      "totalQuestions": 80,
+      "uniqueQuestions": 80,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 40,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "SPECIAL PAPERS → ELITE LEVEL CHALLENGE",
+      "totalQuestions": 550,
+      "uniqueQuestions": 550,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 0,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "SSB / CDS - OIR Reasoning",
+      "totalQuestions": 280,
+      "uniqueQuestions": 264,
+      "duplicateQuestions": 16,
+      "missingOrInvalidQuestionRecords": 250,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "SSB Target — Next 6 Months",
+      "totalQuestions": 30,
+      "uniqueQuestions": 30,
+      "duplicateQuestions": 0,
+      "missingOrInvalidQuestionRecords": 0,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    },
+    {
+      "subject": "UP Police SI",
+      "totalQuestions": 2530,
+      "uniqueQuestions": 828,
+      "duplicateQuestions": 1702,
+      "missingOrInvalidQuestionRecords": 2500,
+      "externalSourceLinks": 0,
+      "externalDeclaredQuestions": 0
+    }
+  ]
+}
