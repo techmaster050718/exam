@@ -24,6 +24,7 @@ This repository contains the static website, built with **HTML, CSS, and vanilla
 - **22** SSB preparation datasets
 
 ### Featured Sections
+
 - **Latest Papers** — 10 full-length CDS English papers (1,200 Qs) + Quantitative Aptitude & Reasoning Mastery Workbook (500 Qs: 125 Easy / 150 Medium / 225 Hard) + Indian Coast Guard (CGCAT) 550-Question Advanced Practice Paper (550 Qs)
 - **Defence & CAPF** — CDS, CAPF AC, Indian Coast Guard (CGCAT), SSB Practice (`ssb.html`), SSB 6-Month Target (`ssb-target.html`)
 - **Banking & SSC / Railways** — IBPS SO IT, IBPS Aptitude & Reasoning, SBI SO IT, UP Police SI, RRB ALP
@@ -93,6 +94,7 @@ audit-reports/          Generated audit reports
 ## Content Formats & Scoring
 
 ### Adding a Paper
+
 1. Put your question file at `data/<paper-id>.json`.
 2. Register it in `data/papers.json` with `subject` matching an ID in `data/subjects.json`.
 3. To create a new category on the homepage, add an entry to `data/subjects.json`.
@@ -101,7 +103,9 @@ audit-reports/          Generated audit reports
 No HTML, CSS, or JavaScript edits are needed to add new subjects or papers.
 
 ### Question Format
+
 Questions default to `type: "MCQ"` (`answer` is a 0-based index). Supported formats also include:
+
 - `type: "MSQ"` — `answer` is an array of correct 0-based option indices
 - `type: "NAT"` — numeric `answer` with optional `tolerance`
 - `responseMode: "DESCRIPTIVE"` — paper-level mode for Mains, Essay, and Ethics practice
@@ -109,6 +113,7 @@ Questions default to `type: "MCQ"` (`answer` is a 0-based index). Supported form
 For **bilingual** content, use `{ "hi": "...", "en": "..." }` on `q`, each option in `options`, and `explanation` (never duplicate a question just to add a second language). The language selector on practice, test, and result pages supports **English**, **Hindi**, or **Hindi + English**.
 
 ### Scoring Formula
+
 For every objective paper:
 
 ```
@@ -144,6 +149,7 @@ node scripts/audit_all_question_uniqueness.js
 ## Browser Storage
 
 All user data stays local in the browser:
+
 - `ibps_mocktest_v1` — attempts, saved state, history
 - `ibps_mocktest_theme` — light/dark mode
 - `ibps_mocktest_language_mode` — language preference

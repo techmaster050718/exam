@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Interactive Geography Atlas — Lakshya</title>
+  <link rel="stylesheet" href="css/style.css?v=20261129-watermark16">
+  <link rel="stylesheet" href="css/geography-atlas.css?v=1">
+</head>
+<body>
+  <header class="topbar"><a class="topbar-brand" href="index.html" data-site-name>Lakshya</a><div class="topbar-actions"><a class="btn btn-outline" href="geography.html">← Geography</a><button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">🌙</button></div></header>
+  <main class="container atlas-page">
+    <h1>Interactive Geography Atlas</h1>
+    <p class="text-muted">World and India geography layers with local Natural Earth boundaries, generalized river lines and examination-focused location notes.</p>
+    <div class="atlas-controls">
+      <label for="atlas-search">Find a location</label><input id="atlas-search" type="search" placeholder="River, mountain, pass, dam or country">
+      <button class="btn btn-outline" id="atlas-world" type="button">World</button>
+      <button class="btn btn-outline" id="atlas-india" type="button">India</button>
+      <button class="btn btn-outline" id="blank-map" type="button">Blank practice</button>
+      <button class="btn btn-outline" id="zoom-in" type="button">Zoom in +</button>
+      <button class="btn btn-outline" id="zoom-out" type="button">Zoom out −</button>
+      <button class="btn btn-outline" id="reset-map" type="button">Reset view</button>
+      <button class="btn btn-outline" id="fullscreen" type="button">Fullscreen</button>
+    </div>
+    <div class="atlas-controls atlas-layers" aria-label="Map layers">
+      <label><input type="checkbox" id="layer-countries" checked> Countries</label>
+      <label><input type="checkbox" id="layer-state-lines" checked> State boundaries</label>
+      <label><input type="checkbox" id="layer-rivers" checked> Rivers</label>
+      <label><input type="checkbox" id="layer-markers" checked> Locations</label>
+      <label><input type="checkbox" id="layer-labels" checked> Labels</label>
+    </div>
+    <div id="atlas-container" class="atlas-map"><svg id="atlas" viewBox="-180 -90 360 180" role="img" aria-label="World river lines on a latitude and longitude grid"></svg></div>
+    <p class="text-muted">Blue lines: generalized rivers and lake centerlines. Orange markers: selected educational locations. Natural Earth datasets are public domain and are suitable for atlas-scale study, not precise navigation or official boundary determination.</p>
+    <div class="atlas-columns">
+      <section><h2>Locations</h2><div id="atlas-list" class="atlas-list" aria-live="polite">Loading…</div></section>
+      <section class="glass atlas-info"><h2>Selected feature</h2><div id="atlas-info" aria-live="polite">Select a feature to see exam-relevant notes.</div></section>
+    </div>
+    <p class="text-muted">Sources: <a href="https://www.naturalearthdata.com/about/terms-of-use/" target="_blank" rel="noopener noreferrer">Natural Earth</a>, public domain; 1:110m river, country and state/province boundary layers. Retrieved 27 December 2026. The river layer contains 13 generalized features.</p>
+  </main>
+  <script src="js/app.js?v=20261106-reset"></script><script src="js/geography-atlas.js?v=1"></script>
+</body>
+</html>

@@ -24,6 +24,7 @@
       document.title = `${subject.title} – ${site.name}`;
       const subjectPapers = papers.filter((p) => App.subjectIdFor(p, subjects) === subject.id);
       await render(subject, subjectPapers);
+      if (subject.id === 'geography') root.prepend(App.el('p', {}, App.el('a', { className: 'btn btn-outline', href: 'geography.html' }, '🌍 Geography Command Center')));
       if (subject.id === 'ssb-oir') await renderOirPracticeFilters(subjectPapers);
       if (subject.id === 'ibps-so-it') await renderMainsITQuestionFilters(subjectPapers);
       if (['up-police-si', 'rrb-alp'].includes(subject.id)) await renderQuestionBankSearch(subject, subjectPapers);

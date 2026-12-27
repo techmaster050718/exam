@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111713">
+  <title>Geography &amp; Map Command Center — Lakshya</title>
+  <link rel="icon" href="images/favicon-32.png?v=20261224">
+  <link rel="stylesheet" href="css/style.css?v=20261129-watermark16">
+</head>
+<body data-page-title="Geography Command Center">
+  <header class="topbar">
+    <a href="index.html" class="topbar-brand" data-site-name>Lakshya</a>
+    <div class="topbar-actions">
+      <a href="index.html" class="btn btn-outline">← Practice Tests</a>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+  <main class="container" style="max-width: 1000px; padding-top: 36px; padding-bottom: 60px;">
+    <section class="home-hero">
+      <p class="eyebrow">GEOGRAPHY COMMAND CENTER</p>
+      <h1>Explore, revise and practise</h1>
+      <p>Prepare for geography with existing Lakshya notes and practice papers.</p>
+    </section>
+    <div class="subjects-grid">
+      <a class="subject-card glass" href="revision.html?module=geography-revision"><div class="subject-icon">📖</div><div class="card-title">Geography revision</div><p class="subject-description">Open the geography overview and browse the revision notes.</p></a>
+      <a class="subject-card glass" href="subject.html?subject=geography"><div class="subject-icon">📝</div><div class="card-title">Geography practice</div><p class="subject-description">Open existing geography papers and review your results.</p></a>
+      <a class="subject-card glass" href="geography-atlas.html"><div class="subject-icon">🗺️</div><div class="card-title">River atlas</div><p class="subject-description">Explore a first, limited collection of world river lines.</p></a>
+      <a class="subject-card glass" href="#geography-progress"><div class="subject-icon">📊</div><div class="card-title">Practice performance</div><p class="subject-description">See your latest saved geography paper results below.</p></a>
+    </div>
+    <section id="geography-revision" style="margin-top: 36px;" aria-labelledby="revision-title">
+      <div class="section-header"><h2 id="revision-title" class="section-title">Revision topics</h2></div>
+      <div class="subjects-grid">
+        <a class="subject-card glass" href="revision.html?module=indian-geography-revision"><div class="card-title">Indian geography</div><p class="subject-description">Physiography, drainage, monsoon, agriculture and minerals.</p></a>
+        <a class="subject-card glass" href="revision.html?module=physical-geography-revision"><div class="card-title">Physical geography</div><p class="subject-description">Earth, landforms, atmosphere and oceans.</p></a>
+        <a class="subject-card glass" href="revision.html?module=world-geography-revision"><div class="card-title">World geography</div><p class="subject-description">Continents, major features, straits and seas.</p></a>
+      </div>
+    </section>
+    <section id="geography-progress" style="margin-top: 36px;" aria-labelledby="progress-title">
+      <div class="section-header"><h2 id="progress-title" class="section-title">Your geography practice</h2></div>
+      <p class="text-muted">Based on the latest submitted result for each geography paper on this device. Earlier attempts are not included in these totals.</p>
+      <div id="geography-stats" aria-live="polite">Loading progress…</div>
+    </section>
+  </main>
+  <script src="js/app.js?v=20261106-reset"></script>
+  <script src="js/geography.js?v=20261227"></script>
+</body>
+</html>
