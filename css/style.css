@@ -456,6 +456,38 @@ img, svg { max-width: 100%; display: block; }
 .topbar-brand span { color: var(--accent); }
 
 .topbar-actions { display: flex; align-items: center; gap: var(--space-sm); }
+.apk-nav-link { font-size: 0.85rem; padding: 6px 12px; text-decoration: none; }
+
+/* ── APK download page ───────────────────────────────────── */
+.apk-page { max-width: 880px; padding-top: clamp(32px, 7vw, 76px); padding-bottom: clamp(40px, 8vw, 84px); }
+.apk-hero { max-width: 680px; margin: 0 auto clamp(28px, 5vw, 46px); text-align: center; }
+.apk-icon { display: inline-grid; width: 70px; height: 70px; margin-bottom: 14px; place-items: center; border: 1px solid color-mix(in srgb, var(--accent) 32%, transparent); border-radius: 22px; background: var(--accent-light); font-size: 2rem; box-shadow: 0 14px 34px color-mix(in srgb, var(--accent) 18%, transparent); }
+.eyebrow { margin: 0 0 8px; color: var(--accent); font-size: var(--text-xs); font-weight: 800; letter-spacing: .13em; }
+.apk-hero h1 { margin: 0; font-size: clamp(2rem, 6vw, 3.45rem); letter-spacing: -.045em; }
+.apk-hero > p:not(.eyebrow):not(.apk-note) { max-width: 520px; margin: 14px auto 24px; color: var(--text-secondary); font-size: var(--text-md); line-height: 1.65; }
+.apk-download-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; text-decoration: none; }
+.apk-note { margin: 13px 0 0; color: var(--text-muted); font-size: var(--text-sm); }
+.apk-instructions { padding: clamp(22px, 4vw, 38px); border-radius: var(--radius-xl); }
+.apk-instructions .section-header { margin-bottom: 8px; }
+.apk-steps { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; counter-reset: none; }
+.apk-steps li { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 14px; align-items: start; padding: 16px; border: 1px solid var(--glass-border); border-radius: var(--radius-md); background: color-mix(in srgb, var(--glass-bg) 78%, transparent); }
+.apk-step-number { display: grid; width: 34px; height: 34px; place-items: center; border-radius: 50%; background: var(--accent); color: var(--text-on-gold); font-size: var(--text-sm); font-weight: 800; }
+.apk-steps h3 { margin: 1px 0 5px; font-size: var(--text-md); }
+.apk-steps p { margin: 0; color: var(--text-secondary); line-height: 1.55; }
+.apk-steps code { padding: 2px 5px; border-radius: 5px; background: var(--accent-light); color: var(--accent); font-family: ui-monospace, monospace; font-size: .9em; }
+.apk-safety { display: flex; gap: 12px; align-items: flex-start; margin: 18px 0; padding: 16px 18px; border: 1px solid color-mix(in srgb, var(--warning) 42%, var(--glass-border)); border-radius: var(--radius-md); background: color-mix(in srgb, var(--warning) 11%, transparent); }
+.apk-safety > span { font-size: 1.2rem; }
+.apk-safety p, .apk-repository { margin: 0; color: var(--text-secondary); line-height: 1.55; }
+.apk-repository { text-align: center; font-size: var(--text-sm); }
+.apk-repository a { color: var(--accent); font-weight: 700; }
+@media (max-width: 640px) {
+  body[data-page-title="Practice Tests"] .apk-nav-link { width: 42px; min-width: 42px; padding: 0; font-size: 0; }
+  body[data-page-title="Practice Tests"] .apk-nav-link::after { content: "📱"; font-size: 1rem; }
+  .apk-page { padding-inline: 14px; }
+  .apk-instructions { padding: 18px 14px; }
+  .apk-steps li { gap: 11px; padding: 14px 12px; }
+  .apk-download-btn { width: 100%; padding-inline: 12px; }
+}
 .sound-settings {
   position: relative;
   right: auto;

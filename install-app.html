@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Download and install the Lakshya Android app safely from GitHub Releases.">
+  <meta name="theme-color" content="#111713">
+  <title>Download Android App — Lakshya</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png?v=20261224">
+  <link rel="apple-touch-icon" sizes="180x180" href="images/apple-touch-icon.png?v=20261224">
+  <link rel="manifest" href="manifest.webmanifest?v=20261224">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20261227-apk">
+</head>
+<body data-page-title="Download Android App">
+  <header class="topbar" role="banner">
+    <a href="index.html" class="topbar-brand" aria-label="Lakshya home"><span data-site-name>Lakshya</span></a>
+    <div class="topbar-actions">
+      <a href="index.html" class="btn btn-outline apk-nav-link">← Practice Tests</a>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark/light mode">🌙</button>
+    </div>
+  </header>
+
+  <main class="container apk-page" role="main">
+    <section class="apk-hero" aria-labelledby="apk-title">
+      <span class="apk-icon" aria-hidden="true">📱</span>
+      <p class="eyebrow">LAKSHYA FOR ANDROID</p>
+      <h1 id="apk-title">Install the Lakshya app</h1>
+      <p>Download the latest Android APK securely from the official GitHub release.</p>
+      <a class="btn btn-primary btn-lg apk-download-btn" href="https://github.com/techmaster050718/laksyaapp/releases/latest" target="_blank" rel="noopener noreferrer">⬇ Download latest APK <span aria-hidden="true">↗</span></a>
+      <p class="apk-note">You will be taken to GitHub. Choose the APK file under <strong>Assets</strong>.</p>
+    </section>
+
+    <section class="apk-instructions glass" aria-labelledby="steps-title">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">SAFE INSTALLATION GUIDE</p>
+          <h2 id="steps-title" class="section-title">Download in four steps</h2>
+        </div>
+      </div>
+      <ol class="apk-steps">
+        <li><span class="apk-step-number">1</span><div><h3>Open the official release</h3><p>Tap <strong>Download latest APK</strong> above. It opens Lakshya’s official GitHub Releases page.</p></div></li>
+        <li><span class="apk-step-number">2</span><div><h3>Find “Assets”</h3><p>On the latest release, scroll to the <strong>Assets</strong> section and tap the file ending in <code>.apk</code>.</p></div></li>
+        <li><span class="apk-step-number">3</span><div><h3>Allow the download to finish</h3><p>Open the downloaded APK from your browser’s download notification or the Downloads folder.</p></div></li>
+        <li><span class="apk-step-number">4</span><div><h3>Install and open Lakshya</h3><p>If Android asks for permission, allow installs from the browser or file manager you used. Then tap <strong>Install</strong>.</p></div></li>
+      </ol>
+    </section>
+
+    <aside class="apk-safety" aria-label="Installation safety note">
+      <span aria-hidden="true">🛡️</span>
+      <p>For your safety, download only from the official Lakshya GitHub repository. Do not install APK files forwarded by unknown sources.</p>
+    </aside>
+
+    <p class="apk-repository">Can’t find a release? <a href="https://github.com/techmaster050718/laksyaapp" target="_blank" rel="noopener noreferrer">Open the official GitHub repository ↗</a></p>
+  </main>
+
+  <script src="js/app.js?v=20261106-reset"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', async () => {
+      App.initTheme();
+      const toggle = document.getElementById('theme-toggle');
+      toggle.textContent = App.getTheme() === 'dark' ? '☀️' : '🌙';
+      toggle.addEventListener('click', () => { toggle.textContent = App.toggleTheme() === 'dark' ? '☀️' : '🌙'; });
+      try { await App.applyBranding(); } finally { App.finishStartup(); }
+    });
+  </script>
+</body>
+</html>
