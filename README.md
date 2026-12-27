@@ -6,7 +6,7 @@ Lakshya is a fast, multi-subject practice platform for competitive-exam aspirant
 
 **Website:** [techmaster050718.github.io/exam](https://techmaster050718.github.io/exam/)
 
-**Android app repository:** [techmaster050718/laksya_app](https://github.com/techmaster050718/laksya_app.git)
+**Android APK releases:** [Download the latest Lakshya Android app](https://github.com/techmaster050718/laksya_app/releases/latest)
 **Download Android APK:** [Open the installation guide](install-app.html)
 
 This repository contains the static website, built with **HTML, CSS, and vanilla JavaScript**. There is no backend or build step: browser progress, bookmarks, theme, language, and sound preferences remain in `localStorage`.
@@ -32,7 +32,7 @@ This repository contains the static website, built with **HTML, CSS, and vanilla
 
 ## Android App
 
-Lakshya is also being extended as an Android application. The Flutter source is maintained separately in [the Lakshya Android app repository](https://github.com/techmaster050718/laksya_app.git).
+Lakshya is also being extended as an Android application. Download its APK from [the official Lakshya Android releases page](https://github.com/techmaster050718/laksya_app/releases/latest).
 
 To install the Android app:
 
