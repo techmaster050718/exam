@@ -1,19 +1,27 @@
-# Lakshya — Competitive Exam Mock Test & Preparation Platform
+# Lakshya
 
-A fast, static, multi-subject MCQ practice, revision, and SSB preparation platform built with **HTML, CSS, and vanilla JavaScript**.  
-There is **no build step and no backend** — all progress, bookmarks, theme, language, and audio preferences stay safely in the browser via `localStorage`.
+### Competitive-exam practice for focused preparation
+
+Lakshya is a fast, multi-subject practice platform for competitive-exam aspirants. It combines timed mock tests, detailed answer review, revision modules, SSB preparation, topic-wise performance insights, and a distraction-free study experience.
+
+**Website:** [techmaster050718.github.io/exam](https://techmaster050718.github.io/exam/)
+
+**Android app repository:** [techmaster050718/laksya_app](https://github.com/techmaster050718/laksya_app.git)
+**Download Android APK:** [Open the installation guide](install-app.html)
+
+This repository contains the static website, built with **HTML, CSS, and vanilla JavaScript**. There is no backend or build step: browser progress, bookmarks, theme, language, and sound preferences remain in `localStorage`.
 
 > For the complete rebuild blueprint, JSON schemas, `localStorage` keys, and AI-agent rules, see [README_FOR_AGENT.md](README_FOR_AGENT.md).
 
 ---
 
-## Platform Snapshot
+## What You Can Practice
 
-- **41** Subjects
-- **235** Registered Papers (**217** in-app interactive papers, **18** official external PYQ PDF links)
-- **14,813** Registered Questions (**13,453** internal in-app questions)
-- **29** Revision Note modules (`data/revision/`)
-- **22** SSB Preparation datasets (`data/ssb/`, **4,447** validated items)
+- **41** subjects
+- **235** registered papers: **217** interactive/internal papers and **18** external official-PYQ sources
+- **25,197** active internal question instances
+- **29** revision-note modules
+- **22** SSB preparation datasets
 
 ### Featured Sections
 - **Latest Papers** — 10 full-length CDS English papers (1,200 Qs) + Quantitative Aptitude & Reasoning Mastery Workbook (500 Qs: 125 Easy / 150 Medium / 225 Hard) + Indian Coast Guard (CGCAT) 550-Question Advanced Practice Paper (550 Qs)
@@ -21,6 +29,19 @@ There is **no build step and no backend** — all progress, bookmarks, theme, la
 - **Banking & SSC / Railways** — IBPS SO IT, IBPS Aptitude & Reasoning, SBI SO IT, UP Police SI, RRB ALP
 - **Engineering & Civil Services** — UPSC CSE, GATE CSE, ISRO ICRB, NIC, DRDO, BARC, POWERGRID, Cloud Computing, AI/ML & Big Data
 - **Core Subjects & Skills** — English Language & Advanced, Geometry, Polity, History, Geography, Economics, Biology, General Science, Current Affairs, Study & Fear (`study-fear.html`), Full Forms
+
+## Android App
+
+Lakshya is also being extended as an Android application. The Flutter source is maintained separately in [the Lakshya Android app repository](https://github.com/techmaster050718/laksya_app.git).
+
+To install the Android app:
+
+1. Open the website’s [APK download guide](install-app.html).
+2. Open the latest release on GitHub.
+3. Under **Assets**, download the file ending in `.apk`.
+4. Open the downloaded file and follow Android’s installation prompt.
+
+Only download APK files from the official Lakshya GitHub repository or its linked Releases page.
 
 ---
 
@@ -49,6 +70,7 @@ ssb.html                SSB Practice workspace (data/ssb/)
 ssb-target.html         6-month SSB preparation roadmap
 study-fear.html         Bilingual Phobia, Philia & Studies module
 contact.html            Contact page
+install-app.html        Android APK download and installation guide
 
 data/site.json          Platform branding (name, tagline, footer)
 data/subjects.json      Subject cards directory (41 subjects)
@@ -100,7 +122,7 @@ Unattempted questions score `0`. Per-question `marks` and `negativeMark` overrid
 ## Import & Validation Scripts
 
 ```bash
-# Validate SSB datasets (22 files / 4,447 items)
+# Validate SSB datasets
 node scripts/validate_content.js
 
 # Bilingual dataset audit / template / dry-run / apply
@@ -112,6 +134,9 @@ python3 scripts/import_bilingual_dataset.py import /path/to/authorized-bilingual
 # Rebuild latest papers (CDS English + Quant & Reasoning 500 + CGCAT 550)
 python3 scripts/latest_papers/build_quant_reasoning_500.py
 python3 scripts/latest_papers/build_cgcat_550.py
+
+# Audit active-paper uniqueness, answer-key joins and metadata
+node scripts/audit_all_question_uniqueness.js
 ```
 
 ---
