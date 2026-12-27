@@ -3,117 +3,127 @@
   "sections": [
     {
       "name": "Mathematics",
-      "questions": [
-        {
-          "q": "(72 ÷ 8) + 6 × 5 = ? (सही विकल्प चुनिए)",
-          "options": [
-            "42",
-            "30",
-            "32",
-            "36"
-          ],
-          "answer": 0,
-          "sourceType": "PREDICTED"
-        },
-        {
-          "q": "यदि 12% of 250 = ?",
-          "options": [
-            "24",
-            "30",
-            "36",
-            "42"
-          ],
-          "answer": 1,
-          "sourceType": "PREDICTED"
-        },
-        {
-          "q": "दो संख्याओं का अनुपात 3 : 5 है और उनका योग 64 है. संख्याएँ हैं?",
-          "options": [
-            "24 और 40",
-            "20 और 44",
-            "18 और 46",
-            "30 और 34"
-          ],
-          "answer": 0,
-          "sourceType": "PREDICTED"
-        },
-        {
-          "q": "₹500 पर 5% वार्षिक ब्याज की दर से 2 वर्षों का साधारण ब्याज क्या है? (सही विकल्प चुनिए)",
-          "options": [
-            "₹50",
-            "₹55",
-            "₹45",
-            "₹60"
-          ],
-          "answer": 0,
-          "sourceType": "PREDICTED"
-        },
-        {
-          "q": "एक ट्रेन 60 km/h से 2 घंटे चलती है, तो तय की गई दूरी क्या है?",
-          "options": [
-            "120 km",
-            "100 km",
-            "130 km",
-            "140 km"
-          ],
-          "answer": 0,
-          "sourceType": "PREDICTED"
-        },
-        {
-          "q": "4, 9, 16, 25, ?",
-          "options": [
-            "36",
-            "32",
-            "28",
-            "40"
-          ],
-          "answer": 0,
-          "sourceType": "PREDICTED"
-        },
-        {
-          "q": "एक पाइप 12 घंटे में टंकी भरता है, दूसरा 18 घंटे में. दोनों मिलकर एक साथ टंकी कितने घंटे में भरेंगे? (सही विकल्प चुनिए)",
-          "options": [
-            "7.2 घंटे",
-            "6.5 घंटे",
-            "8 घंटे",
-            "7.5 घंटे"
-          ],
-          "answer": 0,
-          "sourceType": "PREDICTED"
-        },
-        {
-          "q": "किलोमीटर प्रति घंटा में 90 km/h का मीटर प्रति सेकंड मान है?",
-          "options": [
-            "10 m/s",
-            "15 m/s",
-            "20 m/s",
-            "25 m/s"
-          ],
-          "answer": 3,
-          "sourceType": "PREDICTED"
-        },
-        {
-          "q": "x + 7 = 15, x = ?",
-          "options": [
-            "6",
-            "7",
-            "8",
-            "9"
-          ],
-          "answer": 2,
-          "sourceType": "PREDICTED"
-        },
-        {
-          "q": "12 का 25% = ? (सही विकल्प चुनिए)",
-          "options": [
-            "2",
-            "3",
-            "4",
-            "5"
-          ],
-          "answer": 1,
-          "sourceType": "PREDICTED"
-        },
+    "questions": [
+      {
+        "id": "alp-cbt1-prediction-001-q-001",
+        "type": "MCQ",
+        "topic": "Mathematics",
+        "subtopic": "Profit and loss",
+        "difficulty": "MODERATE",
+        "q": "A shopkeeper marks an article 25% above its cost price and gives a 10% discount. What is the profit percentage?",
+        "options": ["10%", "12.5%", "15%", "17.5%"],
+        "answer": 1,
+        "explanation": "Selling price = 90% of 125% of cost price = 112.5% of cost price. Hence profit = 12.5%.",
+        "sourceType": "AI_GENERATED"
+      },
+      {
+        "id": "alp-cbt1-prediction-001-q-002",
+        "type": "MCQ",
+        "topic": "Mathematics",
+        "subtopic": "Time and work",
+        "difficulty": "MODERATE",
+        "q": "A can complete a job in 15 days and B can complete it in 10 days. They work together for 3 days; what fraction of the job remains?",
+        "options": ["1/5", "1/2", "3/10", "2/5"],
+        "answer": 1,
+        "explanation": "Their combined daily work is 1/15 + 1/10 = 1/6. In 3 days they complete 1/2 of the work, so 1/2 remains.",
+        "sourceType": "AI_GENERATED"
+      },
+      {
+        "id": "alp-cbt1-prediction-001-q-003",
+        "type": "MCQ",
+        "topic": "Reasoning",
+        "subtopic": "Direction sense",
+        "difficulty": "MODERATE",
+        "q": "Ravi walks 8 m north, turns right and walks 6 m, then turns right and walks 8 m. How far and in which direction is he from his starting point?",
+        "options": ["6 m east", "6 m west", "8 m east", "14 m east"],
+        "answer": 0,
+        "explanation": "The north and south movements cancel. The remaining displacement is 6 m to the east.",
+        "sourceType": "AI_GENERATED"
+      },
+      {
+        "id": "alp-cbt1-prediction-001-q-004",
+        "type": "MCQ",
+        "topic": "General Science",
+        "subtopic": "Electricity",
+        "difficulty": "MODERATE",
+        "q": "Two resistors of 3 Ω and 6 Ω are connected in parallel across a 12 V supply. What is the total current drawn?",
+        "options": ["2 A", "4 A", "6 A", "9 A"],
+        "answer": 2,
+        "explanation": "Equivalent resistance is (3×6)/(3+6) = 2 Ω. Current = V/R = 12/2 = 6 A.",
+        "sourceType": "AI_GENERATED"
+      },
+      {
+        "id": "alp-cbt1-prediction-001-q-005",
+        "type": "MCQ",
+        "topic": "General Science",
+        "subtopic": "Biology",
+        "difficulty": "MODERATE",
+        "q": "Which component of blood is chiefly responsible for transporting oxygen from the lungs to body tissues?",
+        "options": ["Plasma proteins", "Haemoglobin in red blood cells", "Platelets", "White blood cells"],
+        "answer": 1,
+        "explanation": "Haemoglobin in red blood cells binds oxygen reversibly and carries it from the lungs to tissues.",
+        "sourceType": "AI_GENERATED"
+      },
+      {
+        "id": "alp-cbt1-prediction-001-q-006",
+        "type": "MCQ",
+        "topic": "Reasoning",
+        "subtopic": "Coding-decoding",
+        "difficulty": "MODERATE",
+        "q": "In a code, each letter is replaced by the next letter of the English alphabet. How will RAIL be written?",
+        "options": ["SBJM", "SBKL", "QZHK", "TBJM"],
+        "answer": 0,
+        "explanation": "Replacing R, A, I and L by their immediate successors gives S, B, J and M.",
+        "sourceType": "AI_GENERATED"
+      },
+      {
+        "id": "alp-cbt1-prediction-001-q-007",
+        "type": "MCQ",
+        "topic": "General Science",
+        "subtopic": "Chemistry",
+        "difficulty": "MODERATE",
+        "q": "Which observation best indicates that a chemical reaction has occurred when zinc is added to dilute hydrochloric acid?",
+        "options": ["The zinc merely dissolves without change", "Hydrogen gas bubbles are produced", "The mass of zinc increases", "The solution freezes"],
+        "answer": 1,
+        "explanation": "Zinc reacts with hydrochloric acid to form zinc chloride and hydrogen gas, seen as bubbles.",
+        "sourceType": "AI_GENERATED"
+      },
+      {
+        "id": "alp-cbt1-prediction-001-q-008",
+        "type": "MCQ",
+        "topic": "Mathematics",
+        "subtopic": "Data interpretation",
+        "difficulty": "MODERATE",
+        "q": "A train travels 180 km at 60 km/h and the next 120 km at 40 km/h. What is its average speed for the whole journey?",
+        "options": ["45 km/h", "48 km/h", "50 km/h", "52 km/h"],
+        "answer": 2,
+        "explanation": "Time taken is 180/60 + 120/40 = 3 + 3 = 6 hours. Average speed = 300/6 = 50 km/h.",
+        "sourceType": "AI_GENERATED"
+      },
+      {
+        "id": "alp-cbt1-prediction-001-q-009",
+        "type": "MCQ",
+        "topic": "General Awareness",
+        "subtopic": "Indian Constitution",
+        "difficulty": "MODERATE",
+        "q": "Which constitutional body recommends the distribution of the net proceeds of taxes between the Union and the States?",
+        "options": ["Election Commission", "Finance Commission", "NITI Aayog", "Union Public Service Commission"],
+        "answer": 1,
+        "explanation": "Article 280 provides for the Finance Commission, which recommends tax devolution and grants to the States.",
+        "sourceType": "AI_GENERATED"
+      },
+      {
+        "id": "alp-cbt1-prediction-001-q-010",
+        "type": "MCQ",
+        "topic": "Railway technical awareness",
+        "subtopic": "Safety systems",
+        "difficulty": "MODERATE",
+        "q": "Why is a fuse connected in series with the live wire of a domestic circuit?",
+        "options": ["To increase voltage", "To measure current", "To open the circuit when current exceeds a safe limit", "To store electrical energy"],
+        "answer": 2,
+        "explanation": "A series fuse melts on excessive current and breaks the live circuit, protecting wiring and appliances.",
+        "sourceType": "AI_GENERATED"
+      },
         {
           "q": "(72 ÷ 8) + 6 × 5 = ?",
           "options": [

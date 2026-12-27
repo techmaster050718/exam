@@ -1,0 +1,1411 @@
+{
+  "generatedAt": "2026-12-27T04:54:42.906Z",
+  "summary": {
+    "subjects": 41,
+    "registeredPapers": 235,
+    "internalPapers": 217,
+    "externalPapers": 18,
+    "externalDeclaredQuestions": 1360,
+    "totalInternalQuestionInstances": 25197,
+    "emptyQuestionTexts": 6,
+    "mergedFromSeparateAnswerKeys": 830,
+    "exactUniqueQuestions": 21170,
+    "exactDuplicateGroups": 1202,
+    "exactExtraDuplicateOccurrences": 4021,
+    "normalizedUniqueQuestions": 21024,
+    "normalizedDuplicateGroups": 1344,
+    "normalizedExtraDuplicateOccurrences": 4167,
+    "crossSectionDuplicateGroups": 361,
+    "duplicateQuestionIds": 262,
+    "missingAnswersAfterKeyMerge": 35,
+    "invalidOptions": 0,
+    "missingImages": 0,
+    "missingPassages": 114,
+    "metadataMismatches": 3,
+    "missingQuestionCountField": 89,
+    "brokenRefs": 0,
+    "duplicatePaperIds": 0,
+    "reviewRequiredFlagged": 37,
+    "typeCounts": {
+      "MCQ": 25007,
+      "MSQ": 59,
+      "NAT": 71,
+      "OTHER": 60
+    }
+  },
+  "ssb": {
+    "files": 22,
+    "totalItems": 3592,
+    "uniqueNormalizedTextEntries": 2943,
+    "perFile": [
+      {
+        "file": "defence_current_affairs_300.json",
+        "items": 320,
+        "uniqueText": 320,
+        "withVisual": 0
+      },
+      {
+        "file": "drdo_isro_200.json",
+        "items": 210,
+        "uniqueText": 210,
+        "withVisual": 0
+      },
+      {
+        "file": "gd_topics.json",
+        "items": 0,
+        "uniqueText": 0,
+        "withVisual": 0
+      },
+      {
+        "file": "general_awareness_500.json",
+        "items": 520,
+        "uniqueText": 520,
+        "withVisual": 0
+      },
+      {
+        "file": "general_awareness_questions.json",
+        "items": 8,
+        "uniqueText": 8,
+        "withVisual": 0
+      },
+      {
+        "file": "geo_defence_geography_250.json",
+        "items": 260,
+        "uniqueText": 260,
+        "withVisual": 0
+      },
+      {
+        "file": "gpe_exercises.json",
+        "items": 0,
+        "uniqueText": 0,
+        "withVisual": 0
+      },
+      {
+        "file": "indian_army_regiments_200.json",
+        "items": 210,
+        "uniqueText": 210,
+        "withVisual": 0
+      },
+      {
+        "file": "internal_security_forces_200.json",
+        "items": 210,
+        "uniqueText": 9,
+        "withVisual": 0
+      },
+      {
+        "file": "international_affairs_200.json",
+        "items": 210,
+        "uniqueText": 210,
+        "withVisual": 0
+      },
+      {
+        "file": "interview_questions.json",
+        "items": 9,
+        "uniqueText": 9,
+        "withVisual": 0
+      },
+      {
+        "file": "lecturette_topics.json",
+        "items": 0,
+        "uniqueText": 0,
+        "withVisual": 0
+      },
+      {
+        "file": "modern_weapons_250.json",
+        "items": 260,
+        "uniqueText": 260,
+        "withVisual": 0
+      },
+      {
+        "file": "oir_nonverbal_500.json",
+        "items": 520,
+        "uniqueText": 520,
+        "withVisual": 0
+      },
+      {
+        "file": "oir_questions.json",
+        "items": 15,
+        "uniqueText": 15,
+        "withVisual": 0
+      },
+      {
+        "file": "oir_verbal_500.json",
+        "items": 520,
+        "uniqueText": 382,
+        "withVisual": 0
+      },
+      {
+        "file": "ppdt_images.json",
+        "items": 0,
+        "uniqueText": 0,
+        "withVisual": 0
+      },
+      {
+        "file": "srt_situations.json",
+        "items": 0,
+        "uniqueText": 0,
+        "withVisual": 0
+      },
+      {
+        "file": "strategic_defence_300.json",
+        "items": 320,
+        "uniqueText": 10,
+        "withVisual": 0
+      },
+      {
+        "file": "tat_images.json",
+        "items": 0,
+        "uniqueText": 0,
+        "withVisual": 0
+      },
+      {
+        "file": "wat_words.json",
+        "items": 0,
+        "uniqueText": 0,
+        "withVisual": 0
+      },
+      {
+        "file": "whos_who_150.json",
+        "items": 0,
+        "uniqueText": 0,
+        "withVisual": 0
+      }
+    ]
+  },
+  "discrepancyCheck": {
+    "mathCheck": "25197 (total) - 6 (empty) - 21024 (normUnique) = 4167 (equals normalizedExtraDuplicateOccurrences=4167)",
+    "previousAuditNote": "Earlier Python script skipped empty question texts from normMap, which caused 25197 - 21085 = 4112 vs extraDup=4106 (difference of 6 empty items)."
+  },
+  "sectionTable": [
+    {
+      "subject": "up-police-si",
+      "papers": 18,
+      "total": 2530,
+      "exactUnique": 829,
+      "normUnique": 828,
+      "withinSectionDupExtra": 1702
+    },
+    {
+      "subject": "rrb-alp",
+      "papers": 15,
+      "total": 1265,
+      "exactUnique": 125,
+      "normUnique": 125,
+      "withinSectionDupExtra": 1140
+    },
+    {
+      "subject": "indian-polity",
+      "papers": 6,
+      "total": 680,
+      "exactUnique": 405,
+      "normUnique": 404,
+      "withinSectionDupExtra": 276
+    },
+    {
+      "subject": "english-language",
+      "papers": 26,
+      "total": 1912,
+      "exactUnique": 1733,
+      "normUnique": 1676,
+      "withinSectionDupExtra": 236
+    },
+    {
+      "subject": "indian-history",
+      "papers": 3,
+      "total": 1010,
+      "exactUnique": 830,
+      "normUnique": 830,
+      "withinSectionDupExtra": 180
+    },
+    {
+      "subject": "geography",
+      "papers": 4,
+      "total": 430,
+      "exactUnique": 250,
+      "normUnique": 250,
+      "withinSectionDupExtra": 180
+    },
+    {
+      "subject": "latest-papers",
+      "papers": 12,
+      "total": 2250,
+      "exactUnique": 2242,
+      "normUnique": 2224,
+      "withinSectionDupExtra": 26
+    },
+    {
+      "subject": "ssb-oir",
+      "papers": 5,
+      "total": 380,
+      "exactUnique": 354,
+      "normUnique": 354,
+      "withinSectionDupExtra": 26
+    },
+    {
+      "subject": "indian-coast-guard-cgcat",
+      "papers": 11,
+      "total": 3120,
+      "exactUnique": 3102,
+      "normUnique": 3100,
+      "withinSectionDupExtra": 20
+    },
+    {
+      "subject": "ibps-so-it",
+      "papers": 10,
+      "total": 711,
+      "exactUnique": 706,
+      "normUnique": 706,
+      "withinSectionDupExtra": 5
+    },
+    {
+      "subject": "general-awareness",
+      "papers": 6,
+      "total": 600,
+      "exactUnique": 599,
+      "normUnique": 596,
+      "withinSectionDupExtra": 4
+    },
+    {
+      "subject": "full-forms",
+      "papers": 2,
+      "total": 216,
+      "exactUnique": 215,
+      "normUnique": 215,
+      "withinSectionDupExtra": 1
+    },
+    {
+      "subject": "cds",
+      "papers": 3,
+      "total": 383,
+      "exactUnique": 383,
+      "normUnique": 382,
+      "withinSectionDupExtra": 1
+    },
+    {
+      "subject": "ai-ml-bigdata",
+      "papers": 8,
+      "total": 790,
+      "exactUnique": 789,
+      "normUnique": 789,
+      "withinSectionDupExtra": 1
+    },
+    {
+      "subject": "gate-cse",
+      "papers": 3,
+      "total": 134,
+      "exactUnique": 133,
+      "normUnique": 133,
+      "withinSectionDupExtra": 1
+    },
+    {
+      "subject": "banking-financial-awareness",
+      "papers": 1,
+      "total": 8,
+      "exactUnique": 8,
+      "normUnique": 8,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "economics-india-world-trade",
+      "papers": 2,
+      "total": 108,
+      "exactUnique": 108,
+      "normUnique": 108,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "geometry",
+      "papers": 1,
+      "total": 220,
+      "exactUnique": 220,
+      "normUnique": 220,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "psychology",
+      "papers": 3,
+      "total": 310,
+      "exactUnique": 310,
+      "normUnique": 310,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "ibps-aptitude",
+      "papers": 4,
+      "total": 264,
+      "exactUnique": 264,
+      "normUnique": 264,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "master-aptitude-reasoning-science",
+      "papers": 1,
+      "total": 2800,
+      "exactUnique": 2800,
+      "normUnique": 2800,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "fundamentals-cse",
+      "papers": 2,
+      "total": 140,
+      "exactUnique": 140,
+      "normUnique": 140,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "hindi-language",
+      "papers": 1,
+      "total": 3,
+      "exactUnique": 3,
+      "normUnique": 3,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "english-advanced",
+      "papers": 23,
+      "total": 560,
+      "exactUnique": 560,
+      "normUnique": 560,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "general-science",
+      "papers": 3,
+      "total": 230,
+      "exactUnique": 230,
+      "normUnique": 230,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "biology",
+      "papers": 1,
+      "total": 200,
+      "exactUnique": 200,
+      "normUnique": 200,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "cloud-computing",
+      "papers": 7,
+      "total": 733,
+      "exactUnique": 733,
+      "normUnique": 733,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "nic-scientist-b",
+      "papers": 2,
+      "total": 80,
+      "exactUnique": 80,
+      "normUnique": 80,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "drdo-rac-scientist-b",
+      "papers": 2,
+      "total": 70,
+      "exactUnique": 70,
+      "normUnique": 70,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "barc-oces-dgfs",
+      "papers": 2,
+      "total": 70,
+      "exactUnique": 70,
+      "normUnique": 70,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "sbi-so-it",
+      "papers": 2,
+      "total": 80,
+      "exactUnique": 80,
+      "normUnique": 80,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "powergrid-et",
+      "papers": 2,
+      "total": 80,
+      "exactUnique": 80,
+      "normUnique": 80,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "isro-icrb-cse",
+      "papers": 2,
+      "total": 35,
+      "exactUnique": 35,
+      "normUnique": 35,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "english-vocabulary",
+      "papers": 2,
+      "total": 1330,
+      "exactUnique": 1330,
+      "normUnique": 1330,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "capf-ac",
+      "papers": 3,
+      "total": 135,
+      "exactUnique": 135,
+      "normUnique": 135,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "ssb-target",
+      "papers": 1,
+      "total": 30,
+      "exactUnique": 30,
+      "normUnique": 30,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "special-papers",
+      "papers": 5,
+      "total": 550,
+      "exactUnique": 550,
+      "normUnique": 550,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "study-fear",
+      "papers": 3,
+      "total": 300,
+      "exactUnique": 300,
+      "normUnique": 300,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "computer-science-basic",
+      "papers": 5,
+      "total": 210,
+      "exactUnique": 210,
+      "normUnique": 210,
+      "withinSectionDupExtra": 0
+    },
+    {
+      "subject": "upsc-cse",
+      "papers": 5,
+      "total": 240,
+      "exactUnique": 240,
+      "normUnique": 240,
+      "withinSectionDupExtra": 0
+    }
+  ],
+  "topTemplates": [
+    {
+      "template": "# # #",
+      "count": 218
+    },
+    {
+      "template": "book reading knife practice variation #",
+      "count": 84
+    },
+    {
+      "template": "choose the odd one out triangle square circle rectangle practice variation #",
+      "count": 84
+    },
+    {
+      "template": "pointing to a woman ravi says she is the daughter of my mother s only son how is the woman related to ravi practice variation #",
+      "count": 84
+    },
+    {
+      "template": "five people p q r s and t sit in a row facing north p is immediately left of q r is at the right end s is not adjacent to r t is immediately left of r who sits in the middle practice variation #",
+      "count": 84
+    },
+    {
+      "template": "four boxes a b c and d are stacked from top to bottom a is above b c is immediately below a and d is below b which box is second from the top practice variation #",
+      "count": 83
+    },
+    {
+      "template": "if each letter is replaced by the next letter of the alphabet how is cat coded practice variation #",
+      "count": 83
+    },
+    {
+      "template": "find the next number # # # # # practice variation #",
+      "count": 83
+    },
+    {
+      "template": "statements all pilots are officers some officers are athletes conclusions i some pilots are athletes ii all pilots are officers practice variation #",
+      "count": 83
+    },
+    {
+      "template": "a person walks # km north then # km east what is the shortest distance from the starting point practice variation #",
+      "count": 83
+    },
+    {
+      "template": "in a row meera is 12th from the left and 9th from the right how many persons are in the row practice variation #",
+      "count": 83
+    },
+    {
+      "template": "assertion a all metals are good conductors of electricity reason r metals have free electrons choose the correct option practice variation #",
+      "count": 83
+    },
+    {
+      "template": "if means and means what is # # # practice variation #",
+      "count": 83
+    },
+    {
+      "template": "what is the remainder when # is divided by # practice variation #",
+      "count": 80
+    },
+    {
+      "template": "a quantity is increased by # and then decreased by # if its original value is # what is the final value practice variation #",
+      "count": 80
+    },
+    {
+      "template": "an article costing # is sold at a profit of # find its selling price practice variation #",
+      "count": 80
+    },
+    {
+      "template": "two amounts are in the ratio # # if their common multiplying factor is # what is the first amount in the equivalent ratio practice variation #",
+      "count": 80
+    },
+    {
+      "template": "the marks of three candidates are # # and # what is their average mark practice variation #",
+      "count": 80
+    },
+    {
+      "template": "a can complete a job in # days and b can complete it in # days working together at constant rates how many days will they take practice variation #",
+      "count": 80
+    },
+    {
+      "template": "a vehicle travels at a uniform speed of # km h for # hours what distance does it cover practice variation #",
+      "count": 80
+    },
+    {
+      "template": "a boat has a still water speed of # km h the stream speed is # km h what is its upstream speed practice variation #",
+      "count": 80
+    },
+    {
+      "template": "find the simple interest on # at # per annum for # years practice variation #",
+      "count": 80
+    },
+    {
+      "template": "in an alligation a # kg ingredient is mixed with a # kg ingredient to obtain a # kg mixture what is the ratio of the cheaper to the dearer ingredient practice variation #",
+      "count": 80
+    },
+    {
+      "template": "solve for x x # # practice variation #",
+      "count": 80
+    },
+    {
+      "template": "a rectangle has length # cm and breadth # cm find its area practice variation #",
+      "count": 80
+    }
+  ],
+  "metadataMismatches": [
+    {
+      "paperId": "cds-2027-practice-003",
+      "declared": 45,
+      "actual": 53
+    },
+    {
+      "paperId": "capf-ac-paper-i-practice-003",
+      "declared": 45,
+      "actual": 55
+    },
+    {
+      "paperId": "gate-cse-2027-practice-002",
+      "declared": 30,
+      "actual": 39
+    }
+  ],
+  "missingAnswersByPaper": {
+    "alp-pyq-001": 10,
+    "alp-pyq-002": 25
+  },
+  "emptyQuestions": [
+    {
+      "paperId": "cgcat-imported-paper-01",
+      "section": "English",
+      "index": 5,
+      "id": "cgcat-imported-paper-01-q-005",
+      "raw": ""
+    },
+    {
+      "paperId": "cgcat-imported-paper-01",
+      "section": "English",
+      "index": 6,
+      "id": "cgcat-imported-paper-01-q-006",
+      "raw": ""
+    },
+    {
+      "paperId": "cgcat-imported-paper-01",
+      "section": "English",
+      "index": 7,
+      "id": "cgcat-imported-paper-01-q-007",
+      "raw": ""
+    },
+    {
+      "paperId": "cgcat-imported-paper-01",
+      "section": "English",
+      "index": 8,
+      "id": "cgcat-imported-paper-01-q-008",
+      "raw": ""
+    },
+    {
+      "paperId": "cgcat-imported-paper-01",
+      "section": "English",
+      "index": 9,
+      "id": "cgcat-imported-paper-01-q-009",
+      "raw": ""
+    },
+    {
+      "paperId": "cgcat-imported-paper-01",
+      "section": "English",
+      "index": 10,
+      "id": "cgcat-imported-paper-01-q-010",
+      "raw": ""
+    }
+  ],
+  "duplicateIds": [
+    {
+      "id": "HIST-0001",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0002",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0003",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0004",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0005",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0006",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0007",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0008",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0009",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0010",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0011",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0012",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0013",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0014",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0015",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0016",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0017",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0018",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0019",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0020",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0021",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0022",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0023",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0024",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0025",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0026",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0027",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0028",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0029",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0030",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0031",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0032",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0033",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0034",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0035",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0036",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0037",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0038",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0039",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0040",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0041",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0042",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0043",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0044",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0045",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0046",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0047",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0048",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0049",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    },
+    {
+      "id": "HIST-0050",
+      "count": 2,
+      "papers": [
+        "history-pyq-pattern-master",
+        "history-complete-180"
+      ]
+    }
+  ],
+  "brokenRefs": [],
+  "missingImages": [],
+  "missingPassages": [
+    {
+      "paperId": "cds-2027-practice-003",
+      "id": "cds-s3-en-15",
+      "preview": "Read the passage: 'A reliable institution earns confidence not through"
+    },
+    {
+      "paperId": "ibps-so-it-prelims-master-001",
+      "id": null,
+      "preview": "Read the following passage carefully and answer the questions that fol"
+    },
+    {
+      "paperId": "ibps-so-it-prelims-master-001",
+      "id": null,
+      "preview": "Based on the passage, why do proponents consider CBDCs a viable tool f"
+    },
+    {
+      "paperId": "ibps-so-it-prelims-master-001",
+      "id": null,
+      "preview": "According to the passage, which word is the closest SYNONYM to the wor"
+    },
+    {
+      "paperId": "ibps-so-it-prelims-master-001",
+      "id": null,
+      "preview": "In the following passage, there are blanks numbered [11] to [18]. Choo"
+    },
+    {
+      "paperId": "ibps-so-pre-2025-memory-based-30-august-shift-1",
+      "id": "IBPS-SO-PRE-2025-MB-30AUG-S1-004",
+      "preview": "When Company X introduced its online game, the market response was imm"
+    },
+    {
+      "paperId": "ibps-so-pre-2025-memory-based-30-august-shift-1",
+      "id": "IBPS-SO-PRE-2025-MB-30AUG-S1-046",
+      "preview": "Lakes are crucial freshwater reserves that support aquatic life, agric"
+    },
+    {
+      "paperId": "ibps-so-pre-2025-memory-based-30-august-shift-1",
+      "id": "IBPS-SO-PRE-2025-MB-30AUG-S1-047",
+      "preview": "Lakes are crucial freshwater reserves that support aquatic life, agric"
+    },
+    {
+      "paperId": "ibps-so-pre-2025-memory-based-30-august-shift-1",
+      "id": "IBPS-SO-PRE-2025-MB-30AUG-S1-048",
+      "preview": "Lakes are crucial freshwater reserves that support aquatic life, agric"
+    },
+    {
+      "paperId": "ibps-so-pre-2025-memory-based-30-august-shift-1",
+      "id": "IBPS-SO-PRE-2025-MB-30AUG-S1-049",
+      "preview": "Lakes are crucial freshwater reserves that support aquatic life, agric"
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0001",
+      "preview": "Read the passage and fill in the blank (1):\n\nThe ...(1)... age is the "
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0002",
+      "preview": "Read the passage and fill in the blank (2):\n\nThe ...(1)... age is the "
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0003",
+      "preview": "Read the passage and fill in the blank (3):\n\nThe ...(1)... age is the "
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0004",
+      "preview": "Read the passage and fill in the blank (4):\n\nThe ...(1)... age is the "
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0005",
+      "preview": "Read the passage and fill in the blank (5):\n\nThe ...(1)... age is the "
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0006",
+      "preview": "Read the passage and fill in the blank (1):\n\nAt the time The White Hou"
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0007",
+      "preview": "Read the passage and fill in the blank (2):\n\nAt the time The White Hou"
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0008",
+      "preview": "Read the passage and fill in the blank (3):\n\nAt the time The White Hou"
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0009",
+      "preview": "Read the passage and fill in the blank (4):\n\nAt the time The White Hou"
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0010",
+      "preview": "Read the passage and fill in the blank (1) [labeled (v) in source]:\n\nH"
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0011",
+      "preview": "Read the passage and fill in the blank (2) [labeled (i) in source]:\n\nH"
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0012",
+      "preview": "Read the passage and fill in the blank (3) [labeled (ii) in source]:\n\n"
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0013",
+      "preview": "Read the passage and fill in the blank (4) [labeled (iii) in source]:\n"
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0014",
+      "preview": "Read the passage and fill in the blank (5) [labeled (iv) in source]:\n\n"
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0015",
+      "preview": "Read the passage and fill in the blank (1):\n\nSmallpox, the most devast"
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0016",
+      "preview": "Read the passage and fill in the blank (2):\n\nSmallpox, the most devast"
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0017",
+      "preview": "Read the passage and fill in the blank (3):\n\nSmallpox, the most devast"
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0018",
+      "preview": "Read the passage and fill in the blank (4):\n\nSmallpox, the most devast"
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0019",
+      "preview": "Read the passage and fill in the blank (5):\n\nSmallpox, the most devast"
+    },
+    {
+      "paperId": "english-cloze-test-001",
+      "id": "CLOZE-PDF-0020",
+      "preview": "Read the passage and fill in the blank (6):\n\nSmallpox, the most devast"
+    }
+  ],
+  "reviewFlagged": [
+    {
+      "paperId": "latest-cgcat-advanced-550",
+      "id": "latest-cgcat-advanced-550-q-121",
+      "reason": "Check exact blank alignment: a(b)bc (a) ab(b)c a(b)bc yields b,a,b,b; option A is nearest."
+    },
+    {
+      "paperId": "latest-cgcat-advanced-550",
+      "id": "latest-cgcat-advanced-550-q-342",
+      "reason": "Both Q3 (150+120+100=370) and Q4 (130+150+90=370) tie for highest."
+    },
+    {
+      "paperId": "latest-cgcat-advanced-550",
+      "id": "latest-cgcat-advanced-550-q-481",
+      "reason": "Time-sensitive 2026 sports result — verify against official match records."
+    },
+    {
+      "paperId": "latest-cgcat-advanced-550",
+      "id": "latest-cgcat-advanced-550-q-483",
+      "reason": "Time-sensitive 2025/2026 award list — verify against official Ministry of Youth Affairs & Sports notification."
+    },
+    {
+      "paperId": "latest-quant-reasoning-mastery-500",
+      "id": "latest-quant-reasoning-mastery-500-q-236",
+      "reason": "Original workbook diagram not embedded in text."
+    },
+    {
+      "paperId": "latest-quant-reasoning-mastery-500",
+      "id": "latest-quant-reasoning-mastery-500-q-237",
+      "reason": "Original workbook figure not embedded in text."
+    },
+    {
+      "paperId": "latest-quant-reasoning-mastery-500",
+      "id": "latest-quant-reasoning-mastery-500-q-255",
+      "reason": "Original workbook diagram not embedded in text."
+    },
+    {
+      "paperId": "latest-quant-reasoning-mastery-500",
+      "id": "latest-quant-reasoning-mastery-500-q-256",
+      "reason": "Missing figure/dot-count diagram in pasted text."
+    },
+    {
+      "paperId": "latest-quant-reasoning-mastery-500",
+      "id": "latest-quant-reasoning-mastery-500-q-400",
+      "reason": "With A=6, B=3: 3 − ? + 3 = 1 ⇒ ? = 5, which is not in printed options."
+    },
+    {
+      "paperId": "latest-quant-reasoning-mastery-500",
+      "id": "latest-quant-reasoning-mastery-500-q-406",
+      "reason": "Original figure not embedded in pasted text."
+    },
+    {
+      "paperId": "latest-quant-reasoning-mastery-500",
+      "id": "latest-quant-reasoning-mastery-500-q-424",
+      "reason": "Missing Venn diagram figure in pasted text."
+    },
+    {
+      "paperId": "latest-quant-reasoning-mastery-500",
+      "id": "latest-quant-reasoning-mastery-500-q-439",
+      "reason": "Missing dice net figure in pasted text."
+    },
+    {
+      "paperId": "latest-quant-reasoning-mastery-500",
+      "id": "latest-quant-reasoning-mastery-500-q-440",
+      "reason": "Missing dice net figure in pasted text."
+    },
+    {
+      "paperId": "latest-quant-reasoning-mastery-500",
+      "id": "latest-quant-reasoning-mastery-500-q-442",
+      "reason": "Original figure not embedded in pasted text."
+    },
+    {
+      "paperId": "latest-cds-english-set-02",
+      "id": "latest-cds-english-set-02-q-031",
+      "reason": "PDF option (b) prints 'RPSC' (typo for 'RPSQ')."
+    },
+    {
+      "paperId": "latest-cds-english-set-02",
+      "id": "latest-cds-english-set-02-q-074",
+      "reason": "Both 'some' (expecting affirmative) and 'any' (negative interrogative) occur in usage; standard key prefers 'some' here."
+    },
+    {
+      "paperId": "latest-cds-english-set-02",
+      "id": "latest-cds-english-set-02-q-104",
+      "reason": "PDF scan showed duplicate code '4 3 2 1' in options (c) and (d)."
+    },
+    {
+      "paperId": "latest-cds-english-set-02",
+      "id": "latest-cds-english-set-02-q-107",
+      "reason": "PDF option (a) printed '4 2 1 3' and flagged [scan unclear]; true match is 4 1 2 3."
+    },
+    {
+      "paperId": "latest-cds-english-set-02",
+      "id": "latest-cds-english-set-02-q-108",
+      "reason": "PDF option (d) appeared as '4 3 1 2' (scan mismatch with true match 2 1 4 3)."
+    },
+    {
+      "paperId": "latest-cds-english-set-02",
+      "id": "latest-cds-english-set-02-q-110",
+      "reason": "PDF option (d) printed '3 4 1 2' instead of exact match '3 1 4 2'."
+    },
+    {
+      "paperId": "latest-cds-i-2022-english",
+      "id": "latest-cds-i-2022-english-q-047",
+      "reason": "Optimal order is PSQR, which is not listed in the printed options; PQRS is nearest."
+    },
+    {
+      "paperId": "latest-cds-ii-2022-english",
+      "id": "latest-cds-ii-2022-english-q-066",
+      "reason": "Both RPSQ and QPSR are debated in unofficial keys; RPSQ directly echoes 'samples' from S1."
+    },
+    {
+      "paperId": "latest-cds-english-set-05",
+      "id": "latest-cds-english-set-05-q-061",
+      "reason": "Ideal physical order (R-S-P-Q) is not among the 4 printed options; Q-S-R-P is selected."
+    },
+    {
+      "paperId": "latest-cds-english-set-06",
+      "id": "latest-cds-english-set-06-q-054",
+      "reason": "Natural order is Q-R-P-S, which is absent from the printed options; SQRP is marked as fallback."
+    },
+    {
+      "paperId": "latest-cds-english-set-06",
+      "id": "latest-cds-english-set-06-q-085",
+      "reason": "Grammatically 'during' is a preposition, which is not among the printed choices."
+    },
+    {
+      "paperId": "latest-cds-ii-2024-english",
+      "id": "latest-cds-ii-2024-english-q-012",
+      "reason": "Both 'must have' and mandative subjunctive 'have' are grammatical in formal English."
+    },
+    {
+      "paperId": "latest-cds-ii-2024-english",
+      "id": "latest-cds-ii-2024-english-q-033",
+      "reason": "Best logical pair S-P is split in the printed options; RSQP is nearest."
+    },
+    {
+      "paperId": "latest-cds-ii-2024-english",
+      "id": "latest-cds-ii-2024-english-q-083",
+      "reason": "None of the printed choices is an exact synonym of 'verbose' (wordy); 'short'/'succinct' are antonyms."
+    },
+    {
+      "paperId": "latest-cds-i-2023-english",
+      "id": "latest-cds-i-2023-english-q-069",
+      "reason": "Ideal order R-Q-S-P is not listed; RSPQ starts correctly with R."
+    },
+    {
+      "paperId": "cgcat-imported-paper-01",
+      "id": "cgcat-imported-paper-01-q-048",
+      "reason": "Incomplete or ambiguous source data; requires manual review."
+    },
+    {
+      "paperId": "cgcat-imported-paper-01",
+      "id": "cgcat-imported-paper-01-q-049",
+      "reason": "Incomplete or ambiguous source data; requires manual review."
+    },
+    {
+      "paperId": "cgcat-imported-paper-01",
+      "id": "cgcat-imported-paper-01-q-068",
+      "reason": "Incomplete or ambiguous source data; requires manual review."
+    },
+    {
+      "paperId": "cgcat-imported-paper-01",
+      "id": "cgcat-imported-paper-01-q-069",
+      "reason": "Incomplete or ambiguous source data; requires manual review."
+    },
+    {
+      "paperId": "cgcat-imported-paper-01",
+      "id": "cgcat-imported-paper-01-q-075",
+      "reason": "Incomplete or ambiguous source data; requires manual review."
+    },
+    {
+      "paperId": "cgcat-imported-paper-02",
+      "id": "cgcat-imported-paper-02-q-003",
+      "reason": "Incomplete or ambiguous source data; requires manual review."
+    },
+    {
+      "paperId": "cgcat-imported-paper-03",
+      "id": "cgcat-imported-paper-03-q-026",
+      "reason": "Incomplete or ambiguous source data; requires manual review."
+    },
+    {
+      "paperId": "cgcat-imported-paper-03",
+      "id": "cgcat-imported-paper-03-q-044",
+      "reason": "Incomplete or ambiguous source data; requires manual review."
+    }
+  ]
+}
