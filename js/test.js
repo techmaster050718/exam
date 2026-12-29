@@ -951,6 +951,12 @@
       totalMark:  scoreResult.totalMark,
       percentage: scoreResult.percentage,
       timeTakenSec,
+      correct:    scoreResult.correct,
+      wrong:      scoreResult.wrong,
+      unattempted: scoreResult.unattempted,
+      penalty:    scoreResult.penalty,
+      accuracy:   scoreResult.accuracy,
+      sectionStats,
     };
 
     const attempts = [...(state.attempts || []), histEntry];

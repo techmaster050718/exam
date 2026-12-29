@@ -457,6 +457,49 @@ img, svg { max-width: 100%; display: block; }
 
 .topbar-actions { display: flex; align-items: center; gap: var(--space-sm); }
 .apk-nav-link { font-size: 0.85rem; padding: 6px 12px; text-decoration: none; }
+.result-download-nav { font-size:0.85rem; padding:6px 12px; margin-right:8px; text-decoration:none; }
+.overview-nav-link { font-size:0.85rem; padding:6px 12px; margin-right:8px; text-decoration:none; }
+
+.classic-modal-backdrop {
+  position:fixed;
+  inset:0;
+  z-index:1000;
+  display:grid;
+  place-items:center;
+  padding:20px;
+  background:rgba(64,11,25,.72);
+  backdrop-filter:blur(4px);
+}
+.classic-modal-backdrop[hidden] { display:none; }
+.classic-modal {
+  position:relative;
+  width:min(520px,100%);
+  border:2px solid #B89646;
+  outline:1px solid #650F24;
+  outline-offset:-7px;
+  border-radius:2px;
+  background:#FAF7EF;
+  color:#25211D;
+  padding:34px 38px 28px;
+  box-shadow:0 18px 50px rgba(64,11,25,.35);
+  font-family:Georgia, serif;
+  text-align:center;
+}
+.classic-modal-close {
+  position:absolute;
+  right:12px;
+  top:8px;
+  border:0;
+  background:transparent;
+  color:#650F24;
+  font:32px Georgia,serif;
+  cursor:pointer;
+}
+.classic-modal-kicker { color:#8A702F; font-size:12px; letter-spacing:.12em; }
+.classic-modal h2 { color:#650F24; margin:8px 0 12px; font-family:"Cormorant Garamond",Georgia,serif; font-size:26px; }
+.classic-modal-divider { height:2px; width:110px; margin:0 auto 16px; background:#B89646; }
+.classic-modal-actions { display:flex; justify-content:center; gap:10px; margin-top:20px; }
+.classic-modal-open { overflow:hidden; }
 
 /* ── APK download page ───────────────────────────────────── */
 .apk-page { max-width: 880px; padding-top: clamp(32px, 7vw, 76px); padding-bottom: clamp(40px, 8vw, 84px); }
@@ -1375,6 +1418,23 @@ body[data-page-title="Exam"] .question-wrapper { background: rgba(255, 255, 255,
   .question-area { padding-bottom: 80px; }
 }
 @media (max-width: 760px) {
+  .topbar {
+    height:auto;
+    min-height:60px;
+    flex-wrap:wrap;
+    row-gap:6px;
+    padding-block:8px;
+  }
+  .topbar > .topbar-actions {
+    max-width:100%;
+    justify-content:flex-end;
+    flex-wrap:wrap;
+  }
+  .topbar .result-download-nav,
+  .topbar .apk-nav-link,
+  #revision-link {
+    margin-right:0;
+  }
   .topbar.topbar-with-sound {
     height: auto;
     min-height: 60px;
@@ -2693,6 +2753,34 @@ body[data-page-title="Exam"] .question-wrapper { background: rgba(255, 255, 255,
   }
   .result-actions { flex-direction: column; align-items: stretch; }
   .score-main { font-size: clamp(40px, 15vw, 60px); }
+  .score-hero { padding:var(--space-md); margin-bottom:var(--space-md); }
+  .result-stats-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+  .result-stat { min-width:0; }
+  .result-actions .btn { min-height:48px; width:100%; }
+  .subj-table-wrap,.review-list,.attempt-history-list { max-width:100%; overflow-x:auto; }
+  .classic-modal { width:min(420px,calc(100vw - 24px)); max-height:calc(100dvh - 24px); overflow-y:auto; padding:28px 18px 20px; }
+  .classic-modal h2 { font-size:clamp(21px,7vw,26px); }
+  .classic-modal-actions { flex-direction:column; }
+  .classic-modal-actions .btn { min-height:48px; width:100%; }
+  .topbar > .topbar-actions { min-width:0; }
+  .topbar .result-download-nav,.topbar .overview-nav-link { max-width:48%; font-size:11px; text-align:center; white-space:normal; }
+}
+
+@media (max-width:374px) {
+  .topbar-brand { max-width:92px; }
+  .topbar .result-download-nav,.topbar .overview-nav-link { max-width:54%; padding-inline:7px; font-size:10px; }
+  .container { padding-inline:6px; }
+  .score-hero { padding:12px 8px; }
+  .score-pct { margin-bottom:12px; }
+  .result-stats-grid { grid-template-columns:1fr 1fr; }
+  .classic-modal { padding-inline:14px; }
+  .classic-modal-kicker { font-size:10px; }
+}
+
+@media (orientation:landscape) and (max-height:500px) {
+  .classic-modal { max-height:calc(100dvh - 12px); margin:6px; }
+  .classic-modal-actions { flex-direction:row; }
+  .download-loading { max-height:calc(100dvh - 16px); overflow-y:auto; margin:8px; padding:18px 16px; }
 }
 
 /* Tablet */

@@ -1,0 +1,34 @@
+.idiom-category-grid { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:10px; margin-bottom:16px; }
+.idiom-category-card { border:1px solid var(--border); border-radius:14px; background:var(--surface); color:var(--text-primary); padding:14px 10px; cursor:pointer; }
+.idiom-category-card.active { border-color:var(--accent); background:var(--accent-light); }
+.idiom-category-card strong,.idiom-category-card span { display:block; }
+.idiom-category-card strong { font-size:15px; }
+.idiom-category-card span { color:var(--text-muted); font-size:11px; margin-top:4px; }
+.idiom-answer-option.correct { border-color:var(--success); background:var(--success-bg); }
+.idiom-answer-option.incorrect { border-color:var(--danger); background:var(--danger-bg); }
+.idiom-answer-option:disabled { cursor:default; }
+.idiom-answer-feedback { margin-top:16px; border-radius:14px; border-left:4px solid var(--success); padding:14px 16px; background:var(--surface-hover); line-height:1.6; }
+.idiom-answer-feedback.wrong { border-left-color:var(--danger); }
+.idiom-dictionary { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; }
+.idiom-card { border:1px solid var(--border); border-radius:14px; background:var(--surface); padding:16px; line-height:1.55; }
+.idiom-card h3 { margin:0 0 4px; }
+.idiom-card-meta { color:var(--accent); font-size:12px; font-weight:800; }
+.idiom-card p { margin:8px 0; }
+.idiom-source-note { color:var(--text-muted); font-size:11px; }
+.idiom-results-grid { display:grid; grid-template-columns:repeat(5,1fr); gap:8px; }
+.idiom-results-grid div { text-align:center; border-radius:10px; background:var(--surface-hover); padding:10px; }
+.idiom-results-grid strong,.idiom-results-grid span { display:block; }
+.idiom-results-grid span { font-size:11px; color:var(--text-muted); }
+.idiom-category-performance { display:grid; grid-template-columns:repeat(5,1fr); gap:8px; margin-top:14px; }
+.idiom-category-performance div { border:1px solid var(--border); border-radius:10px; padding:8px; }
+.idiom-category-performance span { display:block; color:var(--text-muted); font-size:11px; }
+@media (max-width:900px) {
+  .idiom-category-grid { grid-template-columns:repeat(2,1fr); }
+  .idiom-dictionary { grid-template-columns:repeat(2,1fr); }
+  .idiom-results-grid,.idiom-category-performance { grid-template-columns:repeat(3,1fr); }
+}
+@media (max-width:600px) {
+  .idiom-dictionary { grid-template-columns:1fr; }
+  .idiom-category-grid { grid-template-columns:repeat(2,1fr); }
+  .idiom-results-grid,.idiom-category-performance { grid-template-columns:repeat(2,1fr); }
+}

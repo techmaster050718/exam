@@ -1,0 +1,11 @@
+{
+  "id": "lakshya-topic-learning-search-links",
+  "verificationDate": "2026-12-29",
+  "note": "These are topic-specific YouTube search links where an exact verified video could not be selected without fabricating metadata.",
+  "resources": [
+    {"topicPattern":"Geometry|Mensuration|Trigonometry|Profit and Loss|Time and Work|Number System","youtubeSearch":"https://www.youtube.com/results?search_query=Khan+Academy+competitive+exam+topic+lesson","language":"English"},
+    {"topicPattern":"Error Detection|Tenses|Prepositions|Idioms|Vocabulary|Reading Comprehension","youtubeSearch":"https://www.youtube.com/results?search_query=BBC+Learning+English+grammar+lesson","language":"English"},
+    {"topicPattern":"Polity|History|Geography|Economics|General Science|Current Affairs","youtubeSearch":"https://www.youtube.com/results?search_query=NCERT+official+topic+lesson","language":"Hindi and English"},
+    {"topicPattern":"Operating Systems|Computer Networks|DBMS|Programming|Cloud|DevOps|System Design","youtubeSearch":"https://www.youtube.com/results?search_query=Neso+Academy+technical+interview+topic","language":"English"}
+  ]
+}

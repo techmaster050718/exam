@@ -238,7 +238,7 @@
       tbody.appendChild(tr);
     });
     table.appendChild(tbody);
-    const tableWrap = App.el('div', { style: { overflowX: 'auto', WebkitOverflowScrolling: 'touch', width: '100%' } });
+    const tableWrap = App.el('div', { className: 'subj-table-wrap', style: { overflowX: 'auto', WebkitOverflowScrolling: 'touch', width: '100%', maxWidth: '100%' } });
     tableWrap.appendChild(table);
     wrap.appendChild(tableWrap);
     return wrap;
@@ -467,6 +467,31 @@
   /* ── Action Buttons ─────────────────────────────────────── */
   function buildActions(nextPaper, allPapers) {
     const wrap = App.el('div', { className: 'result-actions' });
+
+    const pdfBtn = App.el('button', {
+      className: 'btn btn-primary btn-lg',
+      'aria-label': 'Download this result as PDF'
+    }, '📄 Download Result PDF');
+    pdfBtn.addEventListener('click', () => {
+      if (!window.LakshyaReport) {
+        App.showToast('PDF report library could not be loaded.', 'error');
+        return;
+      }
+      window.LakshyaReport.downloadIndividual({
+        paperMeta,
+        paperStateKey,
+        state,
+        questions,
+      });
+    });
+    wrap.appendChild(pdfBtn);
+
+    const overviewBtn = App.el('a', {
+      href: 'performance-overview.html',
+      className: 'btn btn-secondary btn-lg',
+      'aria-label': 'View detailed performance overview'
+    }, '📊 View Detailed Overview');
+    wrap.appendChild(overviewBtn);
 
     const homeBtn = App.el('a', { href: 'index.html', className: 'btn btn-secondary btn-lg' }, '⌂ Home');
     wrap.appendChild(homeBtn);

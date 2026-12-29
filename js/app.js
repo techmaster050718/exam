@@ -801,6 +801,7 @@
   /* ── DOM Helpers ────────────────────────────────────────── */
   function qs(selector, parent = document) { return parent.querySelector(selector); }
   function qsa(selector, parent = document) { return [...parent.querySelectorAll(selector)]; }
+  function qsAll(selector, parent = document) { return qsa(selector, parent); }
 
   function el(tag, attrs = {}, ...children) {
     const elem = document.createElement(tag);
@@ -1274,7 +1275,7 @@
     // Text
     renderText, renderBilingualText, getLanguageMode, initLanguageMode,
     // DOM
-    qs, qsa, el, showError, showLoading,
+    qs, qsAll, qsa, el, showError, showLoading,
     setSignatureFooter,
     finishStartup,
     // Toast

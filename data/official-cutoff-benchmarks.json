@@ -1,0 +1,77 @@
+{
+  "id": "lakshya-official-cutoff-benchmarks",
+  "version": "1.0.0",
+  "verificationNote": "Values are omitted unless verified from an official authority. Historical cutoffs must not be presented as current qualification guarantees.",
+  "benchmarks": [
+    {
+      "examinationId": "cds",
+      "aliases": ["CDS", "Combined Defence Services"],
+      "officialSourceUrl": "https://upsc.gov.in/examinations/revised-final-result",
+      "sourceLabel": "UPSC - Examination Results and Final Results",
+      "verificationDate": "2026-12-29",
+      "cutoff": null,
+      "officialCutoffUnavailable": true,
+      "comparability": "Compare only combined-paper or academy-specific CDS stages using the same maximum marks, category and academy."
+    },
+    {
+      "examinationId": "afcat",
+      "aliases": ["AFCAT", "Air Force Common Admission Test"],
+      "officialSourceUrl": "https://afcat.cdac.in/AFCAT/",
+      "sourceLabel": "Indian Air Force AFCAT official portal",
+      "verificationDate": "2026-12-29",
+      "cutoff": null,
+      "officialCutoffUnavailable": true,
+      "comparability": "Use only the official AFCAT stage and matching category; do not compare a single subject quiz."
+    },
+    {
+      "examinationId": "ibps",
+      "aliases": ["IBPS", "IBPS SO", "IBPS PO", "IBPS Clerk"],
+      "officialSourceUrl": "https://www.ibps.in/",
+      "sourceLabel": "IBPS - official recruitment notices and results",
+      "verificationDate": "2026-12-29",
+      "cutoff": null,
+      "officialCutoffUnavailable": true,
+      "comparability": "Prelims, mains and specialist officer professional-knowledge stages require separate cutoffs."
+    },
+    {
+      "examinationId": "ssc",
+      "aliases": ["SSC", "SSC CGL", "Staff Selection Commission"],
+      "officialSourceUrl": "https://ssc.gov.in/",
+      "sourceLabel": "SSC - official notices, results and cutoffs",
+      "verificationDate": "2026-12-29",
+      "cutoff": null,
+      "officialCutoffUnavailable": true,
+      "comparability": "Separate stages and normalised marks must match before comparison."
+    },
+    {
+      "examinationId": "railway",
+      "aliases": ["Railway", "RRB", "RRB NTPC", "RRB ALP"],
+      "officialSourceUrl": "https://www.rrbcdg.gov.in/",
+      "sourceLabel": "Regional Railway Recruitment Board official portal",
+      "verificationDate": "2026-12-29",
+      "cutoff": null,
+      "officialCutoffUnavailable": true,
+      "comparability": "RRB results vary by region, post, stage and normalisation."
+    },
+    {
+      "examinationId": "up-police",
+      "aliases": ["UP SI", "UP Police SI", "UPPRPB"],
+      "officialSourceUrl": "https://uppbpb.gov.in/",
+      "sourceLabel": "UP Police Recruitment and Promotion Board",
+      "verificationDate": "2026-12-29",
+      "cutoff": null,
+      "officialCutoffUnavailable": true,
+      "comparability": "Use only the relevant post, category and examination stage."
+    },
+    {
+      "examinationId": "cgcat",
+      "aliases": ["CGCAT", "Indian Coast Guard", "Indian Coast Guard CGCAT"],
+      "officialSourceUrl": "https://joinindiancoastguard.cdac.in/",
+      "sourceLabel": "Indian Coast Guard recruitment portal",
+      "verificationDate": "2026-12-29",
+      "cutoff": null,
+      "officialCutoffUnavailable": true,
+      "comparability": "CGCAT and published selection-stage cutoffs must match before use."
+    }
+  ]
+}

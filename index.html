@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css?v=20261129-watermark16">
+  <link rel="stylesheet" href="css/style.css?v=20261229-responsive">
 </head>
 <body class="startup-pending" data-page-title="Practice Tests">
   <div class="startup-splash" id="startup-splash" role="status" aria-live="polite">
@@ -38,6 +38,8 @@
     </a>
     <div class="topbar-actions">
       <a href="install-app.html" class="btn btn-outline apk-nav-link" aria-label="Download the Lakshya Android app">📱 Download APK</a>
+      <a href="download-result.html" id="download-result-link" class="btn btn-outline result-download-nav" aria-label="Download your complete performance report">📄 Download Your Result</a>
+      <a href="performance-overview.html" id="performance-overview-link" class="btn btn-outline overview-nav-link" aria-label="View detailed performance overview">📊 View Detailed Overview</a>
       <a href="revision.html" id="revision-link" class="btn btn-outline" style="font-size:0.85rem; padding:6px 12px; margin-right:8px; text-decoration:none; display:inline-flex; align-items:center; gap:4px;">📖 Revision Notes</a>
       <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark/light mode">🌙</button>
     </div>
@@ -58,7 +60,21 @@
 
   <!-- Toast container (injected by App) -->
 
-  <script src="js/app.js?v=20261106-reset"></script>
-  <script src="js/home.js?v=20261106-reset"></script>
+  <div class="classic-modal-backdrop" id="no-result-modal" role="dialog" aria-modal="true" aria-labelledby="no-result-title" aria-describedby="no-result-message" hidden>
+    <div class="classic-modal" role="document">
+      <button class="classic-modal-close" id="no-result-close-icon" type="button" aria-label="Close">×</button>
+      <p class="classic-modal-kicker">LAKSHYA PERFORMANCE REPORT</p>
+      <h2 id="no-result-title">NO PERFORMANCE RECORD FOUND</h2>
+      <div class="classic-modal-divider" aria-hidden="true"></div>
+      <p id="no-result-message">You have not completed any examination or practice paper yet. Complete at least one paper to generate your personalised performance report.</p>
+      <div class="classic-modal-actions">
+        <a href="#app" class="btn btn-primary" id="start-practising">Start Practising</a>
+        <button class="btn btn-secondary" id="no-result-close" type="button">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/app.js?v=20261229-classic"></script>
+  <script src="js/home.js?v=20261229-classic"></script>
 </body>
 </html>

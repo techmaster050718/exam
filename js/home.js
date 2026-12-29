@@ -14,6 +14,7 @@
     toggle.addEventListener('click', () => {
       toggle.textContent = App.toggleTheme() === 'dark' ? '☀️' : '🌙';
     });
+    bindReportDownload();
     App.showLoading(root, 'Loading subjects…');
     try { const [site, papers, raw] = await Promise.all([App.applyBranding(), App.loadPapersList(), App.loadSubjects()]); render(site, App.normaliseSubjects(raw, papers), papers); } catch (err) { App.showError(root, 'Could not load practice papers', err.message); }
     App.finishStartup();
@@ -26,6 +27,62 @@
     root.appendChild(footer());
   }
   function summary(stats) { const wrap = App.el('div', { className: 'summary-strip glass' }); stats.forEach(([v, l]) => wrap.appendChild(App.el('div', { className: 'summary-stat' }, App.el('span', { className: 'summary-stat-value' }, v), App.el('span', { className: 'summary-stat-label' }, l)))); return wrap; }
+  function bindReportDownload() {
+    const link = App.qs('#download-result-link');
+    const modal = App.qs('#no-result-modal');
+    if (!link || !modal) return;
+
+    let lastFocused = null;
+    const closeModal = () => {
+      modal.hidden = true;
+      document.body.classList.remove('classic-modal-open');
+      if (lastFocused && typeof lastFocused.focus === 'function') lastFocused.focus();
+    };
+    const openModal = () => {
+      lastFocused = document.activeElement;
+      modal.hidden = false;
+      document.body.classList.add('classic-modal-open');
+      requestAnimationFrame(() => App.qs('#no-result-close')?.focus());
+    };
+
+    link.addEventListener('click', (event) => {
+      event.preventDefault();
+      const store = App.loadStore();
+      const hasCompleted = Object.values(store).some((state) =>
+        state && typeof state === 'object' &&
+        state.status === 'submitted' &&
+        (state.percentage !== undefined || state.score !== undefined)
+      );
+      if (!hasCompleted) openModal();
+      else window.location.assign(link.href);
+    });
+
+    App.qs('#no-result-close')?.addEventListener('click', closeModal);
+    App.qs('#no-result-close-icon')?.addEventListener('click', closeModal);
+    modal.addEventListener('click', (event) => {
+      if (event.target === modal) closeModal();
+    });
+    App.qs('#start-practising')?.addEventListener('click', () => {
+      closeModal();
+      App.qs('#app')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && !modal.hidden) closeModal();
+      if (event.key === 'Tab' && !modal.hidden) {
+        const controls = [...modal.querySelectorAll('button, a[href]')].filter((element) => !element.disabled);
+        if (!controls.length) return;
+        const first = controls[0];
+        const last = controls[controls.length - 1];
+        if (event.shiftKey && document.activeElement === first) {
+          event.preventDefault();
+          last.focus();
+        } else if (!event.shiftKey && document.activeElement === last) {
+          event.preventDefault();
+          first.focus();
+        }
+      }
+    });
+  }
   function subjectCard(s, papers) {
     const practicePapers = papers.filter((p) => p.contentMode !== 'EXTERNAL_SOURCE' && p.file);
     const sourceLinks = papers.filter((p) => p.contentMode === 'EXTERNAL_SOURCE').length;

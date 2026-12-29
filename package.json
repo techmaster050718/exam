@@ -1,0 +1,29 @@
+{
+  "name": "exam",
+  "version": "1.0.0",
+  "description": "Lakshya is a fast, multi-subject practice platform for competitive-exam aspirants. It combines timed mock tests, detailed answer review, revision modules, SSB preparation, topic-wise performance insights, and a distraction-free study experience.",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "python3 scripts/site_smoke_test.py",
+    "smoke": "python3 scripts/site_smoke_test.py"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/techmaster050718/exam.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/techmaster050718/exam/issues"
+  },
+  "homepage": "https://github.com/techmaster050718/exam#readme",
+  "dependencies": {
+    "jspdf": "^4.2.1",
+    "jspdf-autotable": "^5.0.9"
+  }
+}

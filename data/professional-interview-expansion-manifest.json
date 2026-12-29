@@ -1,0 +1,14 @@
+{
+  "id": "professional-interview-expansion-manifest",
+  "status": "CORE_BATCH_IMPLEMENTED",
+  "subjectCount": 23,
+  "interviewQuestions": 115,
+  "mcqs": 345,
+  "flashcards": 115,
+  "codeSnippets": 3,
+  "troubleshootingScenarios": 3,
+  "systemDesignCases": 2,
+  "hrQuestions": 2,
+  "roleTracks": 6,
+  "remaining": "Expand target counts for all 23 subjects, add official source references and add validated code-output coverage."
+}

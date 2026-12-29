@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Detailed Lakshya performance overview">
+  <title>Detailed Performance Overview</title>
+  <link rel="stylesheet" href="css/style.css?v=20261229-overview">
+  <link rel="stylesheet" href="css/performance-overview.css?v=20261229-responsive">
+</head>
+<body class="classic-overview-page startup-pending" data-page-title="Detailed Performance Overview">
+  <header class="topbar" role="banner">
+    <a href="index.html" class="topbar-brand" aria-label="Home"><span data-site-name>Loading…</span></a>
+    <div class="topbar-actions">
+      <a href="index.html" class="btn btn-outline btn-sm">← Home</a>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">🌙</button>
+    </div>
+  </header>
+
+  <main class="classic-report-shell">
+    <header class="classic-report-header">
+      <p class="classic-report-kicker">LAKSHYA PERSONAL PRACTICE PERFORMANCE REPORT</p>
+      <h1>DETAILED PERFORMANCE OVERVIEW</h1>
+      <p>Strengths, Weaknesses &amp; Personal Improvement Plan</p>
+    </header>
+
+    <section class="classic-filter-bar" aria-label="Performance filters">
+      <button class="classic-filter-toggle" id="overview-filter-toggle" type="button" aria-expanded="true">Hide Filters</button>
+      <label>Examination<select id="overview-examination"><option value="">All examinations</option></select></label>
+      <label>Subject<select id="overview-subject"><option value="">All subjects</option></select></label>
+      <label>Classification<select id="overview-status"><option value="">All classifications</option><option>Mastered</option><option>Strong</option><option>Developing</option><option>Weak</option><option>Insufficient Data</option><option>Not Yet Assessed</option></select></label>
+      <label>Period<select id="overview-period"><option value="all">All time</option><option value="30">Last 30 days</option><option value="7">Last 7 days</option></select></label>
+      <label>Sort<select id="overview-sort"><option value="priority">Highest improvement priority</option><option value="lowest">Lowest accuracy</option><option value="highest">Highest accuracy</option><option value="incorrect">Most incorrect</option><option value="attempted">Most attempted</option></select></label>
+      <label>Category<select id="overview-category"><option value="General/UR">General/UR</option><option>EWS</option><option>OBC-NCL</option><option>SC</option><option>ST</option><option>PwBD</option><option>Ex-servicemen</option></select></label>
+      <label>Year<select id="overview-year"><option value="">All pattern years</option><option value="unavailable">Official year unavailable</option></select></label>
+      <label>Stage<select id="overview-stage"><option value="">All stages</option></select></label>
+      <label>Post/Academy<select id="overview-post"><option value="">All posts / academies</option></select></label>
+      <label>Region/State<select id="overview-region"><option value="">All regions / states</option></select></label>
+    </section>
+
+    <section id="overview-progress" class="classic-progress-grid" aria-label="Performance progress"></section>
+
+    <section class="classic-topic-section">
+      <h2>EXAMINATION PERFORMANCE</h2>
+      <div class="classic-table-wrap">
+        <table class="classic-table">
+          <thead><tr><th>Examination</th><th>Papers Completed</th><th>Marks Gained</th><th>Maximum Marks</th><th>Average Score</th><th>Latest Score</th><th>Best Score</th><th>Historical Cutoff</th><th>Score Gap</th><th>Status</th><th>Detailed Overview</th></tr></thead>
+          <tbody id="overview-examination-table"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="classic-topic-section">
+      <h2>TOPIC PERFORMANCE</h2>
+      <div class="classic-table-wrap">
+        <table class="classic-table">
+          <thead><tr><th>Subject</th><th>Topic</th><th>Attempted</th><th>Correct</th><th>Incorrect</th><th>Accuracy</th><th>Status</th><th>Learning Resource</th><th>Practice</th></tr></thead>
+          <tbody id="overview-topic-table"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="classic-topic-section">
+      <h2>RECOMMENDED IMPROVEMENT PLAN</h2>
+      <div class="classic-table-wrap">
+        <table class="classic-table">
+          <thead><tr><th>Priority</th><th>Weak Topic</th><th>Current Accuracy</th><th>Recommended Learning</th><th>Revision Notes</th><th>Practice</th></tr></thead>
+          <tbody id="overview-recommendations"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="classic-topic-section">
+      <h2>COMPETITIVE BENCHMARK</h2>
+      <div id="overview-cutoffs" class="classic-cutoff-list"></div>
+    </section>
+  </main>
+
+  <footer class="page-footer" data-site-footer>Loading…</footer>
+  <script src="js/app.js?v=20261229-overview"></script>
+  <script src="js/performance-overview.js?v=20261229-overview"></script>
+</body>
+</html>
