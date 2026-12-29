@@ -229,30 +229,48 @@
 
   function matchingBenchmark(examName, paper = null) {
     const paperId = normalizeText(paper?.id);
+    const officialFirst = (records) => {
+      const official = records.filter((record) => record.recordType === 'OFFICIAL_NUMERICAL_BENCHMARK');
+      const pool = official.length ? official : records;
+      return pool.find((record) => record.benchmarkType === 'WRITTEN_SELECTION_CUTOFF') ||
+        pool.find((record) => record.benchmarkType === 'OVERALL_SELECTION_CUTOFF') ||
+        pool.find((record) => record.benchmarkType === 'FINAL_MERIT_CUTOFF') ||
+        pool[0] ||
+        null;
+    };
     if (paperId) {
-      const byId = cutoffBenchmarks.find((record) =>
+      const byId = officialFirst(cutoffBenchmarks.filter((record) =>
         paperId.includes(record.examinationId) ||
         record.examinationId.includes(paperId)
-      );
+      ));
       if (byId) return byId;
     }
     const paperSubject = normalizeText(paper?.paperSubject || paper?.subject);
     if (paperSubject) {
-      const bySubject = cutoffBenchmarks.find((record) =>
+      const bySubject = officialFirst(cutoffBenchmarks.filter((record) =>
         [record.examinationName, ...(record.alternativeNames || [])].some((alias) => {
           const normalizedAlias = normalizeText(alias);
           return normalizedAlias.length >= 4 && (paperSubject.includes(normalizedAlias) || normalizedAlias.includes(paperSubject));
         })
-      );
+      ));
       if (bySubject) return bySubject;
     }
     const normalized = normalizeText(examName);
-    return cutoffBenchmarks.find((record) =>
+    return officialFirst(cutoffBenchmarks.filter((record) =>
       [record.examinationName, ...(record.alternativeNames || [])].some((alias) => {
         const normalizedAlias = normalizeText(alias);
         return normalized.includes(normalizedAlias) || normalizedAlias.includes(normalized);
       })
-    ) || null;
+    )) || null;
+  }
+
+  function getCategoryCutoff(benchmark, category) {
+    if (!benchmark) return null;
+    const categories = benchmark.officialCutoffs || {};
+    if (typeof categories[category] === 'number') return categories[category];
+    if (typeof benchmark.officialCutoffMarks === 'number') return benchmark.officialCutoffMarks;
+    if (typeof benchmark.cutoffMarks === 'number') return benchmark.cutoffMarks;
+    return null;
   }
 
   function getAttemptedExaminations() {
@@ -324,12 +342,19 @@
       const average = percentages.length ? percentages.reduce((sum, value) => sum + value, 0) / percentages.length : 0;
       const latest = attempts[attempts.length - 1]?.percentage ?? 0;
       const best = percentages.length ? Math.max(...percentages) : 0;
-      const officialCutoff = group.benchmark.officialCutoffMarks;
+      const selectedCategory = App.qs('#overview-category')?.value || 'General/UR';
+      const officialCutoff = getCategoryCutoff(group.benchmark, selectedCategory);
       let status = group.benchmark.imd ? 'Raw vs normalised' : group.benchmark.examinationName === 'SSC CPO Paper-I' ? '2024 scale differs' : 'Official Cutoff Unavailable';
       let gap = 'N/A';
-      if (officialCutoff != null) {
-        gap = `${Math.round((latest - officialCutoff) * 100) / 100}`;
-        status = latest >= officialCutoff ? 'Above Benchmark' : 'Below Benchmark';
+      const latestAttempt = attempts[attempts.length - 1];
+      const sameScoreScale = latestAttempt &&
+        Number(latestAttempt.totalMark) === Number(group.benchmark.maximumMarks);
+      if (officialCutoff != null && sameScoreScale) {
+        const latestScore = Number(latestAttempt.score);
+        gap = `${Math.round((latestScore - officialCutoff) * 100) / 100}`;
+        status = latestScore >= officialCutoff ? 'Above Benchmark' : 'Below Benchmark';
+      } else if (officialCutoff != null) {
+        status = 'NOT DIRECTLY COMPARABLE';
       }
       const params = new URLSearchParams({ examination: group.benchmark.imd ? group.benchmark.examinationName : group.benchmark.examinationId });
       return `<tr>
@@ -401,7 +426,9 @@
       if (benchmark.imd) {
         return `<div class="classic-cutoff-item"><strong>IMD 2022</strong> · ${App.imdCutoff(benchmark, selectedCategory)} · Normalised reference only.${qualSummary} <a href="imd.html#cutoffs">View official lists</a></div>`;
       }
-      return `<div class="classic-cutoff-item"><strong>${escapeHtml(benchmark.alternativeNames?.[0] || benchmark.examinationName)}</strong><br>Category: <b>${escapeHtml(selectedCategory)}</b> — Official cutoff: <b>Official Cutoff Unavailable</b><br>Sectional qualifying requirement: ${escapeHtml(benchmark.sectionalCutoff || 'Not specified')}${qualSummary}<br><a href="${escapeHtml(benchmark.officialSourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(benchmark.sourceDocument || benchmark.examinationName)} official source</a></div>`;
+      const cutoff = getCategoryCutoff(benchmark, selectedCategory);
+      const cutoffLabel = cutoff == null ? 'NOT_VERIFIED' : `${cutoff} marks`;
+      return `<div class="classic-cutoff-item"><strong>${escapeHtml(benchmark.alternativeNames?.[0] || benchmark.examinationName)}</strong><br>Category: <b>${escapeHtml(selectedCategory)}</b> — Official cutoff: <b>${escapeHtml(cutoffLabel)}</b><br>Sectional qualifying requirement: ${escapeHtml(benchmark.sectionalCutoff != null ? benchmark.sectionalCutoff : 'Not specified')}${qualSummary}<br><a href="${escapeHtml(benchmark.officialSourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(benchmark.sourceDocument || benchmark.examinationName)} official source</a></div>`;
     }).join('') : '<p>No relevant official cutoff benchmark is available for the attempted examinations.</p>';
   }
 

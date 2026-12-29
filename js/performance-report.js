@@ -491,7 +491,7 @@
     const relevantCutoffs = cutoffBenchmarks.filter((benchmark) =>
       benchmark.imd ? [...attemptedPaperIds].some(id => id.startsWith('imd-2022-')) :
       benchmark.historicalPaperI ? [...attemptedPaperIds].some(id => id.startsWith('ssc-cpo-paper-i-')) :
-      [benchmark.examinationName, ...(benchmark.alternativeNames || [])].some((alias) =>
+      benchmark.recordType === 'OFFICIAL_NUMERICAL_BENCHMARK' && [benchmark.examinationName, ...(benchmark.alternativeNames || [])].some((alias) =>
         [...attemptedPaperSubjects].some((subject) => subject.includes(alias.toLowerCase()) || alias.toLowerCase().includes(subject)) ||
         [...attemptedPaperIds].some((id) => id.includes(benchmark.examinationId)) ||
         [...attemptedExamNames].some((exam) => normalizeExactAlias(exam, alias))
@@ -522,13 +522,18 @@
               ev ? `${ev.finalStatus} · Different scale/format` : 'Different marking scale and exam format'
             ];
           }
+          const normalizedCategory = savedCategory;
+          const cutoff = benchmark.officialCutoffs?.[normalizedCategory]
+            ?? benchmark.officialCutoffMarks
+            ?? benchmark.cutoffMarks
+            ?? null;
           return [
             benchmark.alternativeNames?.[0] || benchmark.examinationName,
-            ev && ev.benchmarkYear ? String(ev.benchmarkYear) : 'Not published in verified dataset',
-            'Not Comparable',
-            'Official Cutoff Unavailable',
+            ev && ev.benchmarkYear ? String(ev.benchmarkYear) : (benchmark.examinationYear ? String(benchmark.examinationYear) : 'Not published in verified dataset'),
+            'Not direct user-score comparison',
+            cutoff == null ? 'NOT_VERIFIED' : `${cutoff} marks`,
             'N/A',
-            `${ev ? `Sec: ${ev.sectionalMinStatus} · ` : ''}Official cutoff unavailable · ${savedCategory} ref · ${toNumber(benchmark.preparationTarget?.percentage)}% target`
+            `${ev ? `Sec: ${ev.sectionalMinStatus} · ` : ''}${cutoff == null ? 'NOT_VERIFIED' : 'Official verified cutoff'} · ${savedCategory} category`
           ];
         })
       : [['No relevant official cutoff benchmark is available for the attempted examinations', '-', '-', '-', '-', '-']];

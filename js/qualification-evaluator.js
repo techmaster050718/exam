@@ -92,6 +92,11 @@
     if (!Array.isArray(benchmarks) || !examKey) return null;
     const normStage = norm(stage);
     const exact = benchmarks.find((b) =>
+      norm(b.examinationId) === norm(examKey) &&
+      b.recordType === 'OFFICIAL_NUMERICAL_BENCHMARK' &&
+      b.officialCutoffs &&
+      (!normStage || norm(b.stage).includes(normStage))
+    ) || benchmarks.find((b) =>
       norm(b.examinationId) === norm(examKey) && (!normStage || norm(b.stage).includes(normStage))
     );
     return exact || benchmarks.find((b) => norm(b.examinationId) === norm(examKey)) || null;
