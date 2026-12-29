@@ -202,4 +202,50 @@ test('Central rules JSON covers all 40+ listed exams', () => {
   assert.ok(Object.keys(rules.exams).length >= 40);
 });
 
+// 14. Newly verified GATE CSE 2025 & 2026 annual qualifying marks
+test('GATE CSE 2025 & 2026 verified official annual qualifying marks', () => {
+  const g25ur = evaluateQualification({ examId: 'gate-cse', cycle: '2025', category: 'General/UR', sections: [], overallObtained: 29.2, overallMax: 100 }, rules);
+  assert.strictEqual(g25ur.overallMinStatus, STATUS.CLEARED);
+  assert.strictEqual(g25ur.sectionalMinStatus, STATUS.NOT_APPLICABLE);
+  assert.strictEqual(g25ur.benchmarkYear, '2025');
+  assert.strictEqual(g25ur.overall.minGap, 0);
+
+  const g26sc = evaluateQualification({ examId: 'gate-cse', cycle: '2026', category: 'SC', sections: [], overallObtained: 19.5, overallMax: 100 }, rules);
+  assert.strictEqual(g26sc.overallMinStatus, STATUS.NOT_CLEARED);
+  assert.strictEqual(g26sc.overall.additionalMarksRequired, 0.5);
+  assert.strictEqual(g26sc.benchmarkYear, '2026');
+});
+
+// 15. Newly verified CAPF AC Paper-II mandatory minimum (50 non-ExSM / 30 ExSM)
+test('CAPF AC Paper-II verified qualifying minimum (ExSM vs General)', () => {
+  const gen = evaluateQualification({
+    examId: 'capf-ac',
+    category: 'General/UR',
+    sections: [
+      { name: 'Paper-I', obtained: 140, maximum: 250 },
+      { name: 'Paper-II', obtained: 45, maximum: 200 },
+    ],
+    overallObtained: 185,
+    overallMax: 450,
+  }, rules);
+  assert.strictEqual(gen.sections[1].status, STATUS.NOT_CLEARED);
+  assert.strictEqual(gen.sections[1].additionalMarksRequired, 5);
+  assert.strictEqual(gen.finalStatus, STATUS.NOT_CLEARED);
+
+  const exsm = evaluateQualification({
+    examId: 'capf-ac',
+    category: 'Ex-servicemen',
+    sections: [
+      { name: 'Paper-I', obtained: 110, maximum: 250 },
+      { name: 'Paper-II', obtained: 30, maximum: 200 },
+    ],
+    overallObtained: 140,
+    overallMax: 450,
+  }, rules);
+  assert.strictEqual(exsm.sections[1].status, STATUS.CLEARED);
+  assert.strictEqual(exsm.sections[1].gap, 0);
+  // Paper-I cutoff still NOT VERIFIED -> must NOT issue unconditional CLEARED verdict
+  assert.strictEqual(exsm.finalStatus, STATUS.NOT_VERIFIED);
+});
+
 console.log(`\nALL ${passed} TESTS PASSED`);

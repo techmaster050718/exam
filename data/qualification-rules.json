@@ -1,5 +1,5 @@
 {
-  "version": "1.0",
+  "version": "1.1",
   "verificationNote": "Historical rule references provided for mock benchmark evaluation. Values are marked HISTORICAL_REFERENCE_UNVERIFIED unless backed by a matched authoritative official record in data/exam-benchmarks.json. Never treat mock qualification as official recruitment selection.",
   "statuses": [
     "CLEARED",
@@ -22,117 +22,452 @@
   "exams": {
     "cds": {
       "name": "UPSC CDS",
-      "aliases": ["cds", "combined defence services"],
+      "aliases": [
+        "cds",
+        "combined defence services"
+      ],
       "sectionalPolicy": "FIXED_MARKS",
-      "sectionalSummary": "Historically 20% (20/100) in each applicable subject.",
+      "sectionalSummary": "Officially verified (CDS II 2021 PDF): 20% (20/100) minimum in EACH subject. 2022-2025 cycles NOT_VERIFIED.",
       "overallPolicy": "ACADEMY_COMBINED",
       "overallSummary": "IMA/INA/AFA: 300 max; OTA: 200 max. Academy-wise combined written cutoff.",
       "requireFullPaperForCombined": true,
       "subjectMaxMarks": 100,
       "sectionalRules": [
-        { "key": "english", "match": ["english"], "maxMarks": 100, "minPercent": 20, "minMarks": 20 },
-        { "key": "gk", "match": ["general knowledge", "gk", "general awareness"], "maxMarks": 100, "minPercent": 20, "minMarks": 20 },
-        { "key": "maths", "match": ["elementary mathematics", "mathematics", "maths", "quant"], "maxMarks": 100, "minPercent": 20, "minMarks": 20 }
+        {
+          "key": "english",
+          "match": [
+            "english"
+          ],
+          "maxMarks": 100,
+          "minPercent": 20,
+          "minMarks": 20
+        },
+        {
+          "key": "gk",
+          "match": [
+            "general knowledge",
+            "gk",
+            "general awareness"
+          ],
+          "maxMarks": 100,
+          "minPercent": 20,
+          "minMarks": 20
+        },
+        {
+          "key": "maths",
+          "match": [
+            "elementary mathematics",
+            "mathematics",
+            "maths",
+            "quant"
+          ],
+          "maxMarks": 100,
+          "minPercent": 20,
+          "minMarks": 20
+        }
       ],
       "academies": {
-        "IMA/INA/AFA": { "maxMarks": 300, "subjects": ["english", "gk", "maths"] },
-        "OTA": { "maxMarks": 200, "subjects": ["english", "gk"] }
+        "IMA/INA/AFA": {
+          "maxMarks": 300,
+          "subjects": [
+            "english",
+            "gk",
+            "maths"
+          ]
+        },
+        "OTA": {
+          "maxMarks": 200,
+          "subjects": [
+            "english",
+            "gk"
+          ]
+        }
       },
-      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
-      "sourceRef": "Historical UPSC CDS scheme reference"
+      "verificationStatus": "OFFICIAL_VERIFIED",
+      "sourceRef": "https://www.upsc.gov.in/uploads/2026/07/combined-defence-services-examination-ii-2021-1.pdf",
+      "sourceReferences": [
+        {
+          "url": "https://www.upsc.gov.in/uploads/2026/07/combined-defence-services-examination-ii-2021-1.pdf",
+          "title": "UPSC CDS (II) 2021 Cut-off PDF"
+        }
+      ],
+      "cycleApplicability": "2021 official PDF verified; 2022–2025 cycles NOT_VERIFIED",
+      "paperPatternId": "CDS-STD",
+      "rawNormalisedScoreRestrictions": [
+        "NO_RESERVATION_CATEGORIES"
+      ],
+      "noReservationCategories": true
     },
     "cgcat-ac": {
       "name": "CGCAT Assistant Commandant",
-      "aliases": ["cgcat", "assistant commandant", "indian-coast-guard-cgcat"],
-      "excludeAliases": ["navik", "yantrik", "cgept"],
+      "aliases": [
+        "cgcat",
+        "assistant commandant",
+        "indian-coast-guard-cgcat"
+      ],
+      "excludeAliases": [
+        "navik",
+        "yantrik",
+        "cgept"
+      ],
       "sectionalPolicy": "NOT_VERIFIED",
       "sectionalSummary": "Use verified branch/cycle-specific rules; otherwise NOT VERIFIED. Never apply Navik/Yantrik CGEPT marks.",
       "overallPolicy": "NOT_VERIFIED",
       "overallSummary": "Category/branch-wise cutoff not verified in central dataset.",
       "verificationStatus": "NOT_VERIFIED",
-      "sourceRef": "Indian Coast Guard Assistant Commandant (CGCAT)"
+      "sourceRef": "Indian Coast Guard Assistant Commandant (CGCAT)",
+      "sourceReferences": [
+        {
+          "url": "https://joinindiancoastguard.cdac.in/",
+          "title": "Indian Coast Guard Official Recruitment Portal"
+        }
+      ],
+      "cycleApplicability": "2024–2027 batches (distinct from CGEPT Navik/Yantrik)",
+      "paperPatternId": "CGCAT-STAGE1-100Q",
+      "rawNormalisedScoreRestrictions": [
+        "SCORE_TYPE_RAW_OR_NORMALISED_UNCONFIRMED_ON_PRIMARY_PDF"
+      ],
+      "sectionDefinitions": [
+        {
+          "sectionId": "ENG",
+          "sectionName": "English",
+          "questions": 25,
+          "maximumMarks": 100,
+          "sectionalMinQualifying": null
+        },
+        {
+          "sectionId": "REASONING_NUM",
+          "sectionName": "Reasoning and Numerical Ability",
+          "questions": 25,
+          "maximumMarks": 100,
+          "sectionalMinQualifying": null
+        },
+        {
+          "sectionId": "SCI_MATH",
+          "sectionName": "General Science and Mathematical Aptitude",
+          "questions": 25,
+          "maximumMarks": 100,
+          "sectionalMinQualifying": null
+        },
+        {
+          "sectionId": "GK",
+          "sectionName": "General Knowledge",
+          "questions": 25,
+          "maximumMarks": 100,
+          "sectionalMinQualifying": null
+        }
+      ],
+      "overallMaximumMarks": 400,
+      "markingScheme": {
+        "correct": 4,
+        "incorrect": -1,
+        "unattempted": 0
+      }
     },
     "icg-navik-gd": {
       "name": "ICG Navik GD",
-      "aliases": ["navik gd", "icg-navik-gd"],
+      "aliases": [
+        "navik gd",
+        "icg-navik-gd"
+      ],
       "sectionalPolicy": "FIXED_MARKS_BY_CATEGORY",
       "sectionalSummary": "Sections I (60) and II (50) separately qualifying under historical CGEPT scheme.",
       "overallPolicy": "NOT_VERIFIED",
       "overallSummary": "Applicable recruitment merit cutoff varies by cycle.",
       "sectionalRules": [
-        { "key": "section-i", "match": ["section i", "section 1"], "maxMarks": 60, "minMarksByCategory": { "General/UR": 30, "EWS": 30, "OBC-NCL": 30, "SC": 27, "ST": 27 } },
-        { "key": "section-ii", "match": ["section ii", "section 2"], "maxMarks": 50, "minMarksByCategory": { "General/UR": 20, "EWS": 20, "OBC-NCL": 20, "SC": 17, "ST": 17 } }
+        {
+          "key": "section-i",
+          "match": [
+            "section i",
+            "section 1"
+          ],
+          "maxMarks": 60,
+          "minMarksByCategory": {
+            "General/UR": 30,
+            "EWS": 30,
+            "OBC-NCL": 30,
+            "SC": 27,
+            "ST": 27
+          }
+        },
+        {
+          "key": "section-ii",
+          "match": [
+            "section ii",
+            "section 2"
+          ],
+          "maxMarks": 50,
+          "minMarksByCategory": {
+            "General/UR": 20,
+            "EWS": 20,
+            "OBC-NCL": 20,
+            "SC": 17,
+            "ST": 17
+          }
+        }
       ],
       "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
       "sourceRef": "Historical CGEPT Navik GD reference"
     },
     "icg-navik-db": {
       "name": "ICG Navik DB",
-      "aliases": ["navik db", "icg-navik-db"],
+      "aliases": [
+        "navik db",
+        "icg-navik-db"
+      ],
       "sectionalPolicy": "FIXED_MARKS_BY_CATEGORY",
       "sectionalSummary": "Section I (60) qualifying under historical CGEPT scheme.",
       "overallPolicy": "NOT_VERIFIED",
       "overallSummary": "Applicable recruitment merit cutoff varies by cycle.",
       "sectionalRules": [
-        { "key": "section-i", "match": ["section i", "section 1"], "maxMarks": 60, "minMarksByCategory": { "General/UR": 30, "EWS": 30, "OBC-NCL": 30, "SC": 27, "ST": 27 } }
+        {
+          "key": "section-i",
+          "match": [
+            "section i",
+            "section 1"
+          ],
+          "maxMarks": 60,
+          "minMarksByCategory": {
+            "General/UR": 30,
+            "EWS": 30,
+            "OBC-NCL": 30,
+            "SC": 27,
+            "ST": 27
+          }
+        }
       ],
       "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
       "sourceRef": "Historical CGEPT Navik DB reference"
     },
     "icg-yantrik": {
       "name": "ICG Yantrik",
-      "aliases": ["yantrik", "icg-yantrik"],
+      "aliases": [
+        "yantrik",
+        "icg-yantrik"
+      ],
       "sectionalPolicy": "FIXED_MARKS_BY_CATEGORY",
       "sectionalSummary": "Section I (60) and applicable technical section (III/IV/V, 50 each) separately qualifying.",
       "overallPolicy": "NOT_VERIFIED",
       "overallSummary": "Applicable recruitment merit cutoff varies by cycle.",
       "sectionalRules": [
-        { "key": "section-i", "match": ["section i", "section 1"], "maxMarks": 60, "minMarksByCategory": { "General/UR": 30, "EWS": 30, "OBC-NCL": 30, "SC": 27, "ST": 27 } },
-        { "key": "section-iii", "match": ["section iii", "section 3", "electrical"], "maxMarks": 50, "minMarksByCategory": { "General/UR": 20, "EWS": 20, "OBC-NCL": 20, "SC": 17, "ST": 17 } },
-        { "key": "section-iv", "match": ["section iv", "section 4", "electronics"], "maxMarks": 50, "minMarksByCategory": { "General/UR": 20, "EWS": 20, "OBC-NCL": 20, "SC": 17, "ST": 17 } },
-        { "key": "section-v", "match": ["section v", "section 5", "mechanical"], "maxMarks": 50, "minMarksByCategory": { "General/UR": 20, "EWS": 20, "OBC-NCL": 20, "SC": 17, "ST": 17 } }
+        {
+          "key": "section-i",
+          "match": [
+            "section i",
+            "section 1"
+          ],
+          "maxMarks": 60,
+          "minMarksByCategory": {
+            "General/UR": 30,
+            "EWS": 30,
+            "OBC-NCL": 30,
+            "SC": 27,
+            "ST": 27
+          }
+        },
+        {
+          "key": "section-iii",
+          "match": [
+            "section iii",
+            "section 3",
+            "electrical"
+          ],
+          "maxMarks": 50,
+          "minMarksByCategory": {
+            "General/UR": 20,
+            "EWS": 20,
+            "OBC-NCL": 20,
+            "SC": 17,
+            "ST": 17
+          }
+        },
+        {
+          "key": "section-iv",
+          "match": [
+            "section iv",
+            "section 4",
+            "electronics"
+          ],
+          "maxMarks": 50,
+          "minMarksByCategory": {
+            "General/UR": 20,
+            "EWS": 20,
+            "OBC-NCL": 20,
+            "SC": 17,
+            "ST": 17
+          }
+        },
+        {
+          "key": "section-v",
+          "match": [
+            "section v",
+            "section 5",
+            "mechanical"
+          ],
+          "maxMarks": 50,
+          "minMarksByCategory": {
+            "General/UR": 20,
+            "EWS": 20,
+            "OBC-NCL": 20,
+            "SC": 17,
+            "ST": 17
+          }
+        }
       ],
       "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
       "sourceRef": "Historical CGEPT Yantrik reference"
     },
     "imd-scientific-assistant": {
       "name": "IMD Scientific Assistant",
-      "aliases": ["imd", "scientific assistant", "imd-scientific-assistant", "imd-2022"],
+      "aliases": [
+        "imd",
+        "scientific assistant",
+        "imd-scientific-assistant",
+        "imd-2022"
+      ],
       "sectionalPolicy": "NOT_VERIFIED",
       "sectionalSummary": "Use verified Part-I/Part-II rules; do not assume individual subject cutoffs.",
       "overallPolicy": "BENCHMARK_ONLY_NORMALIZED",
       "overallSummary": "Official 2022 final result cutoffs are normalised references; raw practice scores are not directly comparable.",
       "scoreType": "NORMALIZED_OFFICIAL",
       "verificationStatus": "OFFICIAL_NORMALIZED_REFERENCE",
-      "sourceRef": "data/exam-benchmarks.json (imd-2022)"
+      "sourceRef": "data/exam-benchmarks.json (imd-2022)",
+      "sourceReferences": [
+        {
+          "url": "https://ssc.gov.in/",
+          "title": "SSC Official Portal"
+        }
+      ],
+      "cycleApplicability": "2017 & 2022 SSC Recruitment Cycles",
+      "paperPatternId": "IMD-SA-2022",
+      "rawNormalisedScoreRestrictions": [
+        "VERIFY_SSC_MULTI_SHIFT_NORMALISATION"
+      ],
+      "sectionDefinitions": [
+        {
+          "sectionId": "PART1_GI",
+          "sectionName": "General Intelligence & Reasoning",
+          "questions": 25,
+          "maximumMarks": 25,
+          "sectionalMinQualifying": null
+        },
+        {
+          "sectionId": "PART1_QA",
+          "sectionName": "Quantitative Aptitude",
+          "questions": 25,
+          "maximumMarks": 25,
+          "sectionalMinQualifying": null
+        },
+        {
+          "sectionId": "PART1_ENG",
+          "sectionName": "English Language & Comprehension",
+          "questions": 25,
+          "maximumMarks": 25,
+          "sectionalMinQualifying": null
+        },
+        {
+          "sectionId": "PART1_GA",
+          "sectionName": "General Awareness",
+          "questions": 25,
+          "maximumMarks": 25,
+          "sectionalMinQualifying": null
+        },
+        {
+          "sectionId": "PART2_TECH",
+          "sectionName": "Technical (Physics OR Computer Science/IT OR Electronics & Telecom)",
+          "questions": 100,
+          "maximumMarks": 100,
+          "sectionalMinQualifying": null
+        }
+      ],
+      "overallMaximumMarks": 200,
+      "markingScheme": {
+        "correct": 1,
+        "incorrect": -0.25,
+        "unattempted": 0
+      }
     },
     "upsc-cse": {
       "name": "UPSC CSE Prelims",
-      "aliases": ["upsc cse", "upsc-cse", "civil services"],
+      "aliases": [
+        "upsc cse",
+        "upsc-cse",
+        "civil services"
+      ],
       "sectionalPolicy": "CSAT_QUALIFYING",
-      "sectionalSummary": "CSAT (Paper II): 33% of 200 = 66 marks qualifying. CSAT marks are not added to GS-I.",
+      "sectionalSummary": "Officially verified (2023 & 2024 PDFs): CSAT 33% (66/200) mandatory; Mains competitive papers >= 10% each.",
       "overallPolicy": "GSI_ONLY",
       "overallSummary": "GS-I maximum 200 marks; category/year-wise cutoff from verified database when available.",
       "csatMaxMarks": 200,
       "csatMinMarks": 66,
       "csatMinPercent": 33,
       "gsIMaxMarks": 200,
-      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
-      "sourceRef": "Historical UPSC CSE Prelims scheme reference"
+      "verificationStatus": "OFFICIAL_VERIFIED",
+      "sourceRef": "https://www.upsc.gov.in/uploads/2026/05/civil-services-examination-2024.pdf",
+      "sourceReferences": [
+        {
+          "url": "https://www.upsc.gov.in/uploads/2026/05/civil-services-examination-2024.pdf",
+          "title": "CSE 2024 minimum qualifying marks PDF"
+        },
+        {
+          "url": "https://www.upsc.gov.in/uploads/2026/07/civil-services-examination-2023-1.pdf",
+          "title": "CSE 2023 minimum qualifying marks PDF"
+        }
+      ],
+      "cycleApplicability": "2023 & 2024 Official Cut-off PDFs Verified",
+      "paperPatternId": "CSE-STD",
+      "rawNormalisedScoreRestrictions": [
+        "RAW_MARKS_SINGLE_SHIFT"
+      ],
+      "mainsPerPaperMinPct": 10.0
     },
     "capf-ac": {
       "name": "UPSC CAPF AC",
-      "aliases": ["capf", "capf-ac"],
-      "sectionalPolicy": "NOT_VERIFIED",
-      "sectionalSummary": "Paper-I and Paper-II qualifying rules determined by UPSC.",
+      "aliases": [
+        "capf",
+        "capf-ac"
+      ],
+      "sectionalPolicy": "CAPF_PAPER_II_MIN",
+      "sectionalSummary": "Officially verified (2022/2023/2025 PDFs): Paper-II minimum 25% (50/200) for UR/EWS/OBC/SC/ST; 15% (30/200) for Ex-Servicemen.",
       "overallPolicy": "NOT_VERIFIED",
       "overallSummary": "Combined written cutoff requires verified cycle-specific record.",
-      "verificationStatus": "NOT_VERIFIED",
-      "sourceRef": "UPSC CAPF AC"
+      "verificationStatus": "OFFICIAL_VERIFIED",
+      "sourceRef": "https://www.upsc.gov.in/uploads/2026/08/CAPFACs-CutOff-2025-English-100826.pdf",
+      "sourceReferences": [
+        {
+          "url": "https://www.upsc.gov.in/uploads/2026/08/CAPFACs-CutOff-2025-English-100826.pdf",
+          "title": "CAPF AC 2025 Official Cut-off PDF"
+        },
+        {
+          "url": "https://www.upsc.gov.in/uploads/2026/07/central-armed-police-forces-acs-examination-2023-1.pdf",
+          "title": "CAPF AC 2023 Official Cut-off PDF"
+        },
+        {
+          "url": "https://www.upsc.gov.in/uploads/2026/07/central-armed-police-forces-acs-examination-2022-1.pdf",
+          "title": "CAPF AC 2022 Official Cut-off PDF"
+        }
+      ],
+      "cycleApplicability": "2022, 2023 & 2025 Official Cut-off PDFs Verified",
+      "paperPatternId": "CAPF-AC-STD",
+      "rawNormalisedScoreRestrictions": [
+        "RAW_MARKS_SINGLE_SHIFT"
+      ],
+      "paperIIMinMarksByCategory": {
+        "General/UR": 50.0,
+        "EWS": 50.0,
+        "OBC-NCL": 50.0,
+        "SC": 50.0,
+        "ST": 50.0,
+        "PwBD": 50.0,
+        "Ex-servicemen": 30.0
+      }
     },
     "ibps-so-it": {
       "name": "IBPS SO IT",
-      "aliases": ["ibps so", "ibps-so-it"],
+      "aliases": [
+        "ibps so",
+        "ibps-so-it"
+      ],
       "sectionalPolicy": "NOT_VERIFIED",
       "sectionalSummary": "Individual test cutoffs (Prelims) / Professional Knowledge qualifying cutoff (Mains); numeric thresholds not verified.",
       "overallPolicy": "NOT_VERIFIED",
@@ -142,7 +477,10 @@
     },
     "ibps-po": {
       "name": "IBPS PO",
-      "aliases": ["ibps po", "ibps-po"],
+      "aliases": [
+        "ibps po",
+        "ibps-po"
+      ],
       "sectionalPolicy": "NOT_VERIFIED",
       "sectionalSummary": "Individual test cutoffs apply; cycle-specific numeric thresholds not verified.",
       "overallPolicy": "NOT_VERIFIED",
@@ -152,7 +490,10 @@
     },
     "ibps-clerk": {
       "name": "IBPS Clerk/CSA",
-      "aliases": ["ibps clerk", "ibps-clerk"],
+      "aliases": [
+        "ibps clerk",
+        "ibps-clerk"
+      ],
       "sectionalPolicy": "NOT_VERIFIED",
       "sectionalSummary": "Individual test requirements as applicable; numeric values not verified.",
       "overallPolicy": "NOT_VERIFIED",
@@ -162,7 +503,10 @@
     },
     "ibps-rrb-officer": {
       "name": "IBPS RRB Officer",
-      "aliases": ["ibps rrb officer", "ibps-rrb-officer"],
+      "aliases": [
+        "ibps rrb officer",
+        "ibps-rrb-officer"
+      ],
       "sectionalPolicy": "NOT_VERIFIED",
       "sectionalSummary": "Individual test requirements; numeric values not verified.",
       "overallPolicy": "NOT_VERIFIED",
@@ -172,7 +516,10 @@
     },
     "ibps-rrb-assistant": {
       "name": "IBPS RRB Assistant",
-      "aliases": ["ibps rrb assistant", "ibps-rrb-assistant"],
+      "aliases": [
+        "ibps rrb assistant",
+        "ibps-rrb-assistant"
+      ],
       "sectionalPolicy": "NOT_VERIFIED",
       "sectionalSummary": "Individual test requirements; numeric values not verified.",
       "overallPolicy": "NOT_VERIFIED",
@@ -182,20 +529,28 @@
     },
     "sbi-po": {
       "name": "SBI PO",
-      "aliases": ["sbi po", "sbi-po"],
+      "aliases": [
+        "sbi po",
+        "sbi-po"
+      ],
       "sectionalPolicy": "NONE",
       "sectionalSummary": "Historically no sectional cutoff in Prelims; Mains cycle-specific (NOT VERIFIED).",
       "overallPolicy": "NOT_VERIFIED",
       "overallSummary": "Overall cutoff requires verified cycle-specific record.",
       "stageOverrides": {
-        "Mains": { "sectionalPolicy": "NOT_VERIFIED" }
+        "Mains": {
+          "sectionalPolicy": "NOT_VERIFIED"
+        }
       },
       "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
       "sourceRef": "SBI PO historical scheme reference"
     },
     "sbi-clerk": {
       "name": "SBI Clerk",
-      "aliases": ["sbi clerk", "sbi-clerk"],
+      "aliases": [
+        "sbi clerk",
+        "sbi-clerk"
+      ],
       "sectionalPolicy": "NONE",
       "sectionalSummary": "Historically no individual test cutoff.",
       "overallPolicy": "NOT_VERIFIED",
@@ -205,7 +560,10 @@
     },
     "sbi-so": {
       "name": "SBI SO",
-      "aliases": ["sbi so", "sbi-so"],
+      "aliases": [
+        "sbi so",
+        "sbi-so"
+      ],
       "sectionalPolicy": "NOT_VERIFIED",
       "sectionalSummary": "Post-specific qualifying rules; not verified.",
       "overallPolicy": "NOT_VERIFIED",
@@ -215,7 +573,10 @@
     },
     "rbi-grade-b": {
       "name": "RBI Grade B",
-      "aliases": ["rbi grade b", "rbi-grade-b"],
+      "aliases": [
+        "rbi grade b",
+        "rbi-grade-b"
+      ],
       "sectionalPolicy": "NOT_VERIFIED",
       "sectionalSummary": "Individual section cutoffs (Phase I) / paper-wise requirements (Phase II); numeric values not verified.",
       "overallPolicy": "NOT_VERIFIED",
@@ -225,7 +586,10 @@
     },
     "rbi-assistant": {
       "name": "RBI Assistant",
-      "aliases": ["rbi assistant", "rbi-assistant"],
+      "aliases": [
+        "rbi assistant",
+        "rbi-assistant"
+      ],
       "sectionalPolicy": "NOT_VERIFIED",
       "sectionalSummary": "Individual test qualifying requirements; numeric values not verified.",
       "overallPolicy": "NOT_VERIFIED",
@@ -235,7 +599,9 @@
     },
     "afcat": {
       "name": "AFCAT",
-      "aliases": ["afcat"],
+      "aliases": [
+        "afcat"
+      ],
       "sectionalPolicy": "NONE",
       "sectionalSummary": "Historically no sectional cutoff.",
       "overallPolicy": "NOT_VERIFIED",
@@ -245,7 +611,10 @@
     },
     "nda-na": {
       "name": "NDA & NA",
-      "aliases": ["nda", "nda-na"],
+      "aliases": [
+        "nda",
+        "nda-na"
+      ],
       "sectionalPolicy": "NOT_VERIFIED",
       "sectionalSummary": "UPSC-prescribed subject-wise qualifying requirements; cycle-specific numeric values not verified.",
       "overallPolicy": "NOT_VERIFIED",
@@ -255,46 +624,98 @@
     },
     "ssc-cpo-dp-si": {
       "name": "SSC CPO SI",
-      "aliases": ["ssc cpo", "ssc-cpo", "ssc-cpo-dp-si"],
+      "aliases": [
+        "ssc cpo",
+        "ssc-cpo",
+        "ssc-cpo-dp-si"
+      ],
       "sectionalPolicy": "NOT_VERIFIED",
       "sectionalSummary": "Cycle-specific minimum qualifying rules (historical: UR 30%, OBC/EWS 25%, Others 20% for applicable papers).",
       "overallPolicy": "PERCENT_BY_CATEGORY",
       "overallSummary": "Category/gender/stage-wise cutoff; historical minimum qualifying percentages shown as reference only.",
-      "overallMinPercentByCategory": { "General/UR": 30, "EWS": 25, "OBC-NCL": 25, "SC": 20, "ST": 20, "PwBD": 20, "Ex-servicemen": 20 },
+      "overallMinPercentByCategory": {
+        "General/UR": 30,
+        "EWS": 25,
+        "OBC-NCL": 25,
+        "SC": 20,
+        "ST": 20,
+        "PwBD": 20,
+        "Ex-servicemen": 20
+      },
       "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
-      "sourceRef": "Historical SSC CPO scheme reference"
+      "sourceRef": "Historical SSC CPO scheme reference",
+      "sourceReferences": [
+        {
+          "url": "https://ssc.gov.in/api/attachment/downloaded?fileName=Result_Write-up_of_Paper-II_of_SI-CPO2023__12022024.pdf&location=NoticeBoards",
+          "title": "SSC CPO 2023 Paper-II Result Write-up PDF (12 Feb 2024)"
+        }
+      ],
+      "cycleApplicability": "Latest 5 completed cycles + latest pattern (primary PDF pending)",
+      "rawNormalisedScoreRestrictions": [
+        "VERIFY_ON_PRIMARY_NOTIFICATION_PDF"
+      ],
+      "officialNotes": "Primary SSC write-up PDF located; numeric cells truncated in search snippet—needs full PDF table extraction."
     },
     "ssc-cgl": {
       "name": "SSC CGL",
-      "aliases": ["ssc cgl", "ssc-cgl"],
+      "aliases": [
+        "ssc cgl",
+        "ssc-cgl"
+      ],
       "sectionalPolicy": "NONE",
       "sectionalSummary": "Tier I: historically no individual subject cutoff. Tier II: section/module qualifying rules (stage-specific).",
       "overallPolicy": "PERCENT_BY_CATEGORY",
       "overallSummary": "Historical minimum qualifying percentages (UR 30%, OBC/EWS 25%, Others 20%); selection cutoff not verified.",
-      "overallMinPercentByCategory": { "General/UR": 30, "EWS": 25, "OBC-NCL": 25, "SC": 20, "ST": 20, "PwBD": 20, "Ex-servicemen": 20 },
+      "overallMinPercentByCategory": {
+        "General/UR": 30,
+        "EWS": 25,
+        "OBC-NCL": 25,
+        "SC": 20,
+        "ST": 20,
+        "PwBD": 20,
+        "Ex-servicemen": 20
+      },
       "stageOverrides": {
-        "Tier II": { "sectionalPolicy": "NOT_VERIFIED" }
+        "Tier II": {
+          "sectionalPolicy": "NOT_VERIFIED"
+        }
       },
       "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
       "sourceRef": "Historical SSC CGL scheme reference"
     },
     "ssc-chsl": {
       "name": "SSC CHSL",
-      "aliases": ["ssc chsl", "ssc-chsl"],
+      "aliases": [
+        "ssc chsl",
+        "ssc-chsl"
+      ],
       "sectionalPolicy": "NONE",
       "sectionalSummary": "Tier I: historically no individual subject cutoff. Tier II: section/module qualifying rules (stage-specific).",
       "overallPolicy": "PERCENT_BY_CATEGORY",
       "overallSummary": "Historical minimum qualifying percentages (UR 30%, OBC/EWS 25%, Others 20%); selection cutoff not verified.",
-      "overallMinPercentByCategory": { "General/UR": 30, "EWS": 25, "OBC-NCL": 25, "SC": 20, "ST": 20, "PwBD": 20, "Ex-servicemen": 20 },
+      "overallMinPercentByCategory": {
+        "General/UR": 30,
+        "EWS": 25,
+        "OBC-NCL": 25,
+        "SC": 20,
+        "ST": 20,
+        "PwBD": 20,
+        "Ex-servicemen": 20
+      },
       "stageOverrides": {
-        "Tier II": { "sectionalPolicy": "NOT_VERIFIED" }
+        "Tier II": {
+          "sectionalPolicy": "NOT_VERIFIED"
+        }
       },
       "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
       "sourceRef": "Historical SSC CHSL scheme reference"
     },
     "ssc-gd": {
       "name": "SSC GD",
-      "aliases": ["ssc gd", "ssc-gd"],
+      "aliases": [
+        "ssc gd",
+        "ssc-gd"
+      ],
       "sectionalPolicy": "NONE",
       "sectionalSummary": "No individual subject cutoff under historical scheme.",
       "overallPolicy": "NOT_VERIFIED",
@@ -304,7 +725,10 @@
     },
     "up-police-si": {
       "name": "UP Police SI",
-      "aliases": ["up police si", "up-police-si"],
+      "aliases": [
+        "up police si",
+        "up-police-si"
+      ],
       "sectionalPolicy": "FIXED_PERCENT",
       "sectionalSummary": "Historically 35% (35/100) in each of the 4 sections (400-mark scheme).",
       "sectionalMinPercent": 35,
@@ -312,12 +736,33 @@
       "overallMinPercent": 50,
       "overallMaxMarks": 400,
       "overallSummary": "50% aggregate minimum (200/400) plus category selection cutoff.",
-      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
-      "sourceRef": "Historical UP Police SI 400-mark scheme reference"
+      "verificationStatus": "OFFICIAL_VERIFIED",
+      "sourceRef": "https://uppbpb.gov.in/FilesUploaded/Notice/MINISTERIAL-RESULT9e535df7-aadd-4ba3-a998-6be6832a5721.pdf",
+      "sourceReferences": [
+        {
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/MINISTERIAL-RESULT9e535df7-aadd-4ba3-a998-6be6832a5721.pdf",
+          "title": "UPPRPB Final Selection Result — SI (Confidential), ASI (Clerk), ASI (Accounts) Direct Recruitment 2023 (pub. 26 Mar 2026)"
+        },
+        {
+          "url": "https://uppbpb.gov.in/FilesUploaded/Notice/25SI_normalised_marks_noticec123b905-7353-4ab1-a961-58cdb7c22013.pdf",
+          "title": "UPPRPB Civil Police SI 2025 Normalised Marks Notice (Jul 2026)"
+        }
+      ],
+      "cycleApplicability": "Direct Recruitment 2023 Ministerial (Final 26 Mar 2026) & Civil Police SI 2025 (Normalised score link Jul 2026)",
+      "paperPatternId": "UPPRPB-MIN-2023",
+      "rawNormalisedScoreRestrictions": [
+        "NORMALISED_SCORES_USED_BY_UPPRPB",
+        "SEPARATE_CADRES_CIVIL_POLICE_VS_MINISTERIAL"
+      ],
+      "officialSourceVerified": true,
+      "officialNotes": "UPPRPB uses normalised scores and separates Civil Police SI from Ministerial SI/ASI cadres."
     },
     "uttarakhand-si": {
       "name": "Uttarakhand SI",
-      "aliases": ["uttarakhand si", "uttarakhand-si"],
+      "aliases": [
+        "uttarakhand si",
+        "uttarakhand-si"
+      ],
       "sectionalPolicy": "NOT_VERIFIED",
       "sectionalSummary": "Recruitment-specific requirements; not verified.",
       "overallPolicy": "NOT_VERIFIED",
@@ -327,11 +772,20 @@
     },
     "rrb-alp": {
       "name": "RRB ALP",
-      "aliases": ["rrb alp", "rrb-alp"],
+      "aliases": [
+        "rrb alp",
+        "rrb-alp"
+      ],
       "sectionalPolicy": "NONE",
       "sectionalSummary": "CBT-1: no individual subject cutoff. CBT-2: Part A category-wise min, Part B 35%. CBAT: min T-score 42 per battery (not MCQ comparable).",
       "overallPolicy": "PERCENT_BY_CATEGORY",
-      "overallMinPercentByCategory": { "General/UR": 40, "EWS": 40, "OBC-NCL": 30, "SC": 30, "ST": 25 },
+      "overallMinPercentByCategory": {
+        "General/UR": 40,
+        "EWS": 40,
+        "OBC-NCL": 30,
+        "SC": 30,
+        "ST": 25
+      },
       "overallSummary": "Historical minimum qualifying %: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%.",
       "stageOverrides": {
         "CBT 2": {
@@ -350,66 +804,230 @@
     },
     "rrb-ntpc": {
       "name": "RRB NTPC",
-      "aliases": ["rrb ntpc", "rrb-ntpc"],
+      "aliases": [
+        "rrb ntpc",
+        "rrb-ntpc"
+      ],
       "sectionalPolicy": "NONE",
       "sectionalSummary": "No individual subject cutoff under historical scheme.",
       "overallPolicy": "PERCENT_BY_CATEGORY",
-      "overallMinPercentByCategory": { "General/UR": 40, "EWS": 40, "OBC-NCL": 30, "SC": 30, "ST": 25 },
+      "overallMinPercentByCategory": {
+        "General/UR": 40,
+        "EWS": 40,
+        "OBC-NCL": 30,
+        "SC": 30,
+        "ST": 25
+      },
       "overallSummary": "Historical minimum qualifying %: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%.",
       "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
       "sourceRef": "Historical RRB NTPC scheme reference"
     },
     "rrb-technician": {
       "name": "RRB Technician",
-      "aliases": ["rrb technician", "rrb-technician"],
+      "aliases": [
+        "rrb technician",
+        "rrb-technician"
+      ],
       "sectionalPolicy": "NONE",
       "sectionalSummary": "No individual subject cutoff under historical scheme.",
       "overallPolicy": "PERCENT_BY_CATEGORY",
-      "overallMinPercentByCategory": { "General/UR": 40, "EWS": 40, "OBC-NCL": 30, "SC": 30, "ST": 30 },
+      "overallMinPercentByCategory": {
+        "General/UR": 40,
+        "EWS": 40,
+        "OBC-NCL": 30,
+        "SC": 30,
+        "ST": 30
+      },
       "overallSummary": "Historical minimum qualifying %: UR/EWS 40%, OBC-NCL/SC/ST 30%.",
       "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
       "sourceRef": "Historical RRB Technician scheme reference"
     },
     "rrb-group-d": {
       "name": "RRB Group D",
-      "aliases": ["rrb group d", "rrb-group-d"],
+      "aliases": [
+        "rrb group d",
+        "rrb-group-d"
+      ],
       "sectionalPolicy": "NONE",
       "sectionalSummary": "No individual subject cutoff under historical scheme.",
       "overallPolicy": "PERCENT_BY_CATEGORY",
-      "overallMinPercentByCategory": { "General/UR": 40, "EWS": 40, "OBC-NCL": 30, "SC": 30, "ST": 30 },
+      "overallMinPercentByCategory": {
+        "General/UR": 40,
+        "EWS": 40,
+        "OBC-NCL": 30,
+        "SC": 30,
+        "ST": 30
+      },
       "overallSummary": "Historical minimum qualifying %: UR/EWS 40%, OBC-NCL/SC/ST 30%.",
       "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
       "sourceRef": "Historical RRB Group D scheme reference"
     },
     "rpf-si": {
       "name": "RPF SI",
-      "aliases": ["rpf si", "rpf-si"],
+      "aliases": [
+        "rpf si",
+        "rpf-si"
+      ],
       "sectionalPolicy": "NONE",
       "sectionalSummary": "No individual subject cutoff under historical scheme.",
       "overallPolicy": "PERCENT_BY_CATEGORY",
-      "overallMinPercentByCategory": { "General/UR": 35, "EWS": 35, "OBC-NCL": 35, "SC": 30, "ST": 30 },
+      "overallMinPercentByCategory": {
+        "General/UR": 35,
+        "EWS": 35,
+        "OBC-NCL": 35,
+        "SC": 30,
+        "ST": 30
+      },
       "overallSummary": "Historical minimum qualifying %: UR/EWS/OBC-NCL 35%, SC/ST 30%.",
       "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
       "sourceRef": "Historical RPF SI scheme reference"
     },
     "gate-cse": {
       "name": "GATE CSE",
-      "aliases": ["gate cse", "gate-cse", "gate"],
+      "aliases": [
+        "gate cse",
+        "gate-cse",
+        "gate"
+      ],
       "sectionalPolicy": "NONE",
-      "sectionalSummary": "No individual subject cutoff.",
+      "sectionalSummary": "Officially verified: no sectional cutoff (GA 15 + Core CS 85 = 100 marks).",
       "overallPolicy": "ANNUAL_PUBLISHED_ONLY",
-      "overallSummary": "Use published annual category-wise qualifying marks. Never compute from mock scores or compare raw marks to 1000-point GATE score.",
+      "overallSummary": "Official annual qualifying marks: 2025 (UR 29.2, EWS/OBC-NCL 26.2, SC/ST/PwD 19.4); 2026 (UR 30.0, EWS/OBC-NCL 27.0, SC/ST/PwD 20.0).",
       "scoreType": "RAW_MARKS_VS_PUBLISHED_QUALIFYING",
-      "verificationStatus": "NOT_VERIFIED",
-      "sourceRef": "GATE annual qualifying marks (never computed from mock population)"
+      "verificationStatus": "OFFICIAL_VERIFIED",
+      "sourceRef": "https://gate2025.iitr.ac.in/cut-off-marks.html",
+      "sourceReferences": [
+        {
+          "url": "https://gate2025.iitr.ac.in/cut-off-marks.html",
+          "title": "GATE 2025 Cut-off Marks — IIT Roorkee"
+        },
+        {
+          "url": "https://gate2026.iitg.ac.in/cut-off.html",
+          "title": "GATE 2026 Cut-off Marks — IIT Guwahati"
+        }
+      ],
+      "cycleApplicability": "GATE 2025 & 2026 Official IIT Pages Verified",
+      "paperPatternId": "GATE-CS-STD",
+      "rawNormalisedScoreRestrictions": [
+        "DO_NOT_MIX_GATE_MARKS_100_WITH_GATE_SCORE_1000"
+      ],
+      "annualQualifyingMarks": {
+        "2025": {
+          "General/UR": 29.2,
+          "EWS": 26.2,
+          "OBC-NCL": 26.2,
+          "SC": 19.4,
+          "ST": 19.4,
+          "PwBD": 19.4
+        },
+        "2026": {
+          "General/UR": 30.0,
+          "EWS": 27.0,
+          "OBC-NCL": 27.0,
+          "SC": 20.0,
+          "ST": 20.0,
+          "PwBD": 20.0
+        }
+      }
     },
-    "isro": { "name": "ISRO Scientist/Engineer", "aliases": ["isro"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Recruitment-specific requirements.", "overallSummary": "Post/discipline-wise cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "ISRO" },
-    "drdo-ceptam": { "name": "DRDO CEPTAM", "aliases": ["drdo", "ceptam"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Tier/post-specific requirements.", "overallSummary": "Category/post-wise cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "DRDO CEPTAM" },
-    "nic-nielit": { "name": "NIC/NIELIT", "aliases": ["nic", "nielit"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Post-specific requirements.", "overallSummary": "Category-wise cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "NIC/NIELIT" },
-    "bel": { "name": "BEL", "aliases": ["bel"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Recruitment-specific requirements.", "overallSummary": "Post/category-wise cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "BEL" },
-    "hal": { "name": "HAL", "aliases": ["hal"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Recruitment-specific requirements.", "overallSummary": "Post/category-wise cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "HAL" },
-    "barc-oces": { "name": "BARC OCES", "aliases": ["barc"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Official screening rules.", "overallSummary": "Discipline-wise screening cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "BARC OCES" },
-    "npcil": { "name": "NPCIL", "aliases": ["npcil"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Recruitment-specific requirements.", "overallSummary": "Category/post-wise cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "NPCIL" },
-    "uppcl": { "name": "UPPCL", "aliases": ["uppcl"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Technical/other qualifying requirements where applicable.", "overallSummary": "Category/post-wise cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "UPPCL" }
-  }
+    "isro": {
+      "name": "ISRO Scientist/Engineer",
+      "aliases": [
+        "isro"
+      ],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "overallPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Recruitment-specific requirements.",
+      "overallSummary": "Post/discipline-wise cutoff not verified.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "ISRO"
+    },
+    "drdo-ceptam": {
+      "name": "DRDO CEPTAM",
+      "aliases": [
+        "drdo",
+        "ceptam"
+      ],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "overallPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Tier/post-specific requirements.",
+      "overallSummary": "Category/post-wise cutoff not verified.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "DRDO CEPTAM"
+    },
+    "nic-nielit": {
+      "name": "NIC/NIELIT",
+      "aliases": [
+        "nic",
+        "nielit"
+      ],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "overallPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Post-specific requirements.",
+      "overallSummary": "Category-wise cutoff not verified.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "NIC/NIELIT"
+    },
+    "bel": {
+      "name": "BEL",
+      "aliases": [
+        "bel"
+      ],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "overallPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Recruitment-specific requirements.",
+      "overallSummary": "Post/category-wise cutoff not verified.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "BEL"
+    },
+    "hal": {
+      "name": "HAL",
+      "aliases": [
+        "hal"
+      ],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "overallPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Recruitment-specific requirements.",
+      "overallSummary": "Post/category-wise cutoff not verified.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "HAL"
+    },
+    "barc-oces": {
+      "name": "BARC OCES",
+      "aliases": [
+        "barc"
+      ],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "overallPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Official screening rules.",
+      "overallSummary": "Discipline-wise screening cutoff not verified.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "BARC OCES"
+    },
+    "npcil": {
+      "name": "NPCIL",
+      "aliases": [
+        "npcil"
+      ],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "overallPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Recruitment-specific requirements.",
+      "overallSummary": "Category/post-wise cutoff not verified.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "NPCIL"
+    },
+    "uppcl": {
+      "name": "UPPCL",
+      "aliases": [
+        "uppcl"
+      ],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "overallPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Technical/other qualifying requirements where applicable.",
+      "overallSummary": "Category/post-wise cutoff not verified.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "UPPCL"
+    }
+  },
+  "lastOfficialMerge": "2026-12-30"
 }

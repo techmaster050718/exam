@@ -374,6 +374,21 @@
         return;
       }
 
+      if (rule.sectionalPolicy === 'CAPF_PAPER_II_MIN') {
+        if (sNorm.includes('paper ii') || sNorm.includes('paper 2')) {
+          anySecApplicable = true;
+          const req = (rule.paperIIMinMarksByCategory && rule.paperIIMinMarksByCategory[category]) ?? 50;
+          const { gap, additionalMarksRequired } = calcGap(sObt, req);
+          const st = sObt >= req ? STATUS.CLEARED : STATUS.NOT_CLEARED;
+          if (st === STATUS.NOT_CLEARED) anySecFail = true;
+          sectionResults.push({ name: s.name, obtained: sObt, maximum: sMax, minRequired: req, historicalCutoff: null, gap, additionalMarksRequired, status: st });
+        } else {
+          anySecUnknown = true;
+          sectionResults.push({ name: s.name, obtained: sObt, maximum: sMax, minRequired: null, historicalCutoff: null, gap: null, additionalMarksRequired: null, status: STATUS.NOT_VERIFIED });
+        }
+        return;
+      }
+
       if (rule.sectionalPolicy === 'PART_B_35') {
         if (sNorm.includes('part b')) {
           anySecApplicable = true;
@@ -417,7 +432,18 @@
 
     // Overall minimum qualifying marks
     let overallMinRequired = null;
-    if (typeof rule.overallMinPercent === 'number') {
+    let resolvedCycle = safeInput.cycle || (benchmark && benchmark.year) || null;
+    if (rule.annualQualifyingMarks && typeof rule.annualQualifyingMarks === 'object') {
+      const years = Object.keys(rule.annualQualifyingMarks).sort().reverse();
+      const targetYear = resolvedCycle && rule.annualQualifyingMarks[String(resolvedCycle)] ? String(resolvedCycle) : years[0];
+      if (targetYear && rule.annualQualifyingMarks[targetYear]) {
+        const val = rule.annualQualifyingMarks[targetYear][category];
+        if (typeof val === 'number') {
+          overallMinRequired = val;
+          resolvedCycle = targetYear;
+        }
+      }
+    } else if (typeof rule.overallMinPercent === 'number') {
       overallMinRequired = (overallMax * rule.overallMinPercent) / 100;
     } else if (rule.overallMinPercentByCategory && typeof rule.overallMinPercentByCategory[category] === 'number') {
       overallMinRequired = (overallMax * rule.overallMinPercentByCategory[category]) / 100;
@@ -482,7 +508,7 @@
       examName: rule.name,
       category,
       stage: safeInput.stage || (benchmark && benchmark.stage) || null,
-      benchmarkYear: safeInput.cycle || (benchmark && benchmark.year) || null,
+      benchmarkYear: resolvedCycle,
       sourceRef: (benchmark && benchmark.officialSourceUrl) || rule.sourceRef,
       verificationStatus: (benchmark && benchmark.verificationStatus) || rule.verificationStatus,
       isComparable: true,

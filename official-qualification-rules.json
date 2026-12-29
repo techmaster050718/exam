@@ -1,0 +1,234 @@
+{
+  "schemaVersion": "1.0",
+  "datasetName": "LAKSHYA Official Qualification Rules",
+  "generatedOn": "2026-12-29",
+  "totalExaminationCategories": 40,
+  "rules": [
+    {
+      "examId": "icg-ac-cgcat",
+      "examName": "Indian Coast Guard Assistant Commandant (CGCAT)",
+      "aliases": ["CGCAT", "ICG AC"],
+      "priority": 1,
+      "cycleApplicability": "2024–2027 batches (distinct from CGEPT Navik/Yantrik)",
+      "stage": "Stage-I (CGCAT CBT)",
+      "paperPatternId": "CGCAT-STAGE1-100Q",
+      "sectionDefinitions": [
+        { "sectionId": "ENG", "sectionName": "English", "questions": 25, "maximumMarks": 100, "sectionalMinQualifying": null },
+        { "sectionId": "REASONING_NUM", "sectionName": "Reasoning and Numerical Ability", "questions": 25, "maximumMarks": 100, "sectionalMinQualifying": null },
+        { "sectionId": "SCI_MATH", "sectionName": "General Science and Mathematical Aptitude", "questions": 25, "maximumMarks": 100, "sectionalMinQualifying": null },
+        { "sectionId": "GK", "sectionName": "General Knowledge", "questions": 25, "maximumMarks": 100, "sectionalMinQualifying": null }
+      ],
+      "overallMaximumMarks": 400,
+      "durationMinutes": 120,
+      "markingScheme": { "correct": 4, "incorrect": -1, "unattempted": 0 },
+      "sectionalQualifyingRequirement": "NOT_VERIFIED",
+      "overallQualifyingRequirements": {
+        "UR_EWS_OBC": null,
+        "SC_ST": null,
+        "note": "Do NOT import CGEPT Navik/Yantrik qualifying marks into CGCAT. Verify batch-specific official advertisement PDF from joinindiancoastguard.cdac.in."
+      },
+      "rawNormalisedScoreRestrictions": ["SCORE_TYPE_RAW_OR_NORMALISED_UNCONFIRMED_ON_PRIMARY_PDF"],
+      "sourceReferences": [{ "url": "https://joinindiancoastguard.cdac.in/", "title": "Indian Coast Guard Official Recruitment Portal" }],
+      "verificationStatus": "NOT_VERIFIED"
+    },
+    {
+      "examId": "imd-scientific-assistant",
+      "examName": "IMD Scientific Assistant (SSC)",
+      "aliases": ["IMD SA", "Scientific Assistant IMD"],
+      "priority": 1,
+      "cycleApplicability": "2017 & 2022 SSC Recruitment Cycles",
+      "stage": "Computer Based Examination (CBE)",
+      "paperPatternId": "IMD-SA-2022",
+      "sectionDefinitions": [
+        { "sectionId": "PART1_GI", "sectionName": "General Intelligence & Reasoning", "questions": 25, "maximumMarks": 25, "sectionalMinQualifying": null },
+        { "sectionId": "PART1_QA", "sectionName": "Quantitative Aptitude", "questions": 25, "maximumMarks": 25, "sectionalMinQualifying": null },
+        { "sectionId": "PART1_ENG", "sectionName": "English Language & Comprehension", "questions": 25, "maximumMarks": 25, "sectionalMinQualifying": null },
+        { "sectionId": "PART1_GA", "sectionName": "General Awareness", "questions": 25, "maximumMarks": 25, "sectionalMinQualifying": null },
+        { "sectionId": "PART2_TECH", "sectionName": "Technical (Physics OR Computer Science/IT OR Electronics & Telecom)", "questions": 100, "maximumMarks": 100, "sectionalMinQualifying": null }
+      ],
+      "overallMaximumMarks": 200,
+      "durationMinutes": 120,
+      "markingScheme": { "correct": 1, "incorrect": -0.25, "unattempted": 0 },
+      "sectionalQualifyingRequirement": "NOT_VERIFIED",
+      "overallQualifyingRequirements": { "UR": null, "OBC_EWS": null, "SC_ST_PwBD": null },
+      "rawNormalisedScoreRestrictions": ["VERIFY_SSC_MULTI_SHIFT_NORMALISATION"],
+      "sourceReferences": [{ "url": "https://ssc.gov.in/", "title": "SSC Official Portal" }],
+      "verificationStatus": "NOT_VERIFIED"
+    },
+    {
+      "examId": "upsc-cse",
+      "examName": "UPSC Civil Services Examination",
+      "aliases": ["CSE", "IAS"],
+      "priority": 1,
+      "cycleApplicability": "2023 & 2024 Official Cut-off PDFs Verified",
+      "stage": "Prelims & Mains",
+      "paperPatternId": "CSE-STD",
+      "sectionDefinitions": [
+        { "sectionId": "GS1", "sectionName": "Prelims GS Paper-I", "questions": 100, "maximumMarks": 200, "role": "MERIT_SELECTION" },
+        { "sectionId": "GS2_CSAT", "sectionName": "Prelims GS Paper-II (CSAT)", "questions": 80, "maximumMarks": 200, "role": "QUALIFYING_ONLY", "minimumQualifyingMarks": 66, "minimumQualifyingPct": 33 }
+      ],
+      "overallMaximumMarks": 2025,
+      "durationMinutes": 120,
+      "markingScheme": { "correct": "2 (GS-I) / 2.5 (CSAT)", "incorrect": "-1/3", "unattempted": 0 },
+      "sectionalQualifyingRequirement": "CSAT 33% (66/200) mandatory; each of 7 Mains competitive papers requires >= 10% marks.",
+      "overallQualifyingRequirements": { "CSAT": 66.0, "MAINS_PER_PAPER_PCT": 10.0 },
+      "rawNormalisedScoreRestrictions": ["RAW_MARKS_SINGLE_SHIFT"],
+      "sourceReferences": [
+        { "url": "https://www.upsc.gov.in/uploads/2026/05/civil-services-examination-2024.pdf", "title": "CSE 2024 minimum qualifying marks PDF" },
+        { "url": "https://www.upsc.gov.in/uploads/2026/07/civil-services-examination-2023-1.pdf", "title": "CSE 2023 minimum qualifying marks PDF" }
+      ],
+      "verificationStatus": "OFFICIAL_VERIFIED"
+    },
+    {
+      "examId": "upsc-capf-ac",
+      "examName": "UPSC CAPF Assistant Commandant",
+      "aliases": ["CAPF AC", "CPF"],
+      "priority": 1,
+      "cycleApplicability": "2022, 2023 & 2025 Official Cut-off PDFs Verified",
+      "stage": "Written (Paper-I & Paper-II) + Interview",
+      "paperPatternId": "CAPF-AC-STD",
+      "sectionDefinitions": [
+        { "sectionId": "P1", "sectionName": "Paper-I: General Ability & Intelligence (Objective)", "questions": 125, "maximumMarks": 250, "role": "QUALIFYING_AND_MERIT" },
+        { "sectionId": "P2", "sectionName": "Paper-II: General Studies, Essay & Comprehension (Descriptive)", "questions": null, "maximumMarks": 200, "role": "QUALIFYING_AND_MERIT" }
+      ],
+      "overallMaximumMarks": 600,
+      "durationMinutes": 120,
+      "markingScheme": { "correct": "2 (Paper-I)", "incorrect": "-1/3 (Paper-I)", "unattempted": 0 },
+      "sectionalQualifyingRequirement": "Paper-II mandatory minimum: 25% (50/200) for General/EWS/OBC/SC/ST; 15% (30/200) for Ex-Servicemen.",
+      "overallQualifyingRequirements": { "PAPER_II_NON_EXSM": 50.0, "PAPER_II_EXSM": 30.0 },
+      "rawNormalisedScoreRestrictions": ["RAW_MARKS_SINGLE_SHIFT"],
+      "sourceReferences": [
+        { "url": "https://www.upsc.gov.in/uploads/2026/08/CAPFACs-CutOff-2025-English-100826.pdf", "title": "CAPF AC 2025 Official Cut-off PDF" },
+        { "url": "https://www.upsc.gov.in/uploads/2026/07/central-armed-police-forces-acs-examination-2023-1.pdf", "title": "CAPF AC 2023 Official Cut-off PDF" },
+        { "url": "https://www.upsc.gov.in/uploads/2026/07/central-armed-police-forces-acs-examination-2022-1.pdf", "title": "CAPF AC 2022 Official Cut-off PDF" }
+      ],
+      "verificationStatus": "OFFICIAL_VERIFIED"
+    },
+    {
+      "examId": "upsc-cds",
+      "examName": "UPSC Combined Defence Services",
+      "aliases": ["CDS", "CDSE"],
+      "priority": 1,
+      "cycleApplicability": "2021 official PDF verified; 2022–2025 cycles NOT_VERIFIED",
+      "stage": "Written & SSB",
+      "paperPatternId": "CDS-STD",
+      "sectionDefinitions": [
+        { "sectionId": "ENG", "sectionName": "English", "questions": 120, "maximumMarks": 100, "minimumQualifyingMarks": 20, "minimumQualifyingPct": 20 },
+        { "sectionId": "GK", "sectionName": "General Knowledge", "questions": 120, "maximumMarks": 100, "minimumQualifyingMarks": 20, "minimumQualifyingPct": 20 },
+        { "sectionId": "MATH", "sectionName": "Elementary Mathematics (IMA/INA/AFA only)", "questions": 100, "maximumMarks": 100, "minimumQualifyingMarks": 20, "minimumQualifyingPct": 20 }
+      ],
+      "overallMaximumMarks": 300,
+      "durationMinutes": 120,
+      "markingScheme": { "correct": "0.833 (Eng/GK) / 1.0 (Maths)", "incorrect": "-1/3", "unattempted": 0 },
+      "sectionalQualifyingRequirement": "20% (20/100) minimum in EACH subject.",
+      "overallQualifyingRequirements": { "IMA_INA_AFA_MAX": 300, "OTA_MAX": 200 },
+      "rawNormalisedScoreRestrictions": ["NO_RESERVATION_CATEGORIES"],
+      "sourceReferences": [
+        { "url": "https://www.upsc.gov.in/uploads/2026/07/combined-defence-services-examination-ii-2021-1.pdf", "title": "UPSC CDS (II) 2021 Cut-off PDF" }
+      ],
+      "verificationStatus": "OFFICIAL_VERIFIED"
+    },
+    {
+      "examId": "gate-cse",
+      "examName": "GATE Computer Science & Information Technology",
+      "aliases": ["GATE CS", "GATE CSE"],
+      "priority": 1,
+      "cycleApplicability": "GATE 2025 & 2026 Official IIT Pages Verified",
+      "stage": "CBT",
+      "paperPatternId": "GATE-CS-STD",
+      "sectionDefinitions": [
+        { "sectionId": "GA", "sectionName": "General Aptitude", "questions": 10, "maximumMarks": 15, "sectionalMinQualifying": null },
+        { "sectionId": "CS", "sectionName": "Core CS & Engg Maths", "questions": 55, "maximumMarks": 85, "sectionalMinQualifying": null }
+      ],
+      "overallMaximumMarks": 100,
+      "durationMinutes": 180,
+      "markingScheme": { "correct": "1 or 2", "incorrect": "-1/3 (1m MCQ) / -2/3 (2m MCQ) / 0 (MSQ, NAT)", "unattempted": 0 },
+      "sectionalQualifyingRequirement": "NOT_APPLICABLE",
+      "overallQualifyingRequirements": {
+        "2025": { "General": 29.2, "EWS_OBC_NCL": 26.2, "SC_ST_PwD": 19.4 },
+        "2026": { "General": 30.0, "EWS_OBC_NCL": 27.0, "SC_ST_PwD": 20.0 }
+      },
+      "rawNormalisedScoreRestrictions": ["DO_NOT_MIX_GATE_MARKS_100_WITH_GATE_SCORE_1000"],
+      "sourceReferences": [
+        { "url": "https://gate2025.iitr.ac.in/cut-off-marks.html", "title": "GATE 2025 Cut-off Marks — IIT Roorkee" },
+        { "url": "https://gate2026.iitg.ac.in/cut-off.html", "title": "GATE 2026 Cut-off Marks — IIT Guwahati" }
+      ],
+      "verificationStatus": "OFFICIAL_VERIFIED"
+    },
+    {
+      "examId": "ssc-cpo",
+      "examName": "SSC CPO",
+      "aliases": ["SSC CPO"],
+      "priority": 1,
+      "cycleApplicability": "Latest 5 completed cycles + latest pattern (primary PDF pending)",
+      "stage": "Multi-stage",
+      "paperPatternId": "SSC-CPO-PENDING",
+      "sectionDefinitions": [],
+      "overallMaximumMarks": null,
+      "sectionalQualifyingRequirement": "NOT_VERIFIED",
+      "overallQualifyingRequirements": {},
+      "rawNormalisedScoreRestrictions": ["VERIFY_ON_PRIMARY_NOTIFICATION_PDF"],
+      "sourceReferences": [
+        { "url": "https://ssc.gov.in/api/attachment/downloaded?fileName=Result_Write-up_of_Paper-II_of_SI-CPO2023__12022024.pdf&location=NoticeBoards", "title": "SSC CPO 2023 Paper-II Result Write-up PDF (12 Feb 2024)" }
+      ],
+      "verificationStatus": "NOT_VERIFIED",
+      "notes": "Primary SSC write-up PDF located; numeric cells truncated in search snippet—needs full PDF table extraction."
+    },
+    {
+      "examId": "up-police-si",
+      "examName": "UP Police SI",
+      "aliases": ["UP Police SI"],
+      "priority": 1,
+      "cycleApplicability": "Direct Recruitment 2023 Ministerial (Final 26 Mar 2026) & Civil Police SI 2025 (Normalised score link Jul 2026)",
+      "stage": "Written + DV/PST + Typing/Steno (Ministerial) -> Final Merit",
+      "paperPatternId": "UPPRPB-MIN-2023",
+      "sectionDefinitions": [],
+      "overallMaximumMarks": 400,
+      "sectionalQualifyingRequirement": "NOT_VERIFIED",
+      "overallQualifyingRequirements": {},
+      "rawNormalisedScoreRestrictions": ["NORMALISED_SCORES_USED_BY_UPPRPB", "SEPARATE_CADRES_CIVIL_POLICE_VS_MINISTERIAL"],
+      "sourceReferences": [
+        { "url": "https://uppbpb.gov.in/FilesUploaded/Notice/MINISTERIAL-RESULT9e535df7-aadd-4ba3-a998-6be6832a5721.pdf", "title": "UPPRPB Final Selection Result — SI (Confidential), ASI (Clerk), ASI (Accounts) Direct Recruitment 2023 (pub. 26 Mar 2026)" },
+        { "url": "https://uppbpb.gov.in/FilesUploaded/Notice/25SI_normalised_marks_noticec123b905-7353-4ab1-a961-58cdb7c22013.pdf", "title": "UPPRPB Civil Police SI 2025 Normalised Marks Notice (Jul 2026)" }
+      ],
+      "verificationStatus": "OFFICIAL_VERIFIED"
+    },
+    { "examId": "afcat", "paperPatternId": "AFCAT-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "ibps-so-it", "paperPatternId": "IBPS-SO-IT-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "icg-navik-gd", "paperPatternId": "ICG-NAVIK-GD-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "icg-navik-db", "paperPatternId": "ICG-NAVIK-DB-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "icg-yantrik", "paperPatternId": "ICG-YANTRIK-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "ibps-po", "paperPatternId": "IBPS-PO-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "ibps-clerk", "paperPatternId": "IBPS-CLERK-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "ibps-rrb-scale-1", "paperPatternId": "IBPS-RRB-SCALE-1-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "ibps-rrb-oa", "paperPatternId": "IBPS-RRB-OA-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "sbi-po", "paperPatternId": "SBI-PO-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "sbi-clerk", "paperPatternId": "SBI-CLERK-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "sbi-so", "paperPatternId": "SBI-SO-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "rbi-grade-b", "paperPatternId": "RBI-GRADE-B-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "rbi-assistant", "paperPatternId": "RBI-ASSISTANT-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "upsc-nda-na", "paperPatternId": "UPSC-NDA-NA-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "uk-police-si", "paperPatternId": "UK-POLICE-SI-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "ssc-cgl", "paperPatternId": "SSC-CGL-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "ssc-chsl", "paperPatternId": "SSC-CHSL-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "ssc-gd", "paperPatternId": "SSC-GD-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "rrb-alp", "paperPatternId": "RRB-ALP-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "rrb-ntpc", "paperPatternId": "RRB-NTPC-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "rrb-technician", "paperPatternId": "RRB-TECHNICIAN-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "rrb-group-d", "paperPatternId": "RRB-GROUP-D-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "rpf-si", "paperPatternId": "RPF-SI-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "isro-sc-cse", "paperPatternId": "ISRO-SC-CSE-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "drdo-ceptam", "paperPatternId": "DRDO-CEPTAM-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "nic-nielit", "paperPatternId": "NIC-NIELIT-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "bel", "paperPatternId": "BEL-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "hal", "paperPatternId": "HAL-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "barc-oces", "paperPatternId": "BARC-OCES-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "npcil", "paperPatternId": "NPCIL-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" },
+    { "examId": "uppcl", "paperPatternId": "UPPCL-PENDING", "sourceReferences": [], "verificationStatus": "NOT_VERIFIED" }
+  ],
+  "checkpoint": {
+    "lastCompletedBatch": "Batch 1 (CGCAT, IMD SA, IBPS SO IT, AFCAT, SSC CPO, UP Police SI)",
+    "preservedCompletedExams": ["upsc-cds", "upsc-cse", "upsc-capf-ac", "gate-cse", "nic-nielit"],
+    "nextBatch": "Batch 2 (ICG Navik GD/DB/Yantrik, IBPS PO/Clerk/RRB, SBI PO/Clerk/SO, RBI Grade B/Asst, NDA & NA, UK Police SI)"
+  }
+}
