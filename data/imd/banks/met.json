@@ -1,0 +1,3002 @@
+{
+  "IMD-MET-0001": {
+    "id": "IMD-MET-0001",
+    "topic": "Atmospheric structure",
+    "q": "Which option contains most atmospheric water vapour and everyday weather?",
+    "options": [
+      "stratosphere",
+      "mesopause",
+      "troposphere",
+      "tropopause"
+    ],
+    "answer": 2,
+    "explanation": "troposphere contains most atmospheric water vapour and everyday weather.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0002": {
+    "id": "IMD-MET-0002",
+    "topic": "Atmospheric structure",
+    "q": "Which option has a broad temperature increase with altitude because of ozone absorption?",
+    "options": [
+      "stratosphere",
+      "mesosphere",
+      "troposphere",
+      "thermosphere"
+    ],
+    "answer": 0,
+    "explanation": "stratosphere has a broad temperature increase with altitude because of ozone absorption.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0003": {
+    "id": "IMD-MET-0003",
+    "topic": "Atmospheric structure",
+    "q": "Which option contains a layer of decreasing temperature above the stratopause?",
+    "options": [
+      "troposphere",
+      "thermosphere",
+      "mesosphere",
+      "mesopause"
+    ],
+    "answer": 2,
+    "explanation": "mesosphere contains a layer of decreasing temperature above the stratopause.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0004": {
+    "id": "IMD-MET-0004",
+    "topic": "Atmospheric structure",
+    "q": "Which option has very high molecular kinetic temperatures due to absorption of energetic solar radiation?",
+    "options": [
+      "mesosphere",
+      "tropopause",
+      "mesopause",
+      "thermosphere"
+    ],
+    "answer": 3,
+    "explanation": "thermosphere has very high molecular kinetic temperatures due to absorption of energetic solar radiation.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0005": {
+    "id": "IMD-MET-0005",
+    "topic": "Atmospheric structure",
+    "q": "Which option separates the main weather layer from the stratosphere?",
+    "options": [
+      "mesopause",
+      "tropopause",
+      "troposphere",
+      "mesosphere"
+    ],
+    "answer": 1,
+    "explanation": "tropopause separates the main weather layer from the stratosphere.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0006": {
+    "id": "IMD-MET-0006",
+    "topic": "Atmospheric structure",
+    "q": "Which option forms the cold boundary at the top of the mesosphere?",
+    "options": [
+      "thermosphere",
+      "stratosphere",
+      "mesosphere",
+      "mesopause"
+    ],
+    "answer": 3,
+    "explanation": "mesopause forms the cold boundary at the top of the mesosphere.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0007": {
+    "id": "IMD-MET-0007",
+    "topic": "Atmospheric gases",
+    "q": "Which option constitutes about 78 percent of dry air by volume?",
+    "options": [
+      "nitrogen",
+      "carbon dioxide",
+      "ozone",
+      "water vapour"
+    ],
+    "answer": 0,
+    "explanation": "nitrogen constitutes about 78 percent of dry air by volume.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0008": {
+    "id": "IMD-MET-0008",
+    "topic": "Atmospheric gases",
+    "q": "Which option accounts for nearly 21 percent of dry air by volume?",
+    "options": [
+      "carbon dioxide",
+      "oxygen",
+      "nitrogen",
+      "argon"
+    ],
+    "answer": 1,
+    "explanation": "oxygen accounts for nearly 21 percent of dry air by volume.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0009": {
+    "id": "IMD-MET-0009",
+    "topic": "Atmospheric gases",
+    "q": "Which option is the most abundant noble gas in air?",
+    "options": [
+      "carbon dioxide",
+      "oxygen",
+      "argon",
+      "water vapour"
+    ],
+    "answer": 2,
+    "explanation": "argon is the most abundant noble gas in air.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0010": {
+    "id": "IMD-MET-0010",
+    "topic": "Atmospheric gases",
+    "q": "Which option is a highly variable gas that releases latent heat on condensation?",
+    "options": [
+      "ozone",
+      "argon",
+      "nitrogen",
+      "water vapour"
+    ],
+    "answer": 3,
+    "explanation": "water vapour is a highly variable gas that releases latent heat on condensation.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0011": {
+    "id": "IMD-MET-0011",
+    "topic": "Atmospheric gases",
+    "q": "Which option absorbs much of the harmful solar ultraviolet radiation in the stratosphere?",
+    "options": [
+      "carbon dioxide",
+      "nitrogen",
+      "oxygen",
+      "ozone"
+    ],
+    "answer": 3,
+    "explanation": "ozone absorbs much of the harmful solar ultraviolet radiation in the stratosphere.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0012": {
+    "id": "IMD-MET-0012",
+    "topic": "Atmospheric gases",
+    "q": "Which option is the principal long-lived greenhouse gas emitted by fossil fuel combustion?",
+    "options": [
+      "carbon dioxide",
+      "oxygen",
+      "water vapour",
+      "nitrogen"
+    ],
+    "answer": 0,
+    "explanation": "carbon dioxide is the principal long-lived greenhouse gas emitted by fossil fuel combustion.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0013": {
+    "id": "IMD-MET-0013",
+    "topic": "Humidity",
+    "q": "Which option is reached by cooling moist air at constant pressure and unchanged vapour content until saturated over water?",
+    "options": [
+      "vapour pressure deficit",
+      "absolute humidity",
+      "mixing ratio",
+      "dew point"
+    ],
+    "answer": 3,
+    "explanation": "dew point is reached by cooling moist air at constant pressure and unchanged vapour content until saturated over water.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0014": {
+    "id": "IMD-MET-0014",
+    "topic": "Humidity",
+    "q": "Which option is actual vapour pressure as a percentage of saturation vapour pressure at the same temperature?",
+    "options": [
+      "relative humidity",
+      "specific humidity",
+      "vapour pressure deficit",
+      "mixing ratio"
+    ],
+    "answer": 0,
+    "explanation": "relative humidity is actual vapour pressure as a percentage of saturation vapour pressure at the same temperature.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0015": {
+    "id": "IMD-MET-0015",
+    "topic": "Humidity",
+    "q": "Which option expresses water vapour mass per unit mass of dry air?",
+    "options": [
+      "relative humidity",
+      "mixing ratio",
+      "dew point",
+      "specific humidity"
+    ],
+    "answer": 1,
+    "explanation": "mixing ratio expresses water vapour mass per unit mass of dry air.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0016": {
+    "id": "IMD-MET-0016",
+    "topic": "Humidity",
+    "q": "Which option uses total moist air mass as the denominator for water vapour mass?",
+    "options": [
+      "mixing ratio",
+      "relative humidity",
+      "specific humidity",
+      "absolute humidity"
+    ],
+    "answer": 2,
+    "explanation": "specific humidity uses total moist air mass as the denominator for water vapour mass.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0017": {
+    "id": "IMD-MET-0017",
+    "topic": "Humidity",
+    "q": "Which option subtracts actual vapour pressure from its saturation value?",
+    "options": [
+      "mixing ratio",
+      "dew point",
+      "relative humidity",
+      "vapour pressure deficit"
+    ],
+    "answer": 3,
+    "explanation": "vapour pressure deficit subtracts actual vapour pressure from its saturation value.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0018": {
+    "id": "IMD-MET-0018",
+    "topic": "Humidity",
+    "q": "Which option expresses water vapour mass per unit volume?",
+    "options": [
+      "dew point",
+      "mixing ratio",
+      "absolute humidity",
+      "vapour pressure deficit"
+    ],
+    "answer": 2,
+    "explanation": "absolute humidity expresses water vapour mass per unit volume.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0019": {
+    "id": "IMD-MET-0019",
+    "topic": "Heat budget",
+    "q": "Which option transfers thermal energy by molecular interaction without bulk flow?",
+    "options": [
+      "convection",
+      "albedo",
+      "conduction",
+      "advection"
+    ],
+    "answer": 2,
+    "explanation": "conduction transfers thermal energy by molecular interaction without bulk flow.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0020": {
+    "id": "IMD-MET-0020",
+    "topic": "Heat budget",
+    "q": "Which option carries sensible heat through vertical bulk motion of air?",
+    "options": [
+      "conduction",
+      "radiation",
+      "albedo",
+      "convection"
+    ],
+    "answer": 3,
+    "explanation": "convection carries sensible heat through vertical bulk motion of air.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0021": {
+    "id": "IMD-MET-0021",
+    "topic": "Heat budget",
+    "q": "Which option transports temperature or moisture horizontally with the wind?",
+    "options": [
+      "radiation",
+      "latent heat",
+      "advection",
+      "albedo"
+    ],
+    "answer": 2,
+    "explanation": "advection transports temperature or moisture horizontally with the wind.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0022": {
+    "id": "IMD-MET-0022",
+    "topic": "Heat budget",
+    "q": "Which option can transfer energy through a vacuum?",
+    "options": [
+      "convection",
+      "latent heat",
+      "advection",
+      "radiation"
+    ],
+    "answer": 3,
+    "explanation": "radiation can transfer energy through a vacuum.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0023": {
+    "id": "IMD-MET-0023",
+    "topic": "Heat budget",
+    "q": "Which option gives the fraction of incident shortwave radiation reflected by a surface?",
+    "options": [
+      "latent heat",
+      "conduction",
+      "albedo",
+      "convection"
+    ],
+    "answer": 2,
+    "explanation": "albedo gives the fraction of incident shortwave radiation reflected by a surface.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0024": {
+    "id": "IMD-MET-0024",
+    "topic": "Heat budget",
+    "q": "Which option is exchanged in a phase change without a temperature change at equilibrium?",
+    "options": [
+      "albedo",
+      "convection",
+      "latent heat",
+      "conduction"
+    ],
+    "answer": 2,
+    "explanation": "latent heat is exchanged in a phase change without a temperature change at equilibrium.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0025": {
+    "id": "IMD-MET-0025",
+    "topic": "Stability",
+    "q": "Which option describes a layer in which air warms with height?",
+    "options": [
+      "lifting condensation level",
+      "absolute instability",
+      "conditional instability",
+      "temperature inversion"
+    ],
+    "answer": 3,
+    "explanation": "temperature inversion describes a layer in which air warms with height.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0026": {
+    "id": "IMD-MET-0026",
+    "topic": "Stability",
+    "q": "Which option occurs when the environmental lapse rate exceeds the dry adiabatic rate?",
+    "options": [
+      "CAPE",
+      "temperature inversion",
+      "absolute instability",
+      "conditional instability"
+    ],
+    "answer": 2,
+    "explanation": "absolute instability occurs when the environmental lapse rate exceeds the dry adiabatic rate.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0027": {
+    "id": "IMD-MET-0027",
+    "topic": "Stability",
+    "q": "Which option occurs when environmental cooling with height lies between moist and dry adiabatic rates?",
+    "options": [
+      "absolute instability",
+      "conditional instability",
+      "temperature inversion",
+      "lifting condensation level"
+    ],
+    "answer": 1,
+    "explanation": "conditional instability occurs when environmental cooling with height lies between moist and dry adiabatic rates.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0028": {
+    "id": "IMD-MET-0028",
+    "topic": "Stability",
+    "q": "Which option is where a lifted unsaturated parcel first becomes saturated?",
+    "options": [
+      "conditional instability",
+      "lifting condensation level",
+      "level of free convection",
+      "CAPE"
+    ],
+    "answer": 1,
+    "explanation": "lifting condensation level is where a lifted unsaturated parcel first becomes saturated.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0029": {
+    "id": "IMD-MET-0029",
+    "topic": "Stability",
+    "q": "Which option marks the start of free positive buoyancy for a lifted parcel?",
+    "options": [
+      "lifting condensation level",
+      "level of free convection",
+      "absolute instability",
+      "conditional instability"
+    ],
+    "answer": 1,
+    "explanation": "level of free convection marks the start of free positive buoyancy for a lifted parcel.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0030": {
+    "id": "IMD-MET-0030",
+    "topic": "Stability",
+    "q": "Which option measures the integrated energy available from positive parcel buoyancy?",
+    "options": [
+      "level of free convection",
+      "CAPE",
+      "absolute instability",
+      "lifting condensation level"
+    ],
+    "answer": 1,
+    "explanation": "CAPE measures the integrated energy available from positive parcel buoyancy.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0031": {
+    "id": "IMD-MET-0031",
+    "topic": "Pressure and winds",
+    "q": "Which option acts from higher to lower pressure normal to isobars?",
+    "options": [
+      "jet stream",
+      "pressure gradient force",
+      "geostrophic balance",
+      "anticyclone"
+    ],
+    "answer": 1,
+    "explanation": "pressure gradient force acts from higher to lower pressure normal to isobars.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0032": {
+    "id": "IMD-MET-0032",
+    "topic": "Pressure and winds",
+    "q": "Which option deflects moving air to the right in the Northern Hemisphere?",
+    "options": [
+      "friction",
+      "anticyclone",
+      "Coriolis effect",
+      "geostrophic balance"
+    ],
+    "answer": 2,
+    "explanation": "Coriolis effect deflects moving air to the right in the Northern Hemisphere.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0033": {
+    "id": "IMD-MET-0033",
+    "topic": "Pressure and winds",
+    "q": "Which option pairs the pressure gradient force with Coriolis acceleration alone?",
+    "options": [
+      "jet stream",
+      "Coriolis effect",
+      "friction",
+      "geostrophic balance"
+    ],
+    "answer": 3,
+    "explanation": "geostrophic balance pairs the pressure gradient force with Coriolis acceleration alone.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0034": {
+    "id": "IMD-MET-0034",
+    "topic": "Pressure and winds",
+    "q": "Which option slows surface air and permits flow across isobars toward low pressure?",
+    "options": [
+      "geostrophic balance",
+      "jet stream",
+      "pressure gradient force",
+      "friction"
+    ],
+    "answer": 3,
+    "explanation": "friction slows surface air and permits flow across isobars toward low pressure.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0035": {
+    "id": "IMD-MET-0035",
+    "topic": "Pressure and winds",
+    "q": "Which option is a narrow belt of strong upper-level winds?",
+    "options": [
+      "geostrophic balance",
+      "jet stream",
+      "Coriolis effect",
+      "friction"
+    ],
+    "answer": 1,
+    "explanation": "jet stream is a narrow belt of strong upper-level winds.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0036": {
+    "id": "IMD-MET-0036",
+    "topic": "Pressure and winds",
+    "q": "Which option normally has clockwise outflow near the surface in the Northern Hemisphere?",
+    "options": [
+      "geostrophic balance",
+      "anticyclone",
+      "friction",
+      "pressure gradient force"
+    ],
+    "answer": 1,
+    "explanation": "anticyclone normally has clockwise outflow near the surface in the Northern Hemisphere.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0037": {
+    "id": "IMD-MET-0037",
+    "topic": "Indian weather",
+    "q": "Which option provides most of India’s June to September rain?",
+    "options": [
+      "western disturbance",
+      "southwest monsoon",
+      "rain shadow",
+      "monsoon break"
+    ],
+    "answer": 1,
+    "explanation": "southwest monsoon provides most of India’s June to September rain.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0038": {
+    "id": "IMD-MET-0038",
+    "topic": "Indian weather",
+    "q": "Which option is a major source of October to December rainfall on the Tamil Nadu coast?",
+    "options": [
+      "rain shadow",
+      "Arabian Sea branch",
+      "southwest monsoon",
+      "northeast monsoon"
+    ],
+    "answer": 3,
+    "explanation": "northeast monsoon is a major source of October to December rainfall on the Tamil Nadu coast.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0039": {
+    "id": "IMD-MET-0039",
+    "topic": "Indian weather",
+    "q": "Which option is an eastward moving extra-tropical system bringing winter precipitation to northwest India?",
+    "options": [
+      "monsoon break",
+      "rain shadow",
+      "Arabian Sea branch",
+      "western disturbance"
+    ],
+    "answer": 3,
+    "explanation": "western disturbance is an eastward moving extra-tropical system bringing winter precipitation to northwest India.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0040": {
+    "id": "IMD-MET-0040",
+    "topic": "Indian weather",
+    "q": "Which option is associated with reduced rainfall over the core monsoon zone during the wet season?",
+    "options": [
+      "southwest monsoon",
+      "monsoon break",
+      "northeast monsoon",
+      "rain shadow"
+    ],
+    "answer": 1,
+    "explanation": "monsoon break is associated with reduced rainfall over the core monsoon zone during the wet season.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0041": {
+    "id": "IMD-MET-0041",
+    "topic": "Indian weather",
+    "q": "Which option first encounters the windward slopes of the Western Ghats from the west?",
+    "options": [
+      "rain shadow",
+      "monsoon break",
+      "Arabian Sea branch",
+      "northeast monsoon"
+    ],
+    "answer": 2,
+    "explanation": "Arabian Sea branch first encounters the windward slopes of the Western Ghats from the west.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0042": {
+    "id": "IMD-MET-0042",
+    "topic": "Indian weather",
+    "q": "Which option describes a relatively dry zone on the lee side of a mountain barrier?",
+    "options": [
+      "northeast monsoon",
+      "western disturbance",
+      "Arabian Sea branch",
+      "rain shadow"
+    ],
+    "answer": 3,
+    "explanation": "rain shadow describes a relatively dry zone on the lee side of a mountain barrier.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0043": {
+    "id": "IMD-MET-0043",
+    "topic": "Tropical cyclones",
+    "q": "Which option is the relatively calm central area in a mature intense tropical cyclone?",
+    "options": [
+      "spiral rainband",
+      "eyewall",
+      "eye",
+      "landfall"
+    ],
+    "answer": 2,
+    "explanation": "eye is the relatively calm central area in a mature intense tropical cyclone.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0044": {
+    "id": "IMD-MET-0044",
+    "topic": "Tropical cyclones",
+    "q": "Which option generally surrounds the centre with the most intense winds and convection?",
+    "options": [
+      "landfall",
+      "storm surge",
+      "eyewall",
+      "eye"
+    ],
+    "answer": 2,
+    "explanation": "eyewall generally surrounds the centre with the most intense winds and convection.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0045": {
+    "id": "IMD-MET-0045",
+    "topic": "Tropical cyclones",
+    "q": "Which option is a curved band of convection stretching away from the central core?",
+    "options": [
+      "storm surge",
+      "eye",
+      "spiral rainband",
+      "eyewall"
+    ],
+    "answer": 2,
+    "explanation": "spiral rainband is a curved band of convection stretching away from the central core.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0046": {
+    "id": "IMD-MET-0046",
+    "topic": "Tropical cyclones",
+    "q": "Which option is an abnormal coastal water rise relative to predicted astronomical tide?",
+    "options": [
+      "vertical wind shear",
+      "landfall",
+      "eyewall",
+      "storm surge"
+    ],
+    "answer": 3,
+    "explanation": "storm surge is an abnormal coastal water rise relative to predicted astronomical tide.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0047": {
+    "id": "IMD-MET-0047",
+    "topic": "Tropical cyclones",
+    "q": "Which option can disrupt cyclone organisation by tilting its convective column?",
+    "options": [
+      "eye",
+      "storm surge",
+      "vertical wind shear",
+      "landfall"
+    ],
+    "answer": 2,
+    "explanation": "vertical wind shear can disrupt cyclone organisation by tilting its convective column.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0048": {
+    "id": "IMD-MET-0048",
+    "topic": "Tropical cyclones",
+    "q": "Which option occurs when the storm centre crosses the coastline from sea to land?",
+    "options": [
+      "spiral rainband",
+      "landfall",
+      "storm surge",
+      "eyewall"
+    ],
+    "answer": 1,
+    "explanation": "landfall occurs when the storm centre crosses the coastline from sea to land.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0049": {
+    "id": "IMD-MET-0049",
+    "topic": "Clouds",
+    "q": "Which option forms wispy high filaments mainly of ice crystals?",
+    "options": [
+      "altocumulus",
+      "cirrostratus",
+      "cumulus",
+      "cirrus"
+    ],
+    "answer": 3,
+    "explanation": "cirrus forms wispy high filaments mainly of ice crystals.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0050": {
+    "id": "IMD-MET-0050",
+    "topic": "Clouds",
+    "q": "Which option forms a high thin veil often producing a halo?",
+    "options": [
+      "cirrostratus",
+      "nimbostratus",
+      "stratus",
+      "altocumulus"
+    ],
+    "answer": 0,
+    "explanation": "cirrostratus forms a high thin veil often producing a halo.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0051": {
+    "id": "IMD-MET-0051",
+    "topic": "Clouds",
+    "q": "Which option appears as middle-level patches of rounded elements?",
+    "options": [
+      "cirrostratus",
+      "altocumulus",
+      "cirrus",
+      "nimbostratus"
+    ],
+    "answer": 1,
+    "explanation": "altocumulus appears as middle-level patches of rounded elements.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0052": {
+    "id": "IMD-MET-0052",
+    "topic": "Clouds",
+    "q": "Which option forms a low uniform sheet often accompanied by drizzle?",
+    "options": [
+      "nimbostratus",
+      "altocumulus",
+      "cumulonimbus",
+      "stratus"
+    ],
+    "answer": 3,
+    "explanation": "stratus forms a low uniform sheet often accompanied by drizzle.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0053": {
+    "id": "IMD-MET-0053",
+    "topic": "Clouds",
+    "q": "Which option typically gives prolonged widespread rain from a thick layered cloud?",
+    "options": [
+      "altocumulus",
+      "nimbostratus",
+      "cirrus",
+      "stratus"
+    ],
+    "answer": 1,
+    "explanation": "nimbostratus typically gives prolonged widespread rain from a thick layered cloud.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0054": {
+    "id": "IMD-MET-0054",
+    "topic": "Clouds",
+    "q": "Which option can develop an anvil top and produce lightning?",
+    "options": [
+      "cirrostratus",
+      "cumulonimbus",
+      "altocumulus",
+      "cirrus"
+    ],
+    "answer": 1,
+    "explanation": "cumulonimbus can develop an anvil top and produce lightning.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0055": {
+    "id": "IMD-MET-0055",
+    "topic": "Clouds",
+    "q": "Which option typically has a flat base and detached cauliflower-like outline in fair weather?",
+    "options": [
+      "cirrus",
+      "cumulus",
+      "cirrostratus",
+      "stratus"
+    ],
+    "answer": 1,
+    "explanation": "cumulus typically has a flat base and detached cauliflower-like outline in fair weather.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0056": {
+    "id": "IMD-MET-0056",
+    "topic": "Visibility",
+    "q": "Which option forms when a surface cools strongly under clear skies in light wind?",
+    "options": [
+      "haze",
+      "radiation fog",
+      "upslope fog",
+      "steam fog"
+    ],
+    "answer": 1,
+    "explanation": "radiation fog forms when a surface cools strongly under clear skies in light wind.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0057": {
+    "id": "IMD-MET-0057",
+    "topic": "Visibility",
+    "q": "Which option forms when warm moist air moves over a colder surface?",
+    "options": [
+      "radiation fog",
+      "upslope fog",
+      "advection fog",
+      "steam fog"
+    ],
+    "answer": 2,
+    "explanation": "advection fog forms when warm moist air moves over a colder surface.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0058": {
+    "id": "IMD-MET-0058",
+    "topic": "Visibility",
+    "q": "Which option forms when moist air cools as it rises over inclined ground?",
+    "options": [
+      "steam fog",
+      "advection fog",
+      "upslope fog",
+      "radiation fog"
+    ],
+    "answer": 2,
+    "explanation": "upslope fog forms when moist air cools as it rises over inclined ground.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0059": {
+    "id": "IMD-MET-0059",
+    "topic": "Visibility",
+    "q": "Which option forms when cold air mixes with vapour above warm water?",
+    "options": [
+      "radiation fog",
+      "haze",
+      "steam fog",
+      "upslope fog"
+    ],
+    "answer": 2,
+    "explanation": "steam fog forms when cold air mixes with vapour above warm water.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0060": {
+    "id": "IMD-MET-0060",
+    "topic": "Visibility",
+    "q": "Which option reduces visibility mainly through suspended fine dry particles?",
+    "options": [
+      "advection fog",
+      "radiation fog",
+      "upslope fog",
+      "haze"
+    ],
+    "answer": 3,
+    "explanation": "haze reduces visibility mainly through suspended fine dry particles.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0061": {
+    "id": "IMD-MET-0061",
+    "topic": "Phase changes",
+    "q": "Which option changes ice directly to water vapour?",
+    "options": [
+      "melting",
+      "deposition",
+      "evaporation",
+      "sublimation"
+    ],
+    "answer": 3,
+    "explanation": "sublimation changes ice directly to water vapour.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0062": {
+    "id": "IMD-MET-0062",
+    "topic": "Phase changes",
+    "q": "Which option forms ice directly from vapour?",
+    "options": [
+      "evaporation",
+      "melting",
+      "freezing",
+      "deposition"
+    ],
+    "answer": 3,
+    "explanation": "deposition forms ice directly from vapour.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0063": {
+    "id": "IMD-MET-0063",
+    "topic": "Phase changes",
+    "q": "Which option forms liquid droplets from water vapour?",
+    "options": [
+      "sublimation",
+      "evaporation",
+      "freezing",
+      "condensation"
+    ],
+    "answer": 3,
+    "explanation": "condensation forms liquid droplets from water vapour.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0064": {
+    "id": "IMD-MET-0064",
+    "topic": "Phase changes",
+    "q": "Which option cools a liquid surface as molecules escape?",
+    "options": [
+      "deposition",
+      "evaporation",
+      "condensation",
+      "sublimation"
+    ],
+    "answer": 1,
+    "explanation": "evaporation cools a liquid surface as molecules escape.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0065": {
+    "id": "IMD-MET-0065",
+    "topic": "Phase changes",
+    "q": "Which option releases latent heat as liquid water becomes solid?",
+    "options": [
+      "deposition",
+      "sublimation",
+      "freezing",
+      "melting"
+    ],
+    "answer": 2,
+    "explanation": "freezing releases latent heat as liquid water becomes solid.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0066": {
+    "id": "IMD-MET-0066",
+    "topic": "Phase changes",
+    "q": "Which option absorbs latent heat as ice turns to water?",
+    "options": [
+      "condensation",
+      "sublimation",
+      "evaporation",
+      "melting"
+    ],
+    "answer": 3,
+    "explanation": "melting absorbs latent heat as ice turns to water.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0067": {
+    "id": "IMD-MET-0067",
+    "topic": "Severe weather",
+    "q": "Which option describes exceptional heat assessed against applicable regional temperature criteria?",
+    "options": [
+      "cold wave",
+      "gust front",
+      "hail",
+      "heatwave"
+    ],
+    "answer": 3,
+    "explanation": "heatwave describes exceptional heat assessed against applicable regional temperature criteria.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0068": {
+    "id": "IMD-MET-0068",
+    "topic": "Severe weather",
+    "q": "Which option refers to unusually low temperatures assessed against applicable minimum temperature criteria?",
+    "options": [
+      "heatwave",
+      "cold wave",
+      "downburst",
+      "hail"
+    ],
+    "answer": 1,
+    "explanation": "cold wave refers to unusually low temperatures assessed against applicable minimum temperature criteria.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0069": {
+    "id": "IMD-MET-0069",
+    "topic": "Severe weather",
+    "q": "Which option is a concentrated thunderstorm downdraft spreading outward at the surface?",
+    "options": [
+      "hail",
+      "gust front",
+      "lightning",
+      "downburst"
+    ],
+    "answer": 3,
+    "explanation": "downburst is a concentrated thunderstorm downdraft spreading outward at the surface.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0070": {
+    "id": "IMD-MET-0070",
+    "topic": "Severe weather",
+    "q": "Which option is the leading edge of cool thunderstorm outflow?",
+    "options": [
+      "lightning",
+      "cold wave",
+      "hail",
+      "gust front"
+    ],
+    "answer": 3,
+    "explanation": "gust front is the leading edge of cool thunderstorm outflow.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0071": {
+    "id": "IMD-MET-0071",
+    "topic": "Severe weather",
+    "q": "Which option grows through accretion of supercooled droplets in strong convective clouds?",
+    "options": [
+      "gust front",
+      "hail",
+      "cold wave",
+      "downburst"
+    ],
+    "answer": 1,
+    "explanation": "hail grows through accretion of supercooled droplets in strong convective clouds.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0072": {
+    "id": "IMD-MET-0072",
+    "topic": "Severe weather",
+    "q": "Which option is the rapid electrical discharge caused by atmospheric charge separation?",
+    "options": [
+      "cold wave",
+      "downburst",
+      "lightning",
+      "gust front"
+    ],
+    "answer": 2,
+    "explanation": "lightning is the rapid electrical discharge caused by atmospheric charge separation.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0073": {
+    "id": "IMD-MET-0073",
+    "topic": "Climate variability",
+    "q": "Which option is the warm phase of ENSO in the central and eastern equatorial Pacific?",
+    "options": [
+      "positive Indian Ocean Dipole",
+      "El Niño",
+      "Southern Oscillation",
+      "climate change"
+    ],
+    "answer": 1,
+    "explanation": "El Niño is the warm phase of ENSO in the central and eastern equatorial Pacific.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0074": {
+    "id": "IMD-MET-0074",
+    "topic": "Climate variability",
+    "q": "Which option features unusually cool equatorial waters in the central and eastern Pacific and often stronger trade winds?",
+    "options": [
+      "La Niña",
+      "positive Indian Ocean Dipole",
+      "climate change",
+      "El Niño"
+    ],
+    "answer": 0,
+    "explanation": "La Niña features unusually cool equatorial waters in the central and eastern Pacific and often stronger trade winds.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0075": {
+    "id": "IMD-MET-0075",
+    "topic": "Climate variability",
+    "q": "Which option is the atmospheric pressure seesaw coupled to equatorial Pacific ocean anomalies?",
+    "options": [
+      "positive Indian Ocean Dipole",
+      "Southern Oscillation",
+      "El Niño",
+      "climate change"
+    ],
+    "answer": 1,
+    "explanation": "Southern Oscillation is the atmospheric pressure seesaw coupled to equatorial Pacific ocean anomalies.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0076": {
+    "id": "IMD-MET-0076",
+    "topic": "Climate variability",
+    "q": "Which option has a relatively warmer western tropical Indian Ocean than its southeast relative to normal?",
+    "options": [
+      "El Niño",
+      "climate change",
+      "positive Indian Ocean Dipole",
+      "La Niña"
+    ],
+    "answer": 2,
+    "explanation": "positive Indian Ocean Dipole has a relatively warmer western tropical Indian Ocean than its southeast relative to normal.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0077": {
+    "id": "IMD-MET-0077",
+    "topic": "Climate variability",
+    "q": "Which option is an eastward propagating envelope of tropical convection on intraseasonal timescales?",
+    "options": [
+      "La Niña",
+      "El Niño",
+      "Southern Oscillation",
+      "Madden–Julian Oscillation"
+    ],
+    "answer": 3,
+    "explanation": "Madden–Julian Oscillation is an eastward propagating envelope of tropical convection on intraseasonal timescales.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0078": {
+    "id": "IMD-MET-0078",
+    "topic": "Climate variability",
+    "q": "Which option denotes persistent changes in climate statistics over decades or longer?",
+    "options": [
+      "Madden–Julian Oscillation",
+      "La Niña",
+      "positive Indian Ocean Dipole",
+      "climate change"
+    ],
+    "answer": 3,
+    "explanation": "climate change denotes persistent changes in climate statistics over decades or longer.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0079": {
+    "id": "IMD-MET-0079",
+    "topic": "Forecast models",
+    "q": "Which option combines observations and an earlier model forecast to estimate initial atmospheric conditions?",
+    "options": [
+      "data assimilation",
+      "hindcast",
+      "numerical weather prediction",
+      "statistical post-processing"
+    ],
+    "answer": 0,
+    "explanation": "data assimilation combines observations and an earlier model forecast to estimate initial atmospheric conditions.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0080": {
+    "id": "IMD-MET-0080",
+    "topic": "Forecast models",
+    "q": "Which option integrates discretised physical equations forward in time from an initial state?",
+    "options": [
+      "statistical post-processing",
+      "ensemble prediction",
+      "parameterisation",
+      "numerical weather prediction"
+    ],
+    "answer": 3,
+    "explanation": "numerical weather prediction integrates discretised physical equations forward in time from an initial state.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0081": {
+    "id": "IMD-MET-0081",
+    "topic": "Forecast models",
+    "q": "Which option compares multiple plausible forecasts to sample uncertainty?",
+    "options": [
+      "data assimilation",
+      "ensemble prediction",
+      "hindcast",
+      "numerical weather prediction"
+    ],
+    "answer": 1,
+    "explanation": "ensemble prediction compares multiple plausible forecasts to sample uncertainty.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0082": {
+    "id": "IMD-MET-0082",
+    "topic": "Forecast models",
+    "q": "Which option represents the effects of processes too small for the model grid?",
+    "options": [
+      "parameterisation",
+      "data assimilation",
+      "domain decomposition",
+      "ensemble prediction"
+    ],
+    "answer": 0,
+    "explanation": "parameterisation represents the effects of processes too small for the model grid.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0083": {
+    "id": "IMD-MET-0083",
+    "topic": "Forecast models",
+    "q": "Which option learns an adjustment from historical pairs of forecasts and observations?",
+    "options": [
+      "domain decomposition",
+      "statistical post-processing",
+      "ensemble prediction",
+      "numerical weather prediction"
+    ],
+    "answer": 1,
+    "explanation": "statistical post-processing learns an adjustment from historical pairs of forecasts and observations.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0084": {
+    "id": "IMD-MET-0084",
+    "topic": "Forecast models",
+    "q": "Which option divides a model grid among processors on a supercomputer?",
+    "options": [
+      "domain decomposition",
+      "ensemble prediction",
+      "numerical weather prediction",
+      "parameterisation"
+    ],
+    "answer": 0,
+    "explanation": "domain decomposition divides a model grid among processors on a supercomputer.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0085": {
+    "id": "IMD-MET-0085",
+    "topic": "Forecast models",
+    "q": "Which option runs a forecast system for a past event to assess performance?",
+    "options": [
+      "data assimilation",
+      "parameterisation",
+      "hindcast",
+      "statistical post-processing"
+    ],
+    "answer": 2,
+    "explanation": "hindcast runs a forecast system for a past event to assess performance.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0086": {
+    "id": "IMD-MET-0086",
+    "topic": "Remote sensing",
+    "q": "Which option estimates cloud-top brightness temperature by night as well as day?",
+    "options": [
+      "thermal infrared image",
+      "visible image",
+      "water vapour channel",
+      "passive microwave sensing"
+    ],
+    "answer": 0,
+    "explanation": "thermal infrared image estimates cloud-top brightness temperature by night as well as day.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0087": {
+    "id": "IMD-MET-0087",
+    "topic": "Remote sensing",
+    "q": "Which option mainly uses reflected sunlight to map clouds by day?",
+    "options": [
+      "visible image",
+      "polar orbit",
+      "water vapour channel",
+      "geostationary orbit"
+    ],
+    "answer": 0,
+    "explanation": "visible image mainly uses reflected sunlight to map clouds by day.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0088": {
+    "id": "IMD-MET-0088",
+    "topic": "Remote sensing",
+    "q": "Which option uses a spectral absorption band of moisture to depict upper-level humidity patterns?",
+    "options": [
+      "water vapour channel",
+      "geostationary orbit",
+      "polar orbit",
+      "passive microwave sensing"
+    ],
+    "answer": 0,
+    "explanation": "water vapour channel uses a spectral absorption band of moisture to depict upper-level humidity patterns.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0089": {
+    "id": "IMD-MET-0089",
+    "topic": "Remote sensing",
+    "q": "Which option keeps a satellite above nearly the same equatorial longitude?",
+    "options": [
+      "water vapour channel",
+      "passive microwave sensing",
+      "thermal infrared image",
+      "geostationary orbit"
+    ],
+    "answer": 3,
+    "explanation": "geostationary orbit keeps a satellite above nearly the same equatorial longitude.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0090": {
+    "id": "IMD-MET-0090",
+    "topic": "Remote sensing",
+    "q": "Which option takes a satellite near both poles while Earth rotates beneath it?",
+    "options": [
+      "geostationary orbit",
+      "polar orbit",
+      "visible image",
+      "passive microwave sensing"
+    ],
+    "answer": 1,
+    "explanation": "polar orbit takes a satellite near both poles while Earth rotates beneath it.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0091": {
+    "id": "IMD-MET-0091",
+    "topic": "Remote sensing",
+    "q": "Which option detects naturally emitted microwave radiation without transmitting pulses?",
+    "options": [
+      "geostationary orbit",
+      "water vapour channel",
+      "polar orbit",
+      "passive microwave sensing"
+    ],
+    "answer": 3,
+    "explanation": "passive microwave sensing detects naturally emitted microwave radiation without transmitting pulses.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-MET-0092": {
+    "id": "IMD-MET-0092",
+    "topic": "Temperature lapse",
+    "q": "Air is 14 °C at the base. The environmental lapse rate is 5.5 K/km over 300 m. Find the summit temperature in °C.",
+    "options": [
+      "9.88",
+      "16.05",
+      "8.64",
+      "12.35"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the lapse rate times vertical distance in kilometres. Result: 12.35.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0093": {
+    "id": "IMD-MET-0093",
+    "topic": "Relative humidity",
+    "q": "At a fixed temperature saturation pressure is 40 hPa and actual vapour pressure is 14 hPa. Find relative humidity in percent.",
+    "options": [
+      "38",
+      "35",
+      "32",
+      "41"
+    ],
+    "answer": 1,
+    "explanation": "Divide actual vapour pressure by saturation pressure and multiply by 100. Result: 35.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0094": {
+    "id": "IMD-MET-0094",
+    "topic": "Rainfall",
+    "q": "A catchment of 14 km² receives 26 mm rain. If 30% runs off, find runoff in cubic metres.",
+    "options": [
+      "109200",
+      "89544",
+      "99372",
+      "138684"
+    ],
+    "answer": 0,
+    "explanation": "One millimetre over one square kilometre yields 1000 cubic metres before losses. Result: 109200.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0095": {
+    "id": "IMD-MET-0095",
+    "topic": "Heat balance",
+    "q": "A surface receives 280 W/m² of sunlight, reflects 26% and loses a net 55 W/m² in longwave radiation. Find net radiation into the surface in W/m².",
+    "options": [
+      "197.86",
+      "136.98",
+      "152.2",
+      "182.64"
+    ],
+    "answer": 2,
+    "explanation": "Subtract reflection and longwave loss from incoming solar flux. Result: 152.2.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0096": {
+    "id": "IMD-MET-0096",
+    "topic": "Cloud motion",
+    "q": "A storm moves 14 km east and 26 km north in 55 minutes. Find magnitude of mean velocity in km/h. Round to two decimal places.",
+    "options": [
+      "28.99",
+      "32.21",
+      "41.87",
+      "22.55"
+    ],
+    "answer": 1,
+    "explanation": "Use straight-line displacement divided by time in hours. Result: 32.21.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0097": {
+    "id": "IMD-MET-0097",
+    "topic": "Ensemble prediction",
+    "q": "Of 40 equally weighted ensemble members, 14 forecast rain. Find the percentage forecasting dry conditions.",
+    "options": [
+      "70",
+      "65",
+      "80",
+      "75"
+    ],
+    "answer": 1,
+    "explanation": "Divide dry-member count by the total. This is an ensemble frequency. Result: 65.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0098": {
+    "id": "IMD-MET-0098",
+    "topic": "Atmospheric pressure",
+    "q": "Assume constant air density 1.1 kg/m³ and g = 10 m/s². Find the hydrostatic pressure drop in hPa over an ascent of 140 metres.",
+    "options": [
+      "16.94",
+      "15.4",
+      "12.32",
+      "13.86"
+    ],
+    "answer": 1,
+    "explanation": "Multiply density by g and height. Divide the result in pascals by 100. Result: 15.4.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0099": {
+    "id": "IMD-MET-0099",
+    "topic": "Radar sampling",
+    "q": "A square radar grid has 364 cells with rain. Each cell side is 1.5 km. Find the wet area in km².",
+    "options": [
+      "892",
+      "746",
+      "673",
+      "819"
+    ],
+    "answer": 3,
+    "explanation": "Multiply cell count by the square of resolution. Result: 819.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0100": {
+    "id": "IMD-MET-0100",
+    "topic": "Forecast verification",
+    "q": "A rain warning has 14 hits, 26 misses and 24 false alarms. Find the critical success index as a percentage. Round to two decimal places.",
+    "options": [
+      "17.5",
+      "21.88",
+      "26.26",
+      "24.07"
+    ],
+    "answer": 1,
+    "explanation": "Divide hits by hits plus misses plus false alarms. Result: 21.88.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0101": {
+    "id": "IMD-MET-0101",
+    "topic": "Climate normals",
+    "q": "A month received 140 mm rain against a normal of 260 mm. Find signed departure from normal in percent. Round to two decimal places.",
+    "options": [
+      "-59.99",
+      "-41.53",
+      "-46.15",
+      "-55.38"
+    ],
+    "answer": 2,
+    "explanation": "Use the difference from normal as a fraction of the normal, then scale by 100. Result: -46.15.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0102": {
+    "id": "IMD-MET-0102",
+    "topic": "Latent heat",
+    "q": "Cloud water forms at 14 g per second for 26 seconds. Take latent heat as 2.5 kJ/g. Find heat released in kJ.",
+    "options": [
+      "748",
+      "910",
+      "1153",
+      "829"
+    ],
+    "answer": 1,
+    "explanation": "Multiply total condensed mass by specific latent heat. Result: 910.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0103": {
+    "id": "IMD-MET-0103",
+    "topic": "Pressure tendency",
+    "q": "Pressure fell from 1014 hPa to 974 hPa in 11 hours at a constant rate. Find the fall per three hours in hPa. Round to two decimal places.",
+    "options": [
+      "7.64",
+      "14.18",
+      "10.91",
+      "9.82"
+    ],
+    "answer": 2,
+    "explanation": "Scale the positive magnitude of the fall by the ratio of time periods. Result: 10.91.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0104": {
+    "id": "IMD-MET-0104",
+    "topic": "Temperature lapse",
+    "q": "Air is 30 °C at the base. The environmental lapse rate is 2.5 K/km over 600 m. Find the summit temperature in °C.",
+    "options": [
+      "25.65",
+      "28.5",
+      "37.05",
+      "22.8"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the lapse rate times vertical distance in kilometres. Result: 28.5.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0105": {
+    "id": "IMD-MET-0105",
+    "topic": "Relative humidity",
+    "q": "At a fixed temperature saturation pressure is 42 hPa and actual vapour pressure is 30 hPa. Find relative humidity in percent. Round to two decimal places.",
+    "options": [
+      "50",
+      "57.14",
+      "71.43",
+      "85.72"
+    ],
+    "answer": 2,
+    "explanation": "Divide actual vapour pressure by saturation pressure and multiply by 100. Result: 71.43.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0106": {
+    "id": "IMD-MET-0106",
+    "topic": "Rainfall",
+    "q": "A catchment of 30 km² receives 12 mm rain. If 60% runs off, find runoff in cubic metres.",
+    "options": [
+      "216000",
+      "235440",
+      "157680",
+      "177120"
+    ],
+    "answer": 0,
+    "explanation": "One millimetre over one square kilometre yields 1000 cubic metres before losses. Result: 216000.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0107": {
+    "id": "IMD-MET-0107",
+    "topic": "Heat balance",
+    "q": "A surface receives 600 W/m² of sunlight, reflects 12% and loses a net 25 W/m² in longwave radiation. Find net radiation into the surface in W/m².",
+    "options": [
+      "593",
+      "503",
+      "638",
+      "548"
+    ],
+    "answer": 1,
+    "explanation": "Subtract reflection and longwave loss from incoming solar flux. Result: 503.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0108": {
+    "id": "IMD-MET-0108",
+    "topic": "Cloud motion",
+    "q": "A storm moves 30 km east and 12 km north in 25 minutes. Find magnitude of mean velocity in km/h. Round to two decimal places.",
+    "options": [
+      "62.04",
+      "77.55",
+      "100.81",
+      "54.28"
+    ],
+    "answer": 1,
+    "explanation": "Use straight-line displacement divided by time in hours. Result: 77.55.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0109": {
+    "id": "IMD-MET-0109",
+    "topic": "Ensemble prediction",
+    "q": "Of 42 equally weighted ensemble members, 30 forecast rain. Find the percentage forecasting dry conditions. Round to two decimal places.",
+    "options": [
+      "31.43",
+      "34.28",
+      "28.57",
+      "25.71"
+    ],
+    "answer": 2,
+    "explanation": "Divide dry-member count by the total. This is an ensemble frequency. Result: 28.57.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0110": {
+    "id": "IMD-MET-0110",
+    "topic": "Atmospheric pressure",
+    "q": "Assume constant air density 0.5 kg/m³ and g = 10 m/s². Find the hydrostatic pressure drop in hPa over an ascent of 300 metres.",
+    "options": [
+      "15",
+      "16",
+      "14",
+      "17"
+    ],
+    "answer": 0,
+    "explanation": "Multiply density by g and height. Divide the result in pascals by 100. Result: 15.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0111": {
+    "id": "IMD-MET-0111",
+    "topic": "Radar sampling",
+    "q": "A square radar grid has 360 cells with rain. Each cell side is 3.0 km. Find the wet area in km².",
+    "options": [
+      "4113",
+      "2367",
+      "3240",
+      "2658"
+    ],
+    "answer": 2,
+    "explanation": "Multiply cell count by the square of resolution. Result: 3240.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0112": {
+    "id": "IMD-MET-0112",
+    "topic": "Forecast verification",
+    "q": "A rain warning has 30 hits, 12 misses and 34 false alarms. Find the critical success index as a percentage. Round to two decimal places.",
+    "options": [
+      "27.63",
+      "47.36",
+      "39.47",
+      "51.31"
+    ],
+    "answer": 2,
+    "explanation": "Divide hits by hits plus misses plus false alarms. Result: 39.47.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0113": {
+    "id": "IMD-MET-0113",
+    "topic": "Climate normals",
+    "q": "A month received 300 mm rain against a normal of 120 mm. Find signed departure from normal in percent.",
+    "options": [
+      "150",
+      "111",
+      "176",
+      "137"
+    ],
+    "answer": 0,
+    "explanation": "Use the difference from normal as a fraction of the normal, then scale by 100. Result: 150.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0114": {
+    "id": "IMD-MET-0114",
+    "topic": "Latent heat",
+    "q": "Cloud water forms at 30 g per second for 12 seconds. Take latent heat as 2.5 kJ/g. Find heat released in kJ.",
+    "options": [
+      "657",
+      "900",
+      "1062",
+      "1143"
+    ],
+    "answer": 1,
+    "explanation": "Multiply total condensed mass by specific latent heat. Result: 900.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0115": {
+    "id": "IMD-MET-0115",
+    "topic": "Pressure tendency",
+    "q": "Pressure fell from 1030 hPa to 988 hPa in 5 hours at a constant rate. Find the fall per three hours in hPa.",
+    "options": [
+      "17.64",
+      "25.2",
+      "22.68",
+      "32.76"
+    ],
+    "answer": 1,
+    "explanation": "Scale the positive magnitude of the fall by the ratio of time periods. Result: 25.2.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0116": {
+    "id": "IMD-MET-0116",
+    "topic": "Temperature lapse",
+    "q": "Air is 38 °C at the base. The environmental lapse rate is 1.5 K/km over 400 m. Find the summit temperature in °C.",
+    "options": [
+      "41.14",
+      "26.18",
+      "33.66",
+      "37.4"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the lapse rate times vertical distance in kilometres. Result: 37.4.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0117": {
+    "id": "IMD-MET-0117",
+    "topic": "Relative humidity",
+    "q": "At a fixed temperature saturation pressure is 74 hPa and actual vapour pressure is 38 hPa. Find relative humidity in percent. Round to two decimal places.",
+    "options": [
+      "46.22",
+      "51.35",
+      "61.62",
+      "56.48"
+    ],
+    "answer": 1,
+    "explanation": "Divide actual vapour pressure by saturation pressure and multiply by 100. Result: 51.35.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0118": {
+    "id": "IMD-MET-0118",
+    "topic": "Rainfall",
+    "q": "A catchment of 38 km² receives 36 mm rain. If 40% runs off, find runoff in cubic metres.",
+    "options": [
+      "596448",
+      "694944",
+      "547200",
+      "497952"
+    ],
+    "answer": 2,
+    "explanation": "One millimetre over one square kilometre yields 1000 cubic metres before losses. Result: 547200.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0119": {
+    "id": "IMD-MET-0119",
+    "topic": "Heat balance",
+    "q": "A surface receives 760 W/m² of sunlight, reflects 36% and loses a net 15 W/m² in longwave radiation. Find net radiation into the surface in W/m². Round to two decimal places.",
+    "options": [
+      "471.4",
+      "377.12",
+      "329.98",
+      "424.26"
+    ],
+    "answer": 0,
+    "explanation": "Subtract reflection and longwave loss from incoming solar flux. Result: 471.4.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0120": {
+    "id": "IMD-MET-0120",
+    "topic": "Cloud motion",
+    "q": "A storm moves 38 km east and 36 km north in 15 minutes. Find magnitude of mean velocity in km/h. Round to two decimal places.",
+    "options": [
+      "230.32",
+      "251.26",
+      "209.38",
+      "188.44"
+    ],
+    "answer": 2,
+    "explanation": "Use straight-line displacement divided by time in hours. Result: 209.38.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0121": {
+    "id": "IMD-MET-0121",
+    "topic": "Ensemble prediction",
+    "q": "Of 74 equally weighted ensemble members, 38 forecast rain. Find the percentage forecasting dry conditions. Round to two decimal places.",
+    "options": [
+      "53.52",
+      "63.24",
+      "48.65",
+      "58.38"
+    ],
+    "answer": 2,
+    "explanation": "Divide dry-member count by the total. This is an ensemble frequency. Result: 48.65.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0122": {
+    "id": "IMD-MET-0122",
+    "topic": "Atmospheric pressure",
+    "q": "Assume constant air density 0.3 kg/m³ and g = 10 m/s². Find the hydrostatic pressure drop in hPa over an ascent of 380 metres.",
+    "options": [
+      "10.26",
+      "11.4",
+      "13.68",
+      "12.54"
+    ],
+    "answer": 1,
+    "explanation": "Multiply density by g and height. Divide the result in pascals by 100. Result: 11.4.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0123": {
+    "id": "IMD-MET-0123",
+    "topic": "Radar sampling",
+    "q": "A square radar grid has 1368 cells with rain. Each cell side is 2.0 km. Find the wet area in km².",
+    "options": [
+      "3996",
+      "6948",
+      "6456",
+      "5472"
+    ],
+    "answer": 3,
+    "explanation": "Multiply cell count by the square of resolution. Result: 5472.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0124": {
+    "id": "IMD-MET-0124",
+    "topic": "Forecast verification",
+    "q": "A rain warning has 38 hits, 36 misses and 5 false alarms. Find the critical success index as a percentage. Round to two decimal places.",
+    "options": [
+      "62.53",
+      "48.1",
+      "33.67",
+      "57.72"
+    ],
+    "answer": 1,
+    "explanation": "Divide hits by hits plus misses plus false alarms. Result: 48.1.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0125": {
+    "id": "IMD-MET-0125",
+    "topic": "Climate normals",
+    "q": "A month received 380 mm rain against a normal of 360 mm. Find signed departure from normal in percent. Round to two decimal places.",
+    "options": [
+      "3.89",
+      "5",
+      "5.56",
+      "7.23"
+    ],
+    "answer": 2,
+    "explanation": "Use the difference from normal as a fraction of the normal, then scale by 100. Result: 5.56.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0126": {
+    "id": "IMD-MET-0126",
+    "topic": "Latent heat",
+    "q": "Cloud water forms at 38 g per second for 36 seconds. Take latent heat as 2.5 kJ/g. Find heat released in kJ.",
+    "options": [
+      "3420",
+      "3113",
+      "4341",
+      "2806"
+    ],
+    "answer": 0,
+    "explanation": "Multiply total condensed mass by specific latent heat. Result: 3420.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0127": {
+    "id": "IMD-MET-0127",
+    "topic": "Pressure tendency",
+    "q": "Pressure fell from 1038 hPa to 964 hPa in 3 hours at a constant rate. Find the fall per three hours in hPa.",
+    "options": [
+      "92",
+      "74",
+      "62",
+      "68"
+    ],
+    "answer": 1,
+    "explanation": "Scale the positive magnitude of the fall by the ratio of time periods. Result: 74.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0128": {
+    "id": "IMD-MET-0128",
+    "topic": "Temperature lapse",
+    "q": "Air is 35 °C at the base. The environmental lapse rate is 6.5 K/km over 400 m. Find the summit temperature in °C.",
+    "options": [
+      "32.4",
+      "29.16",
+      "42.12",
+      "35.64"
+    ],
+    "answer": 0,
+    "explanation": "Subtract the lapse rate times vertical distance in kilometres. Result: 32.4.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0129": {
+    "id": "IMD-MET-0129",
+    "topic": "Relative humidity",
+    "q": "At a fixed temperature saturation pressure is 55 hPa and actual vapour pressure is 35 hPa. Find relative humidity in percent. Round to two decimal places.",
+    "options": [
+      "76.37",
+      "63.64",
+      "70",
+      "82.73"
+    ],
+    "answer": 1,
+    "explanation": "Divide actual vapour pressure by saturation pressure and multiply by 100. Result: 63.64.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0130": {
+    "id": "IMD-MET-0130",
+    "topic": "Rainfall",
+    "q": "A catchment of 35 km² receives 20 mm rain. If 40% runs off, find runoff in cubic metres.",
+    "options": [
+      "305200",
+      "229600",
+      "280000",
+      "204400"
+    ],
+    "answer": 2,
+    "explanation": "One millimetre over one square kilometre yields 1000 cubic metres before losses. Result: 280000.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0131": {
+    "id": "IMD-MET-0131",
+    "topic": "Heat balance",
+    "q": "A surface receives 700 W/m² of sunlight, reflects 20% and loses a net 65 W/m² in longwave radiation. Find net radiation into the surface in W/m².",
+    "options": [
+      "451",
+      "583",
+      "495",
+      "539"
+    ],
+    "answer": 2,
+    "explanation": "Subtract reflection and longwave loss from incoming solar flux. Result: 495.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0132": {
+    "id": "IMD-MET-0132",
+    "topic": "Cloud motion",
+    "q": "A storm moves 35 km east and 20 km north in 65 minutes. Find magnitude of mean velocity in km/h. Round to two decimal places.",
+    "options": [
+      "26.05",
+      "44.65",
+      "48.37",
+      "37.21"
+    ],
+    "answer": 3,
+    "explanation": "Use straight-line displacement divided by time in hours. Result: 37.21.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0133": {
+    "id": "IMD-MET-0133",
+    "topic": "Ensemble prediction",
+    "q": "Of 55 equally weighted ensemble members, 35 forecast rain. Find the percentage forecasting dry conditions. Round to two decimal places.",
+    "options": [
+      "32.72",
+      "47.27",
+      "36.36",
+      "25.45"
+    ],
+    "answer": 2,
+    "explanation": "Divide dry-member count by the total. This is an ensemble frequency. Result: 36.36.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0134": {
+    "id": "IMD-MET-0134",
+    "topic": "Atmospheric pressure",
+    "q": "Assume constant air density 1.3 kg/m³ and g = 10 m/s². Find the hydrostatic pressure drop in hPa over an ascent of 350 metres.",
+    "options": [
+      "36.4",
+      "45.5",
+      "54.6",
+      "50.05"
+    ],
+    "answer": 1,
+    "explanation": "Multiply density by g and height. Divide the result in pascals by 100. Result: 45.5.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0135": {
+    "id": "IMD-MET-0135",
+    "topic": "Radar sampling",
+    "q": "A square radar grid has 700 cells with rain. Each cell side is 2.0 km. Find the wet area in km².",
+    "options": [
+      "2044",
+      "2296",
+      "2800",
+      "3556"
+    ],
+    "answer": 2,
+    "explanation": "Multiply cell count by the square of resolution. Result: 2800.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0136": {
+    "id": "IMD-MET-0136",
+    "topic": "Forecast verification",
+    "q": "A rain warning has 35 hits, 20 misses and 19 false alarms. Find the critical success index as a percentage. Round to two decimal places.",
+    "options": [
+      "47.3",
+      "37.84",
+      "52.03",
+      "56.76"
+    ],
+    "answer": 0,
+    "explanation": "Divide hits by hits plus misses plus false alarms. Result: 47.3.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0137": {
+    "id": "IMD-MET-0137",
+    "topic": "Climate normals",
+    "q": "A month received 350 mm rain against a normal of 200 mm. Find signed departure from normal in percent.",
+    "options": [
+      "57",
+      "69",
+      "87",
+      "75"
+    ],
+    "answer": 3,
+    "explanation": "Use the difference from normal as a fraction of the normal, then scale by 100. Result: 75.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0138": {
+    "id": "IMD-MET-0138",
+    "topic": "Latent heat",
+    "q": "Cloud water forms at 35 g per second for 20 seconds. Take latent heat as 2.5 kJ/g. Find heat released in kJ.",
+    "options": [
+      "1593",
+      "2221",
+      "1436",
+      "1750"
+    ],
+    "answer": 3,
+    "explanation": "Multiply total condensed mass by specific latent heat. Result: 1750.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0139": {
+    "id": "IMD-MET-0139",
+    "topic": "Pressure tendency",
+    "q": "Pressure fell from 1035 hPa to 980 hPa in 13 hours at a constant rate. Find the fall per three hours in hPa. Round to two decimal places.",
+    "options": [
+      "10.15",
+      "8.88",
+      "12.69",
+      "13.96"
+    ],
+    "answer": 2,
+    "explanation": "Scale the positive magnitude of the fall by the ratio of time periods. Result: 12.69.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0140": {
+    "id": "IMD-MET-0140",
+    "topic": "Temperature lapse",
+    "q": "Air is 18 °C at the base. The environmental lapse rate is 6.5 K/km over 500 m. Find the summit temperature in °C.",
+    "options": [
+      "11.8",
+      "13.28",
+      "14.75",
+      "19.18"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the lapse rate times vertical distance in kilometres. Result: 14.75.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0141": {
+    "id": "IMD-MET-0141",
+    "topic": "Relative humidity",
+    "q": "At a fixed temperature saturation pressure is 62 hPa and actual vapour pressure is 18 hPa. Find relative humidity in percent. Round to two decimal places.",
+    "options": [
+      "31.93",
+      "23.22",
+      "29.03",
+      "20.32"
+    ],
+    "answer": 2,
+    "explanation": "Divide actual vapour pressure by saturation pressure and multiply by 100. Result: 29.03.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0142": {
+    "id": "IMD-MET-0142",
+    "topic": "Rainfall",
+    "q": "A catchment of 18 km² receives 44 mm rain. If 50% runs off, find runoff in cubic metres.",
+    "options": [
+      "431640",
+      "396000",
+      "360360",
+      "324720"
+    ],
+    "answer": 1,
+    "explanation": "One millimetre over one square kilometre yields 1000 cubic metres before losses. Result: 396000.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0143": {
+    "id": "IMD-MET-0143",
+    "topic": "Heat balance",
+    "q": "A surface receives 360 W/m² of sunlight, reflects 44% and loses a net 65 W/m² in longwave radiation. Find net radiation into the surface in W/m². Round to two decimal places.",
+    "options": [
+      "177.58",
+      "109.28",
+      "163.92",
+      "136.6"
+    ],
+    "answer": 3,
+    "explanation": "Subtract reflection and longwave loss from incoming solar flux. Result: 136.6.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0144": {
+    "id": "IMD-MET-0144",
+    "topic": "Cloud motion",
+    "q": "A storm moves 18 km east and 44 km north in 65 minutes. Find magnitude of mean velocity in km/h. Round to two decimal places.",
+    "options": [
+      "39.49",
+      "35.1",
+      "57.04",
+      "43.88"
+    ],
+    "answer": 3,
+    "explanation": "Use straight-line displacement divided by time in hours. Result: 43.88.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0145": {
+    "id": "IMD-MET-0145",
+    "topic": "Ensemble prediction",
+    "q": "Of 62 equally weighted ensemble members, 18 forecast rain. Find the percentage forecasting dry conditions. Round to two decimal places.",
+    "options": [
+      "49.68",
+      "85.16",
+      "70.97",
+      "63.87"
+    ],
+    "answer": 2,
+    "explanation": "Divide dry-member count by the total. This is an ensemble frequency. Result: 70.97.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0146": {
+    "id": "IMD-MET-0146",
+    "topic": "Atmospheric pressure",
+    "q": "Assume constant air density 1.3 kg/m³ and g = 10 m/s². Find the hydrostatic pressure drop in hPa over an ascent of 180 metres.",
+    "options": [
+      "25.74",
+      "23.4",
+      "28.08",
+      "18.72"
+    ],
+    "answer": 1,
+    "explanation": "Multiply density by g and height. Divide the result in pascals by 100. Result: 23.4.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0147": {
+    "id": "IMD-MET-0147",
+    "topic": "Radar sampling",
+    "q": "A square radar grid has 792 cells with rain. Each cell side is 2.5 km. Find the wet area in km².",
+    "options": [
+      "5840",
+      "4950",
+      "6285",
+      "4505"
+    ],
+    "answer": 1,
+    "explanation": "Multiply cell count by the square of resolution. Result: 4950.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0148": {
+    "id": "IMD-MET-0148",
+    "topic": "Forecast verification",
+    "q": "A rain warning has 18 hits, 44 misses and 31 false alarms. Find the critical success index as a percentage. Round to two decimal places.",
+    "options": [
+      "13.55",
+      "19.35",
+      "17.42",
+      "23.22"
+    ],
+    "answer": 1,
+    "explanation": "Divide hits by hits plus misses plus false alarms. Result: 19.35.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0149": {
+    "id": "IMD-MET-0149",
+    "topic": "Climate normals",
+    "q": "A month received 180 mm rain against a normal of 440 mm. Find signed departure from normal in percent. Round to two decimal places.",
+    "options": [
+      "-59.09",
+      "-47.27",
+      "-70.91",
+      "-41.36"
+    ],
+    "answer": 0,
+    "explanation": "Use the difference from normal as a fraction of the normal, then scale by 100. Result: -59.09.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0150": {
+    "id": "IMD-MET-0150",
+    "topic": "Latent heat",
+    "q": "Cloud water forms at 18 g per second for 44 seconds. Take latent heat as 2.5 kJ/g. Find heat released in kJ.",
+    "options": [
+      "1980",
+      "1624",
+      "2514",
+      "1446"
+    ],
+    "answer": 0,
+    "explanation": "Multiply total condensed mass by specific latent heat. Result: 1980.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0151": {
+    "id": "IMD-MET-0151",
+    "topic": "Pressure tendency",
+    "q": "Pressure fell from 1018 hPa to 956 hPa in 13 hours at a constant rate. Find the fall per three hours in hPa. Round to two decimal places.",
+    "options": [
+      "11.45",
+      "14.31",
+      "15.74",
+      "18.6"
+    ],
+    "answer": 1,
+    "explanation": "Scale the positive magnitude of the fall by the ratio of time periods. Result: 14.31.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0152": {
+    "id": "IMD-MET-0152",
+    "topic": "Temperature lapse",
+    "q": "Air is 4 °C at the base. The environmental lapse rate is 3.5 K/km over 700 m. Find the summit temperature in °C. Round to two decimal places.",
+    "options": [
+      "1.71",
+      "2.02",
+      "1.08",
+      "1.55"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the lapse rate times vertical distance in kilometres. Result: 1.55.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0153": {
+    "id": "IMD-MET-0153",
+    "topic": "Relative humidity",
+    "q": "At a fixed temperature saturation pressure is 28 hPa and actual vapour pressure is 4 hPa. Find relative humidity in percent. Round to two decimal places.",
+    "options": [
+      "15.72",
+      "18.58",
+      "14.29",
+      "10"
+    ],
+    "answer": 2,
+    "explanation": "Divide actual vapour pressure by saturation pressure and multiply by 100. Result: 14.29.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0154": {
+    "id": "IMD-MET-0154",
+    "topic": "Rainfall",
+    "q": "A catchment of 4 km² receives 24 mm rain. If 70% runs off, find runoff in cubic metres.",
+    "options": [
+      "49056",
+      "85344",
+      "67200",
+      "73248"
+    ],
+    "answer": 2,
+    "explanation": "One millimetre over one square kilometre yields 1000 cubic metres before losses. Result: 67200.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0155": {
+    "id": "IMD-MET-0155",
+    "topic": "Heat balance",
+    "q": "A surface receives 80 W/m² of sunlight, reflects 24% and loses a net 35 W/m² in longwave radiation. Find net radiation into the surface in W/m². Round to two decimal places.",
+    "options": [
+      "18.06",
+      "23.22",
+      "25.8",
+      "33.54"
+    ],
+    "answer": 2,
+    "explanation": "Subtract reflection and longwave loss from incoming solar flux. Result: 25.8.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0156": {
+    "id": "IMD-MET-0156",
+    "topic": "Cloud motion",
+    "q": "A storm moves 4 km east and 24 km north in 35 minutes. Find magnitude of mean velocity in km/h. Round to two decimal places.",
+    "options": [
+      "45.88",
+      "41.71",
+      "54.22",
+      "50.05"
+    ],
+    "answer": 1,
+    "explanation": "Use straight-line displacement divided by time in hours. Result: 41.71.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0157": {
+    "id": "IMD-MET-0157",
+    "topic": "Ensemble prediction",
+    "q": "Of 28 equally weighted ensemble members, 4 forecast rain. Find the percentage forecasting dry conditions. Round to two decimal places.",
+    "options": [
+      "111.42",
+      "68.57",
+      "85.71",
+      "60"
+    ],
+    "answer": 2,
+    "explanation": "Divide dry-member count by the total. This is an ensemble frequency. Result: 85.71.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0158": {
+    "id": "IMD-MET-0158",
+    "topic": "Atmospheric pressure",
+    "q": "Assume constant air density 0.7 kg/m³ and g = 10 m/s². Find the hydrostatic pressure drop in hPa over an ascent of 40 metres.",
+    "options": [
+      "2.8",
+      "2.52",
+      "3.64",
+      "3.08"
+    ],
+    "answer": 0,
+    "explanation": "Multiply density by g and height. Divide the result in pascals by 100. Result: 2.8.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0159": {
+    "id": "IMD-MET-0159",
+    "topic": "Radar sampling",
+    "q": "A square radar grid has 96 cells with rain. Each cell side is 3.5 km. Find the wet area in km².",
+    "options": [
+      "1071",
+      "1386",
+      "861",
+      "1176"
+    ],
+    "answer": 3,
+    "explanation": "Multiply cell count by the square of resolution. Result: 1176.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0160": {
+    "id": "IMD-MET-0160",
+    "topic": "Forecast verification",
+    "q": "A rain warning has 4 hits, 24 misses and 31 false alarms. Find the critical success index as a percentage. Round to two decimal places.",
+    "options": [
+      "6.78",
+      "8.14",
+      "4.75",
+      "8.81"
+    ],
+    "answer": 0,
+    "explanation": "Divide hits by hits plus misses plus false alarms. Result: 6.78.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0161": {
+    "id": "IMD-MET-0161",
+    "topic": "Climate normals",
+    "q": "A month received 40 mm rain against a normal of 240 mm. Find signed departure from normal in percent. Round to two decimal places.",
+    "options": [
+      "-58.33",
+      "-83.33",
+      "-75",
+      "-100"
+    ],
+    "answer": 1,
+    "explanation": "Use the difference from normal as a fraction of the normal, then scale by 100. Result: -83.33.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0162": {
+    "id": "IMD-MET-0162",
+    "topic": "Latent heat",
+    "q": "Cloud water forms at 4 g per second for 24 seconds. Take latent heat as 2.5 kJ/g. Find heat released in kJ.",
+    "options": [
+      "261",
+      "198",
+      "240",
+      "219"
+    ],
+    "answer": 2,
+    "explanation": "Multiply total condensed mass by specific latent heat. Result: 240.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0163": {
+    "id": "IMD-MET-0163",
+    "topic": "Pressure tendency",
+    "q": "Pressure fell from 1004 hPa to 976 hPa in 7 hours at a constant rate. Find the fall per three hours in hPa.",
+    "options": [
+      "15",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Scale the positive magnitude of the fall by the ratio of time periods. Result: 12.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0164": {
+    "id": "IMD-MET-0164",
+    "topic": "Temperature lapse",
+    "q": "Air is 20 °C at the base. The environmental lapse rate is 2.0 K/km over 600 m. Find the summit temperature in °C.",
+    "options": [
+      "20.68",
+      "18.8",
+      "15.04",
+      "22.56"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the lapse rate times vertical distance in kilometres. Result: 18.8.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0165": {
+    "id": "IMD-MET-0165",
+    "topic": "Relative humidity",
+    "q": "At a fixed temperature saturation pressure is 42 hPa and actual vapour pressure is 20 hPa. Find relative humidity in percent. Round to two decimal places.",
+    "options": [
+      "52.38",
+      "42.86",
+      "61.91",
+      "47.62"
+    ],
+    "answer": 3,
+    "explanation": "Divide actual vapour pressure by saturation pressure and multiply by 100. Result: 47.62.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0166": {
+    "id": "IMD-MET-0166",
+    "topic": "Rainfall",
+    "q": "A catchment of 20 km² receives 22 mm rain. If 60% runs off, find runoff in cubic metres.",
+    "options": [
+      "335280",
+      "264000",
+      "311520",
+      "287760"
+    ],
+    "answer": 1,
+    "explanation": "One millimetre over one square kilometre yields 1000 cubic metres before losses. Result: 264000.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0167": {
+    "id": "IMD-MET-0167",
+    "topic": "Heat balance",
+    "q": "A surface receives 400 W/m² of sunlight, reflects 22% and loses a net 20 W/m² in longwave radiation. Find net radiation into the surface in W/m².",
+    "options": [
+      "240",
+      "214",
+      "344",
+      "292"
+    ],
+    "answer": 3,
+    "explanation": "Subtract reflection and longwave loss from incoming solar flux. Result: 292.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0168": {
+    "id": "IMD-MET-0168",
+    "topic": "Cloud motion",
+    "q": "A storm moves 20 km east and 22 km north in 20 minutes. Find magnitude of mean velocity in km/h. Round to two decimal places.",
+    "options": [
+      "89.2",
+      "71.36",
+      "107.04",
+      "80.28"
+    ],
+    "answer": 0,
+    "explanation": "Use straight-line displacement divided by time in hours. Result: 89.2.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0169": {
+    "id": "IMD-MET-0169",
+    "topic": "Ensemble prediction",
+    "q": "Of 42 equally weighted ensemble members, 20 forecast rain. Find the percentage forecasting dry conditions. Round to two decimal places.",
+    "options": [
+      "57.62",
+      "47.14",
+      "62.86",
+      "52.38"
+    ],
+    "answer": 3,
+    "explanation": "Divide dry-member count by the total. This is an ensemble frequency. Result: 52.38.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0170": {
+    "id": "IMD-MET-0170",
+    "topic": "Atmospheric pressure",
+    "q": "Assume constant air density 0.4 kg/m³ and g = 10 m/s². Find the hydrostatic pressure drop in hPa over an ascent of 200 metres.",
+    "options": [
+      "5",
+      "7",
+      "9",
+      "8"
+    ],
+    "answer": 3,
+    "explanation": "Multiply density by g and height. Divide the result in pascals by 100. Result: 8.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0171": {
+    "id": "IMD-MET-0171",
+    "topic": "Radar sampling",
+    "q": "A square radar grid has 440 cells with rain. Each cell side is 3.0 km. Find the wet area in km².",
+    "options": [
+      "3960",
+      "4316",
+      "5028",
+      "3604"
+    ],
+    "answer": 0,
+    "explanation": "Multiply cell count by the square of resolution. Result: 3960.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0172": {
+    "id": "IMD-MET-0172",
+    "topic": "Forecast verification",
+    "q": "A rain warning has 20 hits, 22 misses and 16 false alarms. Find the critical success index as a percentage. Round to two decimal places.",
+    "options": [
+      "24.14",
+      "41.38",
+      "34.48",
+      "37.93"
+    ],
+    "answer": 2,
+    "explanation": "Divide hits by hits plus misses plus false alarms. Result: 34.48.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0173": {
+    "id": "IMD-MET-0173",
+    "topic": "Climate normals",
+    "q": "A month received 200 mm rain against a normal of 220 mm. Find signed departure from normal in percent. Round to two decimal places.",
+    "options": [
+      "-7.27",
+      "-11.82",
+      "-8.18",
+      "-9.09"
+    ],
+    "answer": 3,
+    "explanation": "Use the difference from normal as a fraction of the normal, then scale by 100. Result: -9.09.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0174": {
+    "id": "IMD-MET-0174",
+    "topic": "Latent heat",
+    "q": "Cloud water forms at 20 g per second for 22 seconds. Take latent heat as 2.5 kJ/g. Find heat released in kJ.",
+    "options": [
+      "1397",
+      "902",
+      "1199",
+      "1100"
+    ],
+    "answer": 3,
+    "explanation": "Multiply total condensed mass by specific latent heat. Result: 1100.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0175": {
+    "id": "IMD-MET-0175",
+    "topic": "Pressure tendency",
+    "q": "Pressure fell from 1020 hPa to 978 hPa in 4 hours at a constant rate. Find the fall per three hours in hPa.",
+    "options": [
+      "28.35",
+      "37.8",
+      "31.5",
+      "25.2"
+    ],
+    "answer": 2,
+    "explanation": "Scale the positive magnitude of the fall by the ratio of time periods. Result: 31.5.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0176": {
+    "id": "IMD-MET-0176",
+    "topic": "Temperature lapse",
+    "q": "Air is 32 °C at the base. The environmental lapse rate is 3.0 K/km over 700 m. Find the summit temperature in °C.",
+    "options": [
+      "35.88",
+      "29.9",
+      "20.93",
+      "32.89"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the lapse rate times vertical distance in kilometres. Result: 29.9.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0177": {
+    "id": "IMD-MET-0177",
+    "topic": "Relative humidity",
+    "q": "At a fixed temperature saturation pressure is 43 hPa and actual vapour pressure is 32 hPa. Find relative humidity in percent. Round to two decimal places.",
+    "options": [
+      "59.54",
+      "66.98",
+      "74.42",
+      "81.86"
+    ],
+    "answer": 2,
+    "explanation": "Divide actual vapour pressure by saturation pressure and multiply by 100. Result: 74.42.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0178": {
+    "id": "IMD-MET-0178",
+    "topic": "Rainfall",
+    "q": "A catchment of 32 km² receives 11 mm rain. If 70% runs off, find runoff in cubic metres.",
+    "options": [
+      "268576",
+      "179872",
+      "312928",
+      "246400"
+    ],
+    "answer": 3,
+    "explanation": "One millimetre over one square kilometre yields 1000 cubic metres before losses. Result: 246400.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0179": {
+    "id": "IMD-MET-0179",
+    "topic": "Heat balance",
+    "q": "A surface receives 640 W/m² of sunlight, reflects 11% and loses a net 30 W/m² in longwave radiation. Find net radiation into the surface in W/m².",
+    "options": [
+      "647.52",
+      "377.72",
+      "539.6",
+      "701.48"
+    ],
+    "answer": 2,
+    "explanation": "Subtract reflection and longwave loss from incoming solar flux. Result: 539.6.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0180": {
+    "id": "IMD-MET-0180",
+    "topic": "Cloud motion",
+    "q": "A storm moves 32 km east and 11 km north in 30 minutes. Find magnitude of mean velocity in km/h. Round to two decimal places.",
+    "options": [
+      "87.98",
+      "60.91",
+      "67.68",
+      "74.45"
+    ],
+    "answer": 2,
+    "explanation": "Use straight-line displacement divided by time in hours. Result: 67.68.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0181": {
+    "id": "IMD-MET-0181",
+    "topic": "Ensemble prediction",
+    "q": "Of 43 equally weighted ensemble members, 32 forecast rain. Find the percentage forecasting dry conditions. Round to two decimal places.",
+    "options": [
+      "23.02",
+      "20.46",
+      "25.58",
+      "33.25"
+    ],
+    "answer": 2,
+    "explanation": "Divide dry-member count by the total. This is an ensemble frequency. Result: 25.58.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0182": {
+    "id": "IMD-MET-0182",
+    "topic": "Atmospheric pressure",
+    "q": "Assume constant air density 0.6 kg/m³ and g = 10 m/s². Find the hydrostatic pressure drop in hPa over an ascent of 320 metres.",
+    "options": [
+      "19.2",
+      "24.96",
+      "23.04",
+      "13.44"
+    ],
+    "answer": 0,
+    "explanation": "Multiply density by g and height. Divide the result in pascals by 100. Result: 19.2.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0183": {
+    "id": "IMD-MET-0183",
+    "topic": "Radar sampling",
+    "q": "A square radar grid has 352 cells with rain. Each cell side is 3.5 km. Find the wet area in km².",
+    "options": [
+      "3148",
+      "3536",
+      "4312",
+      "3924"
+    ],
+    "answer": 2,
+    "explanation": "Multiply cell count by the square of resolution. Result: 4312.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0184": {
+    "id": "IMD-MET-0184",
+    "topic": "Forecast verification",
+    "q": "A rain warning has 32 hits, 11 misses and 24 false alarms. Find the critical success index as a percentage. Round to two decimal places.",
+    "options": [
+      "57.31",
+      "52.54",
+      "47.76",
+      "42.98"
+    ],
+    "answer": 2,
+    "explanation": "Divide hits by hits plus misses plus false alarms. Result: 47.76.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0185": {
+    "id": "IMD-MET-0185",
+    "topic": "Climate normals",
+    "q": "A month received 320 mm rain against a normal of 110 mm. Find signed departure from normal in percent. Round to two decimal places.",
+    "options": [
+      "229.09",
+      "133.64",
+      "190.91",
+      "171.82"
+    ],
+    "answer": 2,
+    "explanation": "Use the difference from normal as a fraction of the normal, then scale by 100. Result: 190.91.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0186": {
+    "id": "IMD-MET-0186",
+    "topic": "Latent heat",
+    "q": "Cloud water forms at 32 g per second for 11 seconds. Take latent heat as 2.5 kJ/g. Find heat released in kJ.",
+    "options": [
+      "1117",
+      "880",
+      "643",
+      "1038"
+    ],
+    "answer": 1,
+    "explanation": "Multiply total condensed mass by specific latent heat. Result: 880.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0187": {
+    "id": "IMD-MET-0187",
+    "topic": "Pressure tendency",
+    "q": "Pressure fell from 1032 hPa to 989 hPa in 6 hours at a constant rate. Find the fall per three hours in hPa.",
+    "options": [
+      "27.95",
+      "23.65",
+      "17.2",
+      "21.5"
+    ],
+    "answer": 3,
+    "explanation": "Scale the positive magnitude of the fall by the ratio of time periods. Result: 21.5.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0188": {
+    "id": "IMD-MET-0188",
+    "topic": "Temperature lapse",
+    "q": "Air is 27 °C at the base. The environmental lapse rate is 5.0 K/km over 200 m. Find the summit temperature in °C.",
+    "options": [
+      "26",
+      "24",
+      "32",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "Subtract the lapse rate times vertical distance in kilometres. Result: 26.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0189": {
+    "id": "IMD-MET-0189",
+    "topic": "Relative humidity",
+    "q": "At a fixed temperature saturation pressure is 35 hPa and actual vapour pressure is 27 hPa. Find relative humidity in percent. Round to two decimal places.",
+    "options": [
+      "77.14",
+      "92.57",
+      "84.85",
+      "54"
+    ],
+    "answer": 0,
+    "explanation": "Divide actual vapour pressure by saturation pressure and multiply by 100. Result: 77.14.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0190": {
+    "id": "IMD-MET-0190",
+    "topic": "Rainfall",
+    "q": "A catchment of 27 km² receives 8 mm rain. If 20% runs off, find runoff in cubic metres.",
+    "options": [
+      "54864",
+      "43200",
+      "39312",
+      "47088"
+    ],
+    "answer": 1,
+    "explanation": "One millimetre over one square kilometre yields 1000 cubic metres before losses. Result: 43200.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0191": {
+    "id": "IMD-MET-0191",
+    "topic": "Heat balance",
+    "q": "A surface receives 540 W/m² of sunlight, reflects 8% and loses a net 50 W/m² in longwave radiation. Find net radiation into the surface in W/m².",
+    "options": [
+      "580.84",
+      "536.16",
+      "312.76",
+      "446.8"
+    ],
+    "answer": 3,
+    "explanation": "Subtract reflection and longwave loss from incoming solar flux. Result: 446.8.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0192": {
+    "id": "IMD-MET-0192",
+    "topic": "Cloud motion",
+    "q": "A storm moves 27 km east and 8 km north in 50 minutes. Find magnitude of mean velocity in km/h. Round to two decimal places.",
+    "options": [
+      "33.79",
+      "23.65",
+      "43.93",
+      "27.03"
+    ],
+    "answer": 0,
+    "explanation": "Use straight-line displacement divided by time in hours. Result: 33.79.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0193": {
+    "id": "IMD-MET-0193",
+    "topic": "Ensemble prediction",
+    "q": "Of 35 equally weighted ensemble members, 27 forecast rain. Find the percentage forecasting dry conditions. Round to two decimal places.",
+    "options": [
+      "22.86",
+      "25.15",
+      "16",
+      "27.43"
+    ],
+    "answer": 0,
+    "explanation": "Divide dry-member count by the total. This is an ensemble frequency. Result: 22.86.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0194": {
+    "id": "IMD-MET-0194",
+    "topic": "Atmospheric pressure",
+    "q": "Assume constant air density 1.0 kg/m³ and g = 10 m/s². Find the hydrostatic pressure drop in hPa over an ascent of 270 metres.",
+    "options": [
+      "23",
+      "27",
+      "31",
+      "21"
+    ],
+    "answer": 1,
+    "explanation": "Multiply density by g and height. Divide the result in pascals by 100. Result: 27.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0195": {
+    "id": "IMD-MET-0195",
+    "topic": "Radar sampling",
+    "q": "A square radar grid has 216 cells with rain. Each cell side is 1.0 km. Find the wet area in km².",
+    "options": [
+      "216",
+      "197",
+      "273",
+      "159"
+    ],
+    "answer": 0,
+    "explanation": "Multiply cell count by the square of resolution. Result: 216.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0196": {
+    "id": "IMD-MET-0196",
+    "topic": "Forecast verification",
+    "q": "A rain warning has 27 hits, 8 misses and 4 false alarms. Find the critical success index as a percentage. Round to two decimal places.",
+    "options": [
+      "76.15",
+      "69.23",
+      "48.46",
+      "55.38"
+    ],
+    "answer": 1,
+    "explanation": "Divide hits by hits plus misses plus false alarms. Result: 69.23.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0197": {
+    "id": "IMD-MET-0197",
+    "topic": "Climate normals",
+    "q": "A month received 270 mm rain against a normal of 80 mm. Find signed departure from normal in percent.",
+    "options": [
+      "190",
+      "237.5",
+      "166.25",
+      "285"
+    ],
+    "answer": 1,
+    "explanation": "Use the difference from normal as a fraction of the normal, then scale by 100. Result: 237.5.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0198": {
+    "id": "IMD-MET-0198",
+    "topic": "Latent heat",
+    "q": "Cloud water forms at 27 g per second for 8 seconds. Take latent heat as 2.5 kJ/g. Find heat released in kJ.",
+    "options": [
+      "684",
+      "588",
+      "492",
+      "540"
+    ],
+    "answer": 3,
+    "explanation": "Multiply total condensed mass by specific latent heat. Result: 540.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0199": {
+    "id": "IMD-MET-0199",
+    "topic": "Pressure tendency",
+    "q": "Pressure fell from 1027 hPa to 992 hPa in 10 hours at a constant rate. Find the fall per three hours in hPa.",
+    "options": [
+      "10.5",
+      "8.4",
+      "7.35",
+      "11.55"
+    ],
+    "answer": 0,
+    "explanation": "Scale the positive magnitude of the fall by the ratio of time periods. Result: 10.5.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-MET-0200": {
+    "id": "IMD-MET-0200",
+    "topic": "Temperature lapse",
+    "q": "Air is 3 °C at the base. The environmental lapse rate is 2.0 K/km over 900 m. Find the summit temperature in °C.",
+    "options": [
+      "1.32",
+      "0.96",
+      "1.2",
+      "1.08"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the lapse rate times vertical distance in kilometres. Result: 1.2.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  }
+}

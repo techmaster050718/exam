@@ -1,0 +1,1749 @@
+{
+  "id": "ssc-cpo-paper-i-05",
+  "title": "SSC CPO Paper-I Mock 05 — Standard",
+  "paperType": "Paper-I",
+  "difficultyLevel": "Standard",
+  "sscCpo": true,
+  "patternStatus": "PENDING_OFFICIAL_2027_NOTIFICATION",
+  "sections": [
+    {
+      "name": "General Intelligence & Reasoning",
+      "durationMin": 15,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-126",
+          "options": [
+            "45",
+            "75",
+            "50",
+            "85"
+          ],
+          "answer": 0,
+          "topic": "Clock",
+          "difficulty": "Moderate",
+          "explanation": "At 7:30, the hour hand is at 225° and the minute hand at 180°. Take the smaller angle.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — A clock shows 7:30. What is the approximate angle between its hands? [CPO-MOCK-Q-001]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-127",
+          "options": [
+            "Ravi is honest",
+            "Some officers are disciplined",
+            "No officer is disciplined",
+            "Some disciplined persons are not officers"
+          ],
+          "answer": 0,
+          "topic": "Syllogism",
+          "difficulty": "Moderate",
+          "explanation": "Ravi is an officer and every officer is honest.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Statements: All officers are honest. Ravi is an officer. Which conclusion is valid? [CPO-MOCK-Q-002]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-128",
+          "options": [
+            "5 ranks above A",
+            "At the same rank",
+            "Below A",
+            "Cannot be determined"
+          ],
+          "answer": 0,
+          "topic": "Seating & Ranking",
+          "difficulty": "Moderate",
+          "explanation": "A is 3 + 4 − 2 = 5 ranks below D.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — A is 2 ranks above B. B is 4 ranks below C. C is 3 ranks below D. What is D relative to A? [CPO-MOCK-Q-003]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-129",
+          "options": [
+            "Figure A",
+            "Figure B",
+            "Figure C",
+            "Figure D"
+          ],
+          "answer": 0,
+          "topic": "Visual Series",
+          "difficulty": "Moderate",
+          "explanation": "The visual pattern alternates size and position according to the sequence.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "img": "images/ssc-cpo/visual-009.svg",
+          "imgAlt": "Four-part visual reasoning sequence SVG",
+          "q": "PAPER-I-05 — Which figure can complete the visual pattern? [CPO-MOCK-Q-004]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-130",
+          "options": [
+            "17",
+            "18",
+            "16",
+            "19"
+          ],
+          "answer": 0,
+          "topic": "Missing Numbers",
+          "difficulty": "Moderate",
+          "explanation": "Odd positions increase by 9. Even positions increase by 6, so subtract 6 from the fourth term.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Missing number: 3, ?, 12, 23, 21, 29. Which number should replace the first missing value? [CPO-MOCK-Q-005]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-131",
+          "options": [
+            "32",
+            "33",
+            "22",
+            "29"
+          ],
+          "answer": 0,
+          "topic": "Number Series",
+          "difficulty": "Moderate",
+          "explanation": "The common difference is 5; the next term is 32.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Find the next number: 7, 12, 17, 22, 27, ? [CPO-MOCK-Q-006]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-132",
+          "options": [
+            "33",
+            "34",
+            "23",
+            "30"
+          ],
+          "answer": 0,
+          "topic": "Number Series",
+          "difficulty": "Moderate",
+          "explanation": "The common difference is 5; the next term is 33.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Find the next number: 8, 13, 18, 23, 28, ? [CPO-MOCK-Q-007]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-133",
+          "options": [
+            "P",
+            "O",
+            "Q",
+            "L"
+          ],
+          "answer": 0,
+          "topic": "Coding-Decoding",
+          "difficulty": "Moderate",
+          "explanation": "The shift rule advances each letter by 3 position(s).",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — In a certain code, A is coded as D. Which code represents M? [CPO-MOCK-Q-008]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-134",
+          "options": [
+            "5 km east and 9 km north",
+            "North-East",
+            "South-West",
+            "West and North"
+          ],
+          "answer": 1,
+          "topic": "Direction & Distance",
+          "difficulty": "Moderate",
+          "explanation": "P is east of Q and Q is north of R, so P is north-east of R.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — P is 5 km east of Q. Q is 9 km north of R. What is the direction of P from R? [CPO-MOCK-Q-009]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-135",
+          "options": [
+            "16",
+            "17",
+            "4",
+            "18"
+          ],
+          "answer": 0,
+          "topic": "Ranking & Ordering",
+          "difficulty": "Moderate",
+          "explanation": "Total = top rank + bottom rank - 1.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — A person is ranked 10 from the top and 7 from the bottom in a class. How many students are in the class? [CPO-MOCK-Q-010]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-136",
+          "options": [
+            "75",
+            "45",
+            "60",
+            "90"
+          ],
+          "answer": 0,
+          "topic": "Clock",
+          "difficulty": "Moderate",
+          "explanation": "At 3:30, the hour hand is at 105° and the minute hand at 180°. Take the smaller angle.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — A clock shows 3:30. What is the approximate angle between its hands? [CPO-MOCK-Q-011]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-137",
+          "options": [
+            "Ravi is honest",
+            "Some officers are disciplined",
+            "No officer is disciplined",
+            "Some disciplined persons are not officers"
+          ],
+          "answer": 0,
+          "topic": "Syllogism",
+          "difficulty": "Moderate",
+          "explanation": "Ravi is an officer and every officer is honest.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Statements: All officers are honest. Ravi is an officer. Which conclusion is valid? [CPO-MOCK-Q-012]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-138",
+          "options": [
+            "8 ranks above A",
+            "At the same rank",
+            "Below A",
+            "Cannot be determined"
+          ],
+          "answer": 0,
+          "topic": "Seating & Ranking",
+          "difficulty": "Moderate",
+          "explanation": "A is 3 + 7 − 2 = 8 ranks below D.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — A is 2 ranks above B. B is 7 ranks below C. C is 3 ranks below D. What is D relative to A? [CPO-MOCK-Q-013]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-139",
+          "options": [
+            "Figure A",
+            "Figure B",
+            "Figure C",
+            "Figure D"
+          ],
+          "answer": 2,
+          "topic": "Visual Series",
+          "difficulty": "Moderate",
+          "explanation": "The visual pattern alternates size and position according to the sequence.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "img": "images/ssc-cpo/visual-019.svg",
+          "imgAlt": "Four-part visual reasoning sequence SVG",
+          "q": "PAPER-I-05 — Which figure can complete the visual pattern? [CPO-MOCK-Q-014]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-140",
+          "options": [
+            "15",
+            "16",
+            "14",
+            "17"
+          ],
+          "answer": 0,
+          "topic": "Missing Numbers",
+          "difficulty": "Moderate",
+          "explanation": "Odd positions increase by 9. Even positions increase by 6, so subtract 6 from the fourth term.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Missing number: 3, ?, 12, 21, 21, 27. Which number should replace the first missing value? [CPO-MOCK-Q-015]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-141",
+          "options": [
+            "33",
+            "34",
+            "21",
+            "29"
+          ],
+          "answer": 0,
+          "topic": "Number Series",
+          "difficulty": "Moderate",
+          "explanation": "The common difference is 6; the next term is 33.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Find the next number: 3, 9, 15, 21, 27, ? [CPO-MOCK-Q-016]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-142",
+          "options": [
+            "34",
+            "35",
+            "22",
+            "30"
+          ],
+          "answer": 0,
+          "topic": "Number Series",
+          "difficulty": "Moderate",
+          "explanation": "The common difference is 6; the next term is 34.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Find the next number: 4, 10, 16, 22, 28, ? [CPO-MOCK-Q-017]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-143",
+          "options": [
+            "F",
+            "E",
+            "G",
+            "B"
+          ],
+          "answer": 0,
+          "topic": "Coding-Decoding",
+          "difficulty": "Moderate",
+          "explanation": "The shift rule advances each letter by 3 position(s).",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — In a certain code, A is coded as D. Which code represents C? [CPO-MOCK-Q-018]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-144",
+          "options": [
+            "4 km east and 10 km north",
+            "North-East",
+            "South-West",
+            "West and North"
+          ],
+          "answer": 1,
+          "topic": "Direction & Distance",
+          "difficulty": "Moderate",
+          "explanation": "P is east of Q and Q is north of R, so P is north-east of R.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — P is 4 km east of Q. Q is 10 km north of R. What is the direction of P from R? [CPO-MOCK-Q-019]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-145",
+          "options": [
+            "12",
+            "13",
+            "4",
+            "14"
+          ],
+          "answer": 0,
+          "topic": "Ranking & Ordering",
+          "difficulty": "Moderate",
+          "explanation": "Total = top rank + bottom rank - 1.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — A person is ranked 8 from the top and 5 from the bottom in a class. How many students are in the class? [CPO-MOCK-Q-020]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-146",
+          "options": [
+            "155",
+            "15",
+            "70",
+            "80"
+          ],
+          "answer": 1,
+          "topic": "Clock",
+          "difficulty": "Moderate",
+          "explanation": "At 6:30, the hour hand is at 195° and the minute hand at 180°. Take the smaller angle.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — A clock shows 6:30. What is the approximate angle between its hands? [CPO-MOCK-Q-021]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-147",
+          "options": [
+            "Ravi is honest",
+            "Some officers are disciplined",
+            "No officer is disciplined",
+            "Some disciplined persons are not officers"
+          ],
+          "answer": 0,
+          "topic": "Syllogism",
+          "difficulty": "Moderate",
+          "explanation": "Ravi is an officer and every officer is honest.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Statements: All officers are honest. Ravi is an officer. Which conclusion is valid? [CPO-MOCK-Q-022]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-148",
+          "options": [
+            "4 ranks above A",
+            "At the same rank",
+            "Below A",
+            "Cannot be determined"
+          ],
+          "answer": 0,
+          "topic": "Seating & Ranking",
+          "difficulty": "Moderate",
+          "explanation": "A is 3 + 3 − 2 = 4 ranks below D.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — A is 2 ranks above B. B is 3 ranks below C. C is 3 ranks below D. What is D relative to A? [CPO-MOCK-Q-023]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-149",
+          "options": [
+            "Figure A",
+            "Figure B",
+            "Figure C",
+            "Figure D"
+          ],
+          "answer": 0,
+          "topic": "Visual Series",
+          "difficulty": "Moderate",
+          "explanation": "The visual pattern alternates size and position according to the sequence.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "img": "images/ssc-cpo/visual-009.svg",
+          "imgAlt": "Four-part visual reasoning sequence SVG",
+          "q": "PAPER-I-05 — Which figure can complete the visual pattern? [CPO-MOCK-Q-024]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-R-150",
+          "options": [
+            "13",
+            "14",
+            "12",
+            "15"
+          ],
+          "answer": 0,
+          "topic": "Missing Numbers",
+          "difficulty": "Moderate",
+          "explanation": "Odd positions increase by 9. Even positions increase by 6, so subtract 6 from the fourth term.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Missing number: 3, ?, 12, 19, 21, 25. Which number should replace the first missing value? [CPO-MOCK-Q-025]"
+        }
+      ]
+    },
+    {
+      "name": "General Knowledge & Awareness",
+      "durationMin": 15,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-126",
+          "options": [
+            "SEBI",
+            "Ministry of Finance",
+            "NITI Aayog",
+            "Reserve Bank of India"
+          ],
+          "answer": 3,
+          "topic": "Economics",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Reserve Bank of India.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Which institution formulates monetary policy in India? [CPO-MOCK-Q-026]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-127",
+          "options": [
+            "Ampere",
+            "Coulomb",
+            "Ohm",
+            "Volt"
+          ],
+          "answer": 2,
+          "topic": "Science",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Ohm.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — What is the SI unit of electric resistance? [CPO-MOCK-Q-027]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-128",
+          "options": [
+            "Golgi apparatus",
+            "Chloroplast",
+            "Mitochondria",
+            "Ribosome"
+          ],
+          "answer": 1,
+          "topic": "Science",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Chloroplast.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Photosynthesis primarily occurs in which organelle? [CPO-MOCK-Q-028]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-129",
+          "options": [
+            "Kerala",
+            "Odisha",
+            "Tamil Nadu",
+            "Assam"
+          ],
+          "answer": 2,
+          "topic": "Culture",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Tamil Nadu.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Bharatanatyam originated in which state? [CPO-MOCK-Q-029]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-130",
+          "options": [
+            "SSB",
+            "CISF",
+            "ITBP",
+            "BSF"
+          ],
+          "answer": 3,
+          "topic": "Defence",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is BSF.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Which force guards India’s border with Pakistan and Bangladesh? [CPO-MOCK-Q-030]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-131",
+          "options": [
+            "Article 19",
+            "Article 370",
+            "Article 21",
+            "Article 32"
+          ],
+          "answer": 2,
+          "topic": "Polity",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Article 21.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Article 21 protects life and personal liberty. [CPO-MOCK-Q-031]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-132",
+          "options": [
+            "10",
+            "11",
+            "13",
+            "12"
+          ],
+          "answer": 1,
+          "topic": "Polity",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is 11.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — How many Fundamental Duties are listed in the Constitution of India? [CPO-MOCK-Q-032]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-133",
+          "options": [
+            "1757",
+            "1857",
+            "1856",
+            "1764"
+          ],
+          "answer": 3,
+          "topic": "History",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is 1764.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — The Battle of Buxar was fought in which year? [CPO-MOCK-Q-033]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-134",
+          "options": [
+            "Harsha",
+            "Samudragupta",
+            "Chandragupta Maurya",
+            "Ashoka"
+          ],
+          "answer": 2,
+          "topic": "History",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Chandragupta Maurya.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Who founded the Mauryan Empire? [CPO-MOCK-Q-034]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-135",
+          "options": [
+            "6",
+            "9",
+            "8",
+            "7"
+          ],
+          "answer": 2,
+          "topic": "Geography",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is 8.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — The Tropic of Cancer passes through how many Indian states and union territories? [CPO-MOCK-Q-035]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-136",
+          "options": [
+            "SEBI",
+            "Ministry of Finance",
+            "NITI Aayog",
+            "Reserve Bank of India"
+          ],
+          "answer": 3,
+          "topic": "Economics",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Reserve Bank of India.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Which institution formulates monetary policy in India? [CPO-MOCK-Q-036]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-137",
+          "options": [
+            "Coulomb",
+            "Volt",
+            "Ampere",
+            "Ohm"
+          ],
+          "answer": 3,
+          "topic": "Science",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Ohm.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — What is the SI unit of electric resistance? [CPO-MOCK-Q-037]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-138",
+          "options": [
+            "Golgi apparatus",
+            "Ribosome",
+            "Mitochondria",
+            "Chloroplast"
+          ],
+          "answer": 3,
+          "topic": "Science",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Chloroplast.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Photosynthesis primarily occurs in which organelle? [CPO-MOCK-Q-038]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-139",
+          "options": [
+            "Odisha",
+            "Kerala",
+            "Tamil Nadu",
+            "Assam"
+          ],
+          "answer": 2,
+          "topic": "Culture",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Tamil Nadu.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Bharatanatyam originated in which state? [CPO-MOCK-Q-039]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-140",
+          "options": [
+            "SSB",
+            "CISF",
+            "ITBP",
+            "BSF"
+          ],
+          "answer": 3,
+          "topic": "Defence",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is BSF.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Which force guards India’s border with Pakistan and Bangladesh? [CPO-MOCK-Q-040]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-141",
+          "options": [
+            "Article 19",
+            "Article 21",
+            "Article 32",
+            "Article 370"
+          ],
+          "answer": 1,
+          "topic": "Polity",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Article 21.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Article 21 protects life and personal liberty. [CPO-MOCK-Q-041]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-142",
+          "options": [
+            "13",
+            "10",
+            "11",
+            "12"
+          ],
+          "answer": 2,
+          "topic": "Polity",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is 11.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — How many Fundamental Duties are listed in the Constitution of India? [CPO-MOCK-Q-042]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-143",
+          "options": [
+            "1857",
+            "1764",
+            "1757",
+            "1856"
+          ],
+          "answer": 1,
+          "topic": "History",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is 1764.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — The Battle of Buxar was fought in which year? [CPO-MOCK-Q-043]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-144",
+          "options": [
+            "Samudragupta",
+            "Ashoka",
+            "Chandragupta Maurya",
+            "Harsha"
+          ],
+          "answer": 2,
+          "topic": "History",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Chandragupta Maurya.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Who founded the Mauryan Empire? [CPO-MOCK-Q-044]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-145",
+          "options": [
+            "7",
+            "6",
+            "8",
+            "9"
+          ],
+          "answer": 2,
+          "topic": "Geography",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is 8.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — The Tropic of Cancer passes through how many Indian states and union territories? [CPO-MOCK-Q-045]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-146",
+          "options": [
+            "Reserve Bank of India",
+            "NITI Aayog",
+            "Ministry of Finance",
+            "SEBI"
+          ],
+          "answer": 0,
+          "topic": "Economics",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Reserve Bank of India.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Which institution formulates monetary policy in India? [CPO-MOCK-Q-046]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-147",
+          "options": [
+            "Ampere",
+            "Coulomb",
+            "Volt",
+            "Ohm"
+          ],
+          "answer": 3,
+          "topic": "Science",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Ohm.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — What is the SI unit of electric resistance? [CPO-MOCK-Q-047]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-148",
+          "options": [
+            "Ribosome",
+            "Golgi apparatus",
+            "Mitochondria",
+            "Chloroplast"
+          ],
+          "answer": 3,
+          "topic": "Science",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Chloroplast.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Photosynthesis primarily occurs in which organelle? [CPO-MOCK-Q-048]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-149",
+          "options": [
+            "Odisha",
+            "Assam",
+            "Tamil Nadu",
+            "Kerala"
+          ],
+          "answer": 2,
+          "topic": "Culture",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is Tamil Nadu.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Bharatanatyam originated in which state? [CPO-MOCK-Q-049]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-G-150",
+          "options": [
+            "BSF",
+            "CISF",
+            "ITBP",
+            "SSB"
+          ],
+          "answer": 0,
+          "topic": "Defence",
+          "difficulty": "Moderate",
+          "explanation": "The verified answer is BSF.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Which force guards India’s border with Pakistan and Bangladesh? [CPO-MOCK-Q-050]"
+        }
+      ]
+    },
+    {
+      "name": "Quantitative Aptitude",
+      "durationMin": 15,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-126",
+          "options": [
+            "₹1476",
+            "₹1536",
+            "₹1416",
+            "₹1200"
+          ],
+          "answer": 0,
+          "topic": "Percentage & Profit",
+          "difficulty": "Moderate",
+          "explanation": "Selling price = cost price × (100 + profit%) / 100 = ₹1476.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — An article costs ₹1200. At what selling price does the profit become 23%? [CPO-MOCK-Q-051]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-127",
+          "options": [
+            "20",
+            "21",
+            "19",
+            "18"
+          ],
+          "answer": 0,
+          "topic": "Average",
+          "difficulty": "Moderate",
+          "explanation": "For the stated sequence, calculate the mean from the first and last terms.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — The average of 18 consecutive integers beginning at 16 is how much? [CPO-MOCK-Q-052]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-128",
+          "options": [
+            "176",
+            "128",
+            "48",
+            "52"
+          ],
+          "answer": 0,
+          "topic": "Algebraic Identities",
+          "difficulty": "Moderate",
+          "explanation": "Use the difference of squares. 12² − 4² + 48 = 176.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Simplify: (12+4)(12−4) + 48. [CPO-MOCK-Q-053]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-129",
+          "options": [
+            "629",
+            "1571",
+            "943",
+            "314"
+          ],
+          "answer": 2,
+          "topic": "Mensuration",
+          "difficulty": "Moderate",
+          "explanation": "Total surface area is 2πr(r+h) = 44 × 10 × (10+5) / 7 cm².",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Find the total surface area of a closed cylinder with radius 10 cm and height 5 cm (use π=22/7 and round to the nearest square centimetre). [CPO-MOCK-Q-054]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-130",
+          "options": [
+            "2.00 km/h",
+            "72.00 km/h",
+            "6.00 km/h",
+            "18.00 km/h"
+          ],
+          "answer": 0,
+          "topic": "Time, Speed & Distance",
+          "difficulty": "Moderate",
+          "explanation": "Average speed = total distance / total time.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — A vehicle covers 12 km in 6 hours. What is its average speed? [CPO-MOCK-Q-055]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-131",
+          "options": [
+            "₹1120",
+            "₹1170",
+            "₹1070",
+            "₹1000"
+          ],
+          "answer": 0,
+          "topic": "Percentage & Profit",
+          "difficulty": "Moderate",
+          "explanation": "Selling price = cost price × (100 + profit%) / 100 = ₹1120.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — An article costs ₹1000. At what selling price does the profit become 12%? [CPO-MOCK-Q-056]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-132",
+          "options": [
+            "30",
+            "31",
+            "29",
+            "23"
+          ],
+          "answer": 0,
+          "topic": "Average",
+          "difficulty": "Moderate",
+          "explanation": "For the stated sequence, calculate the mean from the first and last terms.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — The average of 23 consecutive integers beginning at 16 is how much? [CPO-MOCK-Q-057]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-133",
+          "options": [
+            "-11",
+            "-56",
+            "45",
+            "54"
+          ],
+          "answer": 0,
+          "topic": "Algebraic Identities",
+          "difficulty": "Moderate",
+          "explanation": "Use the difference of squares. 5² − 9² + 45 = -11.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Simplify: (5+9)(5−9) + 45. [CPO-MOCK-Q-058]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-134",
+          "options": [
+            "157",
+            "786",
+            "471",
+            "314"
+          ],
+          "answer": 2,
+          "topic": "Mensuration",
+          "difficulty": "Moderate",
+          "explanation": "Total surface area is 2πr(r+h) = 44 × 5 × (5+10) / 7 cm².",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Find the total surface area of a closed cylinder with radius 5 cm and height 10 cm (use π=22/7 and round to the nearest square centimetre). [CPO-MOCK-Q-059]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-135",
+          "options": [
+            "1.00 km/h",
+            "36.00 km/h",
+            "0.00 km/h",
+            "12.00 km/h"
+          ],
+          "answer": 0,
+          "topic": "Time, Speed & Distance",
+          "difficulty": "Moderate",
+          "explanation": "Average speed = total distance / total time.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — A vehicle covers 6 km in 6 hours. What is its average speed? [CPO-MOCK-Q-060]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-136",
+          "options": [
+            "₹936",
+            "₹976",
+            "₹896",
+            "₹800"
+          ],
+          "answer": 0,
+          "topic": "Percentage & Profit",
+          "difficulty": "Moderate",
+          "explanation": "Selling price = cost price × (100 + profit%) / 100 = ₹936.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — An article costs ₹800. At what selling price does the profit become 17%? [CPO-MOCK-Q-061]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-137",
+          "options": [
+            "34",
+            "35",
+            "33",
+            "28"
+          ],
+          "answer": 0,
+          "topic": "Average",
+          "difficulty": "Moderate",
+          "explanation": "For the stated sequence, calculate the mean from the first and last terms.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — The average of 28 consecutive integers beginning at 22 is how much? [CPO-MOCK-Q-062]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-138",
+          "options": [
+            "125",
+            "75",
+            "50",
+            "55"
+          ],
+          "answer": 0,
+          "topic": "Algebraic Identities",
+          "difficulty": "Moderate",
+          "explanation": "Use the difference of squares. 10² − 5² + 50 = 125.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Simplify: (10+5)(10−5) + 50. [CPO-MOCK-Q-063]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-139",
+          "options": [
+            "1069",
+            "440",
+            "2200",
+            "629"
+          ],
+          "answer": 0,
+          "topic": "Mensuration",
+          "difficulty": "Moderate",
+          "explanation": "Total surface area is 2πr(r+h) = 44 × 10 × (10+7) / 7 cm².",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Find the total surface area of a closed cylinder with radius 10 cm and height 7 cm (use π=22/7 and round to the nearest square centimetre). [CPO-MOCK-Q-064]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-140",
+          "options": [
+            "1.83 km/h",
+            "66.00 km/h",
+            "5.00 km/h",
+            "17.00 km/h"
+          ],
+          "answer": 0,
+          "topic": "Time, Speed & Distance",
+          "difficulty": "Moderate",
+          "explanation": "Average speed = total distance / total time.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — A vehicle covers 11 km in 6 hours. What is its average speed? [CPO-MOCK-Q-065]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-141",
+          "options": [
+            "₹1281",
+            "₹1333",
+            "₹1229",
+            "₹1050"
+          ],
+          "answer": 0,
+          "topic": "Percentage & Profit",
+          "difficulty": "Moderate",
+          "explanation": "Selling price = cost price × (100 + profit%) / 100 = ₹1281.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — An article costs ₹1050. At what selling price does the profit become 22%? [CPO-MOCK-Q-066]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-142",
+          "options": [
+            "18",
+            "19",
+            "17",
+            "13"
+          ],
+          "answer": 0,
+          "topic": "Average",
+          "difficulty": "Moderate",
+          "explanation": "For the stated sequence, calculate the mean from the first and last terms.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — The average of 13 consecutive integers beginning at 8 is how much? [CPO-MOCK-Q-067]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-143",
+          "options": [
+            "275",
+            "125",
+            "150",
+            "160"
+          ],
+          "answer": 0,
+          "topic": "Algebraic Identities",
+          "difficulty": "Moderate",
+          "explanation": "Use the difference of squares. 15² − 10² + 150 = 275.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Simplify: (15+10)(15−10) + 150. [CPO-MOCK-Q-068]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-144",
+          "options": [
+            "943",
+            "534",
+            "157",
+            "377"
+          ],
+          "answer": 1,
+          "topic": "Mensuration",
+          "difficulty": "Moderate",
+          "explanation": "Total surface area is 2πr(r+h) = 44 × 5 × (5+12) / 7 cm².",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Find the total surface area of a closed cylinder with radius 5 cm and height 12 cm (use π=22/7 and round to the nearest square centimetre). [CPO-MOCK-Q-069]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-145",
+          "options": [
+            "0.83 km/h",
+            "30.00 km/h",
+            "-1.00 km/h",
+            "11.00 km/h"
+          ],
+          "answer": 0,
+          "topic": "Time, Speed & Distance",
+          "difficulty": "Moderate",
+          "explanation": "Average speed = total distance / total time.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — A vehicle covers 5 km in 6 hours. What is its average speed? [CPO-MOCK-Q-070]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-146",
+          "options": [
+            "₹943",
+            "₹985",
+            "₹901",
+            "₹850"
+          ],
+          "answer": 0,
+          "topic": "Percentage & Profit",
+          "difficulty": "Moderate",
+          "explanation": "Selling price = cost price × (100 + profit%) / 100 = ₹943.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — An article costs ₹850. At what selling price does the profit become 11%? [CPO-MOCK-Q-071]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-147",
+          "options": [
+            "22",
+            "23",
+            "21",
+            "18"
+          ],
+          "answer": 0,
+          "topic": "Average",
+          "difficulty": "Moderate",
+          "explanation": "For the stated sequence, calculate the mean from the first and last terms.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — The average of 18 consecutive integers beginning at 14 is how much? [CPO-MOCK-Q-072]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-148",
+          "options": [
+            "76",
+            "28",
+            "48",
+            "54"
+          ],
+          "answer": 0,
+          "topic": "Algebraic Identities",
+          "difficulty": "Moderate",
+          "explanation": "Use the difference of squares. 8² − 6² + 48 = 76.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Simplify: (8+6)(8−6) + 48. [CPO-MOCK-Q-073]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-149",
+          "options": [
+            "566",
+            "2829",
+            "629",
+            "1194"
+          ],
+          "answer": 3,
+          "topic": "Mensuration",
+          "difficulty": "Moderate",
+          "explanation": "Total surface area is 2πr(r+h) = 44 × 10 × (10+9) / 7 cm².",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Find the total surface area of a closed cylinder with radius 10 cm and height 9 cm (use π=22/7 and round to the nearest square centimetre). [CPO-MOCK-Q-074]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-Q-150",
+          "options": [
+            "1.67 km/h",
+            "60.00 km/h",
+            "4.00 km/h",
+            "16.00 km/h"
+          ],
+          "answer": 0,
+          "topic": "Time, Speed & Distance",
+          "difficulty": "Moderate",
+          "explanation": "Average speed = total distance / total time.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — A vehicle covers 10 km in 6 hours. What is its average speed? [CPO-MOCK-Q-075]"
+        }
+      ]
+    },
+    {
+      "name": "English Comprehension",
+      "durationMin": 15,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-151",
+          "options": [
+            "Transparency and timely execution sustain institutions",
+            "Public institutions need secrecy",
+            "Rules replace accountability",
+            "Transparency delays administration"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "passage": "Reliable public institutions depend on transparent decisions and accessible rules. When procedures are clear, citizens can plan their actions and hold officials accountable. However, transparency must be paired with timely execution; a published rule that remains ignored is little more than rhetoric.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — What is the central idea of the passage? [CPO-MOCK-Q-076]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-152",
+          "options": [
+            "Evidence and testing improve scientific conclusions",
+            "Popularity proves scientific truth",
+            "Tradition is more reliable than measurement",
+            "Hypotheses need no revision"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "passage": "Science progresses through disciplined doubt. A hypothesis must be tested against evidence, repeated under comparable conditions, and revised when observations contradict it. Popularity is not proof, and tradition does not replace measurement.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Which statement is supported by the passage? [CPO-MOCK-Q-077]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-153",
+          "options": [
+            "Policy must combine regulation, infrastructure and participation",
+            "Rivers clean themselves",
+            "Only factories pollute rivers",
+            "Citizens should avoid reporting pollution"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "passage": "Urban rivers often fail because waste flows are treated as someone else’s problem. Effective water policy combines monitoring, industrial accountability, sewage treatment and public participation. Clean water is therefore a shared administrative and civic responsibility.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Which word best describes the required approach? [CPO-MOCK-Q-078]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-154",
+          "options": [
+            "belated",
+            "ample",
+            "plentiful",
+            "numerous"
+          ],
+          "answer": 0,
+          "topic": "Vocabulary",
+          "difficulty": "Moderate",
+          "explanation": "The opposite of “timely” is “belated”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Choose the antonym of “timely”. [CPO-MOCK-Q-079]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-155",
+          "options": [
+            "Audible",
+            "capable of being heard",
+            "Meritorious",
+            "Epitome"
+          ],
+          "answer": 1,
+          "topic": "One-word Substitution",
+          "difficulty": "Moderate",
+          "explanation": "The phrase “capable of being heard” is represented by “Audible”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Choose the correct one-word substitution. [CPO-MOCK-Q-080]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-156",
+          "options": [
+            "Neither of the two proposals are acceptable.",
+            "Neither of the two proposals is acceptable.",
+            "The committee have decided the matter.",
+            "A pair of shoes were missing."
+          ],
+          "answer": 1,
+          "topic": "Grammar",
+          "difficulty": "Moderate",
+          "explanation": "Use the correct singular or plural agreement; “neither” takes a singular verb in this construction.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Choose the sentence with the correct subject–verb agreement. [CPO-MOCK-Q-081]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-157",
+          "options": [
+            "accomodation",
+            "accommodation",
+            "acommodation",
+            "accommadation"
+          ],
+          "answer": 1,
+          "topic": "Spelling",
+          "difficulty": "Moderate",
+          "explanation": "“Accommodation” has double c and double m.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Select the correctly spelt word. [CPO-MOCK-Q-082]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-158",
+          "options": [
+            "Call off",
+            "Carry forward",
+            "Drop the ball",
+            "Raise the bar"
+          ],
+          "answer": 0,
+          "topic": "Idioms & Phrases",
+          "difficulty": "Moderate",
+          "explanation": "“Call off” means to cancel or abandon a planned activity.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Choose the idiom that means “to abandon a project halfway”. [CPO-MOCK-Q-083]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-159",
+          "options": [
+            "in",
+            "into",
+            "through",
+            "upon"
+          ],
+          "answer": 0,
+          "topic": "Prepositions",
+          "difficulty": "Moderate",
+          "explanation": "“In consultation with” is the standard collocation.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Choose the correct preposition: “The decision was taken ___ consultation with the advisory board.” [CPO-MOCK-Q-084]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-160",
+          "options": [
+            "The board approved the policy after a detailed review.",
+            "After a detailed review approved the board the policy.",
+            "The policy after a detailed review approved the board.",
+            "A detailed review the board approved after the policy."
+          ],
+          "answer": 0,
+          "topic": "Sentence Rearrangement",
+          "difficulty": "Moderate",
+          "explanation": "The sentence begins with the subject, followed by a verb and completing object/phrase.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Choose the correctly rearranged sentence. [CPO-MOCK-Q-085]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-161",
+          "options": [
+            "Evidence and testing improve scientific conclusions",
+            "Popularity proves scientific truth",
+            "Tradition is more reliable than measurement",
+            "Hypotheses need no revision"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "passage": "Science progresses through disciplined doubt. A hypothesis must be tested against evidence, repeated under comparable conditions, and revised when observations contradict it. Popularity is not proof, and tradition does not replace measurement.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Which statement is supported by the passage? [CPO-MOCK-Q-086]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-162",
+          "options": [
+            "Policy must combine regulation, infrastructure and participation",
+            "Rivers clean themselves",
+            "Only factories pollute rivers",
+            "Citizens should avoid reporting pollution"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "passage": "Urban rivers often fail because waste flows are treated as someone else’s problem. Effective water policy combines monitoring, industrial accountability, sewage treatment and public participation. Clean water is therefore a shared administrative and civic responsibility.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Which word best describes the required approach? [CPO-MOCK-Q-087]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-163",
+          "options": [
+            "Transparency and timely execution sustain institutions",
+            "Public institutions need secrecy",
+            "Rules replace accountability",
+            "Transparency delays administration"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "passage": "Reliable public institutions depend on transparent decisions and accessible rules. When procedures are clear, citizens can plan their actions and hold officials accountable. However, transparency must be paired with timely execution; a published rule that remains ignored is little more than rhetoric.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — What is the central idea of the passage? [CPO-MOCK-Q-088]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-164",
+          "options": [
+            "verbose",
+            "ample",
+            "plentiful",
+            "numerous"
+          ],
+          "answer": 0,
+          "topic": "Vocabulary",
+          "difficulty": "Moderate",
+          "explanation": "The opposite of “concise” is “verbose”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Choose the antonym of “concise”. [CPO-MOCK-Q-089]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-165",
+          "options": [
+            "Psephologist",
+            "one who studies elections",
+            "Meritorious",
+            "Epitome"
+          ],
+          "answer": 1,
+          "topic": "One-word Substitution",
+          "difficulty": "Moderate",
+          "explanation": "The phrase “one who studies elections” is represented by “Psephologist”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Choose the correct one-word substitution. [CPO-MOCK-Q-090]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-166",
+          "options": [
+            "Neither of the two proposals are acceptable.",
+            "Neither of the two proposals is acceptable.",
+            "The committee have decided the matter.",
+            "A pair of shoes were missing."
+          ],
+          "answer": 1,
+          "topic": "Grammar",
+          "difficulty": "Moderate",
+          "explanation": "Use the correct singular or plural agreement; “neither” takes a singular verb in this construction.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Choose the sentence with the correct subject–verb agreement. [CPO-MOCK-Q-091]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-167",
+          "options": [
+            "accomodation",
+            "accommodation",
+            "acommodation",
+            "accommadation"
+          ],
+          "answer": 1,
+          "topic": "Spelling",
+          "difficulty": "Moderate",
+          "explanation": "“Accommodation” has double c and double m.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Select the correctly spelt word. [CPO-MOCK-Q-092]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-168",
+          "options": [
+            "Call off",
+            "Carry forward",
+            "Drop the ball",
+            "Raise the bar"
+          ],
+          "answer": 0,
+          "topic": "Idioms & Phrases",
+          "difficulty": "Moderate",
+          "explanation": "“Call off” means to cancel or abandon a planned activity.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Choose the idiom that means “to abandon a project halfway”. [CPO-MOCK-Q-093]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-169",
+          "options": [
+            "in",
+            "into",
+            "through",
+            "upon"
+          ],
+          "answer": 0,
+          "topic": "Prepositions",
+          "difficulty": "Moderate",
+          "explanation": "“In consultation with” is the standard collocation.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Choose the correct preposition: “The decision was taken ___ consultation with the advisory board.” [CPO-MOCK-Q-094]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-170",
+          "options": [
+            "The board approved the policy after a detailed review.",
+            "After a detailed review approved the board the policy.",
+            "The policy after a detailed review approved the board.",
+            "A detailed review the board approved after the policy."
+          ],
+          "answer": 0,
+          "topic": "Sentence Rearrangement",
+          "difficulty": "Moderate",
+          "explanation": "The sentence begins with the subject, followed by a verb and completing object/phrase.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Choose the correctly rearranged sentence. [CPO-MOCK-Q-095]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-171",
+          "options": [
+            "Policy must combine regulation, infrastructure and participation",
+            "Rivers clean themselves",
+            "Only factories pollute rivers",
+            "Citizens should avoid reporting pollution"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "passage": "Urban rivers often fail because waste flows are treated as someone else’s problem. Effective water policy combines monitoring, industrial accountability, sewage treatment and public participation. Clean water is therefore a shared administrative and civic responsibility.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Which word best describes the required approach? [CPO-MOCK-Q-096]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-172",
+          "options": [
+            "Transparency and timely execution sustain institutions",
+            "Public institutions need secrecy",
+            "Rules replace accountability",
+            "Transparency delays administration"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "passage": "Reliable public institutions depend on transparent decisions and accessible rules. When procedures are clear, citizens can plan their actions and hold officials accountable. However, transparency must be paired with timely execution; a published rule that remains ignored is little more than rhetoric.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — What is the central idea of the passage? [CPO-MOCK-Q-097]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-173",
+          "options": [
+            "Evidence and testing improve scientific conclusions",
+            "Popularity proves scientific truth",
+            "Tradition is more reliable than measurement",
+            "Hypotheses need no revision"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "passage": "Science progresses through disciplined doubt. A hypothesis must be tested against evidence, repeated under comparable conditions, and revised when observations contradict it. Popularity is not proof, and tradition does not replace measurement.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Which statement is supported by the passage? [CPO-MOCK-Q-098]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-174",
+          "options": [
+            "belated",
+            "ample",
+            "plentiful",
+            "numerous"
+          ],
+          "answer": 0,
+          "topic": "Vocabulary",
+          "difficulty": "Moderate",
+          "explanation": "The opposite of “timely” is “belated”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Choose the antonym of “timely”. [CPO-MOCK-Q-099]"
+        },
+        {
+          "id": "ssc-cpo-paper-i-05-SCPO-E-175",
+          "options": [
+            "Audible",
+            "capable of being heard",
+            "Meritorious",
+            "Epitome"
+          ],
+          "answer": 1,
+          "topic": "One-word Substitution",
+          "difficulty": "Moderate",
+          "explanation": "The phrase “capable of being heard” is represented by “Audible”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-I-05 — Choose the correct one-word substitution. [CPO-MOCK-Q-100]"
+        }
+      ]
+    }
+  ]
+}

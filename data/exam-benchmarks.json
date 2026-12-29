@@ -1,10 +1,10 @@
 {
   "id": "lakshya-exam-benchmarks",
   "version": "1.0.0",
-  "verificationNote": "The supplied CSV contains patterns and qualification requirements, not official yearly numerical cutoff values.",
+  "verificationNote": "The 19 CSV records describe preparation targets. IMD adds three official historical lists across two cycles including one reserve panel.",
   "receivedRecordCount": 19,
-  "uniqueRecordCount": 19,
-  "officialHistoricalCutoffCount": 0,
+  "uniqueRecordCount": 20,
+  "officialHistoricalCutoffCount": 3,
   "secondarySourceUnverifiedCount": 19,
   "preparationTargetCount": 19,
   "records": [
@@ -748,10 +748,10 @@
         "DP SI",
         "Delhi Police Sub-Inspector"
       ],
-      "registered": false,
-      "sourceDataset": "lakshya_exam_patterns_and_sectional_cutoffs.csv",
-      "examinationYear": null,
-      "recruitmentCycle": null,
+      "registered": true,
+      "sourceDataset": "SSC 2026 notice §12 and §16",
+      "examinationYear": 2026,
+      "recruitmentCycle": "2026",
       "stage": "Paper-I / Paper-II",
       "post": null,
       "branch": null,
@@ -760,37 +760,176 @@
       "gender": null,
       "state": null,
       "region": null,
-      "questions": "200 Qs / 200 Qs",
-      "maximumMarks": 200.0,
+      "questions": "100 / 160",
+      "maximumMarks": null,
       "officialCutoffMarks": null,
       "officialCutoffPercentage": null,
       "sectionalCutoff": "None",
-      "minimumQualifyingMarks": null,
+      "minimumQualifyingMarks": "UR 30%, OBC/EWS 25%, others 20% before NCC",
       "scoreType": "Raw or stage-specific score - verify before direct comparison",
       "markingScheme": {
-        "correctAnswerMarks": "1",
-        "negativeMarking": "0.25"
+        "Paper-I": [
+          1,
+          -0.25
+        ],
+        "Paper-II": [
+          2,
+          -0.5
+        ]
       },
       "normalisationRequirements": "Check official notice; normalisation is stage-specific",
-      "historicalPatternChanges": "Final merit = P1 + P2 (400 marks)",
-      "duration": "2 hrs each",
+      "historicalPatternChanges": "2026 merit uses Paper II with applicable NCC bonus and preferences",
+      "duration": "60 / 120 minutes",
       "preparationTarget": {
         "status": "LAKSHYA_PREPARATION_TARGET",
         "percentage": 60.0,
         "value": null,
         "disclaimer": "Not an official selection cutoff."
       },
-      "officialSourceUrl": "https://ssc.gov.in/",
+      "officialSourceUrl": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf",
       "sourceDocument": "Paper-I / Paper-II",
       "verificationDate": "2026-12-29",
-      "verificationStatus": "SECONDARY_SOURCE_UNVERIFIED",
+      "verificationStatus": "OFFICIAL_PATTERN",
       "recordType": "EXAMINATION_PATTERN",
       "comparisonRestrictions": [
         "Do not compare against a topic-wise quiz.",
         "Do not mix stages or maximum marks.",
         "Do not compare raw mock marks against normalised official marks.",
         "Do not predict qualification from a historical cutoff."
-      ]
+      ],
+      "historicalPaperI": {
+        "year": 2024,
+        "stage": "PST/PET shortlist",
+        "maximumMarks": 200,
+        "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Appd%20SI%20CPO%202024%20Pre%20Write%20Up2924.pdf#page=1",
+        "categories": [
+          "SC",
+          "ST",
+          "OBC",
+          "EWS",
+          "UR"
+        ],
+        "cutoffs": {
+          "Female": [
+            106.75022,
+            98.10614,
+            128.64348,
+            127.40295,
+            135.27003
+          ],
+          "Male": [
+            89.8581,
+            82.6568,
+            113.50911,
+            111.4352,
+            119.80335
+          ],
+          "Delhi Police male departmental": [
+            96.85972,
+            88.19063,
+            125.06044,
+            109.17362,
+            134.59289
+          ]
+        }
+      },
+      "historicalFinal": {
+        "year": 2024,
+        "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/writeup_26112025.pdf",
+        "categories": [
+          "SC",
+          "ST",
+          "OBC",
+          "EWS",
+          "UR"
+        ],
+        "cutoffs": {
+          "Female Delhi Police": [
+            313.95862,
+            304.7522,
+            335.41051,
+            340.18213,
+            344.65945
+          ],
+          "Female BSF": [
+            281.88179,
+            275.52137,
+            313.19453,
+            315.16985,
+            317.80415
+          ],
+          "Female CISF": [
+            291.72456,
+            286.15295,
+            319.20626,
+            322.22097,
+            328.5596
+          ],
+          "Female CRPF": [
+            280.54378,
+            277.99622,
+            312.77795,
+            315.14324,
+            318.45532
+          ],
+          "Female ITBP": [
+            286.60621,
+            274.31998,
+            312.73904,
+            318.3202,
+            319.20768
+          ],
+          "Female SSB": [
+            null,
+            null,
+            318.85376,
+            325.68297,
+            328.22476
+          ],
+          "Male Delhi Police": [
+            330.04583,
+            317.1145,
+            348.08091,
+            345.81888,
+            354.01928
+          ],
+          "Male BSF": [
+            269.54892,
+            267.7578,
+            302.83947,
+            302.89529,
+            308.4724
+          ],
+          "Male CISF": [
+            286.27158,
+            279.79214,
+            313.67564,
+            314.6665,
+            324.69218
+          ],
+          "Male CRPF": [
+            264.85583,
+            266.28713,
+            297.48885,
+            297.8484,
+            303.64305
+          ],
+          "Male ITBP": [
+            280.84617,
+            278.51709,
+            310.08382,
+            312.52816,
+            317.82432
+          ],
+          "Male SSB": [
+            298.06713,
+            298.88755,
+            314.41965,
+            320.17766,
+            327.29892
+          ]
+        }
+      }
     },
     {
       "recordId": "exam-pattern-up-police-constable-written-omr",
@@ -1000,6 +1139,95 @@
         "Do not mix stages or maximum marks.",
         "Do not compare raw mock marks against normalised official marks.",
         "Do not predict qualification from a historical cutoff."
+      ]
+    },
+    {
+      "examinationId": "imd-2022",
+      "examinationName": "IMD 2022 CS mock",
+      "alternativeNames": [
+        "IMD Scientific Assistant 2022"
+      ],
+      "imd": true,
+      "officialCutoffMarks": null,
+      "officialSourceUrl": "https://ssc.nic.in/SSCFileServer/PortalManagement/UploadedFiles/Write_up_Final%20Result_IMD_Exam%202022_17.02.2023_1.pdf",
+      "sourceDocument": "SSC Scientific Assistant IMD 2022 result",
+      "verificationDate": "2026-12-29",
+      "cycles": [
+        {
+          "year": 2022,
+          "stage": "Provisional selection before DV",
+          "examDates": "14–16 Dec 2022",
+          "basis": "Normalised",
+          "vacancies": 995,
+          "cutoffs": {
+            "UR": 146.21478,
+            "OBC": 138.61206,
+            "EWS": 136.40544,
+            "SC": 126.45951,
+            "ST": 119.64404,
+            "OH": 103.16691
+          },
+          "categoryCounts": {
+            "UR": 344,
+            "OBC": 262,
+            "EWS": 177,
+            "SC": 144,
+            "ST": 68,
+            "OH": 40
+          },
+          "sourceUrl": "https://ssc.nic.in/SSCFileServer/PortalManagement/UploadedFiles/Write_up_Final%20Result_IMD_Exam%202022_17.02.2023_1.pdf",
+          "maxMarks": 200,
+          "technicalSubject": "Combined list, no published subject split"
+        },
+        {
+          "year": 2017,
+          "stage": "Final selection after DV",
+          "examDates": "22–25 Nov 2017",
+          "basis": "As published, normalisation unspecified",
+          "vacancies": 1102,
+          "cutoffs": {
+            "UR": 138,
+            "OBC": 128.75,
+            "SC": 114.25,
+            "ST": 101,
+            "OH": 91
+          },
+          "categoryCounts": {
+            "UR": 520,
+            "OBC": 301,
+            "SC": 163,
+            "ST": 118,
+            "OH": 53
+          },
+          "sourceUrl": "https://internal.imd.gov.in/recruits/20181031_rec_2.pdf",
+          "maxMarks": 200,
+          "technicalSubject": "Combined list, no published subject split"
+        },
+        {
+          "year": 2017,
+          "stage": "Reserve panel, 23 Oct 2019",
+          "examDates": "22–25 Nov 2017",
+          "basis": "As published, normalisation unspecified",
+          "vacancies": null,
+          "reserveSelections": 235,
+          "cutoffs": {
+            "UR": 136.25,
+            "OBC": 127.25,
+            "SC": 111.5,
+            "ST": 99,
+            "OH": 88
+          },
+          "categoryCounts": {
+            "UR": 74,
+            "OBC": 85,
+            "SC": 48,
+            "ST": 28,
+            "OH": 8
+          },
+          "sourceUrl": "https://internal.imd.gov.in/recruits/20191023_rec_14.pdf",
+          "maxMarks": 200,
+          "technicalSubject": "Combined list, no published subject split"
+        }
       ]
     }
   ]

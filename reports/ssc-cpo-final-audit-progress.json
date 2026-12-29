@@ -1,0 +1,68 @@
+{
+  "total": 3400,
+  "reviewedByRule": 3400,
+  "verifiedByFullAcceptanceCriteria": 0,
+  "unresolved": 0,
+  "remaining": 0,
+  "findings": {
+    "exactRepeat": 0,
+    "normalisedRepeat": 3200,
+    "templateRepeat": 3364,
+    "optionRepeat": 3195,
+    "externalMatch": 150,
+    "changedAnswerText": 706,
+    "Reasoning": 650,
+    "General Awareness": 650,
+    "Quantitative Aptitude": 650,
+    "mathKeyChanges": 146,
+    "English": 1450
+  },
+  "lastCompletedBatch": 34,
+  "sourceStatus": "All entries practice. See sources and individual batch references. No REAL_PYQ claims.",
+  "pending": [
+    "Calibrate all distinct prompts against additional authenticated papers",
+    "Replace across-form repeats and minor numerical variants",
+    "Extend coverage of official syllabus gaps in matrix",
+    "Verify any additional navigation instructions and historical cycles"
+  ],
+  "difficulty": {
+    "Moderate": 1902,
+    "Easy": 998
+  },
+  "firstPassEdited": 3400,
+  "active": 2900,
+  "retired": 550,
+  "distinct": 452,
+  "reviewed": 3400,
+  "verified": 0,
+  "correctedKeys": 296,
+  "mathCorrections": 146,
+  "verifiedDefinition": "Full acceptance including SI-level difficulty and semantic independence. No such certification yet.",
+  "remainingForCalibration": 452,
+  "duplicateFindings": {
+    "retired": 550,
+    "mockDuplicateSlotsReplaced": 1290,
+    "otherMockSlotsBroadened": 323,
+    "withinSetExactRepeats": 0,
+    "acrossSetReuses": 2448,
+    "externalExact": 0,
+    "externalSimilar": 27,
+    "internalSimilarPairs": 1575,
+    "optionSetRepeats": 2481
+  },
+  "nextStep": "Begin calibration with the first distinct prompt in reports/ssc-cpo-calibration.json. Batch records preserve the original decisions.",
+  "added": 50,
+  "corrected": 296,
+  "correctedDefinition": "Original entries with a wrong numerical value or a phrase keyed instead of the requested word. Includes items subsequently retired or replaced.",
+  "unresolvedDefinition": "Known unsolved answer conflicts after content repair. Separate from the pending difficulty and semantic review.",
+  "reviewMethod": "Per-entry calculations and shared content rules applied in 34 batches, plus review of new author-written items. Not 3,400 independent manual readings.",
+  "remainingDefinition": "Unprocessed original records, not pending calibration.",
+  "lastSourceCheck": "2026-12-29",
+  "originalPracticeLabels": {
+    "PREDICTED": 2080,
+    "PYQ_PATTERN": 800,
+    "ADVANCED_PRACTICE": 520,
+    "REAL_PYQ": 0
+  },
+  "browser": "Passed sampled Chrome tests. Full manual interaction and PDF page review incomplete."
+}

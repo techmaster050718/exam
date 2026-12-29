@@ -2817,3 +2817,30 @@ body[data-page-title="Exam"] .question-wrapper { background: rgba(255, 255, 255,
 .sf-option { text-align: left; border: 1px solid var(--border, var(--glass-border)); border-radius: var(--radius-sm); background: var(--surface, var(--glass-bg)); color: var(--text-primary); cursor: pointer; font: inherit; padding: 13px; }.sf-option:not(:disabled):hover { border-color: var(--accent); }.sf-option.is-correct { background: var(--success-bg); border-color: var(--success); }.sf-option.is-wrong { background: var(--danger-bg); border-color: var(--danger); }
 .sf-feedback { border-radius: var(--radius-sm); margin: var(--space-md) 0; padding: var(--space-md); }.sf-feedback.correct { background: var(--success-bg); }.sf-feedback.wrong { background: var(--danger-bg); }.sf-empty { text-align: center; }.sf-empty .btn { margin: var(--space-sm); }
 @media (max-width: 639px) { .sf-controls .sf-select { width: 100%; }.sf-controls .btn { flex: 1; }.sf-term-grid { grid-template-columns: 1fr; } }
+
+/* Long revision tables and SSC CPO review labels */
+.revision-content { min-width:0; overflow-wrap:anywhere; }
+.revision-content table { display:block; max-width:100%; overflow-x:auto; }
+.revision-content :is(th,td) { min-width:8rem; overflow-wrap:normal; }
+.cpo-result .review-q-header { flex-wrap:wrap; }
+.cpo-result .review-q-num { white-space:normal; }
+.cpo-result .review-card img { display:block; width:min(100%,360px); }
+.cpo-result .btn { white-space:normal; overflow-wrap:anywhere; }
+@media (max-width: 1024px) {
+  .cpo-test .test-topbar #timer { padding:4px 6px; font-size:12px; letter-spacing:0; }
+  .cpo-test .test-topbar .live-counters { display:none; }
+}
+
+/* IMD technical questions and answer review */
+.imd-code, :is(.imd-test,.imd-result) .cgcat-passage .bilingual-value {
+  white-space:pre-wrap; overflow-wrap:anywhere; tab-size:3;
+  font: 500 .94rem/1.65 ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+.imd-code { max-width:100%; border-inline-start:3px solid #109984; padding:12px; background:#118f8510; }
+.imd-result .review-q-header { flex-wrap:wrap; }
+.imd-result .review-q-num, :is(.imd-result,.imd-test) .btn { white-space:normal; overflow-wrap:anywhere; }
+.imd-result .review-card img { display:block; width:min(100%,360px); }
+@media (max-width:480px) {
+  .imd-test .test-topbar #timer { padding:4px 6px; font-size:12px; letter-spacing:0; }
+  .imd-test .test-topbar .live-counters { display:none; }
+}

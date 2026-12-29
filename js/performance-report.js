@@ -129,6 +129,7 @@
   }
 
   function examinationName(paperMeta) {
+    if ((paperMeta?.sscCpo || paperMeta?.imd)) return paperMeta.paperSubject;
     return safeText(paperMeta?.exam || paperMeta?.paperSubject || paperMeta?.subject || paperMeta?.discipline || 'Other Examination');
   }
 
@@ -148,7 +149,14 @@
         title: key,
         subject: 'General',
       };
-      states.push({ key, state, paperMeta });
+      if ((paperMeta.sscCpo || paperMeta.imd) && !state.attempts?.length && state.status !== 'submitted') return;
+      if ((paperMeta.sscCpo || paperMeta.imd) && state.attempts?.length) {
+        state.attempts.forEach(attempt => states.push({
+          key, paperMeta, state: { ...attempt, submittedAt: attempt.date, status: 'submitted' }
+        }));
+      } else {
+        states.push({ key, state, paperMeta });
+      }
     });
 
     const completed = states.filter(({ state }) => state.status === 'submitted');
@@ -207,7 +215,7 @@
       }
 
       (state.sectionStats || []).forEach((section) => {
-        const name = section.name || 'General';
+        const name = (paperMeta.sscCpo || paperMeta.imd) ? paperMeta.paperSubject + ' / ' + section.name : section.name || 'General';
         const current = subjectStats.get(name) || { total: 0, correct: 0, wrong: 0, unattempted: 0, marks: 0, maxMarks: 0 };
         current.total += toNumber(section.total);
         current.correct += toNumber(section.correct);
@@ -216,7 +224,15 @@
         current.marks += toNumber(section.marks);
         current.maxMarks += toNumber(section.totalMarks);
         subjectStats.set(name, current);
-        topicStats.set(name, current);
+        if (!state.topicTotals) topicStats.set(name, current);
+      });
+      Object.entries(state.topicTotals || {}).forEach(([topic, stats]) => {
+        const name = paperMeta.paperSubject + ' · ' + topic;
+        const totals = topicStats.get(name) || { correct: 0, wrong: 0, total: 0 };
+        totals.correct += stats.correct;
+        totals.wrong += stats.wrong;
+        totals.total += stats.correct + stats.wrong;
+        topicStats.set(name, totals);
       });
 
       correct += toNumber(state.correct);
@@ -224,7 +240,7 @@
       unattempted += toNumber(state.unattempted);
       penalty += toNumber(state.penalty);
       timeTaken += toNumber(state.timeTakenSec);
-      questionsAttempted += toNumber(state.correct) + toNumber(state.wrong) + toNumber(state.unattempted);
+      questionsAttempted += toNumber(state.correct) + toNumber(state.wrong) + ((paperMeta.sscCpo || paperMeta.imd) ? 0 : toNumber(state.unattempted));
       marksGained += toNumber(state.score);
       maximumMarks += toNumber(state.totalMark);
     });
@@ -235,7 +251,7 @@
       current.completed += 1;
       current.percentages.push(attempt.percentage);
       current.accuracies.push(attempt.accuracy);
-      current.attempted += (attempt.correct == null ? 0 : toNumber(attempt.correct) + toNumber(attempt.wrong) + toNumber(attempt.unattempted));
+      current.attempted += (attempt.correct == null ? 0 : toNumber(attempt.correct) + toNumber(attempt.wrong) + (/^(ssc-cpo-|imd-)/.test(attempt.paperId) ? 0 : toNumber(attempt.unattempted)));
       current.time += attempt.timeTakenSec;
       examStats.set(attempt.exam, current);
     });
@@ -361,14 +377,22 @@
     const report = collectCumulative(papers);
     // The PDF remains fully usable if optional font loading is unavailable.
     let cutoffBenchmarks = [];
+    let qualificationRules = null;
     try {
-      const response = await fetch('data/exam-benchmarks.json');
-      if (response.ok) {
-        const database = await response.json();
+      const [bmRes, qrRes] = await Promise.all([
+        fetch('data/exam-benchmarks.json'),
+        fetch('data/qualification-rules.json').catch(() => null),
+      ]);
+      if (bmRes.ok) {
+        const database = await bmRes.json();
         cutoffBenchmarks = database.records || database.benchmarks || [];
+      }
+      if (qrRes && qrRes.ok) {
+        qualificationRules = await qrRes.json();
       }
     } catch {
       cutoffBenchmarks = [];
+      qualificationRules = null;
     }
     const doc = createPdf();
     await addEmbeddedFonts(doc);
@@ -429,7 +453,7 @@
     addSectionTitle(doc, 'V. SUBJECT-WISE PERFORMANCE', doc.lastAutoTable ? doc.lastAutoTable.finalY + 12 : 100);
     const subjectRows = [...report.subjectStats.entries()].map(([subject, value]) => {
       const attempted = value.correct + value.wrong;
-      return [subject, attempted + value.unattempted, value.correct, value.wrong, `${attempted ? Math.round(value.correct / attempted * 1000) / 10 : 0}%`, `${value.marks.toFixed(2)}/${value.maxMarks.toFixed(2)}`];
+      return [subject, /^(SSC CPO|IMD )/.test(subject) ? attempted : attempted + value.unattempted, value.correct, value.wrong, `${attempted ? Math.round(value.correct / attempted * 1000) / 10 : 0}%`, `${value.marks.toFixed(2)}/${value.maxMarks.toFixed(2)}`];
     });
     addTable(doc,
       ['Subject', 'Attempted', 'Correct', 'Incorrect', 'Accuracy', 'Marks'],
@@ -465,6 +489,8 @@
       catch { return 'General/UR'; }
     })();
     const relevantCutoffs = cutoffBenchmarks.filter((benchmark) =>
+      benchmark.imd ? [...attemptedPaperIds].some(id => id.startsWith('imd-2022-')) :
+      benchmark.historicalPaperI ? [...attemptedPaperIds].some(id => id.startsWith('ssc-cpo-paper-i-')) :
       [benchmark.examinationName, ...(benchmark.alternativeNames || [])].some((alias) =>
         [...attemptedPaperSubjects].some((subject) => subject.includes(alias.toLowerCase()) || alias.toLowerCase().includes(subject)) ||
         [...attemptedPaperIds].some((id) => id.includes(benchmark.examinationId)) ||
@@ -475,14 +501,36 @@
     addBrandHeader(doc, 'Competitive Benchmark and Cutoff Analysis');
     addSectionTitle(doc, 'IV. COMPETITIVE BENCHMARK & CUTOFF ANALYSIS', 42);
     const cutoffRows = relevantCutoffs.length
-      ? relevantCutoffs.map((benchmark) => [
-        benchmark.alternativeNames?.[0] || benchmark.examinationName,
-        'Not published in verified dataset',
-        'Not Comparable',
-        'Official Cutoff Unavailable',
-        'N/A',
-        `Official cutoff unavailable · ${savedCategory} reference only · ${toNumber(benchmark.preparationTarget?.percentage)}% preparation target`
-      ])
+      ? relevantCutoffs.map((benchmark) => {
+          const ev = window.QualificationEvaluator && qualificationRules
+            ? window.QualificationEvaluator.evaluateQualification({
+                examId: benchmark.examinationId,
+                stage: benchmark.stage,
+                category: savedCategory,
+                benchmarks: cutoffBenchmarks,
+              }, qualificationRules)
+            : null;
+          if (benchmark.imd) {
+            return [
+              'IMD Scientific Assistant', '2022', 'Raw practice', window.App.imdCutoff(benchmark, savedCategory), 'N/A',
+              ev ? `${ev.finalStatus} · Normalised official result` : 'Normalised official result. Reference only.'
+            ];
+          }
+          if (benchmark.historicalPaperI) {
+            return [
+              'SSC CPO Paper I', '2024', 'Not comparable', 'See SSC historical lists', 'N/A',
+              ev ? `${ev.finalStatus} · Different scale/format` : 'Different marking scale and exam format'
+            ];
+          }
+          return [
+            benchmark.alternativeNames?.[0] || benchmark.examinationName,
+            ev && ev.benchmarkYear ? String(ev.benchmarkYear) : 'Not published in verified dataset',
+            'Not Comparable',
+            'Official Cutoff Unavailable',
+            'N/A',
+            `${ev ? `Sec: ${ev.sectionalMinStatus} · ` : ''}Official cutoff unavailable · ${savedCategory} ref · ${toNumber(benchmark.preparationTarget?.percentage)}% target`
+          ];
+        })
       : [['No relevant official cutoff benchmark is available for the attempted examinations', '-', '-', '-', '-', '-']];
     addTable(doc,
       ['Target Exam', 'Official Cutoff Year', 'Comparable User Score', 'Previous Cutoff', 'Difference', 'Status'],
@@ -494,7 +542,7 @@
     doc.setTextColor(97, 89, 78);
     let sourceY = doc.lastAutoTable.finalY + 12;
     relevantCutoffs.forEach((benchmark) => {
-      const label = `${benchmark.examinationName} official source: ${benchmark.officialSourceUrl}`;
+      const label = benchmark.imd ? 'IMD Scientific Assistant - SSC final result, 17 February 2023 (open PDF)' : `${benchmark.examinationName} official source: ${benchmark.officialSourceUrl}`;
       doc.text(label, 14, sourceY);
       doc.link(14, sourceY - 3, 182, 5, { url: benchmark.officialSourceUrl });
       sourceY += 7;
@@ -525,6 +573,12 @@
     if (totals.overallAccuracy < 60) recommendations.push('Review incorrect answers and revise weak topics before repeating timed tests.');
     if (totals.penalty > 0) recommendations.push(`You lost ${totals.penalty.toFixed(2)} marks to negative marking. Improve question selection and unattempt uncertain questions.`);
     if (report.learning.some((module) => (module.revision || 0) > 0)) recommendations.push('Use the Weak Words, Weak Idioms or Weak Topics revision modules for spaced repetition.');
+    const examWeak = [...report.topicStats.entries()]
+      .filter(([topic, totals]) => /^(SSC CPO|IMD )/.test(topic) && totals.wrong > 0)
+      .sort((a, b) => b[1].wrong - a[1].wrong).slice(0, 3);
+    for (const [topic, totals] of examWeak) {
+      recommendations.push(`Revise ${topic} (${totals.wrong} incorrect responses).`);
+    }
     if (!recommendations.length) recommendations.push('Maintain the current routine and continue covering topics not yet attempted.');
 
     doc.setFont('helvetica', 'normal');
@@ -602,7 +656,7 @@
     addSectionTitle(doc, 'Subject-Wise Performance', 42);
     const subjectRows = (state.sectionStats || []).map((section) => [
       section.name || 'General',
-      toNumber(section.total),
+      (paperMeta?.sscCpo || paperMeta?.imd) ? toNumber(section.correct) + toNumber(section.wrong) : toNumber(section.total),
       toNumber(section.correct),
       toNumber(section.wrong),
       `${toNumber(section.correct) + toNumber(section.wrong) ? Math.round(toNumber(section.correct) / (toNumber(section.correct) + toNumber(section.wrong)) * 1000) / 10 : 0}%`,

@@ -1,0 +1,5097 @@
+{
+  "IMD-GA-0001": {
+    "id": "IMD-GA-0001",
+    "topic": "Polity",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      1,
+      0,
+      "SCPO-G-001"
+    ]
+  },
+  "IMD-GA-0002": {
+    "id": "IMD-GA-0002",
+    "topic": "Polity",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      1,
+      1,
+      "SCPO-G-002"
+    ]
+  },
+  "IMD-GA-0003": {
+    "id": "IMD-GA-0003",
+    "topic": "History",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      1,
+      2,
+      "SCPO-G-003"
+    ]
+  },
+  "IMD-GA-0004": {
+    "id": "IMD-GA-0004",
+    "topic": "History",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      1,
+      3,
+      "SCPO-G-004"
+    ]
+  },
+  "IMD-GA-0005": {
+    "id": "IMD-GA-0005",
+    "topic": "Geography",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      1,
+      4,
+      "SCPO-G-005"
+    ]
+  },
+  "IMD-GA-0006": {
+    "id": "IMD-GA-0006",
+    "topic": "Economics",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      1,
+      5,
+      "SCPO-G-006"
+    ]
+  },
+  "IMD-GA-0007": {
+    "id": "IMD-GA-0007",
+    "topic": "Science",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      1,
+      6,
+      "SCPO-G-007"
+    ]
+  },
+  "IMD-GA-0008": {
+    "id": "IMD-GA-0008",
+    "topic": "Science",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      1,
+      7,
+      "SCPO-G-008"
+    ]
+  },
+  "IMD-GA-0009": {
+    "id": "IMD-GA-0009",
+    "topic": "Culture",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      1,
+      8,
+      "SCPO-G-009"
+    ]
+  },
+  "IMD-GA-0010": {
+    "id": "IMD-GA-0010",
+    "topic": "Defence",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      1,
+      9,
+      "SCPO-G-010"
+    ]
+  },
+  "IMD-GA-0011": {
+    "id": "IMD-GA-0011",
+    "topic": "Neighbouring countries",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      1,
+      10,
+      "SCPO-G-198"
+    ]
+  },
+  "IMD-GA-0012": {
+    "id": "IMD-GA-0012",
+    "topic": "Current affairs",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      1,
+      11,
+      "SCPO-G-199"
+    ]
+  },
+  "IMD-GA-0013": {
+    "id": "IMD-GA-0013",
+    "topic": "Sports",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      1,
+      12,
+      "SCPO-G-200"
+    ]
+  },
+  "IMD-GA-0014": {
+    "id": "IMD-GA-0014",
+    "topic": "Economic policy developments",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-10.json",
+      1,
+      2,
+      "ssc-cpo-paper-ii-10-SCPO-G-003"
+    ]
+  },
+  "IMD-GA-0015": {
+    "id": "IMD-GA-0015",
+    "topic": "Scientific research outside space",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-10.json",
+      1,
+      3,
+      "ssc-cpo-paper-ii-10-SCPO-G-004"
+    ]
+  },
+  "IMD-GA-0016": {
+    "id": "IMD-GA-0016",
+    "topic": "Current affairs",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-10.json",
+      1,
+      10,
+      "ssc-cpo-paper-ii-10-SCPO-G-011"
+    ]
+  },
+  "IMD-GA-0017": {
+    "id": "IMD-GA-0017",
+    "topic": "Science",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-10.json",
+      1,
+      12,
+      "ssc-cpo-paper-ii-10-SCPO-G-013"
+    ]
+  },
+  "IMD-GA-0018": {
+    "id": "IMD-GA-0018",
+    "topic": "Polity",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-10.json",
+      1,
+      13,
+      "ssc-cpo-paper-ii-10-SCPO-G-014"
+    ]
+  },
+  "IMD-GA-0019": {
+    "id": "IMD-GA-0019",
+    "topic": "Polity",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-10.json",
+      1,
+      14,
+      "ssc-cpo-paper-ii-10-SCPO-G-015"
+    ]
+  },
+  "IMD-GA-0020": {
+    "id": "IMD-GA-0020",
+    "topic": "Polity",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-10.json",
+      1,
+      15,
+      "ssc-cpo-paper-ii-10-SCPO-G-016"
+    ]
+  },
+  "IMD-GA-0021": {
+    "id": "IMD-GA-0021",
+    "topic": "Economics",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-10.json",
+      1,
+      17,
+      "ssc-cpo-paper-ii-10-SCPO-G-018"
+    ]
+  },
+  "IMD-GA-0022": {
+    "id": "IMD-GA-0022",
+    "topic": "Culture",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-10.json",
+      1,
+      18,
+      "ssc-cpo-paper-ii-10-SCPO-G-019"
+    ]
+  },
+  "IMD-GA-0023": {
+    "id": "IMD-GA-0023",
+    "topic": "Polity",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-10.json",
+      1,
+      19,
+      "ssc-cpo-paper-ii-10-SCPO-G-020"
+    ]
+  },
+  "IMD-GA-0024": {
+    "id": "IMD-GA-0024",
+    "topic": "Science",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-09.json",
+      1,
+      13,
+      "ssc-cpo-paper-ii-09-SCPO-G-194"
+    ]
+  },
+  "IMD-GA-0025": {
+    "id": "IMD-GA-0025",
+    "topic": "Polity",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-09.json",
+      1,
+      14,
+      "ssc-cpo-paper-ii-09-SCPO-G-195"
+    ]
+  },
+  "IMD-GA-0026": {
+    "id": "IMD-GA-0026",
+    "topic": "Culture",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-09.json",
+      1,
+      15,
+      "ssc-cpo-paper-ii-09-SCPO-G-196"
+    ]
+  },
+  "IMD-GA-0027": {
+    "id": "IMD-GA-0027",
+    "topic": "Polity",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-09.json",
+      1,
+      16,
+      "ssc-cpo-paper-ii-09-SCPO-G-197"
+    ]
+  },
+  "IMD-GA-0028": {
+    "id": "IMD-GA-0028",
+    "topic": "Polity",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-09.json",
+      1,
+      17,
+      "ssc-cpo-paper-ii-09-SCPO-G-198"
+    ]
+  },
+  "IMD-GA-0029": {
+    "id": "IMD-GA-0029",
+    "topic": "Current affairs",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-09.json",
+      1,
+      19,
+      "ssc-cpo-paper-ii-09-SCPO-G-200"
+    ]
+  },
+  "IMD-GA-0030": {
+    "id": "IMD-GA-0030",
+    "topic": "Polity",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-08.json",
+      1,
+      12,
+      "ssc-cpo-paper-ii-08-SCPO-G-173"
+    ]
+  },
+  "IMD-GA-0031": {
+    "id": "IMD-GA-0031",
+    "topic": "Culture",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-07.json",
+      1,
+      11,
+      "ssc-cpo-paper-ii-07-SCPO-G-152"
+    ]
+  },
+  "IMD-GA-0032": {
+    "id": "IMD-GA-0032",
+    "topic": "Science",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-07.json",
+      1,
+      18,
+      "ssc-cpo-paper-ii-07-SCPO-G-159"
+    ]
+  },
+  "IMD-GA-0033": {
+    "id": "IMD-GA-0033",
+    "topic": "Science",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-07.json",
+      1,
+      19,
+      "ssc-cpo-paper-ii-07-SCPO-G-160"
+    ]
+  },
+  "IMD-GA-0034": {
+    "id": "IMD-GA-0034",
+    "topic": "Polity",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-06.json",
+      1,
+      12,
+      "ssc-cpo-paper-ii-06-SCPO-G-133"
+    ]
+  },
+  "IMD-GA-0035": {
+    "id": "IMD-GA-0035",
+    "topic": "Science",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-06.json",
+      1,
+      13,
+      "ssc-cpo-paper-ii-06-SCPO-G-134"
+    ]
+  },
+  "IMD-GA-0036": {
+    "id": "IMD-GA-0036",
+    "topic": "Science",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-06.json",
+      1,
+      16,
+      "ssc-cpo-paper-ii-06-SCPO-G-137"
+    ]
+  },
+  "IMD-GA-0037": {
+    "id": "IMD-GA-0037",
+    "topic": "Culture",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-05.json",
+      1,
+      19,
+      "ssc-cpo-paper-ii-05-SCPO-G-120"
+    ]
+  },
+  "IMD-GA-0038": {
+    "id": "IMD-GA-0038",
+    "topic": "Environment",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      4,
+      7,
+      "upsc-gs1-048"
+    ]
+  },
+  "IMD-GA-0039": {
+    "id": "IMD-GA-0039",
+    "topic": "Society and Governance",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      7,
+      7,
+      "upsc-gs1-078"
+    ]
+  },
+  "IMD-GA-0040": {
+    "id": "IMD-GA-0040",
+    "topic": "Economy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      3,
+      4,
+      "upsc-gs1-035"
+    ]
+  },
+  "IMD-GA-0041": {
+    "id": "IMD-GA-0041",
+    "topic": "International Relations",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      6,
+      7,
+      "upsc-gs1-068"
+    ]
+  },
+  "IMD-GA-0042": {
+    "id": "IMD-GA-0042",
+    "topic": "Society and Governance",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      7,
+      2,
+      "upsc-gs1-073"
+    ]
+  },
+  "IMD-GA-0043": {
+    "id": "IMD-GA-0043",
+    "topic": "Economy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      3,
+      6,
+      "upsc-gs1-037"
+    ]
+  },
+  "IMD-GA-0044": {
+    "id": "IMD-GA-0044",
+    "topic": "Environment",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      4,
+      8,
+      "upsc-gs1-049"
+    ]
+  },
+  "IMD-GA-0045": {
+    "id": "IMD-GA-0045",
+    "topic": "Society and Governance",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      7,
+      8,
+      "upsc-gs1-079"
+    ]
+  },
+  "IMD-GA-0046": {
+    "id": "IMD-GA-0046",
+    "topic": "Society and Governance",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      7,
+      6,
+      "upsc-gs1-077"
+    ]
+  },
+  "IMD-GA-0047": {
+    "id": "IMD-GA-0047",
+    "topic": "International Relations",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      6,
+      2,
+      "upsc-gs1-063"
+    ]
+  },
+  "IMD-GA-0048": {
+    "id": "IMD-GA-0048",
+    "topic": "International Relations",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      6,
+      4,
+      "upsc-gs1-065"
+    ]
+  },
+  "IMD-GA-0049": {
+    "id": "IMD-GA-0049",
+    "topic": "Science",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      5,
+      5,
+      "upsc-gs1-056"
+    ]
+  },
+  "IMD-GA-0050": {
+    "id": "IMD-GA-0050",
+    "topic": "Economy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      3,
+      7,
+      "upsc-gs1-038"
+    ]
+  },
+  "IMD-GA-0051": {
+    "id": "IMD-GA-0051",
+    "topic": "History",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      0,
+      5,
+      "upsc-gs1-006"
+    ]
+  },
+  "IMD-GA-0052": {
+    "id": "IMD-GA-0052",
+    "topic": "History",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      0,
+      1,
+      "upsc-gs1-002"
+    ]
+  },
+  "IMD-GA-0053": {
+    "id": "IMD-GA-0053",
+    "topic": "Economy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      3,
+      1,
+      "upsc-gs1-032"
+    ]
+  },
+  "IMD-GA-0054": {
+    "id": "IMD-GA-0054",
+    "topic": "Society and Governance",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      7,
+      5,
+      "upsc-gs1-076"
+    ]
+  },
+  "IMD-GA-0055": {
+    "id": "IMD-GA-0055",
+    "topic": "Economy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      3,
+      0,
+      "upsc-gs1-031"
+    ]
+  },
+  "IMD-GA-0056": {
+    "id": "IMD-GA-0056",
+    "topic": "International Relations",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      6,
+      8,
+      "upsc-gs1-069"
+    ]
+  },
+  "IMD-GA-0057": {
+    "id": "IMD-GA-0057",
+    "topic": "Geography",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      2,
+      2,
+      "upsc-gs1-023"
+    ]
+  },
+  "IMD-GA-0058": {
+    "id": "IMD-GA-0058",
+    "topic": "Economy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      3,
+      3,
+      "upsc-gs1-034"
+    ]
+  },
+  "IMD-GA-0059": {
+    "id": "IMD-GA-0059",
+    "topic": "International Relations",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      6,
+      3,
+      "upsc-gs1-064"
+    ]
+  },
+  "IMD-GA-0060": {
+    "id": "IMD-GA-0060",
+    "topic": "History",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      0,
+      0,
+      "upsc-gs1-001"
+    ]
+  },
+  "IMD-GA-0061": {
+    "id": "IMD-GA-0061",
+    "topic": "Science",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      5,
+      0,
+      "upsc-gs1-051"
+    ]
+  },
+  "IMD-GA-0062": {
+    "id": "IMD-GA-0062",
+    "topic": "Polity",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      1,
+      9,
+      "upsc-gs1-020"
+    ]
+  },
+  "IMD-GA-0063": {
+    "id": "IMD-GA-0063",
+    "topic": "Science",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      5,
+      4,
+      "upsc-gs1-055"
+    ]
+  },
+  "IMD-GA-0064": {
+    "id": "IMD-GA-0064",
+    "q": "Which Brazilian city hosted the UN climate conference COP30 in November 2025?",
+    "topic": "Current affairs",
+    "options": [
+      "Rio de Janeiro",
+      "Belém",
+      "Brasília",
+      "São Paulo"
+    ],
+    "answer": 1,
+    "explanation": "UNFCCC records the thirtieth conference in Belém in the Brazilian Amazon.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate",
+    "referenceUrl": "https://unfccc.int/cop30"
+  },
+  "IMD-GA-0065": {
+    "id": "IMD-GA-0065",
+    "topic": "History",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      0,
+      7,
+      "upsc-gs1-008"
+    ]
+  },
+  "IMD-GA-0066": {
+    "id": "IMD-GA-0066",
+    "topic": "Polity",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      1,
+      3,
+      "upsc-gs1-014"
+    ]
+  },
+  "IMD-GA-0067": {
+    "id": "IMD-GA-0067",
+    "topic": "Science",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      5,
+      2,
+      "upsc-gs1-053"
+    ]
+  },
+  "IMD-GA-0068": {
+    "id": "IMD-GA-0068",
+    "topic": "Society and Governance",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      7,
+      9,
+      "upsc-gs1-080"
+    ]
+  },
+  "IMD-GA-0069": {
+    "id": "IMD-GA-0069",
+    "topic": "Polity",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      1,
+      2,
+      "upsc-gs1-013"
+    ]
+  },
+  "IMD-GA-0070": {
+    "id": "IMD-GA-0070",
+    "topic": "Geography",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      2,
+      7,
+      "upsc-gs1-028"
+    ]
+  },
+  "IMD-GA-0071": {
+    "id": "IMD-GA-0071",
+    "topic": "Geography",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/upsc-cse-prelims-gs-100.json",
+      2,
+      1,
+      "upsc-gs1-022"
+    ]
+  },
+  "IMD-GA-0072": {
+    "id": "IMD-GA-0072",
+    "topic": "State Legislature",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      10,
+      2,
+      "POLITY-MASTER-092"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0073": {
+    "id": "IMD-GA-0073",
+    "topic": "Supreme Court & High Courts",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      7,
+      3,
+      "POLITY-MASTER-028"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0074": {
+    "id": "IMD-GA-0074",
+    "topic": "Concepts & Governance",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      16,
+      11,
+      "POLITY-MASTER-158"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0075": {
+    "id": "IMD-GA-0075",
+    "q": "Which Indian astronaut returned from the International Space Station on the Axiom-4 mission in July 2025?",
+    "topic": "Current affairs",
+    "options": [
+      "Ravish Malhotra",
+      "Rakesh Sharma",
+      "Prasanth Balakrishnan Nair",
+      "Shubhanshu Shukla"
+    ],
+    "answer": 3,
+    "explanation": "ISRO recorded Shukla’s return on 15 July 2025 after the scientific mission aboard the ISS.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate",
+    "referenceUrl": "https://www.isro.gov.in/ISRO_EN/Axiom04_mission_successfully_concluded_return_ISRO_Gaganyatri_ShubhanshuShukla.html"
+  },
+  "IMD-GA-0076": {
+    "id": "IMD-GA-0076",
+    "topic": "Elections & Election Commission",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      12,
+      2,
+      "POLITY-MASTER-041"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0077": {
+    "id": "IMD-GA-0077",
+    "topic": "Constitutional & Statutory Bodies",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      11,
+      6,
+      "POLITY-MASTER-085"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0078": {
+    "id": "IMD-GA-0078",
+    "topic": "DPSP & Fundamental Duties",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      3,
+      1,
+      "POLITY-MASTER-009"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0079": {
+    "id": "IMD-GA-0079",
+    "topic": "President, Vice-President & Union Executive",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      4,
+      6,
+      "POLITY-MASTER-063"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0080": {
+    "id": "IMD-GA-0080",
+    "topic": "Concepts & Governance",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      16,
+      2,
+      "POLITY-MASTER-043"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0081": {
+    "id": "IMD-GA-0081",
+    "q": "The NISAR mission launched in July 2025 was jointly developed by ISRO and which partner?",
+    "topic": "Current affairs",
+    "options": [
+      "NASA",
+      "CNES",
+      "JAXA",
+      "ESA"
+    ],
+    "answer": 0,
+    "explanation": "NISAR combines NASA and ISRO synthetic aperture radar instruments for Earth observation.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate",
+    "referenceUrl": "https://www.isro.gov.in/one_successful_year_of_NISAR.html"
+  },
+  "IMD-GA-0082": {
+    "id": "IMD-GA-0082",
+    "topic": "Preamble, Features & Basic Structure",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      1,
+      2,
+      "POLITY-MASTER-087"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0083": {
+    "id": "IMD-GA-0083",
+    "topic": "Fundamental Rights",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      2,
+      5,
+      "POLITY-MASTER-047"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0084": {
+    "id": "IMD-GA-0084",
+    "topic": "Constitutional & Statutory Bodies",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      11,
+      12,
+      "POLITY-MASTER-161"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0085": {
+    "id": "IMD-GA-0085",
+    "topic": "Constitution & Constitutional Development",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      0,
+      4,
+      "POLITY-MASTER-078"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0086": {
+    "id": "IMD-GA-0086",
+    "topic": "Constitution & Constitutional Development",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      0,
+      7,
+      "POLITY-MASTER-147"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0087": {
+    "id": "IMD-GA-0087",
+    "topic": "Parliament",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      6,
+      16,
+      "POLITY-MASTER-163"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0088": {
+    "id": "IMD-GA-0088",
+    "topic": "Fundamental Rights",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      2,
+      7,
+      "POLITY-MASTER-090"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0089": {
+    "id": "IMD-GA-0089",
+    "q": "For NISAR, which frequency bands did NASA and ISRO respectively contribute?",
+    "topic": "Space science",
+    "options": [
+      "X and C",
+      "C and S",
+      "L and S",
+      "S and L"
+    ],
+    "answer": 2,
+    "explanation": "NASA supplied the L-band instrument and ISRO the S-band instrument, as described in the July 2025 mission brief.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate",
+    "referenceUrl": "https://www.isro.gov.in/ISRO_EN/Mission_GSLVF16_NISAR.html"
+  },
+  "IMD-GA-0090": {
+    "id": "IMD-GA-0090",
+    "topic": "Parliament",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      6,
+      13,
+      "POLITY-MASTER-149"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0091": {
+    "id": "IMD-GA-0091",
+    "topic": "Emergency Provisions",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      13,
+      0,
+      "POLITY-MASTER-032"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0092": {
+    "id": "IMD-GA-0092",
+    "topic": "Constitutional & Statutory Bodies",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      11,
+      5,
+      "POLITY-MASTER-084"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0093": {
+    "id": "IMD-GA-0093",
+    "topic": "Emergency Provisions",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      13,
+      3,
+      "POLITY-MASTER-095"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0094": {
+    "id": "IMD-GA-0094",
+    "topic": "Parliament",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      6,
+      14,
+      "POLITY-MASTER-154"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0095": {
+    "id": "IMD-GA-0095",
+    "q": "Which rocket carried the NISAR satellite into orbit on 30 July 2025?",
+    "topic": "Space science",
+    "options": [
+      "LVM3-M4",
+      "GSLV-F14",
+      "PSLV-C60",
+      "GSLV-F16"
+    ],
+    "answer": 3,
+    "explanation": "ISRO assigned GSLV-F16 to the launch of the joint radar satellite from Sriharikota.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate",
+    "referenceUrl": "https://www.isro.gov.in/ISRO_EN/Mission_GSLVF16_NISAR.html"
+  },
+  "IMD-GA-0096": {
+    "id": "IMD-GA-0096",
+    "topic": "Concepts & Governance",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      16,
+      7,
+      "POLITY-MASTER-127"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0097": {
+    "id": "IMD-GA-0097",
+    "topic": "Fundamental Rights",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      2,
+      13,
+      "POLITY-MASTER-128"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0098": {
+    "id": "IMD-GA-0098",
+    "topic": "Fundamental Rights",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      2,
+      11,
+      "POLITY-MASTER-125"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0099": {
+    "id": "IMD-GA-0099",
+    "q": "Which property remains unchanged when monochromatic light crosses a stationary boundary from air to glass?",
+    "topic": "Science",
+    "options": [
+      "Wavelength divided by period",
+      "Frequency",
+      "Wavelength",
+      "Speed"
+    ],
+    "answer": 1,
+    "explanation": "Oscillations remain continuous across the interface. The lower phase velocity in glass reduces wavelength.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0100": {
+    "id": "IMD-GA-0100",
+    "topic": "Preamble, Features & Basic Structure",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      1,
+      9,
+      "POLITY-MASTER-198"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0101": {
+    "id": "IMD-GA-0101",
+    "topic": "DPSP & Fundamental Duties",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      3,
+      2,
+      "POLITY-MASTER-044"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0102": {
+    "id": "IMD-GA-0102",
+    "topic": "Concepts & Governance",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      16,
+      4,
+      "POLITY-MASTER-080"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0103": {
+    "id": "IMD-GA-0103",
+    "topic": "Constitutional Amendments",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      14,
+      2,
+      "POLITY-MASTER-088"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0104": {
+    "id": "IMD-GA-0104",
+    "topic": "Prime Minister & Council of Ministers",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      5,
+      2,
+      "POLITY-MASTER-029"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0105": {
+    "id": "IMD-GA-0105",
+    "topic": "DPSP & Fundamental Duties",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      3,
+      7,
+      "POLITY-MASTER-157"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0106": {
+    "id": "IMD-GA-0106",
+    "topic": "Concepts & Governance",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      16,
+      3,
+      "POLITY-MASTER-045"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0107": {
+    "id": "IMD-GA-0107",
+    "q": "Why does an electric fuse interrupt an overloaded circuit?",
+    "topic": "General science",
+    "options": [
+      "It stores the excess charge",
+      "Heating melts its conducting element",
+      "The insulation becomes superconducting",
+      "The battery reverses polarity"
+    ],
+    "answer": 1,
+    "explanation": "Resistive heating grows with the square of current. The fuse element melts, opening the circuit.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0108": {
+    "id": "IMD-GA-0108",
+    "topic": "Supreme Court & High Courts",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      7,
+      14,
+      "POLITY-MASTER-193"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0109": {
+    "id": "IMD-GA-0109",
+    "q": "When two goods are substitutes, how does a rise in the price of one typically affect demand for the other, all else equal?",
+    "topic": "Economics",
+    "options": [
+      "Both prices become identical",
+      "Demand increases",
+      "Supply becomes zero",
+      "Demand decreases"
+    ],
+    "answer": 1,
+    "explanation": "Buyers can switch to the relatively cheaper substitute, giving positive cross-price elasticity of demand.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0110": {
+    "id": "IMD-GA-0110",
+    "topic": "Parliament",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      6,
+      8,
+      "POLITY-MASTER-099"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0111": {
+    "id": "IMD-GA-0111",
+    "topic": "Fundamental Rights",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      2,
+      12,
+      "POLITY-MASTER-126"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0112": {
+    "id": "IMD-GA-0112",
+    "topic": "Concepts & Governance",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      16,
+      12,
+      "POLITY-MASTER-168"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0113": {
+    "id": "IMD-GA-0113",
+    "topic": "Concepts & Governance",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/polity-master-200.json",
+      16,
+      8,
+      "POLITY-MASTER-140"
+    ],
+    "keyfile": "data/polity-master-200-answer-key.json"
+  },
+  "IMD-GA-0114": {
+    "id": "IMD-GA-0114",
+    "topic": "Indian Climate & Soils",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      7,
+      3,
+      "GEO-MASTER-073"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0115": {
+    "id": "IMD-GA-0115",
+    "topic": "World Geography & Maps",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      7,
+      2,
+      "GEO-MASTER-049"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0116": {
+    "id": "IMD-GA-0116",
+    "topic": "Indian Agriculture & Crops",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      1,
+      7,
+      "GEO-MASTER-109"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0117": {
+    "id": "IMD-GA-0117",
+    "topic": "Indian Rivers & Water",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      6,
+      0,
+      "GEO-MASTER-001"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0118": {
+    "id": "IMD-GA-0118",
+    "topic": "Climate & Monsoon",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      5,
+      2,
+      "GEO-MASTER-018"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0119": {
+    "id": "IMD-GA-0119",
+    "topic": "Physical Geography",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      6,
+      3,
+      "GEO-MASTER-051"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0120": {
+    "id": "IMD-GA-0120",
+    "topic": "Climate & Monsoon",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      5,
+      12,
+      "GEO-MASTER-135"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0121": {
+    "id": "IMD-GA-0121",
+    "topic": "Indian Physical Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      1,
+      13,
+      "GEO-MASTER-174"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0122": {
+    "id": "IMD-GA-0122",
+    "topic": "Climate & Monsoon",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      5,
+      1,
+      "GEO-MASTER-015"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0123": {
+    "id": "IMD-GA-0123",
+    "topic": "Indian Climate & Soils",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      8,
+      15,
+      "GEO-MASTER-171"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0124": {
+    "id": "IMD-GA-0124",
+    "topic": "B. Physical Geography — Geomorphology",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      1,
+      14,
+      "GEO-MASTER-180"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0125": {
+    "id": "IMD-GA-0125",
+    "topic": "Indian Physical Geography",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      4,
+      6,
+      "GEO-MASTER-053"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0126": {
+    "id": "IMD-GA-0126",
+    "topic": "World Geography & Maps",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      9,
+      0,
+      "GEO-MASTER-016"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0127": {
+    "id": "IMD-GA-0127",
+    "topic": "Oceanography & Resources",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      4,
+      5,
+      "GEO-MASTER-042"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0128": {
+    "id": "IMD-GA-0128",
+    "topic": "Resources, Transport & World Geography",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      8,
+      3,
+      "GEO-MASTER-036"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0129": {
+    "id": "IMD-GA-0129",
+    "topic": "World Geography & Maps",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      6,
+      1,
+      "GEO-MASTER-023"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0130": {
+    "id": "IMD-GA-0130",
+    "topic": "Indian Climate & Soils",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      7,
+      10,
+      "GEO-MASTER-146"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0131": {
+    "id": "IMD-GA-0131",
+    "topic": "Physical Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      1,
+      11,
+      "GEO-MASTER-151"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0132": {
+    "id": "IMD-GA-0132",
+    "topic": "Oceanography & Resources",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      12,
+      4,
+      "GEO-MASTER-072"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0133": {
+    "id": "IMD-GA-0133",
+    "q": "Which sequence shows increasing trophic level in a grassland food chain?",
+    "topic": "Environment",
+    "options": [
+      "Snake, frog, grasshopper, grass",
+      "Grass, grasshopper, frog, snake",
+      "Frog, grass, snake, grasshopper",
+      "Grasshopper, grass, frog, snake"
+    ],
+    "answer": 1,
+    "explanation": "The producer is eaten by the herbivore, followed by the insectivore and its predator.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0134": {
+    "id": "IMD-GA-0134",
+    "topic": "J. World Geography",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      9,
+      2,
+      "GEO-MASTER-033"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0135": {
+    "id": "IMD-GA-0135",
+    "topic": "J. World Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      9,
+      15,
+      "GEO-MASTER-190"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0136": {
+    "id": "IMD-GA-0136",
+    "topic": "Climate & Monsoon",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      5,
+      10,
+      "GEO-MASTER-120"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0137": {
+    "id": "IMD-GA-0137",
+    "topic": "Indian Agriculture & Crops",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      7,
+      8,
+      "GEO-MASTER-129"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0138": {
+    "id": "IMD-GA-0138",
+    "topic": "Indian Rivers & Water",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      4,
+      7,
+      "GEO-MASTER-054"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0139": {
+    "id": "IMD-GA-0139",
+    "topic": "Physical Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      1,
+      6,
+      "GEO-MASTER-106"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0140": {
+    "id": "IMD-GA-0140",
+    "topic": "Oceanography & Resources",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      8,
+      4,
+      "GEO-MASTER-037"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0141": {
+    "id": "IMD-GA-0141",
+    "topic": "Indian Physical Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      6,
+      15,
+      "GEO-MASTER-198"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0142": {
+    "id": "IMD-GA-0142",
+    "topic": "E. Indian Physical Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      4,
+      20,
+      "GEO-MASTER-177"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0143": {
+    "id": "IMD-GA-0143",
+    "topic": "B. Physical Geography — Geomorphology",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      1,
+      12,
+      "GEO-MASTER-152"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0144": {
+    "id": "IMD-GA-0144",
+    "topic": "Indian Physical Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      1,
+      2,
+      "GEO-MASTER-074"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0145": {
+    "id": "IMD-GA-0145",
+    "topic": "Indian Rivers & Water",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      2,
+      10,
+      "GEO-MASTER-121"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0146": {
+    "id": "IMD-GA-0146",
+    "topic": "Indian Climate & Soils",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      4,
+      11,
+      "GEO-MASTER-085"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0147": {
+    "id": "IMD-GA-0147",
+    "topic": "Indian Physical Geography",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      4,
+      1,
+      "GEO-MASTER-010"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0148": {
+    "id": "IMD-GA-0148",
+    "topic": "Physical Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      0,
+      9,
+      "GEO-MASTER-183"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0149": {
+    "id": "IMD-GA-0149",
+    "topic": "World Geography & Maps",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      10,
+      1,
+      "GEO-MASTER-039"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0150": {
+    "id": "IMD-GA-0150",
+    "topic": "World Geography & Maps",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      9,
+      9,
+      "GEO-MASTER-101"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0151": {
+    "id": "IMD-GA-0151",
+    "topic": "Indian Agriculture & Crops",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      11,
+      3,
+      "GEO-MASTER-067"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0152": {
+    "id": "IMD-GA-0152",
+    "topic": "Physical Geography",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      0,
+      1,
+      "GEO-MASTER-024"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0153": {
+    "id": "IMD-GA-0153",
+    "topic": "M. Map-Based & Location Geography",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      12,
+      3,
+      "GEO-MASTER-043"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0154": {
+    "id": "IMD-GA-0154",
+    "topic": "Physical Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      2,
+      8,
+      "GEO-MASTER-075"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0155": {
+    "id": "IMD-GA-0155",
+    "topic": "Climate & Monsoon",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      8,
+      6,
+      "GEO-MASTER-055"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0156": {
+    "id": "IMD-GA-0156",
+    "topic": "Climate & Monsoon",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      5,
+      8,
+      "GEO-MASTER-084"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0157": {
+    "id": "IMD-GA-0157",
+    "topic": "Indian Rivers & Water",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      9,
+      13,
+      "GEO-MASTER-187"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0158": {
+    "id": "IMD-GA-0158",
+    "topic": "Climate & Monsoon",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      5,
+      16,
+      "GEO-MASTER-176"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0159": {
+    "id": "IMD-GA-0159",
+    "topic": "Resources, Transport & World Geography",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      10,
+      3,
+      "GEO-MASTER-058"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0160": {
+    "id": "IMD-GA-0160",
+    "topic": "Physical Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      1,
+      4,
+      "GEO-MASTER-098"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0161": {
+    "id": "IMD-GA-0161",
+    "topic": "Resources, Transport & World Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      10,
+      10,
+      "GEO-MASTER-181"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0162": {
+    "id": "IMD-GA-0162",
+    "topic": "Resources, Transport & World Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      8,
+      11,
+      "GEO-MASTER-125"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0163": {
+    "id": "IMD-GA-0163",
+    "topic": "Indian Physical Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      4,
+      12,
+      "GEO-MASTER-092"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0164": {
+    "id": "IMD-GA-0164",
+    "topic": "Indian Physical Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      4,
+      14,
+      "GEO-MASTER-123"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0165": {
+    "id": "IMD-GA-0165",
+    "topic": "Indian Physical Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      1,
+      15,
+      "GEO-MASTER-197"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0166": {
+    "id": "IMD-GA-0166",
+    "topic": "Climate & Monsoon",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      5,
+      13,
+      "GEO-MASTER-145"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0167": {
+    "id": "IMD-GA-0167",
+    "topic": "Indian Rivers & Water",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      11,
+      2,
+      "GEO-MASTER-063"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0168": {
+    "id": "IMD-GA-0168",
+    "topic": "Oceanography & Resources",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      3,
+      1,
+      "GEO-MASTER-029"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0169": {
+    "id": "IMD-GA-0169",
+    "topic": "Indian Physical Geography",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      6,
+      2,
+      "GEO-MASTER-031"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0170": {
+    "id": "IMD-GA-0170",
+    "topic": "Physical Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      12,
+      9,
+      "GEO-MASTER-167"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0171": {
+    "id": "IMD-GA-0171",
+    "topic": "Oceanography & Resources",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      2,
+      5,
+      "GEO-MASTER-057"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0172": {
+    "id": "IMD-GA-0172",
+    "topic": "Indian Rivers & Water",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      6,
+      12,
+      "GEO-MASTER-144"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0173": {
+    "id": "IMD-GA-0173",
+    "topic": "Oceanography & Resources",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      4,
+      4,
+      "GEO-MASTER-034"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0174": {
+    "id": "IMD-GA-0174",
+    "topic": "World Geography & Maps",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      12,
+      8,
+      "GEO-MASTER-149"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0175": {
+    "id": "IMD-GA-0175",
+    "topic": "Indian Rivers & Water",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      4,
+      0,
+      "GEO-MASTER-003"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0176": {
+    "id": "IMD-GA-0176",
+    "topic": "Indian Agriculture & Crops",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      4,
+      17,
+      "GEO-MASTER-153"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0177": {
+    "id": "IMD-GA-0177",
+    "topic": "World Geography & Maps",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      9,
+      4,
+      "GEO-MASTER-048"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0178": {
+    "id": "IMD-GA-0178",
+    "topic": "Oceanography & Resources",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      3,
+      2,
+      "GEO-MASTER-035"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0179": {
+    "id": "IMD-GA-0179",
+    "q": "Which pair consists entirely of tributaries of the Indus system?",
+    "topic": "Geography",
+    "options": [
+      "Son and Chambal",
+      "Bhima and Tungabhadra",
+      "Ravi and Chenab",
+      "Teesta and Kosi"
+    ],
+    "answer": 2,
+    "explanation": "Ravi and Chenab belong to the Punjab river network that drains towards the Indus.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0180": {
+    "id": "IMD-GA-0180",
+    "topic": "Indian Rivers & Water",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      8,
+      5,
+      "GEO-MASTER-047"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0181": {
+    "id": "IMD-GA-0181",
+    "topic": "Indian Climate & Soils",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      7,
+      7,
+      "GEO-MASTER-112"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0182": {
+    "id": "IMD-GA-0182",
+    "q": "At two stations 30° apart in longitude, how far ahead is mean local solar time at the eastern station?",
+    "topic": "Geography",
+    "options": [
+      "4 hours",
+      "30 minutes",
+      "2 hours",
+      "1 hour"
+    ],
+    "answer": 2,
+    "explanation": "Earth rotates through 360 degrees in about 24 hours. Each 15 degrees east adds one hour.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0183": {
+    "id": "IMD-GA-0183",
+    "topic": "Resources, Transport & World Geography",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      10,
+      0,
+      "GEO-MASTER-038"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0184": {
+    "id": "IMD-GA-0184",
+    "topic": "Resources, Transport & World Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      11,
+      5,
+      "GEO-MASTER-093"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0185": {
+    "id": "IMD-GA-0185",
+    "topic": "Indian Rivers & Water",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      6,
+      4,
+      "GEO-MASTER-056"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0186": {
+    "id": "IMD-GA-0186",
+    "q": "An economy produces the same quantities of final goods in two years while their prices double. What happens to real output measured at base-year prices?",
+    "topic": "Economics",
+    "options": [
+      "It doubles",
+      "It falls to zero",
+      "It halves",
+      "It stays constant"
+    ],
+    "answer": 3,
+    "explanation": "Valuing unchanged quantities at the same base-year prices removes the price change.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0187": {
+    "id": "IMD-GA-0187",
+    "topic": "Resources, Transport & World Geography",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/geography-master-200.json",
+      10,
+      9,
+      "GEO-MASTER-173"
+    ],
+    "keyfile": "data/geography-master-200-answer-key.json"
+  },
+  "IMD-GA-0188": {
+    "id": "IMD-GA-0188",
+    "topic": "Sound",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      8,
+      12,
+      "GA-MASTER-139"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0189": {
+    "id": "IMD-GA-0189",
+    "topic": "Everyday Chemistry",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      8,
+      6,
+      "GA-MASTER-055"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0190": {
+    "id": "IMD-GA-0190",
+    "topic": "Economy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      7,
+      6,
+      "GA-MASTER-129"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0191": {
+    "id": "IMD-GA-0191",
+    "topic": "Economy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      7,
+      10,
+      "GA-MASTER-155"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0192": {
+    "id": "IMD-GA-0192",
+    "topic": "History",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      5,
+      9,
+      "GA-MASTER-118"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0193": {
+    "id": "IMD-GA-0193",
+    "topic": "Technology / Computer Awareness",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      9,
+      4,
+      "GA-MASTER-048"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0194": {
+    "id": "IMD-GA-0194",
+    "topic": "Technology / Computer Awareness",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      9,
+      8,
+      "GA-MASTER-091"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0195": {
+    "id": "IMD-GA-0195",
+    "topic": "Periodic Table",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      2,
+      3,
+      "GA-MASTER-029"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0196": {
+    "id": "IMD-GA-0196",
+    "topic": "History",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      5,
+      5,
+      "GA-MASTER-066"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0197": {
+    "id": "IMD-GA-0197",
+    "topic": "Respiration, Circulation and Blood",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      0,
+      13,
+      "GA-MASTER-196"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0198": {
+    "id": "IMD-GA-0198",
+    "q": "A beam of white light spreads into different colours through a prism. Which effect explains the separation?",
+    "topic": "Science",
+    "options": [
+      "Dispersion",
+      "Coherent interference",
+      "Total internal reflection alone",
+      "Polarisation"
+    ],
+    "answer": 0,
+    "explanation": "The refractive index of the prism depends on wavelength, so different colours deviate through different angles.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0199": {
+    "id": "IMD-GA-0199",
+    "topic": "Technology / Computer Awareness",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      9,
+      3,
+      "GA-MASTER-039"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0200": {
+    "id": "IMD-GA-0200",
+    "topic": "Economy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      7,
+      8,
+      "GA-MASTER-140"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0201": {
+    "id": "IMD-GA-0201",
+    "topic": "Work, Power & Energy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      1,
+      8,
+      "GA-MASTER-128"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0202": {
+    "id": "IMD-GA-0202",
+    "topic": "Animal Classification and Evolution",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      0,
+      9,
+      "GA-MASTER-178"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0203": {
+    "id": "IMD-GA-0203",
+    "topic": "Tissues",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      8,
+      8,
+      "GA-MASTER-086"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0204": {
+    "id": "IMD-GA-0204",
+    "q": "Which type of electromagnetic radiation has the shortest wavelength among these choices?",
+    "topic": "Science",
+    "options": [
+      "X-rays",
+      "Microwaves",
+      "Visible light",
+      "Infrared"
+    ],
+    "answer": 0,
+    "explanation": "X-rays have a higher frequency and therefore a shorter wavelength than these alternatives in vacuum.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0205": {
+    "id": "IMD-GA-0205",
+    "topic": "Diseases",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      0,
+      4,
+      "GA-MASTER-083"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0206": {
+    "id": "IMD-GA-0206",
+    "topic": "Genetics and Molecular Biology",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      0,
+      2,
+      "GA-MASTER-041"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0207": {
+    "id": "IMD-GA-0207",
+    "topic": "Magnetism",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      1,
+      4,
+      "GA-MASTER-098"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0208": {
+    "id": "IMD-GA-0208",
+    "topic": "Acids, Bases & Salts",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      2,
+      1,
+      "GA-MASTER-019"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0209": {
+    "id": "IMD-GA-0209",
+    "topic": "States of Matter",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      8,
+      5,
+      "GA-MASTER-037"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0210": {
+    "id": "IMD-GA-0210",
+    "topic": "Reproduction",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      8,
+      4,
+      "GA-MASTER-036"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0211": {
+    "id": "IMD-GA-0211",
+    "topic": "Human Reproduction and Development",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      0,
+      8,
+      "GA-MASTER-131"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0212": {
+    "id": "IMD-GA-0212",
+    "topic": "B.Tech CSE Fundamentals",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      10,
+      13,
+      "GA-MASTER-173"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0213": {
+    "id": "IMD-GA-0213",
+    "topic": "Emergency Provisions",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      4,
+      2,
+      "GA-MASTER-018"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0214": {
+    "id": "IMD-GA-0214",
+    "topic": "Economy",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      7,
+      0,
+      "GA-MASTER-011"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0215": {
+    "id": "IMD-GA-0215",
+    "topic": "Physical Geography",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      6,
+      9,
+      "GA-MASTER-154"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0216": {
+    "id": "IMD-GA-0216",
+    "topic": "Economy",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      7,
+      4,
+      "GA-MASTER-108"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0217": {
+    "id": "IMD-GA-0217",
+    "topic": "Computer Networks",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      10,
+      0,
+      "GA-MASTER-009"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0218": {
+    "id": "IMD-GA-0218",
+    "topic": "History",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      5,
+      1,
+      "GA-MASTER-023"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0219": {
+    "id": "IMD-GA-0219",
+    "topic": "Major Amendments",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      4,
+      1,
+      "GA-MASTER-015"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0220": {
+    "id": "IMD-GA-0220",
+    "topic": "Control & Coordination",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      1,
+      1,
+      "GA-MASTER-062"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0221": {
+    "id": "IMD-GA-0221",
+    "topic": "History",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      5,
+      6,
+      "GA-MASTER-080"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0222": {
+    "id": "IMD-GA-0222",
+    "topic": "Climate & Monsoon",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      6,
+      0,
+      "GA-MASTER-031"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0223": {
+    "id": "IMD-GA-0223",
+    "topic": "Carbon & its Compounds",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      2,
+      7,
+      "GA-MASTER-088"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0224": {
+    "id": "IMD-GA-0224",
+    "topic": "Genetics and Molecular Biology",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      0,
+      0,
+      "GA-MASTER-007"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0225": {
+    "id": "IMD-GA-0225",
+    "q": "Which gas makes limewater turn milky by producing a white carbonate precipitate?",
+    "topic": "General science",
+    "options": [
+      "Nitrogen",
+      "Oxygen",
+      "Carbon dioxide",
+      "Hydrogen"
+    ],
+    "answer": 2,
+    "explanation": "Carbon dioxide reacts with calcium hydroxide to form insoluble calcium carbonate and water.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0226": {
+    "id": "IMD-GA-0226",
+    "topic": "Acids, Bases & Salts",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      2,
+      5,
+      "GA-MASTER-045"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0227": {
+    "id": "IMD-GA-0227",
+    "topic": "Public Offices",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      4,
+      7,
+      "GA-MASTER-120"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0228": {
+    "id": "IMD-GA-0228",
+    "topic": "Technology / Computer Awareness",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      9,
+      11,
+      "GA-MASTER-172"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0229": {
+    "id": "IMD-GA-0229",
+    "topic": "Genetics and Molecular Biology",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      0,
+      5,
+      "GA-MASTER-105"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0230": {
+    "id": "IMD-GA-0230",
+    "topic": "Data Structures & Algorithms",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      10,
+      5,
+      "GA-MASTER-103"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0231": {
+    "id": "IMD-GA-0231",
+    "topic": "General Awareness / Static GK",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      8,
+      10,
+      "GA-MASTER-100"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0232": {
+    "id": "IMD-GA-0232",
+    "topic": "Diseases",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      8,
+      3,
+      "GA-MASTER-033"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0233": {
+    "id": "IMD-GA-0233",
+    "topic": "History",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      5,
+      8,
+      "GA-MASTER-084"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0234": {
+    "id": "IMD-GA-0234",
+    "q": "Which Harappan site is associated with the Great Bath?",
+    "topic": "History",
+    "options": [
+      "Lothal",
+      "Rakhigarhi",
+      "Kalibangan",
+      "Mohenjo-daro"
+    ],
+    "answer": 3,
+    "explanation": "The brick-lined tank within the elevated sector of Mohenjo-daro is known as the Great Bath.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0235": {
+    "id": "IMD-GA-0235",
+    "topic": "Work, Power & Energy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      1,
+      10,
+      "GA-MASTER-152"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0236": {
+    "id": "IMD-GA-0236",
+    "topic": "Atoms & Molecules",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      2,
+      6,
+      "GA-MASTER-075"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0237": {
+    "id": "IMD-GA-0237",
+    "topic": "Tissues",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      10,
+      3,
+      "GA-MASTER-058"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0238": {
+    "id": "IMD-GA-0238",
+    "topic": "Economy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      7,
+      11,
+      "GA-MASTER-163"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0239": {
+    "id": "IMD-GA-0239",
+    "topic": "Technology / Computer Awareness",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      9,
+      1,
+      "GA-MASTER-032"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0240": {
+    "id": "IMD-GA-0240",
+    "topic": "Periodic Table",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      2,
+      2,
+      "GA-MASTER-025"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0241": {
+    "id": "IMD-GA-0241",
+    "topic": "Microorganisms and Infectious Agents",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      0,
+      7,
+      "GA-MASTER-122"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0242": {
+    "id": "IMD-GA-0242",
+    "topic": "Indian Rivers & Water",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      6,
+      12,
+      "GA-MASTER-192"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0243": {
+    "id": "IMD-GA-0243",
+    "topic": "B.Tech CSE Fundamentals",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      10,
+      9,
+      "GA-MASTER-136"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0244": {
+    "id": "IMD-GA-0244",
+    "topic": "Fundamental Rights",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      4,
+      11,
+      "GA-MASTER-166"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0245": {
+    "id": "IMD-GA-0245",
+    "topic": "Atoms & Molecules",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      2,
+      9,
+      "GA-MASTER-137"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0246": {
+    "id": "IMD-GA-0246",
+    "q": "Which process describes the rolling and sliding of larger sediment grains along a river bed?",
+    "topic": "Geography",
+    "options": [
+      "Solution",
+      "Traction",
+      "Evaporation",
+      "Suspension"
+    ],
+    "answer": 1,
+    "explanation": "Traction keeps large particles in contact with the bed. Suspension carries particles within the flowing water.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0247": {
+    "id": "IMD-GA-0247",
+    "topic": "Digestion, Nutrition and Metabolism",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      0,
+      1,
+      "GA-MASTER-024"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0248": {
+    "id": "IMD-GA-0248",
+    "topic": "Oceanography & Resources",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      6,
+      13,
+      "GA-MASTER-198"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0249": {
+    "id": "IMD-GA-0249",
+    "topic": "Electricity",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      1,
+      6,
+      "GA-MASTER-106"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0250": {
+    "id": "IMD-GA-0250",
+    "q": "Which architectural feature is characteristic of the Mughal charbagh garden plan?",
+    "topic": "History",
+    "options": [
+      "A circular amphitheatre",
+      "A single rock-cut hall",
+      "A four-part garden divided by paths or water channels",
+      "A stepped temple gateway"
+    ],
+    "answer": 2,
+    "explanation": "The charbagh layout divides a garden into four principal sections along intersecting axes.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0251": {
+    "id": "IMD-GA-0251",
+    "topic": "Emergency and Federalism",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      4,
+      10,
+      "GA-MASTER-157"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0252": {
+    "id": "IMD-GA-0252",
+    "topic": "Control & Coordination",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      8,
+      0,
+      "GA-MASTER-005"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0253": {
+    "id": "IMD-GA-0253",
+    "topic": "Acids, Bases & Salts",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      2,
+      4,
+      "GA-MASTER-035"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0254": {
+    "id": "IMD-GA-0254",
+    "topic": "Biotechnology, Applied Biology and Discoveries",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      0,
+      10,
+      "GA-MASTER-180"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0255": {
+    "id": "IMD-GA-0255",
+    "topic": "History",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      5,
+      3,
+      "GA-MASTER-056"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0256": {
+    "id": "IMD-GA-0256",
+    "topic": "States of Matter",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      10,
+      2,
+      "GA-MASTER-043"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0257": {
+    "id": "IMD-GA-0257",
+    "topic": "Tissues",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      8,
+      11,
+      "GA-MASTER-102"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0258": {
+    "id": "IMD-GA-0258",
+    "topic": "World Geography & Maps",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      6,
+      4,
+      "GA-MASTER-077"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0259": {
+    "id": "IMD-GA-0259",
+    "topic": "Indian Agriculture & Crops",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      6,
+      1,
+      "GA-MASTER-049"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0260": {
+    "id": "IMD-GA-0260",
+    "topic": "Technology / Computer Awareness",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      9,
+      5,
+      "GA-MASTER-060"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0261": {
+    "id": "IMD-GA-0261",
+    "topic": "Full Forms & Terminology",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      10,
+      4,
+      "GA-MASTER-071"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0262": {
+    "id": "IMD-GA-0262",
+    "topic": "Technology / Computer Awareness",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      9,
+      9,
+      "GA-MASTER-101"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0263": {
+    "id": "IMD-GA-0263",
+    "topic": "Acids, Bases & Salts",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      2,
+      12,
+      "GA-MASTER-156"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0264": {
+    "id": "IMD-GA-0264",
+    "topic": "Plant Structure and Physiology",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      0,
+      6,
+      "GA-MASTER-110"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0265": {
+    "id": "IMD-GA-0265",
+    "topic": "History",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      5,
+      13,
+      "GA-MASTER-191"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0266": {
+    "id": "IMD-GA-0266",
+    "topic": "History",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      5,
+      12,
+      "GA-MASTER-176"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0267": {
+    "id": "IMD-GA-0267",
+    "q": "Which ruler’s inscriptions describe remorse after the conquest of Kalinga?",
+    "topic": "History",
+    "options": [
+      "Harsha",
+      "Samudragupta",
+      "Kanishka",
+      "Ashoka"
+    ],
+    "answer": 3,
+    "explanation": "Major Rock Edict XIII describes the suffering caused by the Kalinga war and Ashoka’s preference for conquest through dhamma.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0268": {
+    "id": "IMD-GA-0268",
+    "q": "Which source provides renewable electrical energy without burning a fuel at the point of generation?",
+    "topic": "Environment",
+    "options": [
+      "Diesel generator",
+      "Gas turbine burning methane",
+      "Photovoltaic panel",
+      "Coal-fired boiler"
+    ],
+    "answer": 2,
+    "explanation": "A photovoltaic cell converts light directly to electrical energy.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0269": {
+    "id": "IMD-GA-0269",
+    "topic": "Technology / Computer Awareness",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      9,
+      12,
+      "GA-MASTER-181"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0270": {
+    "id": "IMD-GA-0270",
+    "topic": "History",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      5,
+      0,
+      "GA-MASTER-001"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0271": {
+    "id": "IMD-GA-0271",
+    "topic": "Technology / Computer Awareness",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      9,
+      10,
+      "GA-MASTER-124"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0272": {
+    "id": "IMD-GA-0272",
+    "topic": "Indian Rivers & Water",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      6,
+      8,
+      "GA-MASTER-144"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0273": {
+    "id": "IMD-GA-0273",
+    "topic": "History",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      5,
+      10,
+      "GA-MASTER-130"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0274": {
+    "id": "IMD-GA-0274",
+    "topic": "Periodic Table",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      2,
+      13,
+      "GA-MASTER-169"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0275": {
+    "id": "IMD-GA-0275",
+    "topic": "Technology / Computer Awareness",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      9,
+      13,
+      "GA-MASTER-190"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0276": {
+    "id": "IMD-GA-0276",
+    "topic": "Judiciary",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      4,
+      0,
+      "GA-MASTER-008"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0277": {
+    "id": "IMD-GA-0277",
+    "topic": "History",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      5,
+      4,
+      "GA-MASTER-061"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0278": {
+    "id": "IMD-GA-0278",
+    "topic": "Light",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      1,
+      7,
+      "GA-MASTER-111"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0279": {
+    "id": "IMD-GA-0279",
+    "q": "Which index is designed to measure changes in retail prices paid by households?",
+    "topic": "Economics",
+    "options": [
+      "Index of Industrial Production",
+      "Trade volume index",
+      "Consumer Price Index",
+      "A share price index"
+    ],
+    "answer": 2,
+    "explanation": "The CPI tracks changes in the cost of a representative basket of household goods and services.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0280": {
+    "id": "IMD-GA-0280",
+    "topic": "Carbon & its Compounds",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      2,
+      10,
+      "GA-MASTER-138"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0281": {
+    "id": "IMD-GA-0281",
+    "topic": "Work, Power & Energy",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      1,
+      5,
+      "GA-MASTER-099"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0282": {
+    "id": "IMD-GA-0282",
+    "topic": "Economy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      7,
+      9,
+      "GA-MASTER-146"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0283": {
+    "id": "IMD-GA-0283",
+    "topic": "Cybersecurity",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      10,
+      10,
+      "GA-MASTER-148"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0284": {
+    "id": "IMD-GA-0284",
+    "topic": "Sound",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      8,
+      13,
+      "GA-MASTER-160"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0285": {
+    "id": "IMD-GA-0285",
+    "topic": "Units & Dimensions",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      1,
+      11,
+      "GA-MASTER-165"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0286": {
+    "id": "IMD-GA-0286",
+    "topic": "Life Processes",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      2,
+      11,
+      "GA-MASTER-143"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0287": {
+    "id": "IMD-GA-0287",
+    "topic": "Economy",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      7,
+      1,
+      "GA-MASTER-027"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0288": {
+    "id": "IMD-GA-0288",
+    "topic": "Respiration, Circulation and Blood",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      0,
+      11,
+      "GA-MASTER-183"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0289": {
+    "id": "IMD-GA-0289",
+    "topic": "Economy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      7,
+      12,
+      "GA-MASTER-170"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0290": {
+    "id": "IMD-GA-0290",
+    "topic": "Economy",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      7,
+      2,
+      "GA-MASTER-096"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0291": {
+    "id": "IMD-GA-0291",
+    "topic": "States of Matter",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      1,
+      2,
+      "GA-MASTER-074"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0292": {
+    "id": "IMD-GA-0292",
+    "q": "Two objects of unequal masses have equal nonzero momentum magnitudes at low speeds. Which has more kinetic energy?",
+    "topic": "General science",
+    "options": [
+      "The heavier object",
+      "The lighter object",
+      "The comparison requires their directions",
+      "Both have equal energy"
+    ],
+    "answer": 1,
+    "explanation": "With momentum fixed, kinetic energy equals momentum squared divided by twice the mass.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0293": {
+    "id": "IMD-GA-0293",
+    "topic": "Electricity",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      1,
+      9,
+      "GA-MASTER-151"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0294": {
+    "id": "IMD-GA-0294",
+    "topic": "Citizenship and Rights",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      4,
+      3,
+      "GA-MASTER-022"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0295": {
+    "id": "IMD-GA-0295",
+    "topic": "Cybersecurity",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      10,
+      12,
+      "GA-MASTER-167"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0296": {
+    "id": "IMD-GA-0296",
+    "topic": "Acids, Bases & Salts",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      2,
+      8,
+      "GA-MASTER-119"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0297": {
+    "id": "IMD-GA-0297",
+    "q": "Why does an astronaut in a low circular Earth orbit appear weightless despite appreciable gravity?",
+    "topic": "Space science",
+    "options": [
+      "Spacecraft and astronaut are in free fall together",
+      "Earth stops rotating",
+      "The gravitational field vanishes",
+      "The atmosphere supplies an equal upward force"
+    ],
+    "answer": 0,
+    "explanation": "Gravity accelerates the astronaut and spacecraft together. There is almost no supporting contact force.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0298": {
+    "id": "IMD-GA-0298",
+    "topic": "Physical Geography",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      6,
+      5,
+      "GA-MASTER-089"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0299": {
+    "id": "IMD-GA-0299",
+    "topic": "Economy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      7,
+      13,
+      "GA-MASTER-188"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0300": {
+    "id": "IMD-GA-0300",
+    "topic": "Citizenship and Rights",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      4,
+      13,
+      "GA-MASTER-193"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0301": {
+    "id": "IMD-GA-0301",
+    "topic": "Constitutional Procedure",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      4,
+      8,
+      "GA-MASTER-135"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0302": {
+    "id": "IMD-GA-0302",
+    "topic": "Genetics and Molecular Biology",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-awareness-master-200.json",
+      0,
+      3,
+      "GA-MASTER-046"
+    ],
+    "keyfile": "data/general-awareness-master-200-answer-key.json"
+  },
+  "IMD-GA-0303": {
+    "id": "IMD-GA-0303",
+    "topic": "Plant Hormones and Reproduction",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      10,
+      11,
+      null
+    ]
+  },
+  "IMD-GA-0304": {
+    "id": "IMD-GA-0304",
+    "topic": "Microorganisms and Infectious Agents",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      8,
+      2,
+      null
+    ]
+  },
+  "IMD-GA-0305": {
+    "id": "IMD-GA-0305",
+    "topic": "Plant Hormones and Reproduction",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      10,
+      8,
+      null
+    ]
+  },
+  "IMD-GA-0306": {
+    "id": "IMD-GA-0306",
+    "topic": "Human Anatomy, Tissues and Musculoskeletal System",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      2,
+      3,
+      null
+    ]
+  },
+  "IMD-GA-0307": {
+    "id": "IMD-GA-0307",
+    "topic": "Human Anatomy, Tissues and Musculoskeletal System",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      2,
+      1,
+      null
+    ]
+  },
+  "IMD-GA-0308": {
+    "id": "IMD-GA-0308",
+    "topic": "Animal Classification and Evolution",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      11,
+      3,
+      null
+    ]
+  },
+  "IMD-GA-0309": {
+    "id": "IMD-GA-0309",
+    "topic": "Biotechnology, Applied Biology and Discoveries",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      13,
+      4,
+      null
+    ]
+  },
+  "IMD-GA-0310": {
+    "id": "IMD-GA-0310",
+    "topic": "Human Diseases, Immunity and Public Health",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      7,
+      0,
+      null
+    ]
+  },
+  "IMD-GA-0311": {
+    "id": "IMD-GA-0311",
+    "topic": "Biotechnology, Applied Biology and Discoveries",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      13,
+      5,
+      null
+    ]
+  },
+  "IMD-GA-0312": {
+    "id": "IMD-GA-0312",
+    "topic": "Microorganisms and Infectious Agents",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      8,
+      11,
+      null
+    ]
+  },
+  "IMD-GA-0313": {
+    "id": "IMD-GA-0313",
+    "topic": "Biotechnology, Applied Biology and Discoveries",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      13,
+      12,
+      null
+    ]
+  },
+  "IMD-GA-0314": {
+    "id": "IMD-GA-0314",
+    "topic": "Cell Biology and Biomolecules",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      0,
+      11,
+      null
+    ]
+  },
+  "IMD-GA-0315": {
+    "id": "IMD-GA-0315",
+    "topic": "Genetics and Molecular Biology",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      1,
+      1,
+      null
+    ]
+  },
+  "IMD-GA-0316": {
+    "id": "IMD-GA-0316",
+    "topic": "Animal Classification and Evolution",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      11,
+      4,
+      null
+    ]
+  },
+  "IMD-GA-0317": {
+    "id": "IMD-GA-0317",
+    "q": "Which nutrient is central to the oxygen-binding haem groups in haemoglobin?",
+    "topic": "General science",
+    "options": [
+      "Sodium",
+      "Iron",
+      "Calcium",
+      "Iodine"
+    ],
+    "answer": 1,
+    "explanation": "Each haem group contains an iron ion to which oxygen can reversibly bind.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0318": {
+    "id": "IMD-GA-0318",
+    "topic": "Respiration, Circulation and Blood",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      4,
+      9,
+      null
+    ]
+  },
+  "IMD-GA-0319": {
+    "id": "IMD-GA-0319",
+    "topic": "Human Diseases, Immunity and Public Health",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      7,
+      10,
+      null
+    ]
+  },
+  "IMD-GA-0320": {
+    "id": "IMD-GA-0320",
+    "topic": "Biotechnology, Applied Biology and Discoveries",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      13,
+      6,
+      null
+    ]
+  },
+  "IMD-GA-0321": {
+    "id": "IMD-GA-0321",
+    "topic": "Respiration, Circulation and Blood",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      4,
+      10,
+      null
+    ]
+  },
+  "IMD-GA-0322": {
+    "id": "IMD-GA-0322",
+    "topic": "Animal Classification and Evolution",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      11,
+      7,
+      null
+    ]
+  },
+  "IMD-GA-0323": {
+    "id": "IMD-GA-0323",
+    "topic": "Human Reproduction and Development",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      6,
+      7,
+      null
+    ]
+  },
+  "IMD-GA-0324": {
+    "id": "IMD-GA-0324",
+    "topic": "Respiration, Circulation and Blood",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      4,
+      0,
+      null
+    ]
+  },
+  "IMD-GA-0325": {
+    "id": "IMD-GA-0325",
+    "topic": "Excretion, Nervous System and Endocrine Regulation",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      5,
+      4,
+      null
+    ]
+  },
+  "IMD-GA-0326": {
+    "id": "IMD-GA-0326",
+    "topic": "Human Reproduction and Development",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      6,
+      10,
+      null
+    ]
+  },
+  "IMD-GA-0327": {
+    "id": "IMD-GA-0327",
+    "topic": "Genetics and Molecular Biology",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      1,
+      0,
+      null
+    ]
+  },
+  "IMD-GA-0328": {
+    "id": "IMD-GA-0328",
+    "topic": "Cell Biology and Biomolecules",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      0,
+      2,
+      null
+    ]
+  },
+  "IMD-GA-0329": {
+    "id": "IMD-GA-0329",
+    "topic": "Human Anatomy, Tissues and Musculoskeletal System",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      2,
+      6,
+      null
+    ]
+  },
+  "IMD-GA-0330": {
+    "id": "IMD-GA-0330",
+    "topic": "Cell Biology and Biomolecules",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      0,
+      4,
+      null
+    ]
+  },
+  "IMD-GA-0331": {
+    "id": "IMD-GA-0331",
+    "topic": "Digestion, Nutrition and Metabolism",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      3,
+      10,
+      null
+    ]
+  },
+  "IMD-GA-0332": {
+    "id": "IMD-GA-0332",
+    "topic": "Biotechnology, Applied Biology and Discoveries",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      13,
+      2,
+      null
+    ]
+  },
+  "IMD-GA-0333": {
+    "id": "IMD-GA-0333",
+    "topic": "Genetics and Molecular Biology",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      1,
+      3,
+      null
+    ]
+  },
+  "IMD-GA-0334": {
+    "id": "IMD-GA-0334",
+    "topic": "Plant Structure and Physiology",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      9,
+      8,
+      null
+    ]
+  },
+  "IMD-GA-0335": {
+    "id": "IMD-GA-0335",
+    "topic": "Digestion, Nutrition and Metabolism",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      3,
+      15,
+      null
+    ]
+  },
+  "IMD-GA-0336": {
+    "id": "IMD-GA-0336",
+    "topic": "Plant Structure and Physiology",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      9,
+      5,
+      null
+    ]
+  },
+  "IMD-GA-0337": {
+    "id": "IMD-GA-0337",
+    "topic": "Ecology, Ecosystems and Conservation",
+    "difficulty": "Hard",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      12,
+      10,
+      null
+    ]
+  },
+  "IMD-GA-0338": {
+    "id": "IMD-GA-0338",
+    "topic": "Digestion, Nutrition and Metabolism",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      3,
+      3,
+      null
+    ]
+  },
+  "IMD-GA-0339": {
+    "id": "IMD-GA-0339",
+    "topic": "Excretion, Nervous System and Endocrine Regulation",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/general-science-biology-master-001.json",
+      5,
+      5,
+      null
+    ]
+  },
+  "IMD-GA-0340": {
+    "id": "IMD-GA-0340",
+    "topic": "Prehistory",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      0,
+      15,
+      "HIST-0016"
+    ]
+  },
+  "IMD-GA-0341": {
+    "id": "IMD-GA-0341",
+    "topic": "Indian National Congress",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      28,
+      19,
+      "HIST-0580"
+    ]
+  },
+  "IMD-GA-0342": {
+    "id": "IMD-GA-0342",
+    "topic": "Harsha and Early Medieval",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      10,
+      1,
+      "HIST-0202"
+    ]
+  },
+  "IMD-GA-0343": {
+    "id": "IMD-GA-0343",
+    "topic": "Mauryan Empire",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      6,
+      9,
+      "HIST-0130"
+    ]
+  },
+  "IMD-GA-0344": {
+    "id": "IMD-GA-0344",
+    "topic": "Post-Independence History",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      34,
+      14,
+      "HIST-0695"
+    ]
+  },
+  "IMD-GA-0345": {
+    "id": "IMD-GA-0345",
+    "topic": "Socio-religious Reform",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      26,
+      7,
+      "HIST-0528"
+    ]
+  },
+  "IMD-GA-0346": {
+    "id": "IMD-GA-0346",
+    "topic": "Bahmani and Deccan Sultanates",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      14,
+      7,
+      "HIST-0288"
+    ]
+  },
+  "IMD-GA-0347": {
+    "id": "IMD-GA-0347",
+    "topic": "British Economic Policy",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      24,
+      4,
+      "HIST-0485"
+    ]
+  },
+  "IMD-GA-0348": {
+    "id": "IMD-GA-0348",
+    "topic": "Mauryan Empire",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      6,
+      18,
+      "HIST-0139"
+    ]
+  },
+  "IMD-GA-0349": {
+    "id": "IMD-GA-0349",
+    "topic": "Mahajanapadas and Magadha",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      3,
+      7,
+      "HIST-0068"
+    ]
+  },
+  "IMD-GA-0350": {
+    "id": "IMD-GA-0350",
+    "topic": "Mauryan Empire",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      6,
+      7,
+      "HIST-0128"
+    ]
+  },
+  "IMD-GA-0351": {
+    "id": "IMD-GA-0351",
+    "topic": "Chola Empire",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      11,
+      10,
+      "HIST-0231"
+    ]
+  },
+  "IMD-GA-0352": {
+    "id": "IMD-GA-0352",
+    "topic": "Gupta Empire",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      9,
+      9,
+      "HIST-0190"
+    ]
+  },
+  "IMD-GA-0353": {
+    "id": "IMD-GA-0353",
+    "topic": "Prehistory",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      0,
+      8,
+      "HIST-0009"
+    ]
+  },
+  "IMD-GA-0354": {
+    "id": "IMD-GA-0354",
+    "topic": "Bhakti Movement",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      15,
+      6,
+      "HIST-0307"
+    ]
+  },
+  "IMD-GA-0355": {
+    "id": "IMD-GA-0355",
+    "topic": "Partition and Independence",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      33,
+      5,
+      "HIST-0666"
+    ]
+  },
+  "IMD-GA-0356": {
+    "id": "IMD-GA-0356",
+    "topic": "British Expansion",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      22,
+      17,
+      "HIST-0458"
+    ]
+  },
+  "IMD-GA-0357": {
+    "id": "IMD-GA-0357",
+    "topic": "Indus Valley Civilization",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      1,
+      3,
+      "HIST-0024"
+    ]
+  },
+  "IMD-GA-0358": {
+    "id": "IMD-GA-0358",
+    "topic": "Delhi Sultanate",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      12,
+      12,
+      "HIST-0253"
+    ]
+  },
+  "IMD-GA-0359": {
+    "id": "IMD-GA-0359",
+    "topic": "Maratha and Maharashtra",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      18,
+      10,
+      "HIST-0371"
+    ]
+  },
+  "IMD-GA-0360": {
+    "id": "IMD-GA-0360",
+    "topic": "Gupta Empire",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      9,
+      0,
+      "HIST-0181"
+    ]
+  },
+  "IMD-GA-0361": {
+    "id": "IMD-GA-0361",
+    "topic": "Art and Architecture",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      35,
+      13,
+      "HIST-0714"
+    ]
+  },
+  "IMD-GA-0362": {
+    "id": "IMD-GA-0362",
+    "topic": "Post-Independence History",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      34,
+      16,
+      "HIST-0697"
+    ]
+  },
+  "IMD-GA-0363": {
+    "id": "IMD-GA-0363",
+    "topic": "Medieval Sites",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      36,
+      14,
+      "HIST-0735"
+    ]
+  },
+  "IMD-GA-0364": {
+    "id": "IMD-GA-0364",
+    "topic": "Economic and Social Modern India",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      38,
+      15,
+      "HIST-0775"
+    ]
+  },
+  "IMD-GA-0365": {
+    "id": "IMD-GA-0365",
+    "topic": "Buddhism",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      4,
+      19,
+      "HIST-0100"
+    ]
+  },
+  "IMD-GA-0366": {
+    "id": "IMD-GA-0366",
+    "topic": "Sufi Movement",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      16,
+      2,
+      "HIST-0323"
+    ]
+  },
+  "IMD-GA-0367": {
+    "id": "IMD-GA-0367",
+    "q": "In a Harappan town, which evidence most directly indicates coordinated sanitation planning?",
+    "topic": "History",
+    "options": [
+      "Household drains linked to street drains",
+      "Uninscribed weights",
+      "Imported beads",
+      "Burial ornaments"
+    ],
+    "answer": 0,
+    "explanation": "A common drainage network linking multiple buildings requires coordinated construction and maintenance.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0368": {
+    "id": "IMD-GA-0368",
+    "topic": "Subhas Bose and INA",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      31,
+      8,
+      "HIST-0629"
+    ]
+  },
+  "IMD-GA-0369": {
+    "id": "IMD-GA-0369",
+    "topic": "Buddhism",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      4,
+      2,
+      "HIST-0083"
+    ]
+  },
+  "IMD-GA-0370": {
+    "id": "IMD-GA-0370",
+    "q": "Who chaired the Drafting Committee of India’s Constituent Assembly?",
+    "topic": "History",
+    "options": [
+      "Rajendra Prasad",
+      "B. R. Ambedkar",
+      "Vallabhbhai Patel",
+      "Jawaharlal Nehru"
+    ],
+    "answer": 1,
+    "explanation": "Ambedkar led the Drafting Committee. Rajendra Prasad presided over the Assembly.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0371": {
+    "id": "IMD-GA-0371",
+    "topic": "Post-Independence History",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      34,
+      18,
+      "HIST-0699"
+    ]
+  },
+  "IMD-GA-0372": {
+    "id": "IMD-GA-0372",
+    "topic": "Sikh History",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      19,
+      15,
+      "HIST-0396"
+    ]
+  },
+  "IMD-GA-0373": {
+    "id": "IMD-GA-0373",
+    "topic": "Revolt of 1857",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      25,
+      11,
+      "HIST-0512"
+    ]
+  },
+  "IMD-GA-0374": {
+    "id": "IMD-GA-0374",
+    "topic": "Buddhism",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      4,
+      5,
+      "HIST-0086"
+    ]
+  },
+  "IMD-GA-0375": {
+    "id": "IMD-GA-0375",
+    "topic": "Partition and Independence",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      33,
+      18,
+      "HIST-0679"
+    ]
+  },
+  "IMD-GA-0376": {
+    "id": "IMD-GA-0376",
+    "topic": "Gandhi and Mass Movements",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      29,
+      16,
+      "HIST-0597"
+    ]
+  },
+  "IMD-GA-0377": {
+    "id": "IMD-GA-0377",
+    "topic": "Vedic and Later Vedic",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      2,
+      0,
+      "HIST-0041"
+    ]
+  },
+  "IMD-GA-0378": {
+    "id": "IMD-GA-0378",
+    "topic": "Constitutional Development",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      32,
+      14,
+      "HIST-0655"
+    ]
+  },
+  "IMD-GA-0379": {
+    "id": "IMD-GA-0379",
+    "topic": "Sikh History",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      19,
+      10,
+      "HIST-0391"
+    ]
+  },
+  "IMD-GA-0380": {
+    "id": "IMD-GA-0380",
+    "topic": "Jainism",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      5,
+      2,
+      "HIST-0103"
+    ]
+  },
+  "IMD-GA-0381": {
+    "id": "IMD-GA-0381",
+    "topic": "Mahajanapadas and Magadha",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      3,
+      0,
+      "HIST-0061"
+    ]
+  },
+  "IMD-GA-0382": {
+    "id": "IMD-GA-0382",
+    "topic": "Gandhi and Mass Movements",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      29,
+      12,
+      "HIST-0593"
+    ]
+  },
+  "IMD-GA-0383": {
+    "id": "IMD-GA-0383",
+    "topic": "Vedic and Later Vedic",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      2,
+      7,
+      "HIST-0048"
+    ]
+  },
+  "IMD-GA-0384": {
+    "id": "IMD-GA-0384",
+    "topic": "Sangam Age",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      8,
+      5,
+      "HIST-0166"
+    ]
+  },
+  "IMD-GA-0385": {
+    "id": "IMD-GA-0385",
+    "topic": "Mahajanapadas and Magadha",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      3,
+      13,
+      "HIST-0074"
+    ]
+  },
+  "IMD-GA-0386": {
+    "id": "IMD-GA-0386",
+    "topic": "Constitutional Development",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      32,
+      7,
+      "HIST-0648"
+    ]
+  },
+  "IMD-GA-0387": {
+    "id": "IMD-GA-0387",
+    "topic": "Buddhism",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      4,
+      13,
+      "HIST-0094"
+    ]
+  },
+  "IMD-GA-0388": {
+    "id": "IMD-GA-0388",
+    "topic": "Mauryan Empire",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      6,
+      8,
+      "HIST-0129"
+    ]
+  },
+  "IMD-GA-0389": {
+    "id": "IMD-GA-0389",
+    "topic": "Delhi Sultanate",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      12,
+      9,
+      "HIST-0250"
+    ]
+  },
+  "IMD-GA-0390": {
+    "id": "IMD-GA-0390",
+    "topic": "Mughal Empire",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      17,
+      18,
+      "HIST-0359"
+    ]
+  },
+  "IMD-GA-0391": {
+    "id": "IMD-GA-0391",
+    "topic": "Mauryan Empire",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      6,
+      3,
+      "HIST-0124"
+    ]
+  },
+  "IMD-GA-0392": {
+    "id": "IMD-GA-0392",
+    "q": "Which archaeological discovery provides the strongest direct evidence for cereal cultivation at a settlement?",
+    "topic": "History",
+    "options": [
+      "A bronze mirror",
+      "Domesticated cereal grains with cultivation tools",
+      "Imported shells",
+      "A polished stone pendant"
+    ],
+    "answer": 1,
+    "explanation": "Domestication traits and agricultural tools together provide stronger evidence of cultivation than trade or decorative objects.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-GA-0393": {
+    "id": "IMD-GA-0393",
+    "topic": "Regional Kingdoms",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      20,
+      16,
+      "HIST-0417"
+    ]
+  },
+  "IMD-GA-0394": {
+    "id": "IMD-GA-0394",
+    "topic": "Medieval Sites",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      36,
+      11,
+      "HIST-0732"
+    ]
+  },
+  "IMD-GA-0395": {
+    "id": "IMD-GA-0395",
+    "topic": "Mughal Empire",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      17,
+      2,
+      "HIST-0343"
+    ]
+  },
+  "IMD-GA-0396": {
+    "id": "IMD-GA-0396",
+    "topic": "Constitutional Development",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      32,
+      1,
+      "HIST-0642"
+    ]
+  },
+  "IMD-GA-0397": {
+    "id": "IMD-GA-0397",
+    "topic": "European Arrival",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      21,
+      5,
+      "HIST-0426"
+    ]
+  },
+  "IMD-GA-0398": {
+    "id": "IMD-GA-0398",
+    "topic": "Rise of Nationalism",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      27,
+      2,
+      "HIST-0543"
+    ]
+  },
+  "IMD-GA-0399": {
+    "id": "IMD-GA-0399",
+    "topic": "Jainism",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      5,
+      18,
+      "HIST-0119"
+    ]
+  },
+  "IMD-GA-0400": {
+    "id": "IMD-GA-0400",
+    "topic": "Sufi Movement",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/history-pyq-pattern-master.json",
+      16,
+      7,
+      "HIST-0328"
+    ]
+  }
+}

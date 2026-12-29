@@ -57,6 +57,13 @@
     "icon": "🔤"
   },
   {
+    "id": "ssc-cpo-si",
+    "title": "SSC CPO — DELHI POLICE SI & CAPFs SI",
+    "description": "Sub-Inspector Recruitment | Paper-I & Paper-II CBT | Practice & Revision",
+    "icon": "🛡️",
+    "href": "ssc-cpo.html"
+  },
+  {
     "id": "capf-ac",
     "title": "CAPF AC — Assistant Commandants",
     "description": "Official UPSC CAPF AC paper sources and interactive Paper I MCQ practice",
@@ -147,6 +154,13 @@
     "title": "ENGLISH ADVANCED",
     "description": "Original competitive English practice across 23 independently selectable topics",
     "icon": "🔠"
+  },
+  {
+    "id": "military-mottos-war-cries",
+    "title": "MILITARY MOTTOS & WAR CRIES",
+    "description": "Indian Armed Forces • Regiments • CAPFs • Special Forces",
+    "icon": "🎖️",
+    "href": "military-mottos.html"
   },
   {
     "id": "vocabulary-arsenal",
@@ -276,5 +290,12 @@
     "title": "English Vocabulary",
     "description": "A–Z competitive vocabulary and idioms for CDS, SSC, banking and UPSC English",
     "icon": "📘"
+  },
+  {
+    "id": "imd-scientific-assistant",
+    "title": "INDIA METEOROLOGICAL DEPARTMENT — SCIENTIFIC ASSISTANT",
+    "description": "SSC Scientific Assistant IMD | Computer Science & IT | Complete Examination Preparation",
+    "icon": "🛰️",
+    "href": "imd.html"
   }
 ]

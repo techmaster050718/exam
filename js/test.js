@@ -24,7 +24,7 @@
   let paperData    = null;
   let questions    = [];   // flat array
   let paperStateKey = null;
-  let oirPracticeParams = null;
+  let practiceParams = null;
   let timedMode = false;
   let state        = null; // from localStorage
   let timerID      = null;
@@ -66,10 +66,10 @@
         const sectionIndex = sectionParam === null ? null : Number(sectionParam);
         timedMode = App.getParam('timed') === '1';
         paperStateKey = App.getPracticeStateKey(paperId, sectionIndex, topicParam, timedMode);
-        oirPracticeParams = new URLSearchParams();
-        if (sectionIndex !== null) oirPracticeParams.set('oir-section', String(sectionIndex));
-        if (topicParam) oirPracticeParams.set('oir-topic', topicParam);
-        if (timedMode) oirPracticeParams.set('timed', '1');
+        practiceParams = new URLSearchParams();
+        if (sectionIndex !== null) practiceParams.set('oir-section', String(sectionIndex));
+        if (topicParam) practiceParams.set('oir-topic', topicParam);
+        if (timedMode) practiceParams.set('timed', '1');
         paperData = App.filterQuestionSections(paperData, sectionIndex, topicParam);
         if (!paperData.sections.length) throw new Error('No questions match the selected OIR practice filter.');
       } else if (paperMeta.id === 'cgcat-topic-bank') {
@@ -78,11 +78,11 @@
         const subtopicParam = App.getParam('cgcat-subtopic');
         timedMode = App.getParam('timed') === '1';
         paperStateKey = `${paperId}::cgcat::${sectionParam || 'all'}::${topicParam || 'all'}::${subtopicParam || 'all'}::${timedMode ? 'timed' : 'practice'}`;
-        oirPracticeParams = new URLSearchParams();
-        if (sectionParam) oirPracticeParams.set('cgcat-section', sectionParam);
-        if (topicParam) oirPracticeParams.set('cgcat-topic', topicParam);
-        if (subtopicParam) oirPracticeParams.set('cgcat-subtopic', subtopicParam);
-        if (timedMode) oirPracticeParams.set('timed', '1');
+        practiceParams = new URLSearchParams();
+        if (sectionParam) practiceParams.set('cgcat-section', sectionParam);
+        if (topicParam) practiceParams.set('cgcat-topic', topicParam);
+        if (subtopicParam) practiceParams.set('cgcat-subtopic', subtopicParam);
+        if (timedMode) practiceParams.set('timed', '1');
         paperData = {
           ...paperData,
           sections: paperData.sections.map((section) => ({
@@ -96,6 +96,27 @@
         };
         if (!paperData.sections.length) throw new Error('No CGCAT questions match the selected topic filters.');
           if (timedMode) paperMeta.durationMin = Math.max(10, Math.ceil(paperData.sections.reduce((n, section) => n + section.questions.length, 0) / 2));
+      } else if (paperMeta.sscCpo) {
+        document.body.classList.add('cpo-test');
+        timedMode = true;
+        const cpoSectionParam = paperId.endsWith('subject-practice') ? App.getParam('cpo-section') : null;
+        practiceParams = new URLSearchParams();
+        if (timedMode) practiceParams.set('timed', '1');
+        if (cpoSectionParam) practiceParams.set('cpo-section', cpoSectionParam);
+        if (cpoSectionParam) {
+          paperData = {
+            ...paperData,
+            sections: paperData.sections.filter((section) => section.name === cpoSectionParam),
+          };
+        }
+        if (cpoSectionParam && paperData.sections.length) {
+          paperMeta.durationMin = Math.ceil(paperData.sections[0].questions.length * 0.6);
+        }
+        if (paperData.sections.some(section => section.questions.some(q => q.reviewRequired))) {
+          throw new Error('This set is unavailable while flagged questions are reviewed.');
+        }
+        if (!paperData.sections.length) throw new Error('No SSC CPO questions match the selected section.');
+        paperStateKey = `${paperId}::ssc-cpo-v2::${cpoSectionParam || 'all'}::${timedMode ? 'timed' : 'practice'}`;
       } else if (paperMeta.id === 'master-aptitude-reasoning-science') {
         const filters = {
           category: App.getParam('master-category'),
@@ -120,8 +141,43 @@
           })).filter((section) => section.questions.length),
         };
         if (!paperData.sections.length) throw new Error('No questions match the selected Master Practice filters.');
+      } else if (paperMeta.militaryTest) {
+        timedMode = true;
+        const categoryParam = App.getParam('military-category');
+        let filtered = App.flattenQuestions(paperData);
+        if (categoryParam && categoryParam !== 'Mixed') {
+          filtered = filtered.filter((question) => question.category === categoryParam);
+        }
+        if (paperId === 'military-mottos-quick') {
+          filtered = filtered.slice(0, 15);
+        } else if (paperId === 'military-mottos-war-cries') {
+          filtered = filtered.filter((question) => question.category === 'War Cries').slice(0, 25);
+        } else if (paperId === 'military-mottos-armed-capf') {
+          filtered = filtered.filter((question) => ['Armed Forces','CAPF','Special Force'].includes(question.category)).slice(0, 25);
+        } else if (paperId === 'military-mottos-regiments') {
+          filtered = filtered.filter((question) => question.category === 'Regiment').slice(0, 25);
+        } else if (paperId === 'military-mottos-special-corps') {
+          filtered = filtered.filter((question) => ['Special Force','Army Corps','Special Formation'].includes(question.category)).slice(0, 25);
+        } else if (paperId === 'military-mottos-advanced') {
+          filtered = filtered.filter((question) => question.category === 'Advanced Statement and Matching').slice(0, 30);
+        } else if (paperId === 'military-mottos-mixed') {
+          filtered = filtered.slice(0, 50);
+        } else if (paperId === 'military-mottos-master') {
+          filtered = filtered.slice(0, 100);
+        }
+        if (!filtered.length) throw new Error('No military knowledge questions match this test.');
+        paperData = { sections: [{ name: 'Military Mottos & War Cries', questions: filtered }] };
+        paperMeta.durationMin = Number(paperMeta.durationMin) || 30;
+        paperStateKey = `${paperId}::military::${categoryParam || 'mixed'}::timed`;
       } else {
         paperStateKey = paperId;
+      }
+      if (paperMeta.imd) {
+        document.body.classList.add('imd-test');
+        timedMode = true;
+        App.qs('#btn-next').textContent = 'Save & Next →';
+        App.qs('#btn-next-sticky').textContent = 'Save & Next';
+        App.qs('#btn-clear').textContent = 'Clear Response';
       }
       questions = App.flattenQuestions(paperData);
 
@@ -146,7 +202,7 @@
       if (state.status === 'submitted') {
         const questionParam = App.getParam('question');
         const questionQuery = questionParam === null ? '' : `&question=${encodeURIComponent(questionParam)}`;
-        const practiceQuery = oirPracticeParams?.toString();
+        const practiceQuery = practiceParams?.toString();
         window.location.href = `result.html?paper=${paperId}${questionQuery}${practiceQuery ? `&${practiceQuery}` : ''}`;
         return;
       }
@@ -168,6 +224,7 @@
       if (!state.attempts) state.attempts = [];
       if (!state.questionTimers) state.questionTimers = {};
       if (!state.questionStatuses) state.questionStatuses = {};
+
       if (currentIdx !== savedCurrentIdx) pausePersistedQuestionTimer(savedCurrentIdx);
 
       // Update total questions in state (in case it changed)
@@ -177,8 +234,8 @@
       buildUI();
       startTimer();
       App.Sound?.play('timerStart');
-      renderQuestion(currentIdx);
       renderPalette();
+      renderQuestion(currentIdx);
       updateCounters();
       window.addEventListener(App.LANGUAGE_MODE_EVENT, () => renderQuestion(currentIdx));
       document.addEventListener('visibilitychange', handleQuestionTimerVisibility);
@@ -261,6 +318,25 @@
   }
 
   /* ── Timer ──────────────────────────────────────────────── */
+  // Derive deadlines from the saved start so background tabs cannot extend a section.
+  function currentCpoSlot() {
+    if (!paperMeta.sscCpo || paperMeta.id.endsWith('subject-practice')) return null;
+    let elapsed = Math.max(0, Math.floor((Date.now() - Date.parse(state.startedAt)) / 1000));
+    let first = 0;
+    for (const [index, section] of paperData.sections.entries()) {
+      const duration = section.durationMin * 60;
+      if (elapsed < duration) return { index, first, remaining: duration - elapsed };
+      elapsed -= duration;
+      first += section.questions.length;
+    }
+    return { index: -1, remaining: 0 };
+  }
+
+  function cpoLocked() {
+    const slot = currentCpoSlot();
+    return slot && questions[currentIdx]?.sectionIndex !== slot.index;
+  }
+
   function startTimer() {
     if ((paperMeta.id === 'ssb-oir-practice-100' || paperMeta.id === 'cgcat-topic-bank') && !timedMode) {
       updateTimerDisplayText('Untimed practice');
@@ -278,6 +354,13 @@
     timerID = setInterval(() => {
       const remaining = getRemainingSeconds(durationSec);
       updateTimerDisplay(remaining);
+      const slot = currentCpoSlot();
+      if (slot && remaining > 0) {
+        if (questions[currentIdx].sectionIndex !== slot.index) renderQuestion(slot.first);
+        const timer = App.qs('#timer');
+        timer.textContent = `Total ${App.formatTime(remaining)} · Part ${App.formatTime(slot.remaining)}`;
+        timer.setAttribute('aria-label', timer.textContent);
+      }
       if (remaining <= 0) {
         clearInterval(timerID);
         autoSubmit();
@@ -322,6 +405,7 @@
 
   function isTimedMathQuestion(question) {
     if (paperMeta.id === 'ssb-oir-practice-100' && !timedMode) return false;
+    if (paperMeta.sscCpo || paperMeta.imd) return false;
     if (paperMeta.subject === 'geometry') return true;
     const classifiedTopics = [question.topic, question.subtopic].filter(Boolean);
     if (classifiedTopics.length) {
@@ -539,6 +623,11 @@
   /* ── Render Question ────────────────────────────────────── */
   function renderQuestion(idx) {
     if (idx < 0 || idx >= questions.length) return;
+    const slot = currentCpoSlot();
+    if (slot && questions[idx].sectionIndex !== slot.index) {
+      if (slot.index < 0 || questions[currentIdx]?.sectionIndex === slot.index && renderedQuestionIndex !== null) return;
+      idx = slot.first;
+    }
     if (renderedQuestionIndex !== null && renderedQuestionIndex !== idx) {
       pauseQuestionTimer(renderedQuestionIndex);
       if (questionTimerAdvanceTimeoutID !== null) {
@@ -573,7 +662,9 @@
       );
       App.qs('#q-text').insertAdjacentElement('beforebegin', passageBlock);
     }
-    App.qs('#q-text').replaceChildren(App.renderBilingualText(q.q));
+    App.qs('#q-text').replaceChildren(paperMeta.imd && q.language
+      ? App.el('pre', { className: 'imd-code' }, q.q)
+      : App.renderBilingualText(q.q));
     const questionImage = App.qs('#q-image');
     if (q.img) {
       questionImage.src = q.img;
@@ -703,8 +794,18 @@
     App.qs('#btn-next-sticky').disabled = idx === questions.length - 1;
     App.qs('#btn-clear').disabled = questionExpired;
 
+    if (slot) {
+      for (const suffix of ['', '-sticky']) {
+        App.qs('#btn-prev' + suffix).disabled = idx === slot.first;
+        App.qs('#btn-next' + suffix).disabled = questions[idx + 1]?.sectionIndex !== slot.index;
+      }
+      App.qsa('.palette-btn').forEach(button => {
+        button.disabled = questions[Number(button.dataset.qIdx)].sectionIndex !== slot.index;
+      });
+    }
     // Active section tab
     App.qsa('.section-tab').forEach((t) => {
+      if (slot) t.disabled = Number(t.dataset.sectionIndex) !== slot.index;
       t.classList.toggle('active', Number(t.dataset.sectionIndex) === q.sectionIndex);
     });
 
@@ -728,7 +829,7 @@
 
   /* ── Option Selection ───────────────────────────────────── */
   function selectOption(optIdx) {
-    if (isSubmitted || isQuestionExpired(currentIdx)) return;
+    if (isSubmitted || cpoLocked() || isQuestionExpired(currentIdx)) return;
     const rawPrev = state.answers[currentIdx] ?? state.answers[String(currentIdx)];
     const hadAnswer = rawPrev !== undefined && rawPrev !== null && rawPrev !== '';
     if (questions[currentIdx].type === 'MSQ') {
@@ -767,7 +868,7 @@
   }
 
   function clearSelection() {
-    if (isSubmitted || isQuestionExpired(currentIdx)) return;
+    if (isSubmitted || cpoLocked() || isQuestionExpired(currentIdx)) return;
     App.Sound?.play('reset');
     delete state.answers[currentIdx];
     delete state.answers[String(currentIdx)];
@@ -779,7 +880,7 @@
 
   /* ── Marking ────────────────────────────────────────────── */
   function toggleMark() {
-    if (isSubmitted) return;
+    if (isSubmitted || cpoLocked()) return;
     const marked = state.marked || [];
     const pos = marked.indexOf(currentIdx);
     if (pos === -1) {
@@ -824,6 +925,7 @@
     const matches = questions.filter((q) => !query || getSearchableText(q).includes(query));
     const count = App.qs('#question-search-count');
     if (count) count.textContent = `${matches.length} of ${questions.length} questions`;
+    const slot = currentCpoSlot();
     matches.forEach((q) => {
       const idx = q.globalIndex;
       const btn = App.el('button', {
@@ -832,6 +934,7 @@
         'aria-label': `Question ${idx + 1}`,
         tabindex: '-1',
       }, String(idx + 1));
+      if (slot) btn.disabled = q.sectionIndex !== slot.index;
       btn.addEventListener('click', () => jumpToQuestion(idx));
       if (idx === currentIdx) btn.classList.add('current');
       grid.appendChild(btn);
@@ -938,14 +1041,26 @@
 
     // Calculate time taken
     const startedAt    = new Date(state.startedAt).getTime();
-    const timeTakenSec = Math.round((Date.now() - startedAt) / 1000);
+    const elapsedSec = Math.round((Date.now() - startedAt) / 1000);
+    const timeTakenSec = (paperMeta.sscCpo || paperMeta.imd) ? Math.min(elapsedSec, paperMeta.durationMin * 60) : elapsedSec;
 
     // Score
     const scoreResult  = App.computeScore(questions, state.answers, paperMeta);
     const sectionStats = App.computeSectionStats(questions, state.answers, paperMeta);
+    const topicTotals = {};
+    if (paperMeta.sscCpo || paperMeta.imd) {
+      for (const question of questions) {
+        const answer = state.answers[question.globalIndex];
+        if (answer == null || answer === '') continue;
+        const topic = question.topic || question.sectionName;
+        const totals = topicTotals[topic] ||= { correct: 0, wrong: 0 };
+        totals[App.isAnswerCorrect(question, answer) ? 'correct' : 'wrong']++;
+      }
+    }
 
     // Build history entry
     const histEntry = {
+      ...((paperMeta.sscCpo || paperMeta.imd) ? { topicTotals } : {}),
       date:       new Date().toISOString(),
       score:      scoreResult.score,
       totalMark:  scoreResult.totalMark,
@@ -983,7 +1098,7 @@
     App.Sound?.play('submitSuccess', 'high');
     App.showToast('✅ Paper submitted! Redirecting…', 'success');
     setTimeout(() => {
-      const practiceQuery = oirPracticeParams?.toString();
+      const practiceQuery = practiceParams?.toString();
       window.location.href = `result.html?paper=${paperMeta.id}${practiceQuery ? `&${practiceQuery}` : ''}`;
     }, 1000);
   }

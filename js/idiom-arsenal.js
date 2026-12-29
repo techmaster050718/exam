@@ -81,7 +81,7 @@
       ]);
       entries = dictionary.entries;
       questions = bank.questions;
-      instantOrder = shuffle(questions.filter((question) => question.format === 'Direct Meaning'));
+      instantOrder = shuffle(questions.filter((question) => question.format === 'Direct Meaning' || question.format === 'Contextual Application' || question.format === 'Expression Recall'));
       instantIndex = Math.min(Number(progress.instantIndex || 0), Math.max(0, instantOrder.length - 1));
       renderHero();
       bindTabs();
@@ -128,17 +128,37 @@
     if (activeTab === 'revision') renderRevision();
   }
 
+  function entryMatchesCategory(entry, category) {
+    if (!category) return true;
+    return entry.category === category || (Array.isArray(entry.categoryTags) && entry.categoryTags.includes(category));
+  }
+
+  function getAllCategories() {
+    const set = new Set();
+    entries.forEach((entry) => {
+      if (entry.category) set.add(entry.category);
+      if (Array.isArray(entry.categoryTags)) entry.categoryTags.forEach((tag) => set.add(tag));
+    });
+    return [...set];
+  }
+
   function renderCategoryCards() {
-    const categories = [...new Set(entries.map((entry) => entry.category))];
+    const categories = getAllCategories();
     return `<div class="idiom-category-grid">${categories.map((category) => {
-      const count = entries.filter((entry) => entry.category === category).length;
+      const count = entries.filter((entry) => entryMatchesCategory(entry, category)).length;
       return `<button class="idiom-category-card ${categoryFilter === category ? 'active' : ''}" data-category="${category}"><strong>${category}</strong><span>${count} expressions</span></button>`;
     }).join('')}</div>`;
   }
 
   function renderInstant() {
     let available = instantOrder;
-    if (categoryFilter) available = available.filter((question) => question.category === categoryFilter);
+    if (categoryFilter) {
+      available = available.filter((question) => {
+        if (question.category === categoryFilter) return true;
+        const matched = getEntry(question.entryId);
+        return matched ? entryMatchesCategory(matched, categoryFilter) : false;
+      });
+    }
     if (!available.length) available = instantOrder;
     if (!available.length) {
       App.qs('#idiom-content').innerHTML = '<div class="vocab-empty glass">No learning questions are available.</div>';
@@ -236,8 +256,9 @@
       ['Standard Challenge', 50, 20],
       ['Advanced Challenge', 100, 40],
       ['Master Challenge', 150, 60],
+      ['Grand Challenge', Math.min(250, questions.length), 90],
     ];
-    const categories = [...new Set(entries.map((entry) => entry.category))];
+    const categories = getAllCategories();
     App.qs('#idiom-content').innerHTML = `
       <div class="timed-layout">
         <section>
@@ -248,7 +269,7 @@
           <div class="custom-test glass">
             <h3>Custom Challenge</h3>
             <div class="custom-grid">
-              <label>Questions<select id="idiom-custom-count"><option>15</option><option>25</option><option>50</option><option>100</option><option>150</option></select></label>
+              <label>Questions<select id="idiom-custom-count"><option>15</option><option>25</option><option>50</option><option>100</option><option>150</option><option>250</option><option value="${questions.length}">All (${questions.length})</option></select></label>
               <label>Time limit<select id="idiom-custom-time"><option value="5">5 minutes</option><option value="10">10 minutes</option><option value="20">20 minutes</option><option value="40">40 minutes</option><option value="60">60 minutes</option></select></label>
               <label>Category<select id="idiom-custom-category"><option value="">Mixed categories</option>${categories.map((category) => `<option>${category}</option>`).join('')}</select></label>
               <label>Difficulty<select id="idiom-custom-difficulty"><option value="">Mixed difficulty</option><option>Easy</option><option>Moderate</option><option>Difficult</option><option>Very Difficult</option></select></label>
@@ -272,7 +293,13 @@
 
   function startTimed(count, minutes, title, category = '', difficulty = '') {
     let pool = [...questions];
-    if (category) pool = pool.filter((question) => question.category === category);
+    if (category) {
+      pool = pool.filter((question) => {
+        if (question.category === category) return true;
+        const matched = getEntry(question.entryId);
+        return matched ? entryMatchesCategory(matched, category) : false;
+      });
+    }
     if (difficulty) pool = pool.filter((question) => question.difficulty === difficulty);
     pool = shuffle(pool).slice(0, Math.min(count, pool.length));
     timed = { title, questions: pool, answers: {}, marked: [], current: 0, secondsLeft: minutes * 60, timerId: null, startedAt: Date.now() };
@@ -384,8 +411,8 @@
     App.qs('#idiom-content').innerHTML = `
       <section class="dictionary-panel glass">
         <div class="dictionary-controls">
-          <input id="idiom-search" type="search" placeholder="Search English or Hindi meaning…">
-          <select id="idiom-category"><option value="">All categories</option>${[...new Set(entries.map((entry) => entry.category))].map((category) => `<option>${category}</option>`).join('')}</select>
+          <input id="idiom-search" type="search" placeholder="Search English, variant, or Hindi meaning…">
+          <select id="idiom-category"><option value="">All categories</option>${getAllCategories().map((category) => `<option>${category}</option>`).join('')}</select>
         </div>
         <div class="alphabet-nav">${'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').map((letter) => `<button data-letter="${letter}">${letter}</button>`).join('')}<button data-letter="">All</button></div>
         <div class="dictionary-count" id="idiom-dictionary-count"></div>
@@ -397,18 +424,23 @@
       const category = App.qs('#idiom-category').value;
       const filtered = entries.filter((entry) =>
         (!letter || entry.expression[0].toLowerCase() === letter.toLowerCase()) &&
-        (!category || entry.category === category) &&
-        (!query || `${entry.expression} ${entry.englishMeaning} ${entry.hindiMeaning} ${entry.type}`.toLowerCase().includes(query))
+        entryMatchesCategory(entry, category) &&
+        (!query || `${entry.expression} ${(entry.variants || []).join(' ')} ${(entry.categoryTags || []).join(' ')} ${entry.englishMeaning} ${entry.hindiMeaning} ${entry.type} ${entry.register || ''}`.toLowerCase().includes(query))
       );
       App.qs('#idiom-dictionary-count').textContent = `${filtered.length} expressions`;
-      App.qs('#idiom-dictionary-list').innerHTML = filtered.map((entry) => `
+      App.qs('#idiom-dictionary-list').innerHTML = filtered.map((entry) => {
+        const variantsLine = entry.variants && entry.variants.length ? `<p><b>Variants:</b> ${entry.variants.join(', ')}</p>` : '';
+        const mistakesLine = entry.mistakes && entry.mistakes.length ? `<p><b>Avoid:</b> ${entry.mistakes[0]}</p>` : '';
+        return `
         <article class="idiom-card">
-          <div class="dictionary-word-row"><div><h3>${entry.expression}</h3><span class="idiom-card-meta">${entry.category} · ${entry.type}</span></div><button class="pronounce-btn" data-pronounce="${entry.expression}" aria-label="Pronounce expression">🔊</button></div>
+          <div class="dictionary-word-row"><div><h3>${entry.expression}</h3><span class="idiom-card-meta">${entry.category} · ${entry.type} · ${entry.difficulty || 'Moderate'} · ${entry.register || 'Neutral'}</span></div><button class="pronounce-btn" data-pronounce="${entry.expression}" aria-label="Pronounce expression">🔊</button></div>
+          ${variantsLine}
           <p><b>English:</b> ${entry.englishMeaning}</p><p><b>हिंदी:</b> ${entry.hindiMeaning}</p>
-          <p><b>Figurative meaning:</b> ${entry.figurativeMeaning}</p>
           <p><b>Examples:</b> ${entry.examples.join(' ')}</p><p><b>Usage:</b> ${entry.usageNote}</p>
-          <p class="idiom-source-note">Source: primary supplied dataset · ${entry.verificationStatus}</p>
-        </article>`).join('');
+          ${mistakesLine}
+          <p class="idiom-source-note">Source: ${entry.source || 'PRIMARY_SOURCE_DATASET'} · ${entry.verificationStatus}</p>
+        </article>`;
+      }).join('');
       App.qsAll('[data-pronounce]').forEach((button) => button.addEventListener('click', () => {
         if ('speechSynthesis' in window) {
           speechSynthesis.cancel();

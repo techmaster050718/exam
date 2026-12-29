@@ -1,0 +1,5865 @@
+{
+  "IMD-LR-0001": {
+    "id": "IMD-LR-0001",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      0,
+      "SCPO-R-001"
+    ]
+  },
+  "IMD-LR-0002": {
+    "id": "IMD-LR-0002",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      1,
+      "SCPO-R-002"
+    ]
+  },
+  "IMD-LR-0003": {
+    "id": "IMD-LR-0003",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      2,
+      "SCPO-R-003"
+    ]
+  },
+  "IMD-LR-0004": {
+    "id": "IMD-LR-0004",
+    "topic": "Direction & Distance",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      3,
+      "SCPO-R-004"
+    ]
+  },
+  "IMD-LR-0005": {
+    "id": "IMD-LR-0005",
+    "topic": "Ranking & Ordering",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      4,
+      "SCPO-R-005"
+    ]
+  },
+  "IMD-LR-0006": {
+    "id": "IMD-LR-0006",
+    "topic": "Clock",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      5,
+      "SCPO-R-006"
+    ]
+  },
+  "IMD-LR-0007": {
+    "id": "IMD-LR-0007",
+    "topic": "Syllogism",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      6,
+      "SCPO-R-007"
+    ]
+  },
+  "IMD-LR-0008": {
+    "id": "IMD-LR-0008",
+    "topic": "Seating & Ranking",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      7,
+      "SCPO-R-008"
+    ]
+  },
+  "IMD-LR-0009": {
+    "id": "IMD-LR-0009",
+    "topic": "Visual Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      8,
+      "SCPO-R-009"
+    ]
+  },
+  "IMD-LR-0010": {
+    "id": "IMD-LR-0010",
+    "topic": "Missing Numbers",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      9,
+      "SCPO-R-010"
+    ]
+  },
+  "IMD-LR-0011": {
+    "id": "IMD-LR-0011",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      10,
+      "SCPO-R-011"
+    ]
+  },
+  "IMD-LR-0012": {
+    "id": "IMD-LR-0012",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      11,
+      "SCPO-R-012"
+    ]
+  },
+  "IMD-LR-0013": {
+    "id": "IMD-LR-0013",
+    "topic": "Coding-Decoding",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      12,
+      "SCPO-R-013"
+    ]
+  },
+  "IMD-LR-0014": {
+    "id": "IMD-LR-0014",
+    "q": "All maps are documents. Some maps are coloured. No coloured item is archived. What follows?",
+    "topic": "Syllogism",
+    "options": [
+      "Every document is coloured",
+      "Some documents are not archived",
+      "No map is archived",
+      "All documents are archived"
+    ],
+    "answer": 1,
+    "explanation": "The coloured maps witness the existence of documents excluded from the archive. Nothing is known about the other maps.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0015": {
+    "id": "IMD-LR-0015",
+    "topic": "Ranking & Ordering",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      14,
+      "SCPO-R-015"
+    ]
+  },
+  "IMD-LR-0016": {
+    "id": "IMD-LR-0016",
+    "topic": "Clock",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      15,
+      "SCPO-R-016"
+    ]
+  },
+  "IMD-LR-0017": {
+    "id": "IMD-LR-0017",
+    "topic": "Seating & Ranking",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      16,
+      "SCPO-R-018"
+    ]
+  },
+  "IMD-LR-0018": {
+    "id": "IMD-LR-0018",
+    "topic": "Visual Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      17,
+      "SCPO-R-019"
+    ]
+  },
+  "IMD-LR-0019": {
+    "id": "IMD-LR-0019",
+    "topic": "Missing Numbers",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      18,
+      "SCPO-R-020"
+    ]
+  },
+  "IMD-LR-0020": {
+    "id": "IMD-LR-0020",
+    "topic": "Ranking & Ordering",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      22,
+      "SCPO-R-025"
+    ]
+  },
+  "IMD-LR-0021": {
+    "id": "IMD-LR-0021",
+    "topic": "Clock",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      23,
+      "SCPO-R-026"
+    ]
+  },
+  "IMD-LR-0022": {
+    "id": "IMD-LR-0022",
+    "topic": "Seating & Ranking",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      24,
+      "SCPO-R-028"
+    ]
+  },
+  "IMD-LR-0023": {
+    "id": "IMD-LR-0023",
+    "topic": "Visual Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      25,
+      "SCPO-R-029"
+    ]
+  },
+  "IMD-LR-0024": {
+    "id": "IMD-LR-0024",
+    "topic": "Missing Numbers",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      26,
+      "SCPO-R-030"
+    ]
+  },
+  "IMD-LR-0025": {
+    "id": "IMD-LR-0025",
+    "topic": "Clock",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      30,
+      "SCPO-R-036"
+    ]
+  },
+  "IMD-LR-0026": {
+    "id": "IMD-LR-0026",
+    "topic": "Seating & Ranking",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      31,
+      "SCPO-R-038"
+    ]
+  },
+  "IMD-LR-0027": {
+    "id": "IMD-LR-0027",
+    "topic": "Visual Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      32,
+      "SCPO-R-039"
+    ]
+  },
+  "IMD-LR-0028": {
+    "id": "IMD-LR-0028",
+    "topic": "Missing Numbers",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      33,
+      "SCPO-R-040"
+    ]
+  },
+  "IMD-LR-0029": {
+    "id": "IMD-LR-0029",
+    "topic": "Clock",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      37,
+      "SCPO-R-046"
+    ]
+  },
+  "IMD-LR-0030": {
+    "id": "IMD-LR-0030",
+    "topic": "Seating & Ranking",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      38,
+      "SCPO-R-048"
+    ]
+  },
+  "IMD-LR-0031": {
+    "id": "IMD-LR-0031",
+    "topic": "Visual Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      39,
+      "SCPO-R-049"
+    ]
+  },
+  "IMD-LR-0032": {
+    "id": "IMD-LR-0032",
+    "topic": "Missing Numbers",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      40,
+      "SCPO-R-050"
+    ]
+  },
+  "IMD-LR-0033": {
+    "id": "IMD-LR-0033",
+    "topic": "Clock",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      43,
+      "SCPO-R-056"
+    ]
+  },
+  "IMD-LR-0034": {
+    "id": "IMD-LR-0034",
+    "topic": "Seating & Ranking",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      44,
+      "SCPO-R-058"
+    ]
+  },
+  "IMD-LR-0035": {
+    "id": "IMD-LR-0035",
+    "topic": "Visual Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      45,
+      "SCPO-R-059"
+    ]
+  },
+  "IMD-LR-0036": {
+    "id": "IMD-LR-0036",
+    "topic": "Missing Numbers",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      46,
+      "SCPO-R-060"
+    ]
+  },
+  "IMD-LR-0037": {
+    "id": "IMD-LR-0037",
+    "topic": "Clock",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      49,
+      "SCPO-R-066"
+    ]
+  },
+  "IMD-LR-0038": {
+    "id": "IMD-LR-0038",
+    "topic": "Seating & Ranking",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      50,
+      "SCPO-R-068"
+    ]
+  },
+  "IMD-LR-0039": {
+    "id": "IMD-LR-0039",
+    "topic": "Statement and conclusion",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      75,
+      "SCPO-R-186"
+    ]
+  },
+  "IMD-LR-0040": {
+    "id": "IMD-LR-0040",
+    "topic": "Coding-Decoding",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      77,
+      "SCPO-R-188"
+    ]
+  },
+  "IMD-LR-0041": {
+    "id": "IMD-LR-0041",
+    "topic": "Seating & Ranking",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      78,
+      "SCPO-R-189"
+    ]
+  },
+  "IMD-LR-0042": {
+    "id": "IMD-LR-0042",
+    "topic": "Alphabet series",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      79,
+      "SCPO-R-190"
+    ]
+  },
+  "IMD-LR-0043": {
+    "id": "IMD-LR-0043",
+    "topic": "Dice",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      80,
+      "SCPO-R-191"
+    ]
+  },
+  "IMD-LR-0044": {
+    "id": "IMD-LR-0044",
+    "topic": "Dice",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      81,
+      "SCPO-R-192"
+    ]
+  },
+  "IMD-LR-0045": {
+    "id": "IMD-LR-0045",
+    "topic": "Calendar",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      82,
+      "SCPO-R-193"
+    ]
+  },
+  "IMD-LR-0046": {
+    "id": "IMD-LR-0046",
+    "topic": "Statement and conclusion",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      83,
+      "SCPO-R-194"
+    ]
+  },
+  "IMD-LR-0047": {
+    "id": "IMD-LR-0047",
+    "topic": "Spatial folding",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      84,
+      "SCPO-R-195"
+    ]
+  },
+  "IMD-LR-0048": {
+    "id": "IMD-LR-0048",
+    "topic": "Venn diagrams",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      85,
+      "SCPO-R-196"
+    ]
+  },
+  "IMD-LR-0049": {
+    "id": "IMD-LR-0049",
+    "topic": "Classification",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      86,
+      "SCPO-R-197"
+    ]
+  },
+  "IMD-LR-0050": {
+    "id": "IMD-LR-0050",
+    "topic": "Analogy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      87,
+      "SCPO-R-198"
+    ]
+  },
+  "IMD-LR-0051": {
+    "id": "IMD-LR-0051",
+    "topic": "Blood relations",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      88,
+      "SCPO-R-199"
+    ]
+  },
+  "IMD-LR-0052": {
+    "id": "IMD-LR-0052",
+    "topic": "Blood relations",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      89,
+      "SCPO-R-200"
+    ]
+  },
+  "IMD-LR-0053": {
+    "id": "IMD-LR-0053",
+    "topic": "Word building",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      90,
+      "CPO-EXT-31"
+    ]
+  },
+  "IMD-LR-0054": {
+    "id": "IMD-LR-0054",
+    "topic": "Address matching",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      91,
+      "CPO-EXT-32"
+    ]
+  },
+  "IMD-LR-0055": {
+    "id": "IMD-LR-0055",
+    "topic": "Indexing",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      92,
+      "CPO-EXT-33"
+    ]
+  },
+  "IMD-LR-0056": {
+    "id": "IMD-LR-0056",
+    "topic": "Critical thinking",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      93,
+      "CPO-EXT-34"
+    ]
+  },
+  "IMD-LR-0057": {
+    "id": "IMD-LR-0057",
+    "topic": "Social intelligence",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      94,
+      "CPO-EXT-35"
+    ]
+  },
+  "IMD-LR-0058": {
+    "id": "IMD-LR-0058",
+    "topic": "Emotional intelligence",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      95,
+      "CPO-EXT-36"
+    ]
+  },
+  "IMD-LR-0059": {
+    "id": "IMD-LR-0059",
+    "topic": "Date and city matching",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      96,
+      "CPO-EXT-37"
+    ]
+  },
+  "IMD-LR-0060": {
+    "id": "IMD-LR-0060",
+    "topic": "Symbolic operations",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      97,
+      "CPO-EXT-38"
+    ]
+  },
+  "IMD-LR-0061": {
+    "id": "IMD-LR-0061",
+    "topic": "Matrix reasoning",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      98,
+      "CPO-EXT-39"
+    ]
+  },
+  "IMD-LR-0062": {
+    "id": "IMD-LR-0062",
+    "topic": "Classification",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      99,
+      "CPO-EXT-40"
+    ]
+  },
+  "IMD-LR-0063": {
+    "id": "IMD-LR-0063",
+    "topic": "Numerical operations",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      100,
+      "CPO-EXT-41"
+    ]
+  },
+  "IMD-LR-0064": {
+    "id": "IMD-LR-0064",
+    "topic": "Trends",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      101,
+      "CPO-EXT-42"
+    ]
+  },
+  "IMD-LR-0065": {
+    "id": "IMD-LR-0065",
+    "topic": "Figural analogy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      102,
+      "CPO-EXT-43"
+    ]
+  },
+  "IMD-LR-0066": {
+    "id": "IMD-LR-0066",
+    "topic": "Embedded figures",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      103,
+      "CPO-EXT-44"
+    ]
+  },
+  "IMD-LR-0067": {
+    "id": "IMD-LR-0067",
+    "topic": "Figural classification",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      104,
+      "CPO-EXT-45"
+    ]
+  },
+  "IMD-LR-0068": {
+    "id": "IMD-LR-0068",
+    "topic": "Analogy",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      105,
+      "CPO-EXT-46"
+    ]
+  },
+  "IMD-LR-0069": {
+    "id": "IMD-LR-0069",
+    "topic": "Statement and conclusion",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      106,
+      "CPO-EXT-47"
+    ]
+  },
+  "IMD-LR-0070": {
+    "id": "IMD-LR-0070",
+    "topic": "Calendar",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      107,
+      "CPO-EXT-48"
+    ]
+  },
+  "IMD-LR-0071": {
+    "id": "IMD-LR-0071",
+    "topic": "Blood relations",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      108,
+      "CPO-EXT-49"
+    ]
+  },
+  "IMD-LR-0072": {
+    "id": "IMD-LR-0072",
+    "topic": "Alphabet series",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      0,
+      109,
+      "CPO-EXT-50"
+    ]
+  },
+  "IMD-LR-0073": {
+    "id": "IMD-LR-0073",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-09.json",
+      0,
+      0,
+      "ssc-cpo-paper-ii-09-SCPO-R-181"
+    ]
+  },
+  "IMD-LR-0074": {
+    "id": "IMD-LR-0074",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-09.json",
+      0,
+      1,
+      "ssc-cpo-paper-ii-09-SCPO-R-182"
+    ]
+  },
+  "IMD-LR-0075": {
+    "id": "IMD-LR-0075",
+    "q": "Which pair does not preserve the relationship between the other three pairs?",
+    "topic": "Classification",
+    "options": [
+      "11 and 131",
+      "13 and 169",
+      "7 and 49",
+      "17 and 289"
+    ],
+    "answer": 0,
+    "explanation": "The other three pairs contain a number followed by its square. The square of 11 is 121.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0076": {
+    "id": "IMD-LR-0076",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-09.json",
+      0,
+      10,
+      "ssc-cpo-paper-ii-09-SCPO-R-191"
+    ]
+  },
+  "IMD-LR-0077": {
+    "id": "IMD-LR-0077",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-09.json",
+      0,
+      11,
+      "ssc-cpo-paper-ii-09-SCPO-R-192"
+    ]
+  },
+  "IMD-LR-0078": {
+    "id": "IMD-LR-0078",
+    "q": "Anu and Bina are sisters. Bina’s only brother is Dev. Dev’s daughter is Mira. How is Anu related to Mira?",
+    "topic": "Blood relations",
+    "options": [
+      "Paternal aunt",
+      "Mother",
+      "Maternal aunt",
+      "Sister"
+    ],
+    "answer": 0,
+    "explanation": "Anu is a sister of Mira’s father Dev.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0079": {
+    "id": "IMD-LR-0079",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-08.json",
+      0,
+      0,
+      "ssc-cpo-paper-ii-08-SCPO-R-161"
+    ]
+  },
+  "IMD-LR-0080": {
+    "id": "IMD-LR-0080",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-08.json",
+      0,
+      1,
+      "ssc-cpo-paper-ii-08-SCPO-R-162"
+    ]
+  },
+  "IMD-LR-0081": {
+    "id": "IMD-LR-0081",
+    "q": "Four students face north. R is immediately right of P. S sits at the far left. Q cannot sit next to S. Who sits third from the left?",
+    "topic": "Seating arrangements",
+    "options": [
+      "R",
+      "Q",
+      "S",
+      "P"
+    ],
+    "answer": 0,
+    "explanation": "The second seat cannot be Q, S or R. Placing P there forces R third and Q fourth.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0082": {
+    "id": "IMD-LR-0082",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-08.json",
+      0,
+      10,
+      "ssc-cpo-paper-ii-08-SCPO-R-171"
+    ]
+  },
+  "IMD-LR-0083": {
+    "id": "IMD-LR-0083",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-08.json",
+      0,
+      11,
+      "ssc-cpo-paper-ii-08-SCPO-R-172"
+    ]
+  },
+  "IMD-LR-0084": {
+    "id": "IMD-LR-0084",
+    "q": "Entry requires both a ticket and proof of identity. Nila has a ticket but lacks proof of identity. Which inference is valid?",
+    "topic": "Statement and conclusion",
+    "options": [
+      "She has no ticket",
+      "She fails one required condition",
+      "She satisfies both conditions",
+      "All ticket holders can enter"
+    ],
+    "answer": 1,
+    "explanation": "A conjunction requires both conditions. Possessing a ticket cannot replace missing proof.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0085": {
+    "id": "IMD-LR-0085",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-07.json",
+      0,
+      0,
+      "ssc-cpo-paper-ii-07-SCPO-R-141"
+    ]
+  },
+  "IMD-LR-0086": {
+    "id": "IMD-LR-0086",
+    "q": "The gaps between successive letters increase by one alphabet position each time. Complete B, D, G, K, P, …",
+    "topic": "Alphabet series",
+    "options": [
+      "T",
+      "V",
+      "U",
+      "W"
+    ],
+    "answer": 1,
+    "explanation": "The increments are 2, 3, 4 and 5. Moving forward six positions from P gives V.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0087": {
+    "id": "IMD-LR-0087",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-07.json",
+      0,
+      10,
+      "ssc-cpo-paper-ii-07-SCPO-R-151"
+    ]
+  },
+  "IMD-LR-0088": {
+    "id": "IMD-LR-0088",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-07.json",
+      0,
+      11,
+      "ssc-cpo-paper-ii-07-SCPO-R-152"
+    ]
+  },
+  "IMD-LR-0089": {
+    "id": "IMD-LR-0089",
+    "q": "I face south and turn left, then clockwise through 135 degrees. Where am I facing?",
+    "topic": "Direction sense",
+    "options": [
+      "Southwest",
+      "Northeast",
+      "Southeast",
+      "Northwest"
+    ],
+    "answer": 0,
+    "explanation": "Left from south is east. Clockwise rotation by another 135 degrees ends southwest.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0090": {
+    "id": "IMD-LR-0090",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-06.json",
+      0,
+      0,
+      "ssc-cpo-paper-ii-06-SCPO-R-121"
+    ]
+  },
+  "IMD-LR-0091": {
+    "id": "IMD-LR-0091",
+    "q": "No engineer is a trainee. Some pilots are engineers. Which statement must hold?",
+    "topic": "Syllogism",
+    "options": [
+      "All pilots are trainees",
+      "Some pilots are not trainees",
+      "All engineers are pilots",
+      "No pilot is a trainee"
+    ],
+    "answer": 1,
+    "explanation": "The pilots known to be engineers cannot be trainees. The other pilots are unrestricted.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0092": {
+    "id": "IMD-LR-0092",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-06.json",
+      0,
+      10,
+      "ssc-cpo-paper-ii-06-SCPO-R-131"
+    ]
+  },
+  "IMD-LR-0093": {
+    "id": "IMD-LR-0093",
+    "q": "A code writes the letters in odd positions followed by the even positions, starting at position one. Encode SIGNAL.",
+    "topic": "Coding",
+    "options": [
+      "INLSGA",
+      "SAGINL",
+      "SGAINL",
+      "SIGNLA"
+    ],
+    "answer": 2,
+    "explanation": "Positions 1, 3 and 5 give SGA. Positions 2, 4 and 6 give INL.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0094": {
+    "id": "IMD-LR-0094",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-05.json",
+      0,
+      0,
+      "ssc-cpo-paper-ii-05-SCPO-R-101"
+    ]
+  },
+  "IMD-LR-0095": {
+    "id": "IMD-LR-0095",
+    "q": "A faces C across a round table with four equally spaced seats. B is immediately clockwise from A. Who sits opposite B?",
+    "topic": "Seating arrangements",
+    "options": [
+      "C",
+      "Cannot be determined",
+      "D",
+      "A"
+    ],
+    "answer": 2,
+    "explanation": "The clockwise order is A, B, C, D. The opposite pairs are A with C and B with D.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0096": {
+    "id": "IMD-LR-0096",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-05.json",
+      0,
+      10,
+      "ssc-cpo-paper-ii-05-SCPO-R-111"
+    ]
+  },
+  "IMD-LR-0097": {
+    "id": "IMD-LR-0097",
+    "q": "Whenever the backup completes, a log is written. No log was written today. Assuming the rule always holds, which statement follows?",
+    "topic": "Statement and conclusion",
+    "options": [
+      "The backup did not complete today",
+      "A log was deleted",
+      "The backup definitely started",
+      "The backup completed twice"
+    ],
+    "answer": 0,
+    "explanation": "The contrapositive of completion implies a log is that absence of a log implies no completion.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0098": {
+    "id": "IMD-LR-0098",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-04.json",
+      0,
+      0,
+      "ssc-cpo-paper-ii-04-SCPO-R-081"
+    ]
+  },
+  "IMD-LR-0099": {
+    "id": "IMD-LR-0099",
+    "q": "Nisha is the mother of both Om and Pia. Pia is the mother of Ray. How is Om, a man, related to Ray?",
+    "topic": "Blood relations",
+    "options": [
+      "Maternal uncle",
+      "Paternal uncle",
+      "Brother",
+      "Grandfather"
+    ],
+    "answer": 0,
+    "explanation": "Om is the brother of Ray’s mother Pia.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0100": {
+    "id": "IMD-LR-0100",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-04.json",
+      0,
+      10,
+      "ssc-cpo-paper-ii-04-SCPO-R-091"
+    ]
+  },
+  "IMD-LR-0101": {
+    "id": "IMD-LR-0101",
+    "q": "Two events occur every 12 days and 18 days. If both occur on Monday, which weekday sees the next coincidence?",
+    "topic": "Calendar",
+    "options": [
+      "Tuesday",
+      "Friday",
+      "Monday",
+      "Sunday"
+    ],
+    "answer": 0,
+    "explanation": "Their least common period is 36 days, which is five full weeks and one day.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0102": {
+    "id": "IMD-LR-0102",
+    "q": "Choose the analogy using the relationship of a set to its individual member. Constellation is to star as archipelago is to what?",
+    "topic": "Analogy",
+    "options": [
+      "Strait",
+      "Peninsula",
+      "Ocean",
+      "Island"
+    ],
+    "answer": 3,
+    "explanation": "An archipelago is a group of islands just as a constellation is a grouping of stars.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0103": {
+    "id": "IMD-LR-0103",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-03.json",
+      0,
+      10,
+      "ssc-cpo-paper-ii-03-SCPO-R-071"
+    ]
+  },
+  "IMD-LR-0104": {
+    "id": "IMD-LR-0104",
+    "q": "Three numbers have exactly three positive divisors. Which one does not?",
+    "topic": "Classification",
+    "options": [
+      "121",
+      "25",
+      "49",
+      "81"
+    ],
+    "answer": 3,
+    "explanation": "The square of a prime has three divisors. The number 81 is 3 to the fourth power and has five.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0105": {
+    "id": "IMD-LR-0105",
+    "topic": "Direction & Distance",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-03.json",
+      0,
+      15,
+      "ssc-cpo-paper-ii-03-SCPO-R-076"
+    ]
+  },
+  "IMD-LR-0106": {
+    "id": "IMD-LR-0106",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-02.json",
+      0,
+      0,
+      "ssc-cpo-paper-ii-02-SCPO-R-041"
+    ]
+  },
+  "IMD-LR-0107": {
+    "id": "IMD-LR-0107",
+    "q": "With A=1 through Z=26, the code is the sum at odd positions minus the sum at even positions. What is the code for RAIN?",
+    "topic": "Coding",
+    "options": [
+      "14",
+      "12",
+      "42",
+      "10"
+    ],
+    "answer": 1,
+    "explanation": "R and I give 27. A and N give 15. The required difference is 12.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0108": {
+    "id": "IMD-LR-0108",
+    "q": "A die has opposite pairs 1 and 4, 2 and 5, 3 and 6. Which triple cannot meet at a corner?",
+    "topic": "Dice",
+    "options": [
+      "1, 2, 3",
+      "4, 5, 6",
+      "2, 4, 6",
+      "1, 3, 4"
+    ],
+    "answer": 3,
+    "explanation": "A corner uses exactly one face from each opposite pair. Faces 1 and 4 cannot meet.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0109": {
+    "id": "IMD-LR-0109",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-01.json",
+      0,
+      0,
+      "ssc-cpo-paper-ii-01-SCPO-R-021"
+    ]
+  },
+  "IMD-LR-0110": {
+    "id": "IMD-LR-0110",
+    "q": "Ravi is seventh from the front. After four people ahead leave, he is tenth from the rear. How many people were there originally?",
+    "topic": "Ranking",
+    "options": [
+      "12",
+      "17",
+      "15",
+      "16"
+    ],
+    "answer": 3,
+    "explanation": "After the departures he is third from the front and tenth from the rear, so 12 remain. Add four.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0111": {
+    "id": "IMD-LR-0111",
+    "topic": "Number Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-01.json",
+      0,
+      10,
+      "ssc-cpo-paper-ii-01-SCPO-R-031"
+    ]
+  },
+  "IMD-LR-0112": {
+    "id": "IMD-LR-0112",
+    "q": "A rescue team moves 5 km east and 12 km north, then 10 km west. What is its straight-line distance from the starting point?",
+    "topic": "Direction sense",
+    "options": [
+      "17 km",
+      "27 km",
+      "13 km",
+      "7 km"
+    ],
+    "answer": 2,
+    "explanation": "Net displacement is 5 km west and 12 km north. Apply the Pythagorean theorem.",
+    "auditMethod": "editorial",
+    "difficulty": "Moderate"
+  },
+  "IMD-LR-0113": {
+    "id": "IMD-LR-0113",
+    "topic": "Visual Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-09.json",
+      0,
+      3,
+      "ssc-cpo-paper-i-09-SCPO-R-029"
+    ]
+  },
+  "IMD-LR-0114": {
+    "id": "IMD-LR-0114",
+    "topic": "Visual Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-09.json",
+      0,
+      13,
+      "ssc-cpo-paper-i-09-SCPO-R-039"
+    ]
+  },
+  "IMD-LR-0115": {
+    "id": "IMD-LR-0115",
+    "topic": "Visual Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-09.json",
+      0,
+      23,
+      "ssc-cpo-paper-i-09-SCPO-R-049"
+    ]
+  },
+  "IMD-LR-0116": {
+    "id": "IMD-LR-0116",
+    "topic": "Visual Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-07.json",
+      0,
+      3,
+      "ssc-cpo-paper-i-07-SCPO-R-179"
+    ]
+  },
+  "IMD-LR-0117": {
+    "id": "IMD-LR-0117",
+    "topic": "Visual Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-07.json",
+      0,
+      13,
+      "ssc-cpo-paper-i-07-SCPO-R-189"
+    ]
+  },
+  "IMD-LR-0118": {
+    "id": "IMD-LR-0118",
+    "topic": "Visual Series",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-05.json",
+      0,
+      13,
+      "ssc-cpo-paper-i-05-SCPO-R-139"
+    ]
+  },
+  "IMD-LR-0119": {
+    "id": "IMD-LR-0119",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "C",
+      "A",
+      "B",
+      "D"
+    ],
+    "answer": 3,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror0.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 001 110, 101 100 010, 110 001 100, 011 100 001, 001 100 011"
+  },
+  "IMD-LR-0120": {
+    "id": "IMD-LR-0120",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "C",
+      "A",
+      "B",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water0.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 100 101, 101 100 100, 101 001 001, 111 000 100, 001 001 101"
+  },
+  "IMD-LR-0121": {
+    "id": "IMD-LR-0121",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "C",
+      "B",
+      "D",
+      "A"
+    ],
+    "answer": 1,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded0.svg",
+    "imgAlt": "Rows from top, 1 means filled. 000 001 111, 110 110 010, 100 001 111, 111 100 100, 101 000 111"
+  },
+  "IMD-LR-0122": {
+    "id": "IMD-LR-0122",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 0,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation0.svg",
+    "imgAlt": "Rows from top, 1 means filled. 001 100 011, 010 100 101, 110 001 100, 011 100 001, 100 001 110"
+  },
+  "IMD-LR-0123": {
+    "id": "IMD-LR-0123",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "answer": 1,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror1.svg",
+    "imgAlt": "Rows from top, 1 means filled. 010 101 001, 001 101 010, 100 101 010, 010 101 100, 010 001 110"
+  },
+  "IMD-LR-0124": {
+    "id": "IMD-LR-0124",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "A",
+      "C",
+      "B",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water1.svg",
+    "imgAlt": "Rows from top, 1 means filled. 001 100 011, 010 100 101, 011 100 001, 110 001 100, 100 001 110"
+  },
+  "IMD-LR-0125": {
+    "id": "IMD-LR-0125",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "D",
+      "A",
+      "B",
+      "C"
+    ],
+    "answer": 2,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded1.svg",
+    "imgAlt": "Rows from top, 1 means filled. 000 101 011, 100 001 111, 100 101 011, 001 111 001, 101 000 111"
+  },
+  "IMD-LR-0126": {
+    "id": "IMD-LR-0126",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "C",
+      "B",
+      "D",
+      "A"
+    ],
+    "answer": 2,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation1.svg",
+    "imgAlt": "Rows from top, 1 means filled. 010 110 100, 001 011 010, 010 011 001, 100 110 010, 110 011 000"
+  },
+  "IMD-LR-0127": {
+    "id": "IMD-LR-0127",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "C",
+      "A",
+      "D",
+      "B"
+    ],
+    "answer": 1,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror2.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 010 110, 001 010 011, 110 010 100, 011 010 001, 101 110 000"
+  },
+  "IMD-LR-0128": {
+    "id": "IMD-LR-0128",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water2.svg",
+    "imgAlt": "Rows from top, 1 means filled. 101 001 100, 101 100 001, 100 001 101, 101 000 011, 001 100 101"
+  },
+  "IMD-LR-0129": {
+    "id": "IMD-LR-0129",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "A",
+      "C",
+      "B",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded2.svg",
+    "imgAlt": "Rows from top, 1 means filled. 000 110 011, 011 001 011, 100 110 011, 011 100 110, 001 011 101"
+  },
+  "IMD-LR-0130": {
+    "id": "IMD-LR-0130",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "D",
+      "A",
+      "B",
+      "C"
+    ],
+    "answer": 0,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation2.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 100 101, 101 100 100, 001 001 101, 101 001 001, 111 000 100"
+  },
+  "IMD-LR-0131": {
+    "id": "IMD-LR-0131",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 0,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror3.svg",
+    "imgAlt": "Rows from top, 1 means filled. 111 000 001, 111 000 100, 001 000 111, 100 000 111, 001 001 101"
+  },
+  "IMD-LR-0132": {
+    "id": "IMD-LR-0132",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "D",
+      "B",
+      "C",
+      "A"
+    ],
+    "answer": 1,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water3.svg",
+    "imgAlt": "Rows from top, 1 means filled. 110 011 000, 011 110 000, 000 011 110, 001 011 010, 000 110 011"
+  },
+  "IMD-LR-0133": {
+    "id": "IMD-LR-0133",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded3.svg",
+    "imgAlt": "Rows from top, 1 means filled. 101 011 000, 010 111 001, 100 101 101, 111 011 000, 110 001 011"
+  },
+  "IMD-LR-0134": {
+    "id": "IMD-LR-0134",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "D",
+      "B",
+      "A",
+      "C"
+    ],
+    "answer": 2,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation3.svg",
+    "imgAlt": "Rows from top, 1 means filled. 011 001 001, 000 001 111, 100 100 110, 001 001 011, 110 100 100"
+  },
+  "IMD-LR-0135": {
+    "id": "IMD-LR-0135",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "D",
+      "B",
+      "A",
+      "C"
+    ],
+    "answer": 1,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror4.svg",
+    "imgAlt": "Rows from top, 1 means filled. 011 110 000, 010 011 001, 110 011 000, 000 011 110, 000 110 011"
+  },
+  "IMD-LR-0136": {
+    "id": "IMD-LR-0136",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "C",
+      "B",
+      "D",
+      "A"
+    ],
+    "answer": 2,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water4.svg",
+    "imgAlt": "Rows from top, 1 means filled. 010 100 101, 110 001 100, 101 001 010, 010 001 101, 101 100 010"
+  },
+  "IMD-LR-0137": {
+    "id": "IMD-LR-0137",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded4.svg",
+    "imgAlt": "Rows from top, 1 means filled. 101 110 000, 011 000 111, 110 111 000, 111 110 000, 001 110 011"
+  },
+  "IMD-LR-0138": {
+    "id": "IMD-LR-0138",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation4.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 010 011, 001 010 110, 110 010 001, 001 110 100, 011 010 100"
+  },
+  "IMD-LR-0139": {
+    "id": "IMD-LR-0139",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "B",
+      "C",
+      "A",
+      "D"
+    ],
+    "answer": 3,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror5.svg",
+    "imgAlt": "Rows from top, 1 means filled. 000 110 101, 101 110 000, 101 011 000, 110 010 100, 000 011 101"
+  },
+  "IMD-LR-0140": {
+    "id": "IMD-LR-0140",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "A",
+      "C",
+      "D",
+      "B"
+    ],
+    "answer": 0,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water5.svg",
+    "imgAlt": "Rows from top, 1 means filled. 110 001 010, 010 001 110, 011 100 010, 001 101 010, 010 100 011"
+  },
+  "IMD-LR-0141": {
+    "id": "IMD-LR-0141",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "C",
+      "A",
+      "D",
+      "B"
+    ],
+    "answer": 2,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded5.svg",
+    "imgAlt": "Rows from top, 1 means filled. 010 100 101, 110 011 100, 011 101 001, 111 000 110, 110 100 101"
+  },
+  "IMD-LR-0142": {
+    "id": "IMD-LR-0142",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "D"
+    ],
+    "answer": 3,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation5.svg",
+    "imgAlt": "Rows from top, 1 means filled. 111 001 000, 000 001 111, 111 100 000, 000 100 111, 001 001 011"
+  },
+  "IMD-LR-0143": {
+    "id": "IMD-LR-0143",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror6.svg",
+    "imgAlt": "Rows from top, 1 means filled. 010 100 110, 010 001 011, 011 001 010, 110 101 000, 110 100 010"
+  },
+  "IMD-LR-0144": {
+    "id": "IMD-LR-0144",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "B",
+      "C",
+      "D",
+      "A"
+    ],
+    "answer": 0,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water6.svg",
+    "imgAlt": "Rows from top, 1 means filled. 111 001 000, 001 001 011, 000 001 111, 000 100 111, 111 100 000"
+  },
+  "IMD-LR-0145": {
+    "id": "IMD-LR-0145",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "A",
+      "B",
+      "D",
+      "C"
+    ],
+    "answer": 2,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded6.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 001 101, 010 111 100, 011 100 110, 111 001 010, 110 001 101"
+  },
+  "IMD-LR-0146": {
+    "id": "IMD-LR-0146",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "D",
+      "C",
+      "A",
+      "B"
+    ],
+    "answer": 0,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation6.svg",
+    "imgAlt": "Rows from top, 1 means filled. 110 100 100, 001 001 011, 011 001 001, 100 100 110, 111 001 000"
+  },
+  "IMD-LR-0147": {
+    "id": "IMD-LR-0147",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "A",
+      "C",
+      "B",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror7.svg",
+    "imgAlt": "Rows from top, 1 means filled. 101 000 011, 001 100 101, 011 000 101, 101 000 110, 110 000 101"
+  },
+  "IMD-LR-0148": {
+    "id": "IMD-LR-0148",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "answer": 3,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water7.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 010 110, 110 010 100, 101 110 000, 001 010 011, 011 010 001"
+  },
+  "IMD-LR-0149": {
+    "id": "IMD-LR-0149",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "D",
+      "B",
+      "A",
+      "C"
+    ],
+    "answer": 0,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded7.svg",
+    "imgAlt": "Rows from top, 1 means filled. 110 000 101, 101 101 100, 110 101 010, 111 010 100, 111 000 101"
+  },
+  "IMD-LR-0150": {
+    "id": "IMD-LR-0150",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "D",
+      "B",
+      "C",
+      "A"
+    ],
+    "answer": 2,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation7.svg",
+    "imgAlt": "Rows from top, 1 means filled. 110 010 100, 100 010 110, 001 010 011, 101 011 000, 011 010 001"
+  },
+  "IMD-LR-0151": {
+    "id": "IMD-LR-0151",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "C",
+      "B",
+      "D",
+      "A"
+    ],
+    "answer": 1,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror8.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 100 110, 111 100 000, 001 001 011, 011 001 001, 110 100 100"
+  },
+  "IMD-LR-0152": {
+    "id": "IMD-LR-0152",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "C",
+      "D",
+      "A",
+      "B"
+    ],
+    "answer": 1,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water8.svg",
+    "imgAlt": "Rows from top, 1 means filled. 111 100 000, 011 001 001, 000 001 111, 111 001 000, 000 100 111"
+  },
+  "IMD-LR-0153": {
+    "id": "IMD-LR-0153",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "D",
+      "A",
+      "B",
+      "C"
+    ],
+    "answer": 2,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded8.svg",
+    "imgAlt": "Rows from top, 1 means filled. 110 010 010, 110 100 110, 111 010 010, 101 101 010, 001 101 011"
+  },
+  "IMD-LR-0154": {
+    "id": "IMD-LR-0154",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "A",
+      "D",
+      "B",
+      "C"
+    ],
+    "answer": 2,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation8.svg",
+    "imgAlt": "Rows from top, 1 means filled. 010 100 110, 011 001 010, 110 101 000, 010 001 011, 110 100 010"
+  },
+  "IMD-LR-0155": {
+    "id": "IMD-LR-0155",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "A",
+      "D",
+      "B",
+      "C"
+    ],
+    "answer": 0,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror9.svg",
+    "imgAlt": "Rows from top, 1 means filled. 000 101 110, 000 101 011, 110 101 000, 011 101 000, 110 100 010"
+  },
+  "IMD-LR-0156": {
+    "id": "IMD-LR-0156",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "C",
+      "B",
+      "D",
+      "A"
+    ],
+    "answer": 0,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water9.svg",
+    "imgAlt": "Rows from top, 1 means filled. 101 100 100, 101 001 001, 111 000 001, 100 100 101, 001 001 101"
+  },
+  "IMD-LR-0157": {
+    "id": "IMD-LR-0157",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "C",
+      "D",
+      "B",
+      "A"
+    ],
+    "answer": 1,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded9.svg",
+    "imgAlt": "Rows from top, 1 means filled. 110 001 010, 101 111 000, 101 001 101, 001 110 101, 111 001 010"
+  },
+  "IMD-LR-0158": {
+    "id": "IMD-LR-0158",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "D"
+    ],
+    "answer": 3,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation9.svg",
+    "imgAlt": "Rows from top, 1 means filled. 001 011 010, 010 110 100, 010 011 001, 100 110 010, 000 110 011"
+  },
+  "IMD-LR-0159": {
+    "id": "IMD-LR-0159",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "D",
+      "B",
+      "C",
+      "A"
+    ],
+    "answer": 2,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror10.svg",
+    "imgAlt": "Rows from top, 1 means filled. 001 010 011, 000 110 101, 011 010 001, 100 010 110, 110 010 100"
+  },
+  "IMD-LR-0160": {
+    "id": "IMD-LR-0160",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "answer": 0,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water10.svg",
+    "imgAlt": "Rows from top, 1 means filled. 001 011 100, 100 110 001, 001 110 100, 100 010 011, 100 011 001"
+  },
+  "IMD-LR-0161": {
+    "id": "IMD-LR-0161",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "C",
+      "A",
+      "B",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded10.svg",
+    "imgAlt": "Rows from top, 1 means filled. 101 001 010, 111 001 010, 001 101 011, 110 000 111, 000 110 111"
+  },
+  "IMD-LR-0162": {
+    "id": "IMD-LR-0162",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "B",
+      "C",
+      "D",
+      "A"
+    ],
+    "answer": 2,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation10.svg",
+    "imgAlt": "Rows from top, 1 means filled. 001 011 100, 100 110 001, 100 011 001, 001 110 100, 100 010 011"
+  },
+  "IMD-LR-0163": {
+    "id": "IMD-LR-0163",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "D",
+      "B",
+      "C",
+      "A"
+    ],
+    "answer": 3,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror11.svg",
+    "imgAlt": "Rows from top, 1 means filled. 110 001 100, 011 100 001, 100 001 110, 001 100 011, 101 001 010"
+  },
+  "IMD-LR-0164": {
+    "id": "IMD-LR-0164",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "B",
+      "A",
+      "D",
+      "C"
+    ],
+    "answer": 2,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water11.svg",
+    "imgAlt": "Rows from top, 1 means filled. 011 101 000, 110 101 000, 000 101 110, 010 001 011, 000 101 011"
+  },
+  "IMD-LR-0165": {
+    "id": "IMD-LR-0165",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "D",
+      "A",
+      "B",
+      "C"
+    ],
+    "answer": 3,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded11.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 110 010, 101 100 011, 010 001 111, 110 110 010, 110 101 010"
+  },
+  "IMD-LR-0166": {
+    "id": "IMD-LR-0166",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "answer": 1,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation11.svg",
+    "imgAlt": "Rows from top, 1 means filled. 010 011 001, 010 110 100, 100 110 010, 001 011 010, 000 011 110"
+  },
+  "IMD-LR-0167": {
+    "id": "IMD-LR-0167",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror12.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 010 011, 011 010 100, 001 010 110, 110 010 001, 001 110 100"
+  },
+  "IMD-LR-0168": {
+    "id": "IMD-LR-0168",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "B",
+      "C",
+      "D",
+      "A"
+    ],
+    "answer": 0,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water12.svg",
+    "imgAlt": "Rows from top, 1 means filled. 010 001 101, 101 100 010, 101 001 010, 100 001 110, 010 100 101"
+  },
+  "IMD-LR-0169": {
+    "id": "IMD-LR-0169",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "C",
+      "B",
+      "A",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded12.svg",
+    "imgAlt": "Rows from top, 1 means filled. 010 101 100, 110 101 100, 001 101 011, 110 011 100, 101 101 100"
+  },
+  "IMD-LR-0170": {
+    "id": "IMD-LR-0170",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "A",
+      "C",
+      "B",
+      "D"
+    ],
+    "answer": 0,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation12.svg",
+    "imgAlt": "Rows from top, 1 means filled. 001 100 101, 110 000 101, 101 100 001, 101 001 100, 100 001 101"
+  },
+  "IMD-LR-0171": {
+    "id": "IMD-LR-0171",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "A",
+      "C",
+      "B",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror13.svg",
+    "imgAlt": "Rows from top, 1 means filled. 000 001 111, 111 100 000, 111 001 000, 000 100 111, 100 100 110"
+  },
+  "IMD-LR-0172": {
+    "id": "IMD-LR-0172",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "D"
+    ],
+    "answer": 3,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water13.svg",
+    "imgAlt": "Rows from top, 1 means filled. 011 010 010, 000 111 001, 110 010 010, 010 010 110, 010 010 011"
+  },
+  "IMD-LR-0173": {
+    "id": "IMD-LR-0173",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "B",
+      "D",
+      "A",
+      "C"
+    ],
+    "answer": 2,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded13.svg",
+    "imgAlt": "Rows from top, 1 means filled. 000 011 110, 100 011 110, 110 001 110, 010 110 101, 110 001 101"
+  },
+  "IMD-LR-0174": {
+    "id": "IMD-LR-0174",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "D",
+      "B",
+      "C",
+      "A"
+    ],
+    "answer": 0,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation13.svg",
+    "imgAlt": "Rows from top, 1 means filled. 001 000 111, 111 000 100, 111 000 001, 100 000 111, 100 100 101"
+  },
+  "IMD-LR-0175": {
+    "id": "IMD-LR-0175",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "D",
+      "B",
+      "C",
+      "A"
+    ],
+    "answer": 1,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror14.svg",
+    "imgAlt": "Rows from top, 1 means filled. 011 010 010, 010 010 110, 110 010 010, 010 010 011, 000 111 001"
+  },
+  "IMD-LR-0176": {
+    "id": "IMD-LR-0176",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "A",
+      "B",
+      "D",
+      "C"
+    ],
+    "answer": 0,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water14.svg",
+    "imgAlt": "Rows from top, 1 means filled. 010 101 001, 001 101 010, 010 101 100, 010 001 110, 100 101 010"
+  },
+  "IMD-LR-0177": {
+    "id": "IMD-LR-0177",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "D"
+    ],
+    "answer": 0,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded14.svg",
+    "imgAlt": "Rows from top, 1 means filled. 000 111 001, 101 010 110, 100 111 001, 101 100 101, 111 010 100"
+  },
+  "IMD-LR-0178": {
+    "id": "IMD-LR-0178",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "D",
+      "C",
+      "A",
+      "B"
+    ],
+    "answer": 0,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation14.svg",
+    "imgAlt": "Rows from top, 1 means filled. 011 100 010, 010 001 110, 110 001 010, 010 100 011, 010 101 001"
+  },
+  "IMD-LR-0179": {
+    "id": "IMD-LR-0179",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "C",
+      "B",
+      "A",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror15.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 110 001, 001 110 100, 001 011 100, 011 010 100, 100 011 001"
+  },
+  "IMD-LR-0180": {
+    "id": "IMD-LR-0180",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "B",
+      "D",
+      "C",
+      "A"
+    ],
+    "answer": 0,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water15.svg",
+    "imgAlt": "Rows from top, 1 means filled. 010 011 001, 100 110 010, 001 011 010, 010 110 100, 000 011 110"
+  },
+  "IMD-LR-0181": {
+    "id": "IMD-LR-0181",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "C",
+      "D",
+      "A",
+      "B"
+    ],
+    "answer": 3,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded15.svg",
+    "imgAlt": "Rows from top, 1 means filled. 001 010 011, 001 101 110, 101 010 011, 011 011 001, 001 101 011"
+  },
+  "IMD-LR-0182": {
+    "id": "IMD-LR-0182",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "A",
+      "D",
+      "B",
+      "C"
+    ],
+    "answer": 3,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation15.svg",
+    "imgAlt": "Rows from top, 1 means filled. 000 011 101, 101 011 000, 101 110 000, 100 010 110, 000 110 101"
+  },
+  "IMD-LR-0183": {
+    "id": "IMD-LR-0183",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "B",
+      "C",
+      "D",
+      "A"
+    ],
+    "answer": 1,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror16.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 101 010, 010 101 100, 010 101 001, 001 101 010, 011 100 010"
+  },
+  "IMD-LR-0184": {
+    "id": "IMD-LR-0184",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "C",
+      "B",
+      "A",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water16.svg",
+    "imgAlt": "Rows from top, 1 means filled. 010 101 100, 100 101 010, 001 101 010, 010 101 001, 110 001 010"
+  },
+  "IMD-LR-0185": {
+    "id": "IMD-LR-0185",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "C",
+      "B",
+      "D",
+      "A"
+    ],
+    "answer": 2,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded16.svg",
+    "imgAlt": "Rows from top, 1 means filled. 011 100 010, 101 100 011, 101 111 000, 011 001 101, 111 100 010"
+  },
+  "IMD-LR-0186": {
+    "id": "IMD-LR-0186",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "answer": 1,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation16.svg",
+    "imgAlt": "Rows from top, 1 means filled. 010 001 101, 101 001 010, 101 100 010, 010 100 101, 100 001 110"
+  },
+  "IMD-LR-0187": {
+    "id": "IMD-LR-0187",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "D",
+      "C",
+      "B",
+      "A"
+    ],
+    "answer": 1,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror17.svg",
+    "imgAlt": "Rows from top, 1 means filled. 110 010 010, 010 010 110, 010 010 011, 011 010 010, 001 111 000"
+  },
+  "IMD-LR-0188": {
+    "id": "IMD-LR-0188",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "B",
+      "D",
+      "C",
+      "A"
+    ],
+    "answer": 3,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water17.svg",
+    "imgAlt": "Rows from top, 1 means filled. 110 000 101, 101 000 110, 011 000 101, 101 000 011, 101 001 100"
+  },
+  "IMD-LR-0189": {
+    "id": "IMD-LR-0189",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "C",
+      "A",
+      "B",
+      "D"
+    ],
+    "answer": 1,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded17.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 110 001, 110 110 001, 110 010 110, 100 101 011, 110 011 100"
+  },
+  "IMD-LR-0190": {
+    "id": "IMD-LR-0190",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "D",
+      "B",
+      "C",
+      "A"
+    ],
+    "answer": 2,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation17.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 001 110, 110 001 100, 001 100 011, 101 100 010, 011 100 001"
+  },
+  "IMD-LR-0191": {
+    "id": "IMD-LR-0191",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "answer": 0,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror18.svg",
+    "imgAlt": "Rows from top, 1 means filled. 001 100 011, 100 001 110, 011 100 001, 110 001 100, 010 100 101"
+  },
+  "IMD-LR-0192": {
+    "id": "IMD-LR-0192",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "C",
+      "D",
+      "A",
+      "B"
+    ],
+    "answer": 3,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is B.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water18.svg",
+    "imgAlt": "Rows from top, 1 means filled. 101 100 001, 011 000 101, 001 100 101, 101 001 100, 100 001 101"
+  },
+  "IMD-LR-0193": {
+    "id": "IMD-LR-0193",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "B",
+      "C",
+      "A",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded18.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 001 110, 110 001 110, 010 101 110, 011 111 000, 100 011 101"
+  },
+  "IMD-LR-0194": {
+    "id": "IMD-LR-0194",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D"
+    ],
+    "answer": 0,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is A.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation18.svg",
+    "imgAlt": "Rows from top, 1 means filled. 100 011 001, 001 010 110, 001 011 100, 001 110 100, 100 110 001"
+  },
+  "IMD-LR-0195": {
+    "id": "IMD-LR-0195",
+    "topic": "Mirror image",
+    "q": "Reflect the grid across a vertical mirror. Which grid is correct?",
+    "options": [
+      "B",
+      "A",
+      "C",
+      "D"
+    ],
+    "answer": 2,
+    "explanation": "Reflect the grid across a vertical mirror. Each row reverses. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Mirror19.svg",
+    "imgAlt": "Rows from top, 1 means filled. 011 101 000, 000 101 011, 000 101 110, 110 101 000, 010 001 011"
+  },
+  "IMD-LR-0196": {
+    "id": "IMD-LR-0196",
+    "topic": "Water image",
+    "q": "Reflect across a horizontal line. Which grid is correct?",
+    "options": [
+      "C",
+      "D",
+      "B",
+      "A"
+    ],
+    "answer": 1,
+    "explanation": "Reflect across a horizontal line. Top and bottom rows exchange places. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Water19.svg",
+    "imgAlt": "Rows from top, 1 means filled. 000 110 011, 010 110 100, 110 011 000, 000 011 110, 011 110 000"
+  },
+  "IMD-LR-0197": {
+    "id": "IMD-LR-0197",
+    "topic": "Embedded figures",
+    "q": "Keep all four filled cells at the same coordinates and add one more. Which grid is correct?",
+    "options": [
+      "C",
+      "D",
+      "B",
+      "A"
+    ],
+    "answer": 1,
+    "explanation": "Keep all four filled cells at the same coordinates and add one more. The matching grid is D.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Embedded19.svg",
+    "imgAlt": "Rows from top, 1 means filled. 111 001 000, 100 111 100, 011 001 110, 111 000 110, 111 101 000"
+  },
+  "IMD-LR-0198": {
+    "id": "IMD-LR-0198",
+    "topic": "Rotation",
+    "q": "Rotate the target 90° clockwise. Which grid is correct?",
+    "options": [
+      "A",
+      "D",
+      "C",
+      "B"
+    ],
+    "answer": 2,
+    "explanation": "Rotate the target 90° clockwise. The first column becomes the first row in reverse. The matching grid is C.",
+    "difficulty": "Moderate",
+    "auditMethod": "coordinate transform",
+    "img": "images/imd/Rotation19.svg",
+    "imgAlt": "Rows from top, 1 means filled. 011 100 001, 001 100 011, 100 001 110, 010 001 101, 110 001 100"
+  },
+  "IMD-LR-0199": {
+    "id": "IMD-LR-0199",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 20, 132, 804, 4836?",
+    "options": [
+      "26416",
+      "29028",
+      "23804",
+      "31640"
+    ],
+    "answer": 1,
+    "explanation": "Multiply by 6, then add 12. Result: 29028.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0200": {
+    "id": "IMD-LR-0200",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (20, 12) gives 544. What does (5, 22) give?",
+    "options": [
+      "419",
+      "464",
+      "509",
+      "599"
+    ],
+    "answer": 2,
+    "explanation": "Square both entries separately and add. Result: 509.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0201": {
+    "id": "IMD-LR-0201",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 22 × 14 × 7 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "656",
+      "728",
+      "800",
+      "872"
+    ],
+    "answer": 2,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 800.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0202": {
+    "id": "IMD-LR-0202",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 9:36?",
+    "options": [
+      "66",
+      "84",
+      "72",
+      "54"
+    ],
+    "answer": 2,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 72.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0203": {
+    "id": "IMD-LR-0203",
+    "topic": "Ranking",
+    "q": "In a row of 47, Dev has rank 20 from the left and Mina has rank 12 from the right. How many people stand strictly between them?",
+    "options": [
+      "18",
+      "13",
+      "15",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 15.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0204": {
+    "id": "IMD-LR-0204",
+    "topic": "Venn diagrams",
+    "q": "Among 59 recruits, 25 speak Hindi, 17 speak Bengali and 22 speak neither. How many speak exactly one?",
+    "options": [
+      "36",
+      "32",
+      "30",
+      "28"
+    ],
+    "answer": 1,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 32.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0205": {
+    "id": "IMD-LR-0205",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 6 times. Each of 20 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "1165",
+      "1280",
+      "1395",
+      "935"
+    ],
+    "answer": 1,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 1280.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0206": {
+    "id": "IMD-LR-0206",
+    "topic": "Directions",
+    "q": "A walker moves 20 km east, 12 km north, 5 km west and 22 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "27",
+      "21",
+      "25",
+      "23"
+    ],
+    "answer": 2,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 25.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0207": {
+    "id": "IMD-LR-0207",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (20 # 12) @ (5 # 22).",
+    "options": [
+      "-47",
+      "-35",
+      "-53",
+      "-44"
+    ],
+    "answer": 3,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -44.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0208": {
+    "id": "IMD-LR-0208",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 612 days beginning that day?",
+    "options": [
+      "73",
+      "66",
+      "108",
+      "87"
+    ],
+    "answer": 3,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 87.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0209": {
+    "id": "IMD-LR-0209",
+    "topic": "Arrangements",
+    "q": "9 distinct students line up. In how many orders can two designated students be together if that pair can stand in either order?",
+    "options": [
+      "87897",
+      "58869",
+      "80640",
+      "66126"
+    ],
+    "answer": 2,
+    "explanation": "Treat the pair as one unit, permute the resulting units and double for the two internal orders. Result: 80640.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0210": {
+    "id": "IMD-LR-0210",
+    "topic": "Coding",
+    "q": "Reverse MQCLJD, then advance each letter 6 places with wraparound. Which result follows?",
+    "options": [
+      "IOQHVR",
+      "JPRIWS",
+      "KQSJXT",
+      "XDFWKG"
+    ],
+    "answer": 1,
+    "explanation": "After reversal the sequence is DJLCQM. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0211": {
+    "id": "IMD-LR-0211",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 5, 39, 243, 1467?",
+    "options": [
+      "8811",
+      "11187",
+      "6435",
+      "8019"
+    ],
+    "answer": 0,
+    "explanation": "Multiply by 6, then add 9. Result: 8811.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0212": {
+    "id": "IMD-LR-0212",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (5, 9) gives 106. What does (19, 18) give?",
+    "options": [
+      "868",
+      "807",
+      "685",
+      "502"
+    ],
+    "answer": 2,
+    "explanation": "Square both entries separately and add. Result: 685.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0213": {
+    "id": "IMD-LR-0213",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 7 × 11 × 21 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "622",
+      "457",
+      "567",
+      "732"
+    ],
+    "answer": 0,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 622.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0214": {
+    "id": "IMD-LR-0214",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 5:13?",
+    "options": [
+      "54.95",
+      "78.5",
+      "62.8",
+      "94.2"
+    ],
+    "answer": 1,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 78.5.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0215": {
+    "id": "IMD-LR-0215",
+    "topic": "Ranking",
+    "q": "In a row of 43, Dev has rank 5 from the left and Mina has rank 9 from the right. How many people stand strictly between them?",
+    "options": [
+      "27",
+      "29",
+      "31",
+      "33"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 29.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0216": {
+    "id": "IMD-LR-0216",
+    "topic": "Venn diagrams",
+    "q": "Among 51 recruits, 24 speak Hindi, 28 speak Bengali and 18 speak neither. How many speak exactly one?",
+    "options": [
+      "12",
+      "14",
+      "13",
+      "16"
+    ],
+    "answer": 1,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 14.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0217": {
+    "id": "IMD-LR-0217",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 6 times. Each of 5 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "264",
+      "292",
+      "320",
+      "376"
+    ],
+    "answer": 2,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 320.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0218": {
+    "id": "IMD-LR-0218",
+    "topic": "Directions",
+    "q": "A walker moves 5 km east, 9 km north, 19 km west and 18 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "23",
+      "29",
+      "25",
+      "21"
+    ],
+    "answer": 0,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 23.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0219": {
+    "id": "IMD-LR-0219",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (5 # 9) @ (19 # 18).",
+    "options": [
+      "-123",
+      "-162",
+      "-136",
+      "-149"
+    ],
+    "answer": 3,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -149.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0220": {
+    "id": "IMD-LR-0220",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 159 days beginning that day?",
+    "options": [
+      "25",
+      "22",
+      "20",
+      "23"
+    ],
+    "answer": 1,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 22.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0221": {
+    "id": "IMD-LR-0221",
+    "topic": "Coding",
+    "q": "Reverse FCDENO, then advance each letter 6 places with wraparound. Which result follows?",
+    "options": [
+      "TSJIHK",
+      "UTKJIL",
+      "IHYXWZ",
+      "VULKJM"
+    ],
+    "answer": 1,
+    "explanation": "After reversal the sequence is ONEDCF. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0222": {
+    "id": "IMD-LR-0222",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 2, 28, 184, 1120?",
+    "options": [
+      "5524",
+      "6736",
+      "7948",
+      "7342"
+    ],
+    "answer": 1,
+    "explanation": "Multiply by 6, then add 16. Result: 6736.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0223": {
+    "id": "IMD-LR-0223",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (2, 16) gives 260. What does (17, 1) give?",
+    "options": [
+      "342",
+      "238",
+      "264",
+      "290"
+    ],
+    "answer": 3,
+    "explanation": "Square both entries separately and add. Result: 290.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0224": {
+    "id": "IMD-LR-0224",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 4 × 18 × 19 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "676",
+      "736",
+      "616",
+      "856"
+    ],
+    "answer": 0,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 676.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0225": {
+    "id": "IMD-LR-0225",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 2:23?",
+    "options": [
+      "73.15",
+      "53.2",
+      "66.5",
+      "79.8"
+    ],
+    "answer": 2,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 66.5.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0226": {
+    "id": "IMD-LR-0226",
+    "topic": "Ranking",
+    "q": "In a row of 45, Dev has rank 2 from the left and Mina has rank 16 from the right. How many people stand strictly between them?",
+    "options": [
+      "33",
+      "27",
+      "23",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 27.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0227": {
+    "id": "IMD-LR-0227",
+    "topic": "Venn diagrams",
+    "q": "Among 36 recruits, 19 speak Hindi, 33 speak Bengali and 1 speak neither. How many speak exactly one?",
+    "options": [
+      "18",
+      "20",
+      "15",
+      "17"
+    ],
+    "answer": 0,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 18.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0228": {
+    "id": "IMD-LR-0228",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 6 times. Each of 2 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "161",
+      "95",
+      "128",
+      "106"
+    ],
+    "answer": 2,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 128.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0229": {
+    "id": "IMD-LR-0229",
+    "topic": "Directions",
+    "q": "A walker moves 2 km east, 16 km north, 17 km west and 1 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "34",
+      "24",
+      "36",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 30.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0230": {
+    "id": "IMD-LR-0230",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (2 # 16) @ (17 # 1).",
+    "options": [
+      "-106",
+      "-85",
+      "-92",
+      "-78"
+    ],
+    "answer": 1,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -85.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0231": {
+    "id": "IMD-LR-0231",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 76 days beginning that day?",
+    "options": [
+      "7",
+      "11",
+      "12",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 10.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0232": {
+    "id": "IMD-LR-0232",
+    "topic": "Coding",
+    "q": "Reverse KORCBD, then advance each letter 6 places with wraparound. Which result follows?",
+    "options": [
+      "IGHWTP",
+      "XVWLIE",
+      "JHIXUQ",
+      "KIJYVR"
+    ],
+    "answer": 2,
+    "explanation": "After reversal the sequence is DBCROK. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0233": {
+    "id": "IMD-LR-0233",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 3, 32, 235, 1656?",
+    "options": [
+      "11603",
+      "13691",
+      "9515",
+      "12647"
+    ],
+    "answer": 0,
+    "explanation": "Multiply by 7, then add 11. Result: 11603.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0234": {
+    "id": "IMD-LR-0234",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (3, 11) gives 130. What does (20, 13) give?",
+    "options": [
+      "569",
+      "620",
+      "467",
+      "671"
+    ],
+    "answer": 0,
+    "explanation": "Square both entries separately and add. Result: 569.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0235": {
+    "id": "IMD-LR-0235",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 5 × 13 × 22 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "626",
+      "458",
+      "682",
+      "794"
+    ],
+    "answer": 0,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 626.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0236": {
+    "id": "IMD-LR-0236",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 2:41?",
+    "options": [
+      "132.4",
+      "215.15",
+      "115.85",
+      "165.5"
+    ],
+    "answer": 3,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 165.5.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0237": {
+    "id": "IMD-LR-0237",
+    "topic": "Ranking",
+    "q": "In a row of 44, Dev has rank 3 from the left and Mina has rank 11 from the right. How many people stand strictly between them?",
+    "options": [
+      "28",
+      "32",
+      "36",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 30.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0238": {
+    "id": "IMD-LR-0238",
+    "topic": "Venn diagrams",
+    "q": "Among 47 recruits, 23 speak Hindi, 31 speak Bengali and 13 speak neither. How many speak exactly one?",
+    "options": [
+      "13",
+      "17",
+      "16",
+      "14"
+    ],
+    "answer": 3,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 14.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0239": {
+    "id": "IMD-LR-0239",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 7 times. Each of 3 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "350",
+      "452",
+      "384",
+      "418"
+    ],
+    "answer": 2,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 384.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0240": {
+    "id": "IMD-LR-0240",
+    "topic": "Directions",
+    "q": "A walker moves 3 km east, 11 km north, 20 km west and 13 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "19",
+      "16",
+      "20",
+      "22"
+    ],
+    "answer": 0,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 19.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0241": {
+    "id": "IMD-LR-0241",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (3 # 11) @ (20 # 13).",
+    "options": [
+      "-178",
+      "-106",
+      "-130",
+      "-142"
+    ],
+    "answer": 3,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -142.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0242": {
+    "id": "IMD-LR-0242",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 101 days beginning that day?",
+    "options": [
+      "17",
+      "15",
+      "14",
+      "13"
+    ],
+    "answer": 2,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 14.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0243": {
+    "id": "IMD-LR-0243",
+    "topic": "Arrangements",
+    "q": "10 distinct students line up. In how many orders can two designated students be together if that pair can stand in either order?",
+    "options": [
+      "791078",
+      "921714",
+      "725760",
+      "595124"
+    ],
+    "answer": 2,
+    "explanation": "Treat the pair as one unit, permute the resulting units and double for the two internal orders. Result: 725760.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0244": {
+    "id": "IMD-LR-0244",
+    "topic": "Coding",
+    "q": "Reverse YQCNGO, then advance each letter 7 places with wraparound. Which result follows?",
+    "options": [
+      "WOVKYG",
+      "UMTIWE",
+      "HZGVJR",
+      "VNUJXF"
+    ],
+    "answer": 3,
+    "explanation": "After reversal the sequence is OGNCQY. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0245": {
+    "id": "IMD-LR-0245",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 17, 124, 766, 4618?",
+    "options": [
+      "25235",
+      "32720",
+      "27730",
+      "20245"
+    ],
+    "answer": 2,
+    "explanation": "Multiply by 6, then add 22. Result: 27730.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0246": {
+    "id": "IMD-LR-0246",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (17, 22) gives 773. What does (12, 5) give?",
+    "options": [
+      "169",
+      "139",
+      "199",
+      "154"
+    ],
+    "answer": 0,
+    "explanation": "Square both entries separately and add. Result: 169.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0247": {
+    "id": "IMD-LR-0247",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 19 × 24 × 14 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "1231",
+      "1835",
+      "1382",
+      "1684"
+    ],
+    "answer": 3,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 1684.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0248": {
+    "id": "IMD-LR-0248",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 3:25?",
+    "options": [
+      "38",
+      "47.5",
+      "42.75",
+      "61.75"
+    ],
+    "answer": 1,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 47.5.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0249": {
+    "id": "IMD-LR-0249",
+    "topic": "Ranking",
+    "q": "In a row of 61, Dev has rank 17 from the left and Mina has rank 22 from the right. How many people stand strictly between them?",
+    "options": [
+      "20",
+      "24",
+      "19",
+      "22"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 22.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0250": {
+    "id": "IMD-LR-0250",
+    "topic": "Venn diagrams",
+    "q": "Among 56 recruits, 29 speak Hindi, 34 speak Bengali and 5 speak neither. How many speak exactly one?",
+    "options": [
+      "45",
+      "36",
+      "39",
+      "33"
+    ],
+    "answer": 2,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 39.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0251": {
+    "id": "IMD-LR-0251",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 6 times. Each of 17 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "1088",
+      "1379",
+      "894",
+      "991"
+    ],
+    "answer": 0,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 1088.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0252": {
+    "id": "IMD-LR-0252",
+    "topic": "Directions",
+    "q": "A walker moves 17 km east, 22 km north, 12 km west and 5 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "22",
+      "23",
+      "19",
+      "25"
+    ],
+    "answer": 0,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 22.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0253": {
+    "id": "IMD-LR-0253",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (17 # 22) @ (12 # 5).",
+    "options": [
+      "-31",
+      "-33",
+      "-27",
+      "-29"
+    ],
+    "answer": 0,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -31.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0254": {
+    "id": "IMD-LR-0254",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 532 days beginning that day?",
+    "options": [
+      "58",
+      "82",
+      "76",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 76.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0255": {
+    "id": "IMD-LR-0255",
+    "topic": "Coding",
+    "q": "Reverse FRIGNO, then advance each letter 6 places with wraparound. Which result follows?",
+    "options": [
+      "IHACLZ",
+      "UTMOXL",
+      "VUNPYM",
+      "TSLNWK"
+    ],
+    "answer": 1,
+    "explanation": "After reversal the sequence is ONGIRF. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0256": {
+    "id": "IMD-LR-0256",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 7, 52, 232, 952?",
+    "options": [
+      "3144",
+      "2800",
+      "3832",
+      "4864"
+    ],
+    "answer": 2,
+    "explanation": "Multiply by 4, then add 24. Result: 3832.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0257": {
+    "id": "IMD-LR-0257",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (7, 24) gives 625. What does (20, 16) give?",
+    "options": [
+      "656",
+      "479",
+      "538",
+      "597"
+    ],
+    "answer": 0,
+    "explanation": "Square both entries separately and add. Result: 656.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0258": {
+    "id": "IMD-LR-0258",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 9 × 26 × 22 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "1999",
+      "1717",
+      "1435",
+      "1576"
+    ],
+    "answer": 3,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 1576.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0259": {
+    "id": "IMD-LR-0259",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 8:32?",
+    "options": [
+      "59",
+      "64",
+      "54",
+      "74"
+    ],
+    "answer": 1,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 64.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0260": {
+    "id": "IMD-LR-0260",
+    "topic": "Ranking",
+    "q": "In a row of 61, Dev has rank 7 from the left and Mina has rank 24 from the right. How many people stand strictly between them?",
+    "options": [
+      "30",
+      "26",
+      "24",
+      "36"
+    ],
+    "answer": 0,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 30.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0261": {
+    "id": "IMD-LR-0261",
+    "topic": "Venn diagrams",
+    "q": "Among 67 recruits, 27 speak Hindi, 44 speak Bengali and 16 speak neither. How many speak exactly one?",
+    "options": [
+      "25",
+      "31",
+      "29",
+      "35"
+    ],
+    "answer": 1,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 31.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0262": {
+    "id": "IMD-LR-0262",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 4 times. Each of 7 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "142",
+      "82",
+      "92",
+      "112"
+    ],
+    "answer": 3,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 112.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0263": {
+    "id": "IMD-LR-0263",
+    "topic": "Directions",
+    "q": "A walker moves 7 km east, 24 km north, 20 km west and 16 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "24",
+      "22",
+      "21",
+      "18"
+    ],
+    "answer": 2,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 21.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0264": {
+    "id": "IMD-LR-0264",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (7 # 24) @ (20 # 16).",
+    "options": [
+      "-97",
+      "-108",
+      "-130",
+      "-163"
+    ],
+    "answer": 2,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -130.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0265": {
+    "id": "IMD-LR-0265",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 234 days beginning that day?",
+    "options": [
+      "33",
+      "29",
+      "35",
+      "39"
+    ],
+    "answer": 0,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 33.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0266": {
+    "id": "IMD-LR-0266",
+    "topic": "Arrangements",
+    "q": "7 distinct students line up. In how many orders can two designated students be together if that pair can stand in either order?",
+    "options": [
+      "1698",
+      "1827",
+      "1440",
+      "1569"
+    ],
+    "answer": 2,
+    "explanation": "Treat the pair as one unit, permute the resulting units and double for the two internal orders. Result: 1440.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0267": {
+    "id": "IMD-LR-0267",
+    "topic": "Coding",
+    "q": "Reverse EASXGQ, then advance each letter 4 places with wraparound. Which result follows?",
+    "options": [
+      "MCTOWA",
+      "VLCXFJ",
+      "UKBWEI",
+      "TJAVDH"
+    ],
+    "answer": 2,
+    "explanation": "After reversal the sequence is QGXSAE. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0268": {
+    "id": "IMD-LR-0268",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 2, 18, 130, 914?",
+    "options": [
+      "5250",
+      "6402",
+      "6978",
+      "8130"
+    ],
+    "answer": 1,
+    "explanation": "Multiply by 7, then add 4. Result: 6402.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0269": {
+    "id": "IMD-LR-0269",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (2, 4) gives 20. What does (13, 21) give?",
+    "options": [
+      "610",
+      "556",
+      "718",
+      "772"
+    ],
+    "answer": 0,
+    "explanation": "Square both entries separately and add. Result: 610.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0270": {
+    "id": "IMD-LR-0270",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 4 × 6 × 15 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "202",
+      "217",
+      "172",
+      "127"
+    ],
+    "answer": 2,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 172.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0271": {
+    "id": "IMD-LR-0271",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 7:14?",
+    "options": [
+      "133",
+      "122",
+      "144",
+      "111"
+    ],
+    "answer": 0,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 133.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0272": {
+    "id": "IMD-LR-0272",
+    "topic": "Ranking",
+    "q": "In a row of 29, Dev has rank 2 from the left and Mina has rank 4 from the right. How many people stand strictly between them?",
+    "options": [
+      "23",
+      "21",
+      "29",
+      "17"
+    ],
+    "answer": 0,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 23.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0273": {
+    "id": "IMD-LR-0273",
+    "topic": "Venn diagrams",
+    "q": "Among 40 recruits, 15 speak Hindi, 17 speak Bengali and 21 speak neither. How many speak exactly one?",
+    "options": [
+      "6",
+      "3",
+      "7",
+      "5"
+    ],
+    "answer": 0,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 6.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0274": {
+    "id": "IMD-LR-0274",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 7 times. Each of 2 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "279",
+      "302",
+      "256",
+      "233"
+    ],
+    "answer": 2,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 256.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0275": {
+    "id": "IMD-LR-0275",
+    "topic": "Directions",
+    "q": "A walker moves 2 km east, 4 km north, 13 km west and 21 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "34",
+      "28",
+      "26",
+      "30"
+    ],
+    "answer": 1,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 28.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0276": {
+    "id": "IMD-LR-0276",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (2 # 4) @ (13 # 21).",
+    "options": [
+      "-100",
+      "-122",
+      "-133",
+      "-144"
+    ],
+    "answer": 2,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -133.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0277": {
+    "id": "IMD-LR-0277",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 64 days beginning that day?",
+    "options": [
+      "12",
+      "11",
+      "9",
+      "7"
+    ],
+    "answer": 2,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 9.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0278": {
+    "id": "IMD-LR-0278",
+    "topic": "Coding",
+    "q": "Reverse QLEPJM, then advance each letter 7 places with wraparound. Which result follows?",
+    "options": [
+      "TQWLSX",
+      "FCIXEJ",
+      "SPVKRW",
+      "URXMTY"
+    ],
+    "answer": 0,
+    "explanation": "After reversal the sequence is MJPELQ. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0279": {
+    "id": "IMD-LR-0279",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 9, 50, 255, 1280?",
+    "options": [
+      "5253",
+      "5829",
+      "8133",
+      "6405"
+    ],
+    "answer": 3,
+    "explanation": "Multiply by 5, then add 5. Result: 6405.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0280": {
+    "id": "IMD-LR-0280",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (9, 5) gives 106. What does (24, 20) give?",
+    "options": [
+      "715",
+      "802",
+      "889",
+      "976"
+    ],
+    "answer": 3,
+    "explanation": "Square both entries separately and add. Result: 976.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0281": {
+    "id": "IMD-LR-0281",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 11 × 7 × 26 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "762",
+      "626",
+      "830",
+      "966"
+    ],
+    "answer": 0,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 762.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0282": {
+    "id": "IMD-LR-0282",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 6:52?",
+    "options": [
+      "97",
+      "106",
+      "133",
+      "115"
+    ],
+    "answer": 1,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 106.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0283": {
+    "id": "IMD-LR-0283",
+    "topic": "Ranking",
+    "q": "In a row of 48, Dev has rank 9 from the left and Mina has rank 5 from the right. How many people stand strictly between them?",
+    "options": [
+      "34",
+      "28",
+      "31",
+      "40"
+    ],
+    "answer": 0,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 34.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0284": {
+    "id": "IMD-LR-0284",
+    "topic": "Venn diagrams",
+    "q": "Among 58 recruits, 33 speak Hindi, 29 speak Bengali and 20 speak neither. How many speak exactly one?",
+    "options": [
+      "14",
+      "16",
+      "12",
+      "13"
+    ],
+    "answer": 0,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 14.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0285": {
+    "id": "IMD-LR-0285",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 5 times. Each of 9 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "288",
+      "238",
+      "213",
+      "338"
+    ],
+    "answer": 0,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 288.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0286": {
+    "id": "IMD-LR-0286",
+    "topic": "Directions",
+    "q": "A walker moves 9 km east, 5 km north, 24 km west and 20 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "30",
+      "26",
+      "32",
+      "34"
+    ],
+    "answer": 0,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 30.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0287": {
+    "id": "IMD-LR-0287",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (9 # 5) @ (24 # 20).",
+    "options": [
+      "-197",
+      "-229",
+      "-165",
+      "-181"
+    ],
+    "answer": 3,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -181.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0288": {
+    "id": "IMD-LR-0288",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 275 days beginning that day?",
+    "options": [
+      "48",
+      "33",
+      "39",
+      "45"
+    ],
+    "answer": 2,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 39.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0289": {
+    "id": "IMD-LR-0289",
+    "topic": "Arrangements",
+    "q": "8 distinct students line up. In how many orders can two designated students be together if that pair can stand in either order?",
+    "options": [
+      "9173",
+      "8266",
+      "10080",
+      "10987"
+    ],
+    "answer": 2,
+    "explanation": "Treat the pair as one unit, permute the resulting units and double for the two internal orders. Result: 10080.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0290": {
+    "id": "IMD-LR-0290",
+    "topic": "Coding",
+    "q": "Reverse NUZIAO, then advance each letter 5 places with wraparound. Which result follows?",
+    "options": [
+      "SEMDYR",
+      "TFNEZS",
+      "UGOFAT",
+      "JVDUPI"
+    ],
+    "answer": 1,
+    "explanation": "After reversal the sequence is OAIZUN. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0291": {
+    "id": "IMD-LR-0291",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 16, 94, 484, 2434?",
+    "options": [
+      "12184",
+      "11088",
+      "13280",
+      "8896"
+    ],
+    "answer": 0,
+    "explanation": "Multiply by 5, then add 14. Result: 12184.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0292": {
+    "id": "IMD-LR-0292",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (16, 14) gives 452. What does (15, 5) give?",
+    "options": [
+      "206",
+      "272",
+      "228",
+      "250"
+    ],
+    "answer": 3,
+    "explanation": "Square both entries separately and add. Result: 250.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0293": {
+    "id": "IMD-LR-0293",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 18 × 16 × 17 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "1348",
+      "1711",
+      "1590",
+      "1227"
+    ],
+    "answer": 0,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 1348.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0294": {
+    "id": "IMD-LR-0294",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 10:13?",
+    "options": [
+      "92.05",
+      "144.65",
+      "105.2",
+      "131.5"
+    ],
+    "answer": 3,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 131.5.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0295": {
+    "id": "IMD-LR-0295",
+    "topic": "Ranking",
+    "q": "In a row of 55, Dev has rank 16 from the left and Mina has rank 14 from the right. How many people stand strictly between them?",
+    "options": [
+      "19",
+      "29",
+      "23",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 25.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0296": {
+    "id": "IMD-LR-0296",
+    "topic": "Venn diagrams",
+    "q": "Among 50 recruits, 31 speak Hindi, 29 speak Bengali and 5 speak neither. How many speak exactly one?",
+    "options": [
+      "28",
+      "32",
+      "34",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 30.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0297": {
+    "id": "IMD-LR-0297",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 5 times. Each of 16 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "374",
+      "558",
+      "650",
+      "512"
+    ],
+    "answer": 3,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 512.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0298": {
+    "id": "IMD-LR-0298",
+    "topic": "Directions",
+    "q": "A walker moves 16 km east, 14 km north, 15 km west and 5 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "10",
+      "9",
+      "11",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 10.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0299": {
+    "id": "IMD-LR-0299",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (16 # 14) @ (15 # 5).",
+    "options": [
+      "-59",
+      "-69",
+      "-64",
+      "-49"
+    ],
+    "answer": 0,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -59.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0300": {
+    "id": "IMD-LR-0300",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 494 days beginning that day?",
+    "options": [
+      "76",
+      "64",
+      "70",
+      "58"
+    ],
+    "answer": 2,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 70.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0301": {
+    "id": "IMD-LR-0301",
+    "topic": "Coding",
+    "q": "Reverse RYJENI, then advance each letter 5 places with wraparound. Which result follows?",
+    "options": [
+      "OTKPEX",
+      "MRINCV",
+      "NSJODW",
+      "DIZETM"
+    ],
+    "answer": 2,
+    "explanation": "After reversal the sequence is INEJYR. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0302": {
+    "id": "IMD-LR-0302",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 5, 59, 437, 3083?",
+    "options": [
+      "21605",
+      "23549",
+      "25493",
+      "19661"
+    ],
+    "answer": 0,
+    "explanation": "Multiply by 7, then add 24. Result: 21605.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0303": {
+    "id": "IMD-LR-0303",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (5, 24) gives 601. What does (15, 9) give?",
+    "options": [
+      "360",
+      "333",
+      "306",
+      "225"
+    ],
+    "answer": 2,
+    "explanation": "Square both entries separately and add. Result: 306.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0304": {
+    "id": "IMD-LR-0304",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 7 × 26 × 17 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "813",
+      "1011",
+      "1209",
+      "1110"
+    ],
+    "answer": 3,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 1110.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0305": {
+    "id": "IMD-LR-0305",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 5:30?",
+    "options": [
+      "15",
+      "18",
+      "17",
+      "14"
+    ],
+    "answer": 0,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 15.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0306": {
+    "id": "IMD-LR-0306",
+    "topic": "Ranking",
+    "q": "In a row of 54, Dev has rank 5 from the left and Mina has rank 24 from the right. How many people stand strictly between them?",
+    "options": [
+      "19",
+      "27",
+      "29",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 25.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0307": {
+    "id": "IMD-LR-0307",
+    "topic": "Venn diagrams",
+    "q": "Among 53 recruits, 20 speak Hindi, 39 speak Bengali and 9 speak neither. How many speak exactly one?",
+    "options": [
+      "29",
+      "35",
+      "33",
+      "31"
+    ],
+    "answer": 0,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 29.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0308": {
+    "id": "IMD-LR-0308",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 7 times. Each of 5 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "526",
+      "640",
+      "811",
+      "697"
+    ],
+    "answer": 1,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 640.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0309": {
+    "id": "IMD-LR-0309",
+    "topic": "Directions",
+    "q": "A walker moves 5 km east, 24 km north, 15 km west and 9 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "25",
+      "21",
+      "31",
+      "23"
+    ],
+    "answer": 0,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 25.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0310": {
+    "id": "IMD-LR-0310",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (5 # 24) @ (15 # 9).",
+    "options": [
+      "-90",
+      "-83",
+      "-97",
+      "-62"
+    ],
+    "answer": 1,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -83.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0311": {
+    "id": "IMD-LR-0311",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 174 days beginning that day?",
+    "options": [
+      "24",
+      "26",
+      "20",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 24.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0312": {
+    "id": "IMD-LR-0312",
+    "topic": "Coding",
+    "q": "Reverse UYPANE, then advance each letter 7 places with wraparound. Which result follows?",
+    "options": [
+      "LUHWFB",
+      "MVIXGC",
+      "KTGVEA",
+      "XGTIRN"
+    ],
+    "answer": 0,
+    "explanation": "After reversal the sequence is ENAPYU. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0313": {
+    "id": "IMD-LR-0313",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 19, 39, 79, 159?",
+    "options": [
+      "319",
+      "235",
+      "263",
+      "347"
+    ],
+    "answer": 0,
+    "explanation": "Multiply by 2, then add 1. Result: 319.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0314": {
+    "id": "IMD-LR-0314",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (19, 1) gives 362. What does (24, 6) give?",
+    "options": [
+      "777",
+      "557",
+      "447",
+      "612"
+    ],
+    "answer": 3,
+    "explanation": "Square both entries separately and add. Result: 612.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0315": {
+    "id": "IMD-LR-0315",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 21 × 3 × 26 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "1087",
+      "1265",
+      "820",
+      "998"
+    ],
+    "answer": 3,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 998.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0316": {
+    "id": "IMD-LR-0316",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 9:48?",
+    "options": [
+      "8",
+      "3",
+      "6",
+      "9"
+    ],
+    "answer": 2,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 6.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0317": {
+    "id": "IMD-LR-0317",
+    "topic": "Ranking",
+    "q": "In a row of 54, Dev has rank 19 from the left and Mina has rank 1 from the right. How many people stand strictly between them?",
+    "options": [
+      "25",
+      "28",
+      "34",
+      "40"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 34.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0318": {
+    "id": "IMD-LR-0318",
+    "topic": "Venn diagrams",
+    "q": "Among 50 recruits, 43 speak Hindi, 25 speak Bengali and 6 speak neither. How many speak exactly one?",
+    "options": [
+      "22",
+      "18",
+      "20",
+      "17"
+    ],
+    "answer": 2,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 20.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0319": {
+    "id": "IMD-LR-0319",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 2 times. Each of 19 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "94",
+      "70",
+      "76",
+      "64"
+    ],
+    "answer": 2,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 76.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0320": {
+    "id": "IMD-LR-0320",
+    "topic": "Directions",
+    "q": "A walker moves 19 km east, 1 km north, 24 km west and 6 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "8",
+      "9",
+      "11",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 10.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0321": {
+    "id": "IMD-LR-0321",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (19 # 1) @ (24 # 6).",
+    "options": [
+      "-123",
+      "-112",
+      "-90",
+      "-145"
+    ],
+    "answer": 0,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -123.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0322": {
+    "id": "IMD-LR-0322",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 571 days beginning that day?",
+    "options": [
+      "81",
+      "102",
+      "60",
+      "74"
+    ],
+    "answer": 0,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 81.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0323": {
+    "id": "IMD-LR-0323",
+    "topic": "Arrangements",
+    "q": "5 distinct students line up. In how many orders can two designated students be together if that pair can stand in either order?",
+    "options": [
+      "48",
+      "40",
+      "44",
+      "52"
+    ],
+    "answer": 0,
+    "explanation": "Treat the pair as one unit, permute the resulting units and double for the two internal orders. Result: 48.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0324": {
+    "id": "IMD-LR-0324",
+    "topic": "Coding",
+    "q": "Reverse VDONUS, then advance each letter 2 places with wraparound. Which result follows?",
+    "options": [
+      "UWPQFX",
+      "TVOPEW",
+      "VXQRGY",
+      "QSLMBT"
+    ],
+    "answer": 0,
+    "explanation": "After reversal the sequence is SUNODV. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0325": {
+    "id": "IMD-LR-0325",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 6, 34, 90, 202?",
+    "options": [
+      "350",
+      "426",
+      "502",
+      "312"
+    ],
+    "answer": 1,
+    "explanation": "Multiply by 2, then add 22. Result: 426.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0326": {
+    "id": "IMD-LR-0326",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (6, 22) gives 520. What does (17, 5) give?",
+    "options": [
+      "370",
+      "258",
+      "398",
+      "314"
+    ],
+    "answer": 3,
+    "explanation": "Square both entries separately and add. Result: 314.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0327": {
+    "id": "IMD-LR-0327",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 8 × 24 × 19 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "1216",
+      "1107",
+      "998",
+      "889"
+    ],
+    "answer": 0,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 1216.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0328": {
+    "id": "IMD-LR-0328",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 1:36?",
+    "options": [
+      "183",
+      "198",
+      "138",
+      "168"
+    ],
+    "answer": 3,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 168.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0329": {
+    "id": "IMD-LR-0329",
+    "topic": "Ranking",
+    "q": "In a row of 55, Dev has rank 6 from the left and Mina has rank 22 from the right. How many people stand strictly between them?",
+    "options": [
+      "23",
+      "31",
+      "29",
+      "27"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 27.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0330": {
+    "id": "IMD-LR-0330",
+    "topic": "Venn diagrams",
+    "q": "Among 50 recruits, 23 speak Hindi, 39 speak Bengali and 5 speak neither. How many speak exactly one?",
+    "options": [
+      "34",
+      "26",
+      "28",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 28.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0331": {
+    "id": "IMD-LR-0331",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 2 times. Each of 6 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "24",
+      "22",
+      "20",
+      "18"
+    ],
+    "answer": 0,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 24.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0332": {
+    "id": "IMD-LR-0332",
+    "topic": "Directions",
+    "q": "A walker moves 6 km east, 22 km north, 17 km west and 5 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "32",
+      "30",
+      "28",
+      "34"
+    ],
+    "answer": 2,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 28.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0333": {
+    "id": "IMD-LR-0333",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (6 # 22) @ (17 # 5).",
+    "options": [
+      "-83",
+      "-62",
+      "-76",
+      "-90"
+    ],
+    "answer": 0,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -83.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0334": {
+    "id": "IMD-LR-0334",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 202 days beginning that day?",
+    "options": [
+      "28",
+      "22",
+      "26",
+      "34"
+    ],
+    "answer": 0,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 28.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0335": {
+    "id": "IMD-LR-0335",
+    "topic": "Coding",
+    "q": "Reverse QSGJKD, then advance each letter 2 places with wraparound. Which result follows?",
+    "options": [
+      "GNMJVT",
+      "ELKHTR",
+      "FMLIUS",
+      "BIHEQO"
+    ],
+    "answer": 2,
+    "explanation": "After reversal the sequence is DKJGSQ. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0336": {
+    "id": "IMD-LR-0336",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 23, 144, 870, 5226?",
+    "options": [
+      "22896",
+      "31362",
+      "25718",
+      "37006"
+    ],
+    "answer": 1,
+    "explanation": "Multiply by 6, then add 6. Result: 31362.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0337": {
+    "id": "IMD-LR-0337",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (23, 6) gives 565. What does (5, 8) give?",
+    "options": [
+      "105",
+      "97",
+      "89",
+      "81"
+    ],
+    "answer": 2,
+    "explanation": "Square both entries separately and add. Result: 89.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0338": {
+    "id": "IMD-LR-0338",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 25 × 8 × 7 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "416",
+      "666",
+      "716",
+      "566"
+    ],
+    "answer": 3,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 566.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0339": {
+    "id": "IMD-LR-0339",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 7:15?",
+    "options": [
+      "140.25",
+      "102",
+      "114.75",
+      "127.5"
+    ],
+    "answer": 3,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 127.5.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0340": {
+    "id": "IMD-LR-0340",
+    "topic": "Ranking",
+    "q": "In a row of 44, Dev has rank 23 from the left and Mina has rank 6 from the right. How many people stand strictly between them?",
+    "options": [
+      "13",
+      "17",
+      "12",
+      "15"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 15.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0341": {
+    "id": "IMD-LR-0341",
+    "topic": "Venn diagrams",
+    "q": "Among 42 recruits, 28 speak Hindi, 11 speak Bengali and 8 speak neither. How many speak exactly one?",
+    "options": [
+      "29",
+      "31",
+      "35",
+      "23"
+    ],
+    "answer": 0,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 29.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0342": {
+    "id": "IMD-LR-0342",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 6 times. Each of 23 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "1736",
+      "1472",
+      "1340",
+      "1076"
+    ],
+    "answer": 1,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 1472.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0343": {
+    "id": "IMD-LR-0343",
+    "topic": "Directions",
+    "q": "A walker moves 23 km east, 6 km north, 5 km west and 8 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "18",
+      "21",
+      "23",
+      "20"
+    ],
+    "answer": 3,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 20.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0344": {
+    "id": "IMD-LR-0344",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (23 # 6) @ (5 # 8).",
+    "options": [
+      "-2",
+      "-5",
+      "0",
+      "1"
+    ],
+    "answer": 0,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -2.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0345": {
+    "id": "IMD-LR-0345",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 696 days beginning that day?",
+    "options": [
+      "99",
+      "107",
+      "123",
+      "115"
+    ],
+    "answer": 0,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 99.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0346": {
+    "id": "IMD-LR-0346",
+    "topic": "Coding",
+    "q": "Reverse GNHMYS, then advance each letter 6 places with wraparound. Which result follows?",
+    "options": [
+      "XDRMSL",
+      "MSGBHA",
+      "YESNTM",
+      "ZFTOUN"
+    ],
+    "answer": 2,
+    "explanation": "After reversal the sequence is SYMHNG. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0347": {
+    "id": "IMD-LR-0347",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 6, 57, 363, 2199?",
+    "options": [
+      "9648",
+      "14404",
+      "13215",
+      "15593"
+    ],
+    "answer": 2,
+    "explanation": "Multiply by 6, then add 21. Result: 13215.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0348": {
+    "id": "IMD-LR-0348",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (6, 21) gives 477. What does (23, 2) give?",
+    "options": [
+      "674",
+      "439",
+      "627",
+      "533"
+    ],
+    "answer": 3,
+    "explanation": "Square both entries separately and add. Result: 533.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0349": {
+    "id": "IMD-LR-0349",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 8 × 23 × 25 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "1226",
+      "1494",
+      "1092",
+      "1360"
+    ],
+    "answer": 1,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 1494.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0350": {
+    "id": "IMD-LR-0350",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 8:34?",
+    "options": [
+      "41",
+      "53",
+      "45",
+      "57"
+    ],
+    "answer": 1,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 53.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0351": {
+    "id": "IMD-LR-0351",
+    "topic": "Ranking",
+    "q": "In a row of 60, Dev has rank 6 from the left and Mina has rank 21 from the right. How many people stand strictly between them?",
+    "options": [
+      "33",
+      "37",
+      "39",
+      "35"
+    ],
+    "answer": 0,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 33.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0352": {
+    "id": "IMD-LR-0352",
+    "topic": "Venn diagrams",
+    "q": "Among 52 recruits, 29 speak Hindi, 44 speak Bengali and 2 speak neither. How many speak exactly one?",
+    "options": [
+      "23",
+      "27",
+      "31",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 27.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0353": {
+    "id": "IMD-LR-0353",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 6 times. Each of 6 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "418",
+      "486",
+      "384",
+      "282"
+    ],
+    "answer": 2,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 384.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0354": {
+    "id": "IMD-LR-0354",
+    "topic": "Directions",
+    "q": "A walker moves 6 km east, 21 km north, 23 km west and 2 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "33",
+      "42",
+      "45",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 36.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0355": {
+    "id": "IMD-LR-0355",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (6 # 21) @ (23 # 2).",
+    "options": [
+      "-120",
+      "-129",
+      "-138",
+      "-111"
+    ],
+    "answer": 3,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -111.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0356": {
+    "id": "IMD-LR-0356",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 201 days beginning that day?",
+    "options": [
+      "28",
+      "26",
+      "34",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 28.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0357": {
+    "id": "IMD-LR-0357",
+    "topic": "Coding",
+    "q": "Reverse UXBEQF, then advance each letter 6 places with wraparound. Which result follows?",
+    "options": [
+      "MXLIEB",
+      "KVJGCZ",
+      "ZKYVRO",
+      "LWKHDA"
+    ],
+    "answer": 3,
+    "explanation": "After reversal the sequence is FQEBXU. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0358": {
+    "id": "IMD-LR-0358",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 13, 73, 313, 1273?",
+    "options": [
+      "4653",
+      "6493",
+      "5113",
+      "3733"
+    ],
+    "answer": 2,
+    "explanation": "Multiply by 4, then add 21. Result: 5113.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0359": {
+    "id": "IMD-LR-0359",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (13, 21) gives 610. What does (23, 1) give?",
+    "options": [
+      "577",
+      "530",
+      "436",
+      "624"
+    ],
+    "answer": 1,
+    "explanation": "Square both entries separately and add. Result: 530.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0360": {
+    "id": "IMD-LR-0360",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 15 × 23 × 25 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "1921",
+      "2110",
+      "2488",
+      "1543"
+    ],
+    "answer": 1,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 2110.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0361": {
+    "id": "IMD-LR-0361",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 12:58?",
+    "options": [
+      "47",
+      "32",
+      "41",
+      "44"
+    ],
+    "answer": 2,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 41.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0362": {
+    "id": "IMD-LR-0362",
+    "topic": "Ranking",
+    "q": "In a row of 67, Dev has rank 13 from the left and Mina has rank 21 from the right. How many people stand strictly between them?",
+    "options": [
+      "31",
+      "33",
+      "29",
+      "27"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 33.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0363": {
+    "id": "IMD-LR-0363",
+    "topic": "Venn diagrams",
+    "q": "Among 58 recruits, 36 speak Hindi, 44 speak Bengali and 1 speak neither. How many speak exactly one?",
+    "options": [
+      "34",
+      "37",
+      "25",
+      "40"
+    ],
+    "answer": 0,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 34.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0364": {
+    "id": "IMD-LR-0364",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 4 times. Each of 13 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "226",
+      "190",
+      "208",
+      "262"
+    ],
+    "answer": 2,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 208.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0365": {
+    "id": "IMD-LR-0365",
+    "topic": "Directions",
+    "q": "A walker moves 13 km east, 21 km north, 23 km west and 1 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "34",
+      "36",
+      "26",
+      "30"
+    ],
+    "answer": 3,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 30.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0366": {
+    "id": "IMD-LR-0366",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (13 # 21) @ (23 # 1).",
+    "options": [
+      "-110",
+      "-86",
+      "-94",
+      "-70"
+    ],
+    "answer": 2,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -94.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0367": {
+    "id": "IMD-LR-0367",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 411 days beginning that day?",
+    "options": [
+      "73",
+      "58",
+      "68",
+      "53"
+    ],
+    "answer": 1,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 58.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0368": {
+    "id": "IMD-LR-0368",
+    "topic": "Coding",
+    "q": "Reverse NULDYR, then advance each letter 4 places with wraparound. Which result follows?",
+    "options": [
+      "NUZHQJ",
+      "VCHPYR",
+      "UBGOXQ",
+      "WDIQZS"
+    ],
+    "answer": 1,
+    "explanation": "After reversal the sequence is RYDLUN. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0369": {
+    "id": "IMD-LR-0369",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 17, 46, 104, 220?",
+    "options": [
+      "492",
+      "532",
+      "372",
+      "452"
+    ],
+    "answer": 3,
+    "explanation": "Multiply by 2, then add 12. Result: 452.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0370": {
+    "id": "IMD-LR-0370",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (17, 12) gives 433. What does (3, 1) give?",
+    "options": [
+      "12",
+      "10",
+      "11",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "Square both entries separately and add. Result: 10.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0371": {
+    "id": "IMD-LR-0371",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 19 × 14 × 5 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "478",
+      "738",
+      "426",
+      "582"
+    ],
+    "answer": 3,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 582.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0372": {
+    "id": "IMD-LR-0372",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 9:10?",
+    "options": [
+      "119",
+      "184",
+      "132",
+      "145"
+    ],
+    "answer": 3,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 145.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0373": {
+    "id": "IMD-LR-0373",
+    "topic": "Ranking",
+    "q": "In a row of 42, Dev has rank 17 from the left and Mina has rank 12 from the right. How many people stand strictly between them?",
+    "options": [
+      "10",
+      "16",
+      "11",
+      "13"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 13.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0374": {
+    "id": "IMD-LR-0374",
+    "topic": "Venn diagrams",
+    "q": "Among 33 recruits, 20 speak Hindi, 15 speak Bengali and 1 speak neither. How many speak exactly one?",
+    "options": [
+      "35",
+      "23",
+      "27",
+      "29"
+    ],
+    "answer": 3,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 29.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0375": {
+    "id": "IMD-LR-0375",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 2 times. Each of 17 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "56",
+      "86",
+      "74",
+      "68"
+    ],
+    "answer": 3,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 68.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0376": {
+    "id": "IMD-LR-0376",
+    "topic": "Directions",
+    "q": "A walker moves 17 km east, 12 km north, 3 km west and 1 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "31",
+      "23",
+      "29",
+      "25"
+    ],
+    "answer": 3,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 25.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0377": {
+    "id": "IMD-LR-0377",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (17 # 12) @ (3 # 1).",
+    "options": [
+      "23",
+      "29",
+      "25",
+      "31"
+    ],
+    "answer": 2,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: 25.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0378": {
+    "id": "IMD-LR-0378",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 522 days beginning that day?",
+    "options": [
+      "86",
+      "56",
+      "74",
+      "92"
+    ],
+    "answer": 2,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 74.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0379": {
+    "id": "IMD-LR-0379",
+    "topic": "Coding",
+    "q": "Reverse CRUIQY, then advance each letter 2 places with wraparound. Which result follows?",
+    "options": [
+      "ZRJVSD",
+      "BTLXUF",
+      "WOGSPA",
+      "ASKWTE"
+    ],
+    "answer": 3,
+    "explanation": "After reversal the sequence is YQIURC. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0380": {
+    "id": "IMD-LR-0380",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 6, 31, 81, 181?",
+    "options": [
+      "483",
+      "313",
+      "381",
+      "347"
+    ],
+    "answer": 2,
+    "explanation": "Multiply by 2, then add 19. Result: 381.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0381": {
+    "id": "IMD-LR-0381",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (6, 19) gives 397. What does (12, 15) give?",
+    "options": [
+      "303",
+      "402",
+      "270",
+      "369"
+    ],
+    "answer": 3,
+    "explanation": "Square both entries separately and add. Result: 369.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0382": {
+    "id": "IMD-LR-0382",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 8 × 21 × 14 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "1050",
+      "902",
+      "828",
+      "680"
+    ],
+    "answer": 2,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 828.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0383": {
+    "id": "IMD-LR-0383",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 1:04?",
+    "options": [
+      "9",
+      "8",
+      "10",
+      "7"
+    ],
+    "answer": 1,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 8.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0384": {
+    "id": "IMD-LR-0384",
+    "topic": "Ranking",
+    "q": "In a row of 47, Dev has rank 6 from the left and Mina has rank 19 from the right. How many people stand strictly between them?",
+    "options": [
+      "23",
+      "22",
+      "21",
+      "20"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 22.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0385": {
+    "id": "IMD-LR-0385",
+    "topic": "Venn diagrams",
+    "q": "Among 52 recruits, 18 speak Hindi, 31 speak Bengali and 15 speak neither. How many speak exactly one?",
+    "options": [
+      "21",
+      "23",
+      "25",
+      "19"
+    ],
+    "answer": 2,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 25.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0386": {
+    "id": "IMD-LR-0386",
+    "topic": "Directions",
+    "q": "A walker moves 6 km east, 19 km north, 12 km west and 15 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "11",
+      "9",
+      "10",
+      "13"
+    ],
+    "answer": 2,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 10.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0387": {
+    "id": "IMD-LR-0387",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (6 # 19) @ (12 # 15).",
+    "options": [
+      "-107",
+      "-86",
+      "-65",
+      "-93"
+    ],
+    "answer": 1,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -86.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0388": {
+    "id": "IMD-LR-0388",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 199 days beginning that day?",
+    "options": [
+      "34",
+      "22",
+      "28",
+      "26"
+    ],
+    "answer": 2,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 28.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0389": {
+    "id": "IMD-LR-0389",
+    "topic": "Coding",
+    "q": "Reverse CBUKSF, then advance each letter 2 places with wraparound. Which result follows?",
+    "options": [
+      "IVNXEF",
+      "GTLVCD",
+      "HUMWDE",
+      "DQISZA"
+    ],
+    "answer": 2,
+    "explanation": "After reversal the sequence is FSKUBC. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0390": {
+    "id": "IMD-LR-0390",
+    "topic": "Number series",
+    "q": "The same multiply-then-add rule applies throughout. Next term after 2, 12, 32, 72?",
+    "options": [
+      "152",
+      "126",
+      "165",
+      "191"
+    ],
+    "answer": 0,
+    "explanation": "Multiply by 2, then add 8. Result: 152.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0391": {
+    "id": "IMD-LR-0391",
+    "topic": "Analogy",
+    "q": "Using the sum of squares of the two entries, (2, 8) gives 68. What does (19, 4) give?",
+    "options": [
+      "344",
+      "278",
+      "443",
+      "377"
+    ],
+    "answer": 3,
+    "explanation": "Square both entries separately and add. Result: 377.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0392": {
+    "id": "IMD-LR-0392",
+    "topic": "Cubes",
+    "q": "A solid cuboid built from 4 × 10 × 21 unit cubes is painted on every outer face. How many small cubes have precisely one painted face?",
+    "options": [
+      "338",
+      "412",
+      "523",
+      "375"
+    ],
+    "answer": 1,
+    "explanation": "Remove edge rows and columns from each of the six faces and sum opposite pairs. Result: 412.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0393": {
+    "id": "IMD-LR-0393",
+    "topic": "Clock",
+    "q": "What is the smaller angle in degrees between the hands at 7:09?",
+    "options": [
+      "192.6",
+      "128.4",
+      "160.5",
+      "144.45"
+    ],
+    "answer": 2,
+    "explanation": "Hour angle is 30h + 0.5m. Minute angle is 6m. Compare the absolute difference with its complement to 360°. Result: 160.5.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0394": {
+    "id": "IMD-LR-0394",
+    "topic": "Ranking",
+    "q": "In a row of 39, Dev has rank 2 from the left and Mina has rank 8 from the right. How many people stand strictly between them?",
+    "options": [
+      "33",
+      "29",
+      "25",
+      "23"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the two end groups including the named people from the total. Result: 29.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0395": {
+    "id": "IMD-LR-0395",
+    "topic": "Venn diagrams",
+    "q": "Among 33 recruits, 21 speak Hindi, 27 speak Bengali and 4 speak neither. How many speak exactly one?",
+    "options": [
+      "8",
+      "13",
+      "10",
+      "11"
+    ],
+    "answer": 2,
+    "explanation": "Subtract neither from total to get the union. Twice the union minus both individual counts gives exactly one. Result: 10.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0396": {
+    "id": "IMD-LR-0396",
+    "topic": "Paper folding",
+    "q": "A sheet is folded in half 2 times. Each of 2 holes passes through all layers away from folds. No holes overlap on opening. How many holes appear?",
+    "options": [
+      "5",
+      "10",
+      "8",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Each fold doubles the number of layers pierced by each punch. Result: 8.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0397": {
+    "id": "IMD-LR-0397",
+    "topic": "Directions",
+    "q": "A walker moves 2 km east, 8 km north, 19 km west and 4 km south. What is the shortest return distance in km along north–south and east–west roads?",
+    "options": [
+      "21",
+      "23",
+      "20",
+      "19"
+    ],
+    "answer": 0,
+    "explanation": "Roads constrain the route. Sum the absolute horizontal and vertical offsets. Result: 21.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0398": {
+    "id": "IMD-LR-0398",
+    "topic": "Numerical operations",
+    "q": "If u # v means 2u + v and u @ v means u − 3v, evaluate (2 # 8) @ (19 # 4).",
+    "options": [
+      "-114",
+      "-134",
+      "-94",
+      "-104"
+    ],
+    "answer": 0,
+    "explanation": "Evaluate both inner operations first. Subtract three times the second result from the first. Result: -114.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0399": {
+    "id": "IMD-LR-0399",
+    "topic": "Calendar",
+    "q": "If day 1 is a Monday, how many Sundays occur in a period of 68 days beginning that day?",
+    "options": [
+      "10",
+      "6",
+      "7",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "Every complete week contributes one Sunday. A remaining partial week starts on Monday. Result: 9.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-LR-0400": {
+    "id": "IMD-LR-0400",
+    "topic": "Coding",
+    "q": "Reverse VUZQHY, then advance each letter 2 places with wraparound. Which result follows?",
+    "options": [
+      "BKTCXY",
+      "AJSBWX",
+      "ZIRAVW",
+      "WFOXST"
+    ],
+    "answer": 1,
+    "explanation": "After reversal the sequence is YHQZUV. Apply the displacement to each character.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  }
+}

@@ -1,0 +1,2788 @@
+{
+  "id": "ssc-cpo-paper-ii-02",
+  "title": "SSC CPO Paper-II Mock 02 — Standard",
+  "paperType": "Paper-II",
+  "difficultyLevel": "Standard",
+  "sscCpo": true,
+  "patternStatus": "PENDING_OFFICIAL_2027_NOTIFICATION",
+  "sections": [
+    {
+      "name": "General Intelligence & Reasoning",
+      "durationMin": 20,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-041",
+          "options": [
+            "38",
+            "39",
+            "26",
+            "34"
+          ],
+          "answer": 0,
+          "topic": "Number Series",
+          "difficulty": "Hard",
+          "explanation": "The common difference is 6; the next term is 38.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Find the next number: 8, 14, 20, 26, 32, ? [CPO-MOCK-Q-001]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-042",
+          "options": [
+            "39",
+            "40",
+            "27",
+            "35"
+          ],
+          "answer": 0,
+          "topic": "Number Series",
+          "difficulty": "Hard",
+          "explanation": "The common difference is 6; the next term is 39.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Find the next number: 9, 15, 21, 27, 33, ? [CPO-MOCK-Q-002]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-043",
+          "options": [
+            "F",
+            "E",
+            "G",
+            "B"
+          ],
+          "answer": 0,
+          "topic": "Coding-Decoding",
+          "difficulty": "Hard",
+          "explanation": "The shift rule advances each letter by 3 position(s).",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — In a certain code, A is coded as D. Which code represents C? [CPO-MOCK-Q-003]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-044",
+          "options": [
+            "14 km east and 9 km north",
+            "North-East",
+            "South-West",
+            "West and North"
+          ],
+          "answer": 1,
+          "topic": "Direction & Distance",
+          "difficulty": "Hard",
+          "explanation": "P is east of Q and Q is north of R, so P is north-east of R.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — P is 14 km east of Q. Q is 9 km north of R. What is the direction of P from R? [CPO-MOCK-Q-004]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-045",
+          "options": [
+            "16",
+            "17",
+            "4",
+            "18"
+          ],
+          "answer": 0,
+          "topic": "Ranking & Ordering",
+          "difficulty": "Hard",
+          "explanation": "Total = top rank + bottom rank - 1.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — A person is ranked 10 from the top and 7 from the bottom in a class. How many students are in the class? [CPO-MOCK-Q-005]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-046",
+          "options": [
+            "45",
+            "135",
+            "60",
+            "90"
+          ],
+          "answer": 0,
+          "topic": "Clock",
+          "difficulty": "Hard",
+          "explanation": "At 4:30, the hour hand is at 135° and the minute hand at 180°. Take the smaller angle.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — A clock shows 4:30. What is the approximate angle between its hands? [CPO-MOCK-Q-006]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-047",
+          "options": [
+            "Ravi is honest",
+            "Some officers are disciplined",
+            "No officer is disciplined",
+            "Some disciplined persons are not officers"
+          ],
+          "answer": 0,
+          "topic": "Syllogism",
+          "difficulty": "Hard",
+          "explanation": "Ravi is an officer and every officer is honest.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Statements: All officers are honest. Ravi is an officer. Which conclusion is valid? [CPO-MOCK-Q-007]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-048",
+          "options": [
+            "9 ranks above A",
+            "At the same rank",
+            "Below A",
+            "Cannot be determined"
+          ],
+          "answer": 0,
+          "topic": "Seating & Ranking",
+          "difficulty": "Hard",
+          "explanation": "A is 3 + 8 − 2 = 9 ranks below D.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — A is 2 ranks above B. B is 8 ranks below C. C is 3 ranks below D. What is D relative to A? [CPO-MOCK-Q-008]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-049",
+          "options": [
+            "Figure A",
+            "Figure B",
+            "Figure C",
+            "Figure D"
+          ],
+          "answer": 0,
+          "topic": "Visual Series",
+          "difficulty": "Hard",
+          "explanation": "The visual pattern alternates size and position according to the sequence.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "img": "images/ssc-cpo/visual-009.svg",
+          "imgAlt": "Four-part visual reasoning sequence SVG",
+          "q": "PAPER-II-02 — Which figure can complete the visual pattern? [CPO-MOCK-Q-009]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-050",
+          "options": [
+            "9",
+            "10",
+            "8",
+            "11"
+          ],
+          "answer": 0,
+          "topic": "Missing Numbers",
+          "difficulty": "Hard",
+          "explanation": "Odd positions increase by 9. Even positions increase by 6, so subtract 6 from the fourth term.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Missing number: 3, ?, 12, 15, 21, 21. Which number should replace the first missing value? [CPO-MOCK-Q-010]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-051",
+          "options": [
+            "14",
+            "15",
+            "13",
+            "16"
+          ],
+          "answer": 0,
+          "topic": "Number Series",
+          "difficulty": "Hard",
+          "explanation": "The common difference is 2; the next term is 14.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Find the next number: 4, 6, 8, 10, 12, ? [CPO-MOCK-Q-011]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-052",
+          "options": [
+            "15",
+            "16",
+            "14",
+            "17"
+          ],
+          "answer": 0,
+          "topic": "Number Series",
+          "difficulty": "Hard",
+          "explanation": "The common difference is 2; the next term is 15.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Find the next number: 5, 7, 9, 11, 13, ? [CPO-MOCK-Q-012]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-053",
+          "options": [
+            "P",
+            "O",
+            "Q",
+            "L"
+          ],
+          "answer": 0,
+          "topic": "Coding-Decoding",
+          "difficulty": "Hard",
+          "explanation": "The shift rule advances each letter by 3 position(s).",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — In a certain code, A is coded as D. Which code represents M? [CPO-MOCK-Q-013]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-054",
+          "options": [
+            "13 km east and 10 km north",
+            "North-East",
+            "South-West",
+            "West and North"
+          ],
+          "answer": 1,
+          "topic": "Direction & Distance",
+          "difficulty": "Hard",
+          "explanation": "P is east of Q and Q is north of R, so P is north-east of R.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — P is 13 km east of Q. Q is 10 km north of R. What is the direction of P from R? [CPO-MOCK-Q-014]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-055",
+          "options": [
+            "12",
+            "13",
+            "4",
+            "14"
+          ],
+          "answer": 0,
+          "topic": "Ranking & Ordering",
+          "difficulty": "Hard",
+          "explanation": "Total = top rank + bottom rank - 1.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — A person is ranked 8 from the top and 5 from the bottom in a class. How many students are in the class? [CPO-MOCK-Q-015]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-056",
+          "options": [
+            "45",
+            "105",
+            "70",
+            "80"
+          ],
+          "answer": 0,
+          "topic": "Clock",
+          "difficulty": "Hard",
+          "explanation": "At 7:30, the hour hand is at 225° and the minute hand at 180°. Take the smaller angle.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — A clock shows 7:30. What is the approximate angle between its hands? [CPO-MOCK-Q-016]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-057",
+          "options": [
+            "Ravi is honest",
+            "Some officers are disciplined",
+            "No officer is disciplined",
+            "Some disciplined persons are not officers"
+          ],
+          "answer": 0,
+          "topic": "Syllogism",
+          "difficulty": "Hard",
+          "explanation": "Ravi is an officer and every officer is honest.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Statements: All officers are honest. Ravi is an officer. Which conclusion is valid? [CPO-MOCK-Q-017]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-058",
+          "options": [
+            "5 ranks above A",
+            "At the same rank",
+            "Below A",
+            "Cannot be determined"
+          ],
+          "answer": 0,
+          "topic": "Seating & Ranking",
+          "difficulty": "Hard",
+          "explanation": "A is 3 + 4 − 2 = 5 ranks below D.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — A is 2 ranks above B. B is 4 ranks below C. C is 3 ranks below D. What is D relative to A? [CPO-MOCK-Q-018]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-059",
+          "options": [
+            "Figure A",
+            "Figure B",
+            "Figure C",
+            "Figure D"
+          ],
+          "answer": 2,
+          "topic": "Visual Series",
+          "difficulty": "Hard",
+          "explanation": "The visual pattern alternates size and position according to the sequence.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "img": "images/ssc-cpo/visual-019.svg",
+          "imgAlt": "Four-part visual reasoning sequence SVG",
+          "q": "PAPER-II-02 — Which figure can complete the visual pattern? [CPO-MOCK-Q-019]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-R-060",
+          "options": [
+            "19",
+            "20",
+            "18",
+            "21"
+          ],
+          "answer": 0,
+          "topic": "Missing Numbers",
+          "difficulty": "Hard",
+          "explanation": "Odd positions increase by 9. Even positions increase by 6, so subtract 6 from the fourth term.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Missing number: 3, ?, 12, 25, 21, 31. Which number should replace the first missing value? [CPO-MOCK-Q-020]"
+        }
+      ]
+    },
+    {
+      "name": "General Knowledge & Awareness",
+      "durationMin": 20,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-041",
+          "options": [
+            "Article 21",
+            "Article 32",
+            "Article 370",
+            "Article 19"
+          ],
+          "answer": 0,
+          "topic": "Polity",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is Article 21.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Article 21 protects life and personal liberty. [CPO-MOCK-Q-021]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-042",
+          "options": [
+            "11",
+            "12",
+            "10",
+            "13"
+          ],
+          "answer": 0,
+          "topic": "Polity",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is 11.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — How many Fundamental Duties are listed in the Constitution of India? [CPO-MOCK-Q-022]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-043",
+          "options": [
+            "1757",
+            "1857",
+            "1856",
+            "1764"
+          ],
+          "answer": 3,
+          "topic": "History",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is 1764.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — The Battle of Buxar was fought in which year? [CPO-MOCK-Q-023]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-044",
+          "options": [
+            "Harsha",
+            "Samudragupta",
+            "Chandragupta Maurya",
+            "Ashoka"
+          ],
+          "answer": 2,
+          "topic": "History",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is Chandragupta Maurya.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Who founded the Mauryan Empire? [CPO-MOCK-Q-024]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-045",
+          "options": [
+            "9",
+            "8",
+            "6",
+            "7"
+          ],
+          "answer": 1,
+          "topic": "Geography",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is 8.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — The Tropic of Cancer passes through how many Indian states and union territories? [CPO-MOCK-Q-025]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-046",
+          "options": [
+            "NITI Aayog",
+            "Reserve Bank of India",
+            "SEBI",
+            "Ministry of Finance"
+          ],
+          "answer": 1,
+          "topic": "Economics",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is Reserve Bank of India.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which institution formulates monetary policy in India? [CPO-MOCK-Q-026]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-047",
+          "options": [
+            "Ohm",
+            "Coulomb",
+            "Ampere",
+            "Volt"
+          ],
+          "answer": 0,
+          "topic": "Science",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is Ohm.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — What is the SI unit of electric resistance? [CPO-MOCK-Q-027]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-048",
+          "options": [
+            "Mitochondria",
+            "Golgi apparatus",
+            "Ribosome",
+            "Chloroplast"
+          ],
+          "answer": 3,
+          "topic": "Science",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is Chloroplast.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Photosynthesis primarily occurs in which organelle? [CPO-MOCK-Q-028]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-049",
+          "options": [
+            "Tamil Nadu",
+            "Assam",
+            "Kerala",
+            "Odisha"
+          ],
+          "answer": 0,
+          "topic": "Culture",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is Tamil Nadu.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Bharatanatyam originated in which state? [CPO-MOCK-Q-029]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-050",
+          "options": [
+            "ITBP",
+            "CISF",
+            "SSB",
+            "BSF"
+          ],
+          "answer": 3,
+          "topic": "Defence",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is BSF.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which force guards India’s border with Pakistan and Bangladesh? [CPO-MOCK-Q-030]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-051",
+          "options": [
+            "Article 19",
+            "Article 370",
+            "Article 32",
+            "Article 21"
+          ],
+          "answer": 3,
+          "topic": "Polity",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is Article 21.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Article 21 protects life and personal liberty. [CPO-MOCK-Q-031]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-052",
+          "options": [
+            "13",
+            "10",
+            "12",
+            "11"
+          ],
+          "answer": 3,
+          "topic": "Polity",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is 11.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — How many Fundamental Duties are listed in the Constitution of India? [CPO-MOCK-Q-032]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-053",
+          "options": [
+            "1857",
+            "1764",
+            "1757",
+            "1856"
+          ],
+          "answer": 1,
+          "topic": "History",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is 1764.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — The Battle of Buxar was fought in which year? [CPO-MOCK-Q-033]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-054",
+          "options": [
+            "Ashoka",
+            "Samudragupta",
+            "Harsha",
+            "Chandragupta Maurya"
+          ],
+          "answer": 3,
+          "topic": "History",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is Chandragupta Maurya.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Who founded the Mauryan Empire? [CPO-MOCK-Q-034]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-055",
+          "options": [
+            "7",
+            "6",
+            "8",
+            "9"
+          ],
+          "answer": 2,
+          "topic": "Geography",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is 8.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — The Tropic of Cancer passes through how many Indian states and union territories? [CPO-MOCK-Q-035]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-056",
+          "options": [
+            "SEBI",
+            "Reserve Bank of India",
+            "NITI Aayog",
+            "Ministry of Finance"
+          ],
+          "answer": 1,
+          "topic": "Economics",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is Reserve Bank of India.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which institution formulates monetary policy in India? [CPO-MOCK-Q-036]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-057",
+          "options": [
+            "Volt",
+            "Ohm",
+            "Ampere",
+            "Coulomb"
+          ],
+          "answer": 1,
+          "topic": "Science",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is Ohm.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — What is the SI unit of electric resistance? [CPO-MOCK-Q-037]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-058",
+          "options": [
+            "Chloroplast",
+            "Golgi apparatus",
+            "Ribosome",
+            "Mitochondria"
+          ],
+          "answer": 0,
+          "topic": "Science",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is Chloroplast.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Photosynthesis primarily occurs in which organelle? [CPO-MOCK-Q-038]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-059",
+          "options": [
+            "Odisha",
+            "Tamil Nadu",
+            "Assam",
+            "Kerala"
+          ],
+          "answer": 1,
+          "topic": "Culture",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is Tamil Nadu.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Bharatanatyam originated in which state? [CPO-MOCK-Q-039]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-G-060",
+          "options": [
+            "SSB",
+            "CISF",
+            "BSF",
+            "ITBP"
+          ],
+          "answer": 2,
+          "topic": "Defence",
+          "difficulty": "Hard",
+          "explanation": "The verified answer is BSF.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which force guards India’s border with Pakistan and Bangladesh? [CPO-MOCK-Q-040]"
+        }
+      ]
+    },
+    {
+      "name": "Quantitative Aptitude",
+      "durationMin": 20,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-041",
+          "options": [
+            "₹1180",
+            "₹1230",
+            "₹1130",
+            "₹1000"
+          ],
+          "answer": 0,
+          "topic": "Percentage & Profit",
+          "difficulty": "Hard",
+          "explanation": "Selling price = cost price × (100 + profit%) / 100 = ₹1180.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — An article costs ₹1000. At what selling price does the profit become 18%? [CPO-MOCK-Q-041]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-042",
+          "options": [
+            "20",
+            "21",
+            "19",
+            "13"
+          ],
+          "answer": 0,
+          "topic": "Average",
+          "difficulty": "Hard",
+          "explanation": "For the stated sequence, calculate the mean from the first and last terms.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — The average of 13 consecutive integers beginning at 6 is how much? [CPO-MOCK-Q-042]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-043",
+          "options": [
+            "139",
+            "40",
+            "99",
+            "108"
+          ],
+          "answer": 0,
+          "topic": "Algebraic Identities",
+          "difficulty": "Hard",
+          "explanation": "Use the difference of squares. 11² − 9² + 99 = 139.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Simplify: (11+9)(11−9) + 99. [CPO-MOCK-Q-043]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-044",
+          "options": [
+            "409",
+            "157",
+            "251",
+            "629"
+          ],
+          "answer": 0,
+          "topic": "Mensuration",
+          "difficulty": "Hard",
+          "explanation": "Total surface area is 2πr(r+h) = 44 × 5 × (5+8) / 7 cm².",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Find the total surface area of a closed cylinder with radius 5 cm and height 8 cm (use π=22/7 and round to the nearest square centimetre). [CPO-MOCK-Q-044]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-045",
+          "options": [
+            "0.67 km/h",
+            "24.00 km/h",
+            "-2.00 km/h",
+            "10.00 km/h"
+          ],
+          "answer": 0,
+          "topic": "Time, Speed & Distance",
+          "difficulty": "Hard",
+          "explanation": "Average speed = total distance / total time.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — A vehicle covers 4 km in 6 hours. What is its average speed? [CPO-MOCK-Q-045]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-046",
+          "options": [
+            "₹984",
+            "₹1024",
+            "₹944",
+            "₹800"
+          ],
+          "answer": 0,
+          "topic": "Percentage & Profit",
+          "difficulty": "Hard",
+          "explanation": "Selling price = cost price × (100 + profit%) / 100 = ₹984.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — An article costs ₹800. At what selling price does the profit become 23%? [CPO-MOCK-Q-046]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-047",
+          "options": [
+            "24",
+            "25",
+            "23",
+            "18"
+          ],
+          "answer": 0,
+          "topic": "Average",
+          "difficulty": "Hard",
+          "explanation": "For the stated sequence, calculate the mean from the first and last terms.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — The average of 18 consecutive integers beginning at 12 is how much? [CPO-MOCK-Q-047]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-048",
+          "options": [
+            "311",
+            "231",
+            "80",
+            "85"
+          ],
+          "answer": 0,
+          "topic": "Algebraic Identities",
+          "difficulty": "Hard",
+          "explanation": "Use the difference of squares. 16² − 5² + 80 = 311.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Simplify: (16+5)(16−5) + 80. [CPO-MOCK-Q-048]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-049",
+          "options": [
+            "314",
+            "629",
+            "943",
+            "1571"
+          ],
+          "answer": 2,
+          "topic": "Mensuration",
+          "difficulty": "Hard",
+          "explanation": "Total surface area is 2πr(r+h) = 44 × 10 × (10+5) / 7 cm².",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Find the total surface area of a closed cylinder with radius 10 cm and height 5 cm (use π=22/7 and round to the nearest square centimetre). [CPO-MOCK-Q-049]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-050",
+          "options": [
+            "1.50 km/h",
+            "54.00 km/h",
+            "3.00 km/h",
+            "15.00 km/h"
+          ],
+          "answer": 0,
+          "topic": "Time, Speed & Distance",
+          "difficulty": "Hard",
+          "explanation": "Average speed = total distance / total time.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — A vehicle covers 9 km in 6 hours. What is its average speed? [CPO-MOCK-Q-050]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-051",
+          "options": [
+            "₹1176",
+            "₹1228",
+            "₹1124",
+            "₹1050"
+          ],
+          "answer": 0,
+          "topic": "Percentage & Profit",
+          "difficulty": "Hard",
+          "explanation": "Selling price = cost price × (100 + profit%) / 100 = ₹1176.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — An article costs ₹1050. At what selling price does the profit become 12%? [CPO-MOCK-Q-051]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-052",
+          "options": [
+            "28",
+            "29",
+            "27",
+            "23"
+          ],
+          "answer": 0,
+          "topic": "Average",
+          "difficulty": "Hard",
+          "explanation": "For the stated sequence, calculate the mean from the first and last terms.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — The average of 23 consecutive integers beginning at 18 is how much? [CPO-MOCK-Q-052]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-053",
+          "options": [
+            "71",
+            "-19",
+            "90",
+            "100"
+          ],
+          "answer": 0,
+          "topic": "Algebraic Identities",
+          "difficulty": "Hard",
+          "explanation": "Use the difference of squares. 9² − 10² + 90 = 71.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Simplify: (9+10)(9−10) + 90. [CPO-MOCK-Q-053]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-054",
+          "options": [
+            "471",
+            "314",
+            "157",
+            "786"
+          ],
+          "answer": 0,
+          "topic": "Mensuration",
+          "difficulty": "Hard",
+          "explanation": "Total surface area is 2πr(r+h) = 44 × 5 × (5+10) / 7 cm².",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Find the total surface area of a closed cylinder with radius 5 cm and height 10 cm (use π=22/7 and round to the nearest square centimetre). [CPO-MOCK-Q-054]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-055",
+          "options": [
+            "2.33 km/h",
+            "84.00 km/h",
+            "8.00 km/h",
+            "20.00 km/h"
+          ],
+          "answer": 0,
+          "topic": "Time, Speed & Distance",
+          "difficulty": "Hard",
+          "explanation": "Average speed = total distance / total time.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — A vehicle covers 14 km in 6 hours. What is its average speed? [CPO-MOCK-Q-055]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-056",
+          "options": [
+            "₹994",
+            "₹1036",
+            "₹952",
+            "₹850"
+          ],
+          "answer": 0,
+          "topic": "Percentage & Profit",
+          "difficulty": "Hard",
+          "explanation": "Selling price = cost price × (100 + profit%) / 100 = ₹994.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — An article costs ₹850. At what selling price does the profit become 17%? [CPO-MOCK-Q-056]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-057",
+          "options": [
+            "32",
+            "33",
+            "31",
+            "28"
+          ],
+          "answer": 0,
+          "topic": "Average",
+          "difficulty": "Hard",
+          "explanation": "For the stated sequence, calculate the mean from the first and last terms.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — The average of 28 consecutive integers beginning at 24 is how much? [CPO-MOCK-Q-057]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-058",
+          "options": [
+            "244",
+            "160",
+            "84",
+            "90"
+          ],
+          "answer": 0,
+          "topic": "Algebraic Identities",
+          "difficulty": "Hard",
+          "explanation": "Use the difference of squares. 14² − 6² + 84 = 244.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Simplify: (14+6)(14−6) + 84. [CPO-MOCK-Q-058]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-059",
+          "options": [
+            "2200",
+            "440",
+            "629",
+            "1069"
+          ],
+          "answer": 3,
+          "topic": "Mensuration",
+          "difficulty": "Hard",
+          "explanation": "Total surface area is 2πr(r+h) = 44 × 10 × (10+7) / 7 cm².",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Find the total surface area of a closed cylinder with radius 10 cm and height 7 cm (use π=22/7 and round to the nearest square centimetre). [CPO-MOCK-Q-059]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-Q-060",
+          "options": [
+            "1.33 km/h",
+            "48.00 km/h",
+            "2.00 km/h",
+            "14.00 km/h"
+          ],
+          "answer": 0,
+          "topic": "Time, Speed & Distance",
+          "difficulty": "Hard",
+          "explanation": "Average speed = total distance / total time.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — A vehicle covers 8 km in 6 hours. What is its average speed? [CPO-MOCK-Q-060]"
+        }
+      ]
+    },
+    {
+      "name": "English Language & Comprehension",
+      "durationMin": 60,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-011",
+          "options": [
+            "Evidence and testing improve scientific conclusions",
+            "Popularity proves scientific truth",
+            "Tradition is more reliable than measurement",
+            "Hypotheses need no revision"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Science progresses through disciplined doubt. A hypothesis must be tested against evidence, repeated under comparable conditions, and revised when observations contradict it. Popularity is not proof, and tradition does not replace measurement.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which statement is supported by the passage? [CPO-MOCK-Q-061]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-012",
+          "options": [
+            "Policy must combine regulation, infrastructure and participation",
+            "Rivers clean themselves",
+            "Only factories pollute rivers",
+            "Citizens should avoid reporting pollution"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Urban rivers often fail because waste flows are treated as someone else’s problem. Effective water policy combines monitoring, industrial accountability, sewage treatment and public participation. Clean water is therefore a shared administrative and civic responsibility.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which word best describes the required approach? [CPO-MOCK-Q-062]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-013",
+          "options": [
+            "Transparency and timely execution sustain institutions",
+            "Public institutions need secrecy",
+            "Rules replace accountability",
+            "Transparency delays administration"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Reliable public institutions depend on transparent decisions and accessible rules. When procedures are clear, citizens can plan their actions and hold officials accountable. However, transparency must be paired with timely execution; a published rule that remains ignored is little more than rhetoric.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — What is the central idea of the passage? [CPO-MOCK-Q-063]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-014",
+          "options": [
+            "belated",
+            "ample",
+            "plentiful",
+            "numerous"
+          ],
+          "answer": 0,
+          "topic": "Vocabulary",
+          "difficulty": "Hard",
+          "explanation": "The opposite of “timely” is “belated”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the antonym of “timely”. [CPO-MOCK-Q-064]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-015",
+          "options": [
+            "Audible",
+            "capable of being heard",
+            "Meritorious",
+            "Epitome"
+          ],
+          "answer": 1,
+          "topic": "One-word Substitution",
+          "difficulty": "Hard",
+          "explanation": "The phrase “capable of being heard” is represented by “Audible”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct one-word substitution. [CPO-MOCK-Q-065]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-016",
+          "options": [
+            "Neither of the two proposals are acceptable.",
+            "Neither of the two proposals is acceptable.",
+            "The committee have decided the matter.",
+            "A pair of shoes were missing."
+          ],
+          "answer": 1,
+          "topic": "Grammar",
+          "difficulty": "Hard",
+          "explanation": "Use the correct singular or plural agreement; “neither” takes a singular verb in this construction.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the sentence with the correct subject–verb agreement. [CPO-MOCK-Q-066]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-017",
+          "options": [
+            "accomodation",
+            "accommodation",
+            "acommodation",
+            "accommadation"
+          ],
+          "answer": 1,
+          "topic": "Spelling",
+          "difficulty": "Hard",
+          "explanation": "“Accommodation” has double c and double m.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Select the correctly spelt word. [CPO-MOCK-Q-067]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-018",
+          "options": [
+            "Call off",
+            "Carry forward",
+            "Drop the ball",
+            "Raise the bar"
+          ],
+          "answer": 0,
+          "topic": "Idioms & Phrases",
+          "difficulty": "Hard",
+          "explanation": "“Call off” means to cancel or abandon a planned activity.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the idiom that means “to abandon a project halfway”. [CPO-MOCK-Q-068]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-019",
+          "options": [
+            "in",
+            "into",
+            "through",
+            "upon"
+          ],
+          "answer": 0,
+          "topic": "Prepositions",
+          "difficulty": "Hard",
+          "explanation": "“In consultation with” is the standard collocation.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct preposition: “The decision was taken ___ consultation with the advisory board.” [CPO-MOCK-Q-069]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-020",
+          "options": [
+            "The board approved the policy after a detailed review.",
+            "After a detailed review approved the board the policy.",
+            "The policy after a detailed review approved the board.",
+            "A detailed review the board approved after the policy."
+          ],
+          "answer": 0,
+          "topic": "Sentence Rearrangement",
+          "difficulty": "Hard",
+          "explanation": "The sentence begins with the subject, followed by a verb and completing object/phrase.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correctly rearranged sentence. [CPO-MOCK-Q-070]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-021",
+          "options": [
+            "Policy must combine regulation, infrastructure and participation",
+            "Rivers clean themselves",
+            "Only factories pollute rivers",
+            "Citizens should avoid reporting pollution"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Urban rivers often fail because waste flows are treated as someone else’s problem. Effective water policy combines monitoring, industrial accountability, sewage treatment and public participation. Clean water is therefore a shared administrative and civic responsibility.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which word best describes the required approach? [CPO-MOCK-Q-071]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-022",
+          "options": [
+            "Transparency and timely execution sustain institutions",
+            "Public institutions need secrecy",
+            "Rules replace accountability",
+            "Transparency delays administration"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Reliable public institutions depend on transparent decisions and accessible rules. When procedures are clear, citizens can plan their actions and hold officials accountable. However, transparency must be paired with timely execution; a published rule that remains ignored is little more than rhetoric.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — What is the central idea of the passage? [CPO-MOCK-Q-072]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-023",
+          "options": [
+            "Evidence and testing improve scientific conclusions",
+            "Popularity proves scientific truth",
+            "Tradition is more reliable than measurement",
+            "Hypotheses need no revision"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Science progresses through disciplined doubt. A hypothesis must be tested against evidence, repeated under comparable conditions, and revised when observations contradict it. Popularity is not proof, and tradition does not replace measurement.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which statement is supported by the passage? [CPO-MOCK-Q-073]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-024",
+          "options": [
+            "verbose",
+            "ample",
+            "plentiful",
+            "numerous"
+          ],
+          "answer": 0,
+          "topic": "Vocabulary",
+          "difficulty": "Hard",
+          "explanation": "The opposite of “concise” is “verbose”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the antonym of “concise”. [CPO-MOCK-Q-074]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-025",
+          "options": [
+            "Psephologist",
+            "one who studies elections",
+            "Meritorious",
+            "Epitome"
+          ],
+          "answer": 1,
+          "topic": "One-word Substitution",
+          "difficulty": "Hard",
+          "explanation": "The phrase “one who studies elections” is represented by “Psephologist”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct one-word substitution. [CPO-MOCK-Q-075]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-026",
+          "options": [
+            "Neither of the two proposals are acceptable.",
+            "Neither of the two proposals is acceptable.",
+            "The committee have decided the matter.",
+            "A pair of shoes were missing."
+          ],
+          "answer": 1,
+          "topic": "Grammar",
+          "difficulty": "Hard",
+          "explanation": "Use the correct singular or plural agreement; “neither” takes a singular verb in this construction.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the sentence with the correct subject–verb agreement. [CPO-MOCK-Q-076]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-027",
+          "options": [
+            "accomodation",
+            "accommodation",
+            "acommodation",
+            "accommadation"
+          ],
+          "answer": 1,
+          "topic": "Spelling",
+          "difficulty": "Hard",
+          "explanation": "“Accommodation” has double c and double m.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Select the correctly spelt word. [CPO-MOCK-Q-077]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-028",
+          "options": [
+            "Call off",
+            "Carry forward",
+            "Drop the ball",
+            "Raise the bar"
+          ],
+          "answer": 0,
+          "topic": "Idioms & Phrases",
+          "difficulty": "Hard",
+          "explanation": "“Call off” means to cancel or abandon a planned activity.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the idiom that means “to abandon a project halfway”. [CPO-MOCK-Q-078]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-029",
+          "options": [
+            "in",
+            "into",
+            "through",
+            "upon"
+          ],
+          "answer": 0,
+          "topic": "Prepositions",
+          "difficulty": "Hard",
+          "explanation": "“In consultation with” is the standard collocation.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct preposition: “The decision was taken ___ consultation with the advisory board.” [CPO-MOCK-Q-079]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-030",
+          "options": [
+            "The board approved the policy after a detailed review.",
+            "After a detailed review approved the board the policy.",
+            "The policy after a detailed review approved the board.",
+            "A detailed review the board approved after the policy."
+          ],
+          "answer": 0,
+          "topic": "Sentence Rearrangement",
+          "difficulty": "Hard",
+          "explanation": "The sentence begins with the subject, followed by a verb and completing object/phrase.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correctly rearranged sentence. [CPO-MOCK-Q-080]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-031",
+          "options": [
+            "Transparency and timely execution sustain institutions",
+            "Public institutions need secrecy",
+            "Rules replace accountability",
+            "Transparency delays administration"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Reliable public institutions depend on transparent decisions and accessible rules. When procedures are clear, citizens can plan their actions and hold officials accountable. However, transparency must be paired with timely execution; a published rule that remains ignored is little more than rhetoric.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — What is the central idea of the passage? [CPO-MOCK-Q-081]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-032",
+          "options": [
+            "Evidence and testing improve scientific conclusions",
+            "Popularity proves scientific truth",
+            "Tradition is more reliable than measurement",
+            "Hypotheses need no revision"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Science progresses through disciplined doubt. A hypothesis must be tested against evidence, repeated under comparable conditions, and revised when observations contradict it. Popularity is not proof, and tradition does not replace measurement.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which statement is supported by the passage? [CPO-MOCK-Q-082]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-033",
+          "options": [
+            "Policy must combine regulation, infrastructure and participation",
+            "Rivers clean themselves",
+            "Only factories pollute rivers",
+            "Citizens should avoid reporting pollution"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Urban rivers often fail because waste flows are treated as someone else’s problem. Effective water policy combines monitoring, industrial accountability, sewage treatment and public participation. Clean water is therefore a shared administrative and civic responsibility.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which word best describes the required approach? [CPO-MOCK-Q-083]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-034",
+          "options": [
+            "belated",
+            "ample",
+            "plentiful",
+            "numerous"
+          ],
+          "answer": 0,
+          "topic": "Vocabulary",
+          "difficulty": "Hard",
+          "explanation": "The opposite of “timely” is “belated”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the antonym of “timely”. [CPO-MOCK-Q-084]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-035",
+          "options": [
+            "Audible",
+            "capable of being heard",
+            "Meritorious",
+            "Epitome"
+          ],
+          "answer": 1,
+          "topic": "One-word Substitution",
+          "difficulty": "Hard",
+          "explanation": "The phrase “capable of being heard” is represented by “Audible”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct one-word substitution. [CPO-MOCK-Q-085]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-036",
+          "options": [
+            "Neither of the two proposals are acceptable.",
+            "Neither of the two proposals is acceptable.",
+            "The committee have decided the matter.",
+            "A pair of shoes were missing."
+          ],
+          "answer": 1,
+          "topic": "Grammar",
+          "difficulty": "Hard",
+          "explanation": "Use the correct singular or plural agreement; “neither” takes a singular verb in this construction.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the sentence with the correct subject–verb agreement. [CPO-MOCK-Q-086]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-037",
+          "options": [
+            "accomodation",
+            "accommodation",
+            "acommodation",
+            "accommadation"
+          ],
+          "answer": 1,
+          "topic": "Spelling",
+          "difficulty": "Hard",
+          "explanation": "“Accommodation” has double c and double m.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Select the correctly spelt word. [CPO-MOCK-Q-087]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-038",
+          "options": [
+            "Call off",
+            "Carry forward",
+            "Drop the ball",
+            "Raise the bar"
+          ],
+          "answer": 0,
+          "topic": "Idioms & Phrases",
+          "difficulty": "Hard",
+          "explanation": "“Call off” means to cancel or abandon a planned activity.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the idiom that means “to abandon a project halfway”. [CPO-MOCK-Q-088]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-039",
+          "options": [
+            "in",
+            "into",
+            "through",
+            "upon"
+          ],
+          "answer": 0,
+          "topic": "Prepositions",
+          "difficulty": "Hard",
+          "explanation": "“In consultation with” is the standard collocation.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct preposition: “The decision was taken ___ consultation with the advisory board.” [CPO-MOCK-Q-089]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-040",
+          "options": [
+            "The board approved the policy after a detailed review.",
+            "After a detailed review approved the board the policy.",
+            "The policy after a detailed review approved the board.",
+            "A detailed review the board approved after the policy."
+          ],
+          "answer": 0,
+          "topic": "Sentence Rearrangement",
+          "difficulty": "Hard",
+          "explanation": "The sentence begins with the subject, followed by a verb and completing object/phrase.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correctly rearranged sentence. [CPO-MOCK-Q-090]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-041",
+          "options": [
+            "Evidence and testing improve scientific conclusions",
+            "Popularity proves scientific truth",
+            "Tradition is more reliable than measurement",
+            "Hypotheses need no revision"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Science progresses through disciplined doubt. A hypothesis must be tested against evidence, repeated under comparable conditions, and revised when observations contradict it. Popularity is not proof, and tradition does not replace measurement.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which statement is supported by the passage? [CPO-MOCK-Q-091]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-042",
+          "options": [
+            "Policy must combine regulation, infrastructure and participation",
+            "Rivers clean themselves",
+            "Only factories pollute rivers",
+            "Citizens should avoid reporting pollution"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Urban rivers often fail because waste flows are treated as someone else’s problem. Effective water policy combines monitoring, industrial accountability, sewage treatment and public participation. Clean water is therefore a shared administrative and civic responsibility.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which word best describes the required approach? [CPO-MOCK-Q-092]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-043",
+          "options": [
+            "Transparency and timely execution sustain institutions",
+            "Public institutions need secrecy",
+            "Rules replace accountability",
+            "Transparency delays administration"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Reliable public institutions depend on transparent decisions and accessible rules. When procedures are clear, citizens can plan their actions and hold officials accountable. However, transparency must be paired with timely execution; a published rule that remains ignored is little more than rhetoric.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — What is the central idea of the passage? [CPO-MOCK-Q-093]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-044",
+          "options": [
+            "verbose",
+            "ample",
+            "plentiful",
+            "numerous"
+          ],
+          "answer": 0,
+          "topic": "Vocabulary",
+          "difficulty": "Hard",
+          "explanation": "The opposite of “concise” is “verbose”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the antonym of “concise”. [CPO-MOCK-Q-094]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-045",
+          "options": [
+            "Psephologist",
+            "one who studies elections",
+            "Meritorious",
+            "Epitome"
+          ],
+          "answer": 1,
+          "topic": "One-word Substitution",
+          "difficulty": "Hard",
+          "explanation": "The phrase “one who studies elections” is represented by “Psephologist”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct one-word substitution. [CPO-MOCK-Q-095]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-046",
+          "options": [
+            "Neither of the two proposals are acceptable.",
+            "Neither of the two proposals is acceptable.",
+            "The committee have decided the matter.",
+            "A pair of shoes were missing."
+          ],
+          "answer": 1,
+          "topic": "Grammar",
+          "difficulty": "Hard",
+          "explanation": "Use the correct singular or plural agreement; “neither” takes a singular verb in this construction.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the sentence with the correct subject–verb agreement. [CPO-MOCK-Q-096]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-047",
+          "options": [
+            "accomodation",
+            "accommodation",
+            "acommodation",
+            "accommadation"
+          ],
+          "answer": 1,
+          "topic": "Spelling",
+          "difficulty": "Hard",
+          "explanation": "“Accommodation” has double c and double m.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Select the correctly spelt word. [CPO-MOCK-Q-097]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-048",
+          "options": [
+            "Call off",
+            "Carry forward",
+            "Drop the ball",
+            "Raise the bar"
+          ],
+          "answer": 0,
+          "topic": "Idioms & Phrases",
+          "difficulty": "Hard",
+          "explanation": "“Call off” means to cancel or abandon a planned activity.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the idiom that means “to abandon a project halfway”. [CPO-MOCK-Q-098]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-049",
+          "options": [
+            "in",
+            "into",
+            "through",
+            "upon"
+          ],
+          "answer": 0,
+          "topic": "Prepositions",
+          "difficulty": "Hard",
+          "explanation": "“In consultation with” is the standard collocation.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct preposition: “The decision was taken ___ consultation with the advisory board.” [CPO-MOCK-Q-099]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-050",
+          "options": [
+            "The board approved the policy after a detailed review.",
+            "After a detailed review approved the board the policy.",
+            "The policy after a detailed review approved the board.",
+            "A detailed review the board approved after the policy."
+          ],
+          "answer": 0,
+          "topic": "Sentence Rearrangement",
+          "difficulty": "Hard",
+          "explanation": "The sentence begins with the subject, followed by a verb and completing object/phrase.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correctly rearranged sentence. [CPO-MOCK-Q-100]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-051",
+          "options": [
+            "Policy must combine regulation, infrastructure and participation",
+            "Rivers clean themselves",
+            "Only factories pollute rivers",
+            "Citizens should avoid reporting pollution"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Urban rivers often fail because waste flows are treated as someone else’s problem. Effective water policy combines monitoring, industrial accountability, sewage treatment and public participation. Clean water is therefore a shared administrative and civic responsibility.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which word best describes the required approach? [CPO-MOCK-Q-101]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-052",
+          "options": [
+            "Transparency and timely execution sustain institutions",
+            "Public institutions need secrecy",
+            "Rules replace accountability",
+            "Transparency delays administration"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Reliable public institutions depend on transparent decisions and accessible rules. When procedures are clear, citizens can plan their actions and hold officials accountable. However, transparency must be paired with timely execution; a published rule that remains ignored is little more than rhetoric.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — What is the central idea of the passage? [CPO-MOCK-Q-102]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-053",
+          "options": [
+            "Evidence and testing improve scientific conclusions",
+            "Popularity proves scientific truth",
+            "Tradition is more reliable than measurement",
+            "Hypotheses need no revision"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Science progresses through disciplined doubt. A hypothesis must be tested against evidence, repeated under comparable conditions, and revised when observations contradict it. Popularity is not proof, and tradition does not replace measurement.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which statement is supported by the passage? [CPO-MOCK-Q-103]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-054",
+          "options": [
+            "belated",
+            "ample",
+            "plentiful",
+            "numerous"
+          ],
+          "answer": 0,
+          "topic": "Vocabulary",
+          "difficulty": "Hard",
+          "explanation": "The opposite of “timely” is “belated”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the antonym of “timely”. [CPO-MOCK-Q-104]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-055",
+          "options": [
+            "Audible",
+            "capable of being heard",
+            "Meritorious",
+            "Epitome"
+          ],
+          "answer": 1,
+          "topic": "One-word Substitution",
+          "difficulty": "Hard",
+          "explanation": "The phrase “capable of being heard” is represented by “Audible”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct one-word substitution. [CPO-MOCK-Q-105]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-056",
+          "options": [
+            "Neither of the two proposals are acceptable.",
+            "Neither of the two proposals is acceptable.",
+            "The committee have decided the matter.",
+            "A pair of shoes were missing."
+          ],
+          "answer": 1,
+          "topic": "Grammar",
+          "difficulty": "Hard",
+          "explanation": "Use the correct singular or plural agreement; “neither” takes a singular verb in this construction.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the sentence with the correct subject–verb agreement. [CPO-MOCK-Q-106]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-057",
+          "options": [
+            "accomodation",
+            "accommodation",
+            "acommodation",
+            "accommadation"
+          ],
+          "answer": 1,
+          "topic": "Spelling",
+          "difficulty": "Hard",
+          "explanation": "“Accommodation” has double c and double m.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Select the correctly spelt word. [CPO-MOCK-Q-107]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-058",
+          "options": [
+            "Call off",
+            "Carry forward",
+            "Drop the ball",
+            "Raise the bar"
+          ],
+          "answer": 0,
+          "topic": "Idioms & Phrases",
+          "difficulty": "Hard",
+          "explanation": "“Call off” means to cancel or abandon a planned activity.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the idiom that means “to abandon a project halfway”. [CPO-MOCK-Q-108]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-059",
+          "options": [
+            "in",
+            "into",
+            "through",
+            "upon"
+          ],
+          "answer": 0,
+          "topic": "Prepositions",
+          "difficulty": "Hard",
+          "explanation": "“In consultation with” is the standard collocation.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct preposition: “The decision was taken ___ consultation with the advisory board.” [CPO-MOCK-Q-109]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-060",
+          "options": [
+            "The board approved the policy after a detailed review.",
+            "After a detailed review approved the board the policy.",
+            "The policy after a detailed review approved the board.",
+            "A detailed review the board approved after the policy."
+          ],
+          "answer": 0,
+          "topic": "Sentence Rearrangement",
+          "difficulty": "Hard",
+          "explanation": "The sentence begins with the subject, followed by a verb and completing object/phrase.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correctly rearranged sentence. [CPO-MOCK-Q-110]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-061",
+          "options": [
+            "Transparency and timely execution sustain institutions",
+            "Public institutions need secrecy",
+            "Rules replace accountability",
+            "Transparency delays administration"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Reliable public institutions depend on transparent decisions and accessible rules. When procedures are clear, citizens can plan their actions and hold officials accountable. However, transparency must be paired with timely execution; a published rule that remains ignored is little more than rhetoric.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — What is the central idea of the passage? [CPO-MOCK-Q-111]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-062",
+          "options": [
+            "Evidence and testing improve scientific conclusions",
+            "Popularity proves scientific truth",
+            "Tradition is more reliable than measurement",
+            "Hypotheses need no revision"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Science progresses through disciplined doubt. A hypothesis must be tested against evidence, repeated under comparable conditions, and revised when observations contradict it. Popularity is not proof, and tradition does not replace measurement.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which statement is supported by the passage? [CPO-MOCK-Q-112]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-063",
+          "options": [
+            "Policy must combine regulation, infrastructure and participation",
+            "Rivers clean themselves",
+            "Only factories pollute rivers",
+            "Citizens should avoid reporting pollution"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Urban rivers often fail because waste flows are treated as someone else’s problem. Effective water policy combines monitoring, industrial accountability, sewage treatment and public participation. Clean water is therefore a shared administrative and civic responsibility.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which word best describes the required approach? [CPO-MOCK-Q-113]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-064",
+          "options": [
+            "verbose",
+            "ample",
+            "plentiful",
+            "numerous"
+          ],
+          "answer": 0,
+          "topic": "Vocabulary",
+          "difficulty": "Hard",
+          "explanation": "The opposite of “concise” is “verbose”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the antonym of “concise”. [CPO-MOCK-Q-114]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-065",
+          "options": [
+            "Psephologist",
+            "one who studies elections",
+            "Meritorious",
+            "Epitome"
+          ],
+          "answer": 1,
+          "topic": "One-word Substitution",
+          "difficulty": "Hard",
+          "explanation": "The phrase “one who studies elections” is represented by “Psephologist”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct one-word substitution. [CPO-MOCK-Q-115]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-066",
+          "options": [
+            "Neither of the two proposals are acceptable.",
+            "Neither of the two proposals is acceptable.",
+            "The committee have decided the matter.",
+            "A pair of shoes were missing."
+          ],
+          "answer": 1,
+          "topic": "Grammar",
+          "difficulty": "Hard",
+          "explanation": "Use the correct singular or plural agreement; “neither” takes a singular verb in this construction.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the sentence with the correct subject–verb agreement. [CPO-MOCK-Q-116]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-067",
+          "options": [
+            "accomodation",
+            "accommodation",
+            "acommodation",
+            "accommadation"
+          ],
+          "answer": 1,
+          "topic": "Spelling",
+          "difficulty": "Hard",
+          "explanation": "“Accommodation” has double c and double m.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Select the correctly spelt word. [CPO-MOCK-Q-117]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-068",
+          "options": [
+            "Call off",
+            "Carry forward",
+            "Drop the ball",
+            "Raise the bar"
+          ],
+          "answer": 0,
+          "topic": "Idioms & Phrases",
+          "difficulty": "Hard",
+          "explanation": "“Call off” means to cancel or abandon a planned activity.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the idiom that means “to abandon a project halfway”. [CPO-MOCK-Q-118]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-069",
+          "options": [
+            "in",
+            "into",
+            "through",
+            "upon"
+          ],
+          "answer": 0,
+          "topic": "Prepositions",
+          "difficulty": "Hard",
+          "explanation": "“In consultation with” is the standard collocation.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct preposition: “The decision was taken ___ consultation with the advisory board.” [CPO-MOCK-Q-119]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-070",
+          "options": [
+            "The board approved the policy after a detailed review.",
+            "After a detailed review approved the board the policy.",
+            "The policy after a detailed review approved the board.",
+            "A detailed review the board approved after the policy."
+          ],
+          "answer": 0,
+          "topic": "Sentence Rearrangement",
+          "difficulty": "Hard",
+          "explanation": "The sentence begins with the subject, followed by a verb and completing object/phrase.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correctly rearranged sentence. [CPO-MOCK-Q-120]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-071",
+          "options": [
+            "Evidence and testing improve scientific conclusions",
+            "Popularity proves scientific truth",
+            "Tradition is more reliable than measurement",
+            "Hypotheses need no revision"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Science progresses through disciplined doubt. A hypothesis must be tested against evidence, repeated under comparable conditions, and revised when observations contradict it. Popularity is not proof, and tradition does not replace measurement.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which statement is supported by the passage? [CPO-MOCK-Q-121]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-072",
+          "options": [
+            "Policy must combine regulation, infrastructure and participation",
+            "Rivers clean themselves",
+            "Only factories pollute rivers",
+            "Citizens should avoid reporting pollution"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Urban rivers often fail because waste flows are treated as someone else’s problem. Effective water policy combines monitoring, industrial accountability, sewage treatment and public participation. Clean water is therefore a shared administrative and civic responsibility.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which word best describes the required approach? [CPO-MOCK-Q-122]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-073",
+          "options": [
+            "Transparency and timely execution sustain institutions",
+            "Public institutions need secrecy",
+            "Rules replace accountability",
+            "Transparency delays administration"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Reliable public institutions depend on transparent decisions and accessible rules. When procedures are clear, citizens can plan their actions and hold officials accountable. However, transparency must be paired with timely execution; a published rule that remains ignored is little more than rhetoric.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — What is the central idea of the passage? [CPO-MOCK-Q-123]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-074",
+          "options": [
+            "belated",
+            "ample",
+            "plentiful",
+            "numerous"
+          ],
+          "answer": 0,
+          "topic": "Vocabulary",
+          "difficulty": "Hard",
+          "explanation": "The opposite of “timely” is “belated”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the antonym of “timely”. [CPO-MOCK-Q-124]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-075",
+          "options": [
+            "Audible",
+            "capable of being heard",
+            "Meritorious",
+            "Epitome"
+          ],
+          "answer": 1,
+          "topic": "One-word Substitution",
+          "difficulty": "Hard",
+          "explanation": "The phrase “capable of being heard” is represented by “Audible”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct one-word substitution. [CPO-MOCK-Q-125]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-076",
+          "options": [
+            "Neither of the two proposals are acceptable.",
+            "Neither of the two proposals is acceptable.",
+            "The committee have decided the matter.",
+            "A pair of shoes were missing."
+          ],
+          "answer": 1,
+          "topic": "Grammar",
+          "difficulty": "Hard",
+          "explanation": "Use the correct singular or plural agreement; “neither” takes a singular verb in this construction.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the sentence with the correct subject–verb agreement. [CPO-MOCK-Q-126]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-077",
+          "options": [
+            "accomodation",
+            "accommodation",
+            "acommodation",
+            "accommadation"
+          ],
+          "answer": 1,
+          "topic": "Spelling",
+          "difficulty": "Hard",
+          "explanation": "“Accommodation” has double c and double m.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Select the correctly spelt word. [CPO-MOCK-Q-127]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-078",
+          "options": [
+            "Call off",
+            "Carry forward",
+            "Drop the ball",
+            "Raise the bar"
+          ],
+          "answer": 0,
+          "topic": "Idioms & Phrases",
+          "difficulty": "Hard",
+          "explanation": "“Call off” means to cancel or abandon a planned activity.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the idiom that means “to abandon a project halfway”. [CPO-MOCK-Q-128]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-079",
+          "options": [
+            "in",
+            "into",
+            "through",
+            "upon"
+          ],
+          "answer": 0,
+          "topic": "Prepositions",
+          "difficulty": "Hard",
+          "explanation": "“In consultation with” is the standard collocation.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct preposition: “The decision was taken ___ consultation with the advisory board.” [CPO-MOCK-Q-129]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-080",
+          "options": [
+            "The board approved the policy after a detailed review.",
+            "After a detailed review approved the board the policy.",
+            "The policy after a detailed review approved the board.",
+            "A detailed review the board approved after the policy."
+          ],
+          "answer": 0,
+          "topic": "Sentence Rearrangement",
+          "difficulty": "Hard",
+          "explanation": "The sentence begins with the subject, followed by a verb and completing object/phrase.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correctly rearranged sentence. [CPO-MOCK-Q-130]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-081",
+          "options": [
+            "Policy must combine regulation, infrastructure and participation",
+            "Rivers clean themselves",
+            "Only factories pollute rivers",
+            "Citizens should avoid reporting pollution"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Urban rivers often fail because waste flows are treated as someone else’s problem. Effective water policy combines monitoring, industrial accountability, sewage treatment and public participation. Clean water is therefore a shared administrative and civic responsibility.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which word best describes the required approach? [CPO-MOCK-Q-131]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-082",
+          "options": [
+            "Transparency and timely execution sustain institutions",
+            "Public institutions need secrecy",
+            "Rules replace accountability",
+            "Transparency delays administration"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Reliable public institutions depend on transparent decisions and accessible rules. When procedures are clear, citizens can plan their actions and hold officials accountable. However, transparency must be paired with timely execution; a published rule that remains ignored is little more than rhetoric.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — What is the central idea of the passage? [CPO-MOCK-Q-132]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-083",
+          "options": [
+            "Evidence and testing improve scientific conclusions",
+            "Popularity proves scientific truth",
+            "Tradition is more reliable than measurement",
+            "Hypotheses need no revision"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Science progresses through disciplined doubt. A hypothesis must be tested against evidence, repeated under comparable conditions, and revised when observations contradict it. Popularity is not proof, and tradition does not replace measurement.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which statement is supported by the passage? [CPO-MOCK-Q-133]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-084",
+          "options": [
+            "verbose",
+            "ample",
+            "plentiful",
+            "numerous"
+          ],
+          "answer": 0,
+          "topic": "Vocabulary",
+          "difficulty": "Hard",
+          "explanation": "The opposite of “concise” is “verbose”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the antonym of “concise”. [CPO-MOCK-Q-134]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-085",
+          "options": [
+            "Psephologist",
+            "one who studies elections",
+            "Meritorious",
+            "Epitome"
+          ],
+          "answer": 1,
+          "topic": "One-word Substitution",
+          "difficulty": "Hard",
+          "explanation": "The phrase “one who studies elections” is represented by “Psephologist”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct one-word substitution. [CPO-MOCK-Q-135]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-086",
+          "options": [
+            "Neither of the two proposals are acceptable.",
+            "Neither of the two proposals is acceptable.",
+            "The committee have decided the matter.",
+            "A pair of shoes were missing."
+          ],
+          "answer": 1,
+          "topic": "Grammar",
+          "difficulty": "Hard",
+          "explanation": "Use the correct singular or plural agreement; “neither” takes a singular verb in this construction.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the sentence with the correct subject–verb agreement. [CPO-MOCK-Q-136]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-087",
+          "options": [
+            "accomodation",
+            "accommodation",
+            "acommodation",
+            "accommadation"
+          ],
+          "answer": 1,
+          "topic": "Spelling",
+          "difficulty": "Hard",
+          "explanation": "“Accommodation” has double c and double m.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Select the correctly spelt word. [CPO-MOCK-Q-137]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-088",
+          "options": [
+            "Call off",
+            "Carry forward",
+            "Drop the ball",
+            "Raise the bar"
+          ],
+          "answer": 0,
+          "topic": "Idioms & Phrases",
+          "difficulty": "Hard",
+          "explanation": "“Call off” means to cancel or abandon a planned activity.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the idiom that means “to abandon a project halfway”. [CPO-MOCK-Q-138]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-089",
+          "options": [
+            "in",
+            "into",
+            "through",
+            "upon"
+          ],
+          "answer": 0,
+          "topic": "Prepositions",
+          "difficulty": "Hard",
+          "explanation": "“In consultation with” is the standard collocation.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct preposition: “The decision was taken ___ consultation with the advisory board.” [CPO-MOCK-Q-139]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-090",
+          "options": [
+            "The board approved the policy after a detailed review.",
+            "After a detailed review approved the board the policy.",
+            "The policy after a detailed review approved the board.",
+            "A detailed review the board approved after the policy."
+          ],
+          "answer": 0,
+          "topic": "Sentence Rearrangement",
+          "difficulty": "Hard",
+          "explanation": "The sentence begins with the subject, followed by a verb and completing object/phrase.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correctly rearranged sentence. [CPO-MOCK-Q-140]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-091",
+          "options": [
+            "Transparency and timely execution sustain institutions",
+            "Public institutions need secrecy",
+            "Rules replace accountability",
+            "Transparency delays administration"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Reliable public institutions depend on transparent decisions and accessible rules. When procedures are clear, citizens can plan their actions and hold officials accountable. However, transparency must be paired with timely execution; a published rule that remains ignored is little more than rhetoric.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — What is the central idea of the passage? [CPO-MOCK-Q-141]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-092",
+          "options": [
+            "Evidence and testing improve scientific conclusions",
+            "Popularity proves scientific truth",
+            "Tradition is more reliable than measurement",
+            "Hypotheses need no revision"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Science progresses through disciplined doubt. A hypothesis must be tested against evidence, repeated under comparable conditions, and revised when observations contradict it. Popularity is not proof, and tradition does not replace measurement.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which statement is supported by the passage? [CPO-MOCK-Q-142]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-093",
+          "options": [
+            "Policy must combine regulation, infrastructure and participation",
+            "Rivers clean themselves",
+            "Only factories pollute rivers",
+            "Citizens should avoid reporting pollution"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Urban rivers often fail because waste flows are treated as someone else’s problem. Effective water policy combines monitoring, industrial accountability, sewage treatment and public participation. Clean water is therefore a shared administrative and civic responsibility.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which word best describes the required approach? [CPO-MOCK-Q-143]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-094",
+          "options": [
+            "belated",
+            "ample",
+            "plentiful",
+            "numerous"
+          ],
+          "answer": 0,
+          "topic": "Vocabulary",
+          "difficulty": "Hard",
+          "explanation": "The opposite of “timely” is “belated”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the antonym of “timely”. [CPO-MOCK-Q-144]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-095",
+          "options": [
+            "Audible",
+            "capable of being heard",
+            "Meritorious",
+            "Epitome"
+          ],
+          "answer": 1,
+          "topic": "One-word Substitution",
+          "difficulty": "Hard",
+          "explanation": "The phrase “capable of being heard” is represented by “Audible”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct one-word substitution. [CPO-MOCK-Q-145]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-096",
+          "options": [
+            "Neither of the two proposals are acceptable.",
+            "Neither of the two proposals is acceptable.",
+            "The committee have decided the matter.",
+            "A pair of shoes were missing."
+          ],
+          "answer": 1,
+          "topic": "Grammar",
+          "difficulty": "Hard",
+          "explanation": "Use the correct singular or plural agreement; “neither” takes a singular verb in this construction.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the sentence with the correct subject–verb agreement. [CPO-MOCK-Q-146]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-097",
+          "options": [
+            "accomodation",
+            "accommodation",
+            "acommodation",
+            "accommadation"
+          ],
+          "answer": 1,
+          "topic": "Spelling",
+          "difficulty": "Hard",
+          "explanation": "“Accommodation” has double c and double m.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Select the correctly spelt word. [CPO-MOCK-Q-147]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-098",
+          "options": [
+            "Call off",
+            "Carry forward",
+            "Drop the ball",
+            "Raise the bar"
+          ],
+          "answer": 0,
+          "topic": "Idioms & Phrases",
+          "difficulty": "Hard",
+          "explanation": "“Call off” means to cancel or abandon a planned activity.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the idiom that means “to abandon a project halfway”. [CPO-MOCK-Q-148]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-099",
+          "options": [
+            "in",
+            "into",
+            "through",
+            "upon"
+          ],
+          "answer": 0,
+          "topic": "Prepositions",
+          "difficulty": "Hard",
+          "explanation": "“In consultation with” is the standard collocation.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct preposition: “The decision was taken ___ consultation with the advisory board.” [CPO-MOCK-Q-149]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-100",
+          "options": [
+            "The board approved the policy after a detailed review.",
+            "After a detailed review approved the board the policy.",
+            "The policy after a detailed review approved the board.",
+            "A detailed review the board approved after the policy."
+          ],
+          "answer": 0,
+          "topic": "Sentence Rearrangement",
+          "difficulty": "Hard",
+          "explanation": "The sentence begins with the subject, followed by a verb and completing object/phrase.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correctly rearranged sentence. [CPO-MOCK-Q-150]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-101",
+          "options": [
+            "Evidence and testing improve scientific conclusions",
+            "Popularity proves scientific truth",
+            "Tradition is more reliable than measurement",
+            "Hypotheses need no revision"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Science progresses through disciplined doubt. A hypothesis must be tested against evidence, repeated under comparable conditions, and revised when observations contradict it. Popularity is not proof, and tradition does not replace measurement.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which statement is supported by the passage? [CPO-MOCK-Q-151]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-102",
+          "options": [
+            "Policy must combine regulation, infrastructure and participation",
+            "Rivers clean themselves",
+            "Only factories pollute rivers",
+            "Citizens should avoid reporting pollution"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Urban rivers often fail because waste flows are treated as someone else’s problem. Effective water policy combines monitoring, industrial accountability, sewage treatment and public participation. Clean water is therefore a shared administrative and civic responsibility.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Which word best describes the required approach? [CPO-MOCK-Q-152]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-103",
+          "options": [
+            "Transparency and timely execution sustain institutions",
+            "Public institutions need secrecy",
+            "Rules replace accountability",
+            "Transparency delays administration"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Hard",
+          "passage": "Reliable public institutions depend on transparent decisions and accessible rules. When procedures are clear, citizens can plan their actions and hold officials accountable. However, transparency must be paired with timely execution; a published rule that remains ignored is little more than rhetoric.",
+          "explanation": "The answer is directly supported by the central theme of the complete passage.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — What is the central idea of the passage? [CPO-MOCK-Q-153]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-104",
+          "options": [
+            "verbose",
+            "ample",
+            "plentiful",
+            "numerous"
+          ],
+          "answer": 0,
+          "topic": "Vocabulary",
+          "difficulty": "Hard",
+          "explanation": "The opposite of “concise” is “verbose”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the antonym of “concise”. [CPO-MOCK-Q-154]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-105",
+          "options": [
+            "Psephologist",
+            "one who studies elections",
+            "Meritorious",
+            "Epitome"
+          ],
+          "answer": 1,
+          "topic": "One-word Substitution",
+          "difficulty": "Hard",
+          "explanation": "The phrase “one who studies elections” is represented by “Psephologist”.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct one-word substitution. [CPO-MOCK-Q-155]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-106",
+          "options": [
+            "Neither of the two proposals are acceptable.",
+            "Neither of the two proposals is acceptable.",
+            "The committee have decided the matter.",
+            "A pair of shoes were missing."
+          ],
+          "answer": 1,
+          "topic": "Grammar",
+          "difficulty": "Hard",
+          "explanation": "Use the correct singular or plural agreement; “neither” takes a singular verb in this construction.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the sentence with the correct subject–verb agreement. [CPO-MOCK-Q-156]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-107",
+          "options": [
+            "accomodation",
+            "accommodation",
+            "acommodation",
+            "accommadation"
+          ],
+          "answer": 1,
+          "topic": "Spelling",
+          "difficulty": "Hard",
+          "explanation": "“Accommodation” has double c and double m.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Select the correctly spelt word. [CPO-MOCK-Q-157]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-108",
+          "options": [
+            "Call off",
+            "Carry forward",
+            "Drop the ball",
+            "Raise the bar"
+          ],
+          "answer": 0,
+          "topic": "Idioms & Phrases",
+          "difficulty": "Hard",
+          "explanation": "“Call off” means to cancel or abandon a planned activity.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the idiom that means “to abandon a project halfway”. [CPO-MOCK-Q-158]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-109",
+          "options": [
+            "in",
+            "into",
+            "through",
+            "upon"
+          ],
+          "answer": 0,
+          "topic": "Prepositions",
+          "difficulty": "Hard",
+          "explanation": "“In consultation with” is the standard collocation.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correct preposition: “The decision was taken ___ consultation with the advisory board.” [CPO-MOCK-Q-159]"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-02-SCPO-E-110",
+          "options": [
+            "The board approved the policy after a detailed review.",
+            "After a detailed review approved the board the policy.",
+            "The policy after a detailed review approved the board.",
+            "A detailed review the board approved after the policy."
+          ],
+          "answer": 0,
+          "topic": "Sentence Rearrangement",
+          "difficulty": "Hard",
+          "explanation": "The sentence begins with the subject, followed by a verb and completing object/phrase.",
+          "sourceType": "PREDICTED",
+          "sourceLabel": "PREDICTED_SSC_CPO_PATTERN",
+          "reviewRequired": false,
+          "q": "PAPER-II-02 — Choose the correctly rearranged sentence. [CPO-MOCK-Q-160]"
+        }
+      ]
+    }
+  ]
+}

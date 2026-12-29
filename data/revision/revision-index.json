@@ -3,9 +3,9 @@
   "description": "High-density exam revision materials covering all 79 papers and 21 exam subjects present in the question bank.",
   "version": "1.0",
   "lastUpdated": "2026-12-07",
-  "totalModules": 69,
-  "totalLines": 15474,
-  "totalWords": 110184,
+  "totalModules": 70,
+  "totalLines": 15692,
+  "totalWords": 113123,
   "categories": [
     {
       "id": "computer-science",
@@ -13,6 +13,7 @@
       "icon": "💻",
       "description": "DSA, Algorithms, Complexity, OS, DBMS, Networks, Architecture, OOP, SE, Security, Cloud, AI/ML, Banking Tech",
       "files": [
+        "data/revision/imd-scientific-assistant-revision.md",
         "data/revision/data-structures/data-structures-revision.md",
         "data/revision/algorithms/algorithms-revision.md",
         "data/revision/algorithms/complexity-revision.md",
@@ -118,6 +119,8 @@
       "description": "Armed Forces, Commands, Missiles, International Orgs, Exam-Specific Strategy (IBPS SO, UP SI, ALP, ISRO)",
       "files": [
         "data/revision/defence/defence-revision.md",
+        "data/revision/defence/military-mottos-war-cries-revision.md",
+        "data/revision/defence/ssc-cpo-si-revision.md",
         "data/revision/general-awareness/general-awareness-revision.md",
         "data/revision/general-awareness/miscellaneous-gk-current-affairs-revision.md",
         "data/revision/exam-specific/exam-specific-revision.md"
@@ -125,6 +128,74 @@
     }
   ],
   "modules": [
+    {
+      "id": "imd-scientific-assistant-revision",
+      "title": "IMD Scientific Assistant — CS & IT, Aptitude and Meteorology",
+      "file": "data/revision/imd-scientific-assistant-revision.md",
+      "category": "computer-science",
+      "subCategory": "Computer Science & IT",
+      "exams": [
+        "SSC Scientific Assistant IMD",
+        "SSC JE 2026",
+        "IMD 2022"
+      ],
+      "depth": "Overview",
+      "estimatedTime": "19 min",
+      "estimatedReadMin": 19,
+      "lineCount": 218,
+      "wordCount": 2939,
+      "subtopicsCount": 19,
+      "subtopics": [
+        "Choose the correct cycle",
+        "CS syllabus map",
+        "Computer fundamentals, architecture and digital logic",
+        "Engineering mathematics and computation",
+        "Programming and data structures",
+        "Operating systems",
+        "Networks and security",
+        "DBMS and SQL",
+        "Historical technologies and software engineering",
+        "Aptitude formulas and solved examples",
+        "Reasoning and English",
+        "General science",
+        "Weather · IMD organisation and services",
+        "Weather · Atmospheric science",
+        "Weather · Monsoon, circulation and extremes",
+        "Weather · Climate variability",
+        "Weather · Instrument reference",
+        "Weather · Observation to forecast",
+        "Final recall"
+      ]
+    },
+    {
+      "id": "ssc-cpo-si-revision",
+      "title": "SSC CPO Sub-Inspector — Paper I & II Revision",
+      "file": "data/revision/defence/ssc-cpo-si-revision.md",
+      "category": "defence-gk-exam",
+      "subCategory": "Defence",
+      "exams": ["SSC CPO","Delhi Police SI","CAPF SI"],
+      "depth": "Overview",
+      "estimatedTime": "11 min",
+      "estimatedReadMin": 11,
+      "lineCount": 159,
+      "wordCount": 1533,
+      "subtopicsCount": 15,
+      "subtopics": ["Examination Overview", "Paper-I Subject Coverage", "Paper-II Weights", "Mathematics Formula Bank", "English Trap Table", "Reasoning Shortcuts", "Visual reasoning", "General Awareness Tables", "Quick factual checks", "Worked examples", "Recruitment awareness outside the CBT syllabus", "Current affairs practice", "Historical selection data", "Official Sources", "Smart Revision"]
+    },
+    {
+      "id": "military-mottos-war-cries-revision",
+      "title": "Military Mottos, Regiments & War Cries",
+      "file": "data/revision/defence/military-mottos-war-cries-revision.md",
+      "category": "defence-gk-exam",
+      "subCategory": "Defence",
+      "exams": ["CDS","AFCAT","CAPF","NDA","SSB"],
+      "depth": "Deep",
+      "estimatedTime": "10 min",
+      "lineCount": 100,
+      "wordCount": 900,
+      "subtopicsCount": 6,
+      "subtopics": ["Armed Forces","CAPFs","Indian Army Regiments","Special Forces","Army Corps","Frequently Confused Facts"]
+    },
     {
       "id": "upsc-cse-foundations-revision",
       "title": "UPSC CSE — Foundation Revision",

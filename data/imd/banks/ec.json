@@ -1,0 +1,3002 @@
+{
+  "IMD-EC-0001": {
+    "id": "IMD-EC-0001",
+    "topic": "Resistor networks",
+    "q": "Two parallel resistors of 13 Ω and 34 Ω are in series with 35 Ω. Find input resistance in Ω. Round to two decimal places.",
+    "options": [
+      "48.84",
+      "31.08",
+      "57.72",
+      "44.4"
+    ],
+    "answer": 3,
+    "explanation": "Add the series term to the product-over-sum parallel equivalent. Result: 44.4.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0002": {
+    "id": "IMD-EC-0002",
+    "topic": "Thevenin equivalent",
+    "q": "An open-circuit voltage of 13 V and a short-circuit current of 3.4 A describe a linear resistive source. Find the matched load in Ω for maximum power. Round to two decimal places.",
+    "options": [
+      "4.2",
+      "3.06",
+      "2.67",
+      "3.82"
+    ],
+    "answer": 3,
+    "explanation": "A matched resistive load equals the Thevenin resistance, found from open voltage over short current. Result: 3.82.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0003": {
+    "id": "IMD-EC-0003",
+    "topic": "Diodes",
+    "q": "A forward diode with a constant drop of 0.7 V is in series with 34 kΩ across 13 V. What current in mA flows? Round to two decimal places.",
+    "options": [
+      "0.56",
+      "0.16",
+      "0.36",
+      "0.66"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the forward drop and divide the remaining volts by kilohms. Result: 0.36.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0004": {
+    "id": "IMD-EC-0004",
+    "topic": "Zener regulation",
+    "q": "A 11 V ideal Zener is fed from 24 V through 9 kΩ. Load draws 0.722 mA. Find Zener current in mA. Round to two decimal places.",
+    "options": [
+      "1.02",
+      "0.52",
+      "0.72",
+      "0.42"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the load current from the current through the series resistor. Result: 0.72.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0005": {
+    "id": "IMD-EC-0005",
+    "topic": "BJT",
+    "q": "In forward active operation a BJT has β = 65 and base current 34 µA. Find emitter current in µA.",
+    "options": [
+      "2847",
+      "1641",
+      "2244",
+      "2646"
+    ],
+    "answer": 2,
+    "explanation": "Emitter current is collector current plus base current, giving (β + 1) times base current. Result: 2244.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0006": {
+    "id": "IMD-EC-0006",
+    "topic": "Amplifiers",
+    "q": "A negative-feedback amplifier has open-loop gain 130 and feedback fraction 0.09. Find closed-loop voltage gain. Round to two decimal places.",
+    "options": [
+      "10.24",
+      "13.31",
+      "7.17",
+      "8.19"
+    ],
+    "answer": 0,
+    "explanation": "Divide open-loop gain A by 1 + Aβ. Result: 10.24.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0007": {
+    "id": "IMD-EC-0007",
+    "topic": "AC circuits",
+    "q": "A series AC circuit has resistance 13 Ω, inductive reactance 34 Ω and capacitive reactance 35 Ω. Find impedance magnitude in Ω. Round to two decimal places.",
+    "options": [
+      "13.04",
+      "11.74",
+      "16.95",
+      "10.43"
+    ],
+    "answer": 0,
+    "explanation": "Take the magnitude of the complex sum R + j(XL − XC). Result: 13.04.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0008": {
+    "id": "IMD-EC-0008",
+    "topic": "Resonance",
+    "q": "A tuned circuit has resonance at 1300 kHz and bandwidth 34 kHz. Find its quality factor. Round to two decimal places.",
+    "options": [
+      "38.24",
+      "34.42",
+      "42.06",
+      "45.89"
+    ],
+    "answer": 0,
+    "explanation": "Q is the resonant frequency divided by the half-power bandwidth. Result: 38.24.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0009": {
+    "id": "IMD-EC-0009",
+    "topic": "Three phase",
+    "q": "In a balanced star connection each phase has 130 V RMS. Find line voltage in V. Round to two decimal places.",
+    "options": [
+      "247.69",
+      "157.62",
+      "270.2",
+      "225.17"
+    ],
+    "answer": 3,
+    "explanation": "The line voltage is the magnitude of a difference of two phase voltages separated by 120°. Multiply by √3. Result: 225.17.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0010": {
+    "id": "IMD-EC-0010",
+    "topic": "Digital conversion",
+    "q": "An ideal 11-bit unipolar ADC spans 0 to 13 V with uniform bins. Find the bin width in mV. Round to two decimal places.",
+    "options": [
+      "8.25",
+      "6.98",
+      "5.08",
+      "6.35"
+    ],
+    "answer": 3,
+    "explanation": "Divide the full span in millivolts by the number of codes. Result: 6.35.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0011": {
+    "id": "IMD-EC-0011",
+    "topic": "Counters",
+    "q": "A binary ripple counter has 9 toggle stages and an input clock of 3328 kHz. Find last-stage frequency in kHz.",
+    "options": [
+      "8.45",
+      "6.5",
+      "4.55",
+      "7.15"
+    ],
+    "answer": 1,
+    "explanation": "Each toggle stage divides frequency by two. Result: 6.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0012": {
+    "id": "IMD-EC-0012",
+    "topic": "Amplitude modulation",
+    "q": "An AM carrier has power 260 W and single-tone modulation depth 68%. Find total sideband power in watts. Round to two decimal places.",
+    "options": [
+      "42.08",
+      "60.11",
+      "78.14",
+      "72.13"
+    ],
+    "answer": 1,
+    "explanation": "Both sidebands together carry carrier power times half the squared modulation index. Result: 60.11.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0013": {
+    "id": "IMD-EC-0013",
+    "topic": "Frequency modulation",
+    "q": "An FM signal has peak deviation 13 kHz and highest modulating frequency 34 kHz. Estimate bandwidth in kHz by Carson’s rule.",
+    "options": [
+      "94",
+      "86",
+      "70",
+      "102"
+    ],
+    "answer": 0,
+    "explanation": "Double the sum of peak deviation and highest modulating frequency. Result: 94.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0014": {
+    "id": "IMD-EC-0014",
+    "topic": "Sampling",
+    "q": "A real baseband signal extends to 13 kHz. At 34% above the Nyquist rate and 11 bits per sample, find the bit rate in kbit/s.",
+    "options": [
+      "459.89",
+      "383.24",
+      "306.59",
+      "268.27"
+    ],
+    "answer": 1,
+    "explanation": "Double the band edge, apply oversampling, then multiply by bits per sample. Result: 383.24.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0015": {
+    "id": "IMD-EC-0015",
+    "topic": "Antennas",
+    "q": "Ignoring end effects, find the length in metres of a half-wave dipole at 130 MHz. Assume speed 3 × 10⁸ m/s. Round to two decimal places.",
+    "options": [
+      "1.49",
+      "1.15",
+      "1.38",
+      "1.03"
+    ],
+    "answer": 1,
+    "explanation": "Length equals half the wavelength. Divide propagation speed by twice the frequency in Hz. Result: 1.15.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0016": {
+    "id": "IMD-EC-0016",
+    "topic": "Transmission lines",
+    "q": "A lossless line of characteristic impedance 65 Ω terminates in a pure resistance of 170 Ω. Find the magnitude of the voltage reflection coefficient. Round to two decimal places.",
+    "options": [
+      "0.35",
+      "0.75",
+      "0.45",
+      "0.65"
+    ],
+    "answer": 2,
+    "explanation": "For positive real resistances take the absolute difference divided by the sum. Result: 0.45.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0017": {
+    "id": "IMD-EC-0017",
+    "topic": "RC transients",
+    "q": "A 13 kΩ resistor charges a 34 µF capacitor. Find the time in ms for 9 time constants.",
+    "options": [
+      "2904",
+      "3620",
+      "3262",
+      "3978"
+    ],
+    "answer": 3,
+    "explanation": "One time constant is RC. Kilohms times microfarads gives milliseconds. Result: 3978.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0018": {
+    "id": "IMD-EC-0018",
+    "topic": "PCM",
+    "q": "A time-division system carries 13 channels at 11 ksample/s with 9 bits per sample and one framing bit per frame. Find total kbit/s.",
+    "options": [
+      "1182",
+      "1646",
+      "1066",
+      "1298"
+    ],
+    "answer": 3,
+    "explanation": "One frame carries a sample from every channel plus one framing bit. Multiply by the frame rate. Result: 1298.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0019": {
+    "id": "IMD-EC-0019",
+    "topic": "Inductors",
+    "q": "A current through a 13 mH inductor increases linearly by 34 A over 11 ms. Find the induced voltage magnitude in volts. Round to two decimal places.",
+    "options": [
+      "36.16",
+      "28.13",
+      "52.23",
+      "40.18"
+    ],
+    "answer": 3,
+    "explanation": "Use L times the rate of current change. The milli prefixes cancel. Result: 40.18.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0020": {
+    "id": "IMD-EC-0020",
+    "topic": "Logic circuits",
+    "q": "A 11-input binary circuit has a high output exactly when 10 inputs are high. How many high-output truth table rows are there?",
+    "options": [
+      "12",
+      "14",
+      "9",
+      "11"
+    ],
+    "answer": 3,
+    "explanation": "Choose the positions of the high inputs using a binomial coefficient. Result: 11.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0021": {
+    "id": "IMD-EC-0021",
+    "topic": "Resistor networks",
+    "q": "Two parallel resistors of 14 Ω and 40 Ω are in series with 35 Ω. Find input resistance in Ω. Round to two decimal places.",
+    "options": [
+      "54.44",
+      "49.91",
+      "31.76",
+      "45.37"
+    ],
+    "answer": 3,
+    "explanation": "Add the series term to the product-over-sum parallel equivalent. Result: 45.37.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0022": {
+    "id": "IMD-EC-0022",
+    "topic": "Thevenin equivalent",
+    "q": "An open-circuit voltage of 14 V and a short-circuit current of 4 A describe a linear resistive source. Find the matched load in Ω for maximum power.",
+    "options": [
+      "2.45",
+      "3.5",
+      "2.8",
+      "4.2"
+    ],
+    "answer": 1,
+    "explanation": "A matched resistive load equals the Thevenin resistance, found from open voltage over short current. Result: 3.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0023": {
+    "id": "IMD-EC-0023",
+    "topic": "Diodes",
+    "q": "A forward diode with a constant drop of 0.7 V is in series with 40 kΩ across 14 V. What current in mA flows? Round to two decimal places.",
+    "options": [
+      "0.13",
+      "0.53",
+      "0.33",
+      "0.03"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the forward drop and divide the remaining volts by kilohms. Result: 0.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0024": {
+    "id": "IMD-EC-0024",
+    "topic": "Zener regulation",
+    "q": "A 6 V ideal Zener is fed from 20 V through 9 kΩ. Load draws 0.778 mA. Find Zener current in mA. Round to two decimal places.",
+    "options": [
+      "0.88",
+      "0.78",
+      "0.98",
+      "0.48"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the load current from the current through the series resistor. Result: 0.78.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0025": {
+    "id": "IMD-EC-0025",
+    "topic": "BJT",
+    "q": "In forward active operation a BJT has β = 70 and base current 40 µA. Find emitter current in µA.",
+    "options": [
+      "2330",
+      "2840",
+      "2585",
+      "3095"
+    ],
+    "answer": 1,
+    "explanation": "Emitter current is collector current plus base current, giving (β + 1) times base current. Result: 2840.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0026": {
+    "id": "IMD-EC-0026",
+    "topic": "Amplifiers",
+    "q": "A negative-feedback amplifier has open-loop gain 140 and feedback fraction 0.09. Find closed-loop voltage gain. Round to two decimal places.",
+    "options": [
+      "10.29",
+      "7.2",
+      "12.35",
+      "8.23"
+    ],
+    "answer": 0,
+    "explanation": "Divide open-loop gain A by 1 + Aβ. Result: 10.29.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0027": {
+    "id": "IMD-EC-0027",
+    "topic": "AC circuits",
+    "q": "A series AC circuit has resistance 14 Ω, inductive reactance 40 Ω and capacitive reactance 35 Ω. Find impedance magnitude in Ω. Round to two decimal places.",
+    "options": [
+      "16.36",
+      "14.87",
+      "13.38",
+      "19.33"
+    ],
+    "answer": 1,
+    "explanation": "Take the magnitude of the complex sum R + j(XL − XC). Result: 14.87.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0028": {
+    "id": "IMD-EC-0028",
+    "topic": "Resonance",
+    "q": "A tuned circuit has resonance at 1400 kHz and bandwidth 40 kHz. Find its quality factor.",
+    "options": [
+      "32",
+      "44",
+      "29",
+      "35"
+    ],
+    "answer": 3,
+    "explanation": "Q is the resonant frequency divided by the half-power bandwidth. Result: 35.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0029": {
+    "id": "IMD-EC-0029",
+    "topic": "Three phase",
+    "q": "In a balanced star connection each phase has 140 V RMS. Find line voltage in V. Round to two decimal places.",
+    "options": [
+      "193.99",
+      "242.49",
+      "218.24",
+      "290.99"
+    ],
+    "answer": 1,
+    "explanation": "The line voltage is the magnitude of a difference of two phase voltages separated by 120°. Multiply by √3. Result: 242.49.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0030": {
+    "id": "IMD-EC-0030",
+    "topic": "Digital conversion",
+    "q": "An ideal 6-bit unipolar ADC spans 0 to 14 V with uniform bins. Find the bin width in mV.",
+    "options": [
+      "284.38",
+      "175",
+      "196.88",
+      "218.75"
+    ],
+    "answer": 3,
+    "explanation": "Divide the full span in millivolts by the number of codes. Result: 218.75.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0031": {
+    "id": "IMD-EC-0031",
+    "topic": "Counters",
+    "q": "A binary ripple counter has 9 toggle stages and an input clock of 3584 kHz. Find last-stage frequency in kHz.",
+    "options": [
+      "7",
+      "9",
+      "10",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "Each toggle stage divides frequency by two. Result: 7.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0032": {
+    "id": "IMD-EC-0032",
+    "topic": "Amplitude modulation",
+    "q": "An AM carrier has power 280 W and single-tone modulation depth 80%. Find total sideband power in watts. Round to two decimal places.",
+    "options": [
+      "89.6",
+      "107.52",
+      "62.72",
+      "98.56"
+    ],
+    "answer": 0,
+    "explanation": "Both sidebands together carry carrier power times half the squared modulation index. Result: 89.6.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0033": {
+    "id": "IMD-EC-0033",
+    "topic": "Frequency modulation",
+    "q": "An FM signal has peak deviation 14 kHz and highest modulating frequency 40 kHz. Estimate bandwidth in kHz by Carson’s rule.",
+    "options": [
+      "99",
+      "126",
+      "108",
+      "117"
+    ],
+    "answer": 2,
+    "explanation": "Double the sum of peak deviation and highest modulating frequency. Result: 108.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0034": {
+    "id": "IMD-EC-0034",
+    "topic": "Sampling",
+    "q": "A real baseband signal extends to 14 kHz. At 40% above the Nyquist rate and 6 bits per sample, find the bit rate in kbit/s.",
+    "options": [
+      "282.24",
+      "235.2",
+      "164.64",
+      "258.72"
+    ],
+    "answer": 1,
+    "explanation": "Double the band edge, apply oversampling, then multiply by bits per sample. Result: 235.2.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0035": {
+    "id": "IMD-EC-0035",
+    "topic": "Antennas",
+    "q": "Ignoring end effects, find the length in metres of a half-wave dipole at 140 MHz. Assume speed 3 × 10⁸ m/s. Round to two decimal places.",
+    "options": [
+      "0.86",
+      "1.39",
+      "1.28",
+      "1.07"
+    ],
+    "answer": 3,
+    "explanation": "Length equals half the wavelength. Divide propagation speed by twice the frequency in Hz. Result: 1.07.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0036": {
+    "id": "IMD-EC-0036",
+    "topic": "Transmission lines",
+    "q": "A lossless line of characteristic impedance 70 Ω terminates in a pure resistance of 200 Ω. Find the magnitude of the voltage reflection coefficient. Round to two decimal places.",
+    "options": [
+      "0.68",
+      "0.28",
+      "0.58",
+      "0.48"
+    ],
+    "answer": 3,
+    "explanation": "For positive real resistances take the absolute difference divided by the sum. Result: 0.48.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0037": {
+    "id": "IMD-EC-0037",
+    "topic": "RC transients",
+    "q": "A 14 kΩ resistor charges a 40 µF capacitor. Find the time in ms for 9 time constants.",
+    "options": [
+      "4587",
+      "5040",
+      "4134",
+      "5946"
+    ],
+    "answer": 1,
+    "explanation": "One time constant is RC. Kilohms times microfarads gives milliseconds. Result: 5040.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0038": {
+    "id": "IMD-EC-0038",
+    "topic": "PCM",
+    "q": "A time-division system carries 14 channels at 6 ksample/s with 9 bits per sample and one framing bit per frame. Find total kbit/s.",
+    "options": [
+      "762",
+      "898",
+      "626",
+      "830"
+    ],
+    "answer": 0,
+    "explanation": "One frame carries a sample from every channel plus one framing bit. Multiply by the frame rate. Result: 762.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0039": {
+    "id": "IMD-EC-0039",
+    "topic": "Inductors",
+    "q": "A current through a 14 mH inductor increases linearly by 40 A over 6 ms. Find the induced voltage magnitude in volts. Round to two decimal places.",
+    "options": [
+      "65.33",
+      "121.33",
+      "112",
+      "93.33"
+    ],
+    "answer": 3,
+    "explanation": "Use L times the rate of current change. The milli prefixes cancel. Result: 93.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0040": {
+    "id": "IMD-EC-0040",
+    "topic": "Logic circuits",
+    "q": "A 6-input binary circuit has a high output exactly when 4 inputs are high. How many high-output truth table rows are there?",
+    "options": [
+      "15",
+      "18",
+      "17",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "Choose the positions of the high inputs using a binomial coefficient. Result: 15.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0041": {
+    "id": "IMD-EC-0041",
+    "topic": "Resistor networks",
+    "q": "Two parallel resistors of 3 Ω and 33 Ω are in series with 20 Ω. Find input resistance in Ω.",
+    "options": [
+      "18.2",
+      "22.75",
+      "25.02",
+      "27.3"
+    ],
+    "answer": 1,
+    "explanation": "Add the series term to the product-over-sum parallel equivalent. Result: 22.75.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0042": {
+    "id": "IMD-EC-0042",
+    "topic": "Thevenin equivalent",
+    "q": "An open-circuit voltage of 3 V and a short-circuit current of 3.3 A describe a linear resistive source. Find the matched load in Ω for maximum power. Round to two decimal places.",
+    "options": [
+      "1.01",
+      "1.21",
+      "0.71",
+      "0.91"
+    ],
+    "answer": 3,
+    "explanation": "A matched resistive load equals the Thevenin resistance, found from open voltage over short current. Result: 0.91.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0043": {
+    "id": "IMD-EC-0043",
+    "topic": "Diodes",
+    "q": "A forward diode with a constant drop of 0.7 V is in series with 33 kΩ across 3 V. What current in mA flows? Round to two decimal places.",
+    "options": [
+      "0.27",
+      "0.37",
+      "0.17",
+      "0.07"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the forward drop and divide the remaining volts by kilohms. Result: 0.07.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0044": {
+    "id": "IMD-EC-0044",
+    "topic": "Zener regulation",
+    "q": "A 7 V ideal Zener is fed from 10 V through 8 kΩ. Load draws 0.188 mA. Find Zener current in mA. Round to two decimal places.",
+    "options": [
+      "0.19",
+      "0.29",
+      "0.09",
+      "0.49"
+    ],
+    "answer": 0,
+    "explanation": "Subtract the load current from the current through the series resistor. Result: 0.19.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0045": {
+    "id": "IMD-EC-0045",
+    "topic": "BJT",
+    "q": "In forward active operation a BJT has β = 15 and base current 33 µA. Find emitter current in µA.",
+    "options": [
+      "481",
+      "387",
+      "622",
+      "528"
+    ],
+    "answer": 3,
+    "explanation": "Emitter current is collector current plus base current, giving (β + 1) times base current. Result: 528.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0046": {
+    "id": "IMD-EC-0046",
+    "topic": "Amplifiers",
+    "q": "A negative-feedback amplifier has open-loop gain 30 and feedback fraction 0.08. Find closed-loop voltage gain. Round to two decimal places.",
+    "options": [
+      "11.47",
+      "8.82",
+      "10.58",
+      "7.06"
+    ],
+    "answer": 1,
+    "explanation": "Divide open-loop gain A by 1 + Aβ. Result: 8.82.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0047": {
+    "id": "IMD-EC-0047",
+    "topic": "AC circuits",
+    "q": "A series AC circuit has resistance 3 Ω, inductive reactance 33 Ω and capacitive reactance 20 Ω. Find impedance magnitude in Ω. Round to two decimal places.",
+    "options": [
+      "16.01",
+      "13.34",
+      "17.34",
+      "10.67"
+    ],
+    "answer": 1,
+    "explanation": "Take the magnitude of the complex sum R + j(XL − XC). Result: 13.34.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0048": {
+    "id": "IMD-EC-0048",
+    "topic": "Resonance",
+    "q": "A tuned circuit has resonance at 300 kHz and bandwidth 33 kHz. Find its quality factor. Round to two decimal places.",
+    "options": [
+      "9.09",
+      "6.36",
+      "11.82",
+      "10"
+    ],
+    "answer": 0,
+    "explanation": "Q is the resonant frequency divided by the half-power bandwidth. Result: 9.09.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0049": {
+    "id": "IMD-EC-0049",
+    "topic": "Three phase",
+    "q": "In a balanced star connection each phase has 30 V RMS. Find line voltage in V. Round to two decimal places.",
+    "options": [
+      "67.55",
+      "41.57",
+      "51.96",
+      "62.35"
+    ],
+    "answer": 2,
+    "explanation": "The line voltage is the magnitude of a difference of two phase voltages separated by 120°. Multiply by √3. Result: 51.96.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0050": {
+    "id": "IMD-EC-0050",
+    "topic": "Digital conversion",
+    "q": "An ideal 7-bit unipolar ADC spans 0 to 3 V with uniform bins. Find the bin width in mV. Round to two decimal places.",
+    "options": [
+      "18.75",
+      "28.13",
+      "21.1",
+      "23.44"
+    ],
+    "answer": 3,
+    "explanation": "Divide the full span in millivolts by the number of codes. Result: 23.44.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0051": {
+    "id": "IMD-EC-0051",
+    "topic": "Counters",
+    "q": "A binary ripple counter has 8 toggle stages and an input clock of 768 kHz. Find last-stage frequency in kHz.",
+    "options": [
+      "6",
+      "1",
+      "3",
+      "5"
+    ],
+    "answer": 2,
+    "explanation": "Each toggle stage divides frequency by two. Result: 3.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0052": {
+    "id": "IMD-EC-0052",
+    "topic": "Amplitude modulation",
+    "q": "An AM carrier has power 60 W and single-tone modulation depth 66%. Find total sideband power in watts. Round to two decimal places.",
+    "options": [
+      "13.07",
+      "9.15",
+      "10.46",
+      "16.99"
+    ],
+    "answer": 0,
+    "explanation": "Both sidebands together carry carrier power times half the squared modulation index. Result: 13.07.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0053": {
+    "id": "IMD-EC-0053",
+    "topic": "Frequency modulation",
+    "q": "An FM signal has peak deviation 3 kHz and highest modulating frequency 33 kHz. Estimate bandwidth in kHz by Carson’s rule.",
+    "options": [
+      "54",
+      "72",
+      "84",
+      "78"
+    ],
+    "answer": 1,
+    "explanation": "Double the sum of peak deviation and highest modulating frequency. Result: 72.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0054": {
+    "id": "IMD-EC-0054",
+    "topic": "Sampling",
+    "q": "A real baseband signal extends to 3 kHz. At 33% above the Nyquist rate and 7 bits per sample, find the bit rate in kbit/s.",
+    "options": [
+      "44.69",
+      "55.86",
+      "67.03",
+      "61.45"
+    ],
+    "answer": 1,
+    "explanation": "Double the band edge, apply oversampling, then multiply by bits per sample. Result: 55.86.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0055": {
+    "id": "IMD-EC-0055",
+    "topic": "Antennas",
+    "q": "Ignoring end effects, find the length in metres of a half-wave dipole at 30 MHz. Assume speed 3 × 10⁸ m/s.",
+    "options": [
+      "2",
+      "7",
+      "3",
+      "5"
+    ],
+    "answer": 3,
+    "explanation": "Length equals half the wavelength. Divide propagation speed by twice the frequency in Hz. Result: 5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0056": {
+    "id": "IMD-EC-0056",
+    "topic": "Transmission lines",
+    "q": "A lossless line of characteristic impedance 15 Ω terminates in a pure resistance of 165 Ω. Find the magnitude of the voltage reflection coefficient. Round to two decimal places.",
+    "options": [
+      "0.63",
+      "1.03",
+      "0.83",
+      "0.53"
+    ],
+    "answer": 2,
+    "explanation": "For positive real resistances take the absolute difference divided by the sum. Result: 0.83.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0057": {
+    "id": "IMD-EC-0057",
+    "topic": "RC transients",
+    "q": "A 3 kΩ resistor charges a 33 µF capacitor. Find the time in ms for 8 time constants.",
+    "options": [
+      "934",
+      "650",
+      "863",
+      "792"
+    ],
+    "answer": 3,
+    "explanation": "One time constant is RC. Kilohms times microfarads gives milliseconds. Result: 792.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0058": {
+    "id": "IMD-EC-0058",
+    "topic": "PCM",
+    "q": "A time-division system carries 3 channels at 7 ksample/s with 8 bits per sample and one framing bit per frame. Find total kbit/s.",
+    "options": [
+      "160",
+      "175",
+      "145",
+      "220"
+    ],
+    "answer": 1,
+    "explanation": "One frame carries a sample from every channel plus one framing bit. Multiply by the frame rate. Result: 175.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0059": {
+    "id": "IMD-EC-0059",
+    "topic": "Inductors",
+    "q": "A current through a 3 mH inductor increases linearly by 33 A over 7 ms. Find the induced voltage magnitude in volts. Round to two decimal places.",
+    "options": [
+      "12.73",
+      "14.14",
+      "9.9",
+      "11.31"
+    ],
+    "answer": 1,
+    "explanation": "Use L times the rate of current change. The milli prefixes cancel. Result: 14.14.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0060": {
+    "id": "IMD-EC-0060",
+    "topic": "Logic circuits",
+    "q": "A 7-input binary circuit has a high output exactly when 2 inputs are high. How many high-output truth table rows are there?",
+    "options": [
+      "21",
+      "23",
+      "24",
+      "18"
+    ],
+    "answer": 0,
+    "explanation": "Choose the positions of the high inputs using a binomial coefficient. Result: 21.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0061": {
+    "id": "IMD-EC-0061",
+    "topic": "Resistor networks",
+    "q": "Two parallel resistors of 5 Ω and 13 Ω are in series with 25 Ω. Find input resistance in Ω. Round to two decimal places.",
+    "options": [
+      "34.33",
+      "28.61",
+      "31.47",
+      "37.19"
+    ],
+    "answer": 1,
+    "explanation": "Add the series term to the product-over-sum parallel equivalent. Result: 28.61.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0062": {
+    "id": "IMD-EC-0062",
+    "topic": "Thevenin equivalent",
+    "q": "An open-circuit voltage of 5 V and a short-circuit current of 1.3 A describe a linear resistive source. Find the matched load in Ω for maximum power. Round to two decimal places.",
+    "options": [
+      "3.08",
+      "3.46",
+      "5",
+      "3.85"
+    ],
+    "answer": 3,
+    "explanation": "A matched resistive load equals the Thevenin resistance, found from open voltage over short current. Result: 3.85.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0063": {
+    "id": "IMD-EC-0063",
+    "topic": "Diodes",
+    "q": "A forward diode with a constant drop of 0.7 V is in series with 13 kΩ across 5 V. What current in mA flows? Round to two decimal places.",
+    "options": [
+      "0.23",
+      "0.13",
+      "0.33",
+      "0.03"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the forward drop and divide the remaining volts by kilohms. Result: 0.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0064": {
+    "id": "IMD-EC-0064",
+    "topic": "Zener regulation",
+    "q": "A 10 V ideal Zener is fed from 15 V through 7 kΩ. Load draws 0.357 mA. Find Zener current in mA. Round to two decimal places.",
+    "options": [
+      "0.36",
+      "0.16",
+      "0.06",
+      "0.46"
+    ],
+    "answer": 0,
+    "explanation": "Subtract the load current from the current through the series resistor. Result: 0.36.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0065": {
+    "id": "IMD-EC-0065",
+    "topic": "BJT",
+    "q": "In forward active operation a BJT has β = 25 and base current 13 µA. Find emitter current in µA.",
+    "options": [
+      "308",
+      "428",
+      "248",
+      "338"
+    ],
+    "answer": 3,
+    "explanation": "Emitter current is collector current plus base current, giving (β + 1) times base current. Result: 338.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0066": {
+    "id": "IMD-EC-0066",
+    "topic": "Amplifiers",
+    "q": "A negative-feedback amplifier has open-loop gain 50 and feedback fraction 0.07. Find closed-loop voltage gain. Round to two decimal places.",
+    "options": [
+      "11.11",
+      "7.78",
+      "10",
+      "8.89"
+    ],
+    "answer": 0,
+    "explanation": "Divide open-loop gain A by 1 + Aβ. Result: 11.11.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0067": {
+    "id": "IMD-EC-0067",
+    "topic": "AC circuits",
+    "q": "A series AC circuit has resistance 5 Ω, inductive reactance 13 Ω and capacitive reactance 25 Ω. Find impedance magnitude in Ω.",
+    "options": [
+      "11",
+      "13",
+      "14",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "Take the magnitude of the complex sum R + j(XL − XC). Result: 13.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0068": {
+    "id": "IMD-EC-0068",
+    "topic": "Resonance",
+    "q": "A tuned circuit has resonance at 500 kHz and bandwidth 13 kHz. Find its quality factor. Round to two decimal places.",
+    "options": [
+      "38.46",
+      "26.92",
+      "50",
+      "46.15"
+    ],
+    "answer": 0,
+    "explanation": "Q is the resonant frequency divided by the half-power bandwidth. Result: 38.46.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0069": {
+    "id": "IMD-EC-0069",
+    "topic": "Three phase",
+    "q": "In a balanced star connection each phase has 50 V RMS. Find line voltage in V. Round to two decimal places.",
+    "options": [
+      "95.26",
+      "86.6",
+      "103.92",
+      "60.62"
+    ],
+    "answer": 1,
+    "explanation": "The line voltage is the magnitude of a difference of two phase voltages separated by 120°. Multiply by √3. Result: 86.6.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0070": {
+    "id": "IMD-EC-0070",
+    "topic": "Digital conversion",
+    "q": "An ideal 10-bit unipolar ADC spans 0 to 5 V with uniform bins. Find the bin width in mV. Round to two decimal places.",
+    "options": [
+      "5.86",
+      "5.37",
+      "6.34",
+      "4.88"
+    ],
+    "answer": 3,
+    "explanation": "Divide the full span in millivolts by the number of codes. Result: 4.88.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0071": {
+    "id": "IMD-EC-0071",
+    "topic": "Counters",
+    "q": "A binary ripple counter has 7 toggle stages and an input clock of 1280 kHz. Find last-stage frequency in kHz.",
+    "options": [
+      "10",
+      "12",
+      "9",
+      "13"
+    ],
+    "answer": 0,
+    "explanation": "Each toggle stage divides frequency by two. Result: 10.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0072": {
+    "id": "IMD-EC-0072",
+    "topic": "Amplitude modulation",
+    "q": "An AM carrier has power 100 W and single-tone modulation depth 26%. Find total sideband power in watts. Round to two decimal places.",
+    "options": [
+      "4.06",
+      "3.04",
+      "2.37",
+      "3.38"
+    ],
+    "answer": 3,
+    "explanation": "Both sidebands together carry carrier power times half the squared modulation index. Result: 3.38.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0073": {
+    "id": "IMD-EC-0073",
+    "topic": "Frequency modulation",
+    "q": "An FM signal has peak deviation 5 kHz and highest modulating frequency 13 kHz. Estimate bandwidth in kHz by Carson’s rule.",
+    "options": [
+      "30",
+      "33",
+      "45",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "Double the sum of peak deviation and highest modulating frequency. Result: 36.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0074": {
+    "id": "IMD-EC-0074",
+    "topic": "Sampling",
+    "q": "A real baseband signal extends to 5 kHz. At 13% above the Nyquist rate and 10 bits per sample, find the bit rate in kbit/s.",
+    "options": [
+      "123",
+      "83",
+      "113",
+      "133"
+    ],
+    "answer": 2,
+    "explanation": "Double the band edge, apply oversampling, then multiply by bits per sample. Result: 113.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0075": {
+    "id": "IMD-EC-0075",
+    "topic": "Antennas",
+    "q": "Ignoring end effects, find the length in metres of a half-wave dipole at 50 MHz. Assume speed 3 × 10⁸ m/s.",
+    "options": [
+      "1",
+      "3",
+      "0",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "Length equals half the wavelength. Divide propagation speed by twice the frequency in Hz. Result: 3.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0076": {
+    "id": "IMD-EC-0076",
+    "topic": "Transmission lines",
+    "q": "A lossless line of characteristic impedance 25 Ω terminates in a pure resistance of 65 Ω. Find the magnitude of the voltage reflection coefficient. Round to two decimal places.",
+    "options": [
+      "0.34",
+      "0.24",
+      "0.44",
+      "0.14"
+    ],
+    "answer": 2,
+    "explanation": "For positive real resistances take the absolute difference divided by the sum. Result: 0.44.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0077": {
+    "id": "IMD-EC-0077",
+    "topic": "RC transients",
+    "q": "A 5 kΩ resistor charges a 13 µF capacitor. Find the time in ms for 7 time constants.",
+    "options": [
+      "455",
+      "495",
+      "415",
+      "575"
+    ],
+    "answer": 0,
+    "explanation": "One time constant is RC. Kilohms times microfarads gives milliseconds. Result: 455.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0078": {
+    "id": "IMD-EC-0078",
+    "topic": "PCM",
+    "q": "A time-division system carries 5 channels at 10 ksample/s with 7 bits per sample and one framing bit per frame. Find total kbit/s.",
+    "options": [
+      "360",
+      "424",
+      "328",
+      "264"
+    ],
+    "answer": 0,
+    "explanation": "One frame carries a sample from every channel plus one framing bit. Multiply by the frame rate. Result: 360.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0079": {
+    "id": "IMD-EC-0079",
+    "topic": "Inductors",
+    "q": "A current through a 5 mH inductor increases linearly by 13 A over 10 ms. Find the induced voltage magnitude in volts.",
+    "options": [
+      "5.85",
+      "5.2",
+      "6.5",
+      "8.45"
+    ],
+    "answer": 2,
+    "explanation": "Use L times the rate of current change. The milli prefixes cancel. Result: 6.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0080": {
+    "id": "IMD-EC-0080",
+    "topic": "Logic circuits",
+    "q": "A 10-input binary circuit has a high output exactly when 8 inputs are high. How many high-output truth table rows are there?",
+    "options": [
+      "37",
+      "45",
+      "57",
+      "49"
+    ],
+    "answer": 1,
+    "explanation": "Choose the positions of the high inputs using a binomial coefficient. Result: 45.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0081": {
+    "id": "IMD-EC-0081",
+    "topic": "Resistor networks",
+    "q": "Two parallel resistors of 8 Ω and 9 Ω are in series with 21 Ω. Find input resistance in Ω. Round to two decimal places.",
+    "options": [
+      "32.81",
+      "17.67",
+      "27.76",
+      "25.24"
+    ],
+    "answer": 3,
+    "explanation": "Add the series term to the product-over-sum parallel equivalent. Result: 25.24.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0082": {
+    "id": "IMD-EC-0082",
+    "topic": "Thevenin equivalent",
+    "q": "An open-circuit voltage of 8 V and a short-circuit current of 0.9 A describe a linear resistive source. Find the matched load in Ω for maximum power. Round to two decimal places.",
+    "options": [
+      "7.11",
+      "10.67",
+      "9.78",
+      "8.89"
+    ],
+    "answer": 3,
+    "explanation": "A matched resistive load equals the Thevenin resistance, found from open voltage over short current. Result: 8.89.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0083": {
+    "id": "IMD-EC-0083",
+    "topic": "Diodes",
+    "q": "A forward diode with a constant drop of 0.7 V is in series with 9 kΩ across 8 V. What current in mA flows? Round to two decimal places.",
+    "options": [
+      "0.71",
+      "0.51",
+      "1.11",
+      "0.81"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the forward drop and divide the remaining volts by kilohms. Result: 0.81.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0084": {
+    "id": "IMD-EC-0084",
+    "topic": "Zener regulation",
+    "q": "A 7 V ideal Zener is fed from 15 V through 8 kΩ. Load draws 0.500 mA. Find Zener current in mA.",
+    "options": [
+      "0.4",
+      "0.8",
+      "0.5",
+      "0.3"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the load current from the current through the series resistor. Result: 0.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0085": {
+    "id": "IMD-EC-0085",
+    "topic": "BJT",
+    "q": "In forward active operation a BJT has β = 40 and base current 9 µA. Find emitter current in µA.",
+    "options": [
+      "369",
+      "270",
+      "468",
+      "336"
+    ],
+    "answer": 0,
+    "explanation": "Emitter current is collector current plus base current, giving (β + 1) times base current. Result: 369.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0086": {
+    "id": "IMD-EC-0086",
+    "topic": "Amplifiers",
+    "q": "A negative-feedback amplifier has open-loop gain 80 and feedback fraction 0.08. Find closed-loop voltage gain. Round to two decimal places.",
+    "options": [
+      "7.57",
+      "8.65",
+      "11.89",
+      "10.81"
+    ],
+    "answer": 3,
+    "explanation": "Divide open-loop gain A by 1 + Aβ. Result: 10.81.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0087": {
+    "id": "IMD-EC-0087",
+    "topic": "AC circuits",
+    "q": "A series AC circuit has resistance 8 Ω, inductive reactance 9 Ω and capacitive reactance 21 Ω. Find impedance magnitude in Ω. Round to two decimal places.",
+    "options": [
+      "10.09",
+      "14.42",
+      "11.54",
+      "18.75"
+    ],
+    "answer": 1,
+    "explanation": "Take the magnitude of the complex sum R + j(XL − XC). Result: 14.42.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0088": {
+    "id": "IMD-EC-0088",
+    "topic": "Resonance",
+    "q": "A tuned circuit has resonance at 800 kHz and bandwidth 9 kHz. Find its quality factor. Round to two decimal places.",
+    "options": [
+      "62.22",
+      "115.56",
+      "80",
+      "88.89"
+    ],
+    "answer": 3,
+    "explanation": "Q is the resonant frequency divided by the half-power bandwidth. Result: 88.89.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0089": {
+    "id": "IMD-EC-0089",
+    "topic": "Three phase",
+    "q": "In a balanced star connection each phase has 80 V RMS. Find line voltage in V. Round to two decimal places.",
+    "options": [
+      "138.56",
+      "152.42",
+      "96.99",
+      "180.13"
+    ],
+    "answer": 0,
+    "explanation": "The line voltage is the magnitude of a difference of two phase voltages separated by 120°. Multiply by √3. Result: 138.56.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0090": {
+    "id": "IMD-EC-0090",
+    "topic": "Digital conversion",
+    "q": "An ideal 7-bit unipolar ADC spans 0 to 8 V with uniform bins. Find the bin width in mV.",
+    "options": [
+      "62.5",
+      "68.75",
+      "43.75",
+      "81.25"
+    ],
+    "answer": 0,
+    "explanation": "Divide the full span in millivolts by the number of codes. Result: 62.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0091": {
+    "id": "IMD-EC-0091",
+    "topic": "Counters",
+    "q": "A binary ripple counter has 8 toggle stages and an input clock of 2048 kHz. Find last-stage frequency in kHz.",
+    "options": [
+      "9",
+      "10",
+      "8",
+      "6"
+    ],
+    "answer": 2,
+    "explanation": "Each toggle stage divides frequency by two. Result: 8.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0092": {
+    "id": "IMD-EC-0092",
+    "topic": "Amplitude modulation",
+    "q": "An AM carrier has power 160 W and single-tone modulation depth 18%. Find total sideband power in watts. Round to two decimal places.",
+    "options": [
+      "2.59",
+      "2.85",
+      "2.33",
+      "1.81"
+    ],
+    "answer": 0,
+    "explanation": "Both sidebands together carry carrier power times half the squared modulation index. Result: 2.59.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0093": {
+    "id": "IMD-EC-0093",
+    "topic": "Frequency modulation",
+    "q": "An FM signal has peak deviation 8 kHz and highest modulating frequency 9 kHz. Estimate bandwidth in kHz by Carson’s rule.",
+    "options": [
+      "43",
+      "34",
+      "28",
+      "25"
+    ],
+    "answer": 1,
+    "explanation": "Double the sum of peak deviation and highest modulating frequency. Result: 34.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0094": {
+    "id": "IMD-EC-0094",
+    "topic": "Sampling",
+    "q": "A real baseband signal extends to 8 kHz. At 9% above the Nyquist rate and 7 bits per sample, find the bit rate in kbit/s.",
+    "options": [
+      "109.87",
+      "158.7",
+      "122.08",
+      "146.5"
+    ],
+    "answer": 2,
+    "explanation": "Double the band edge, apply oversampling, then multiply by bits per sample. Result: 122.08.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0095": {
+    "id": "IMD-EC-0095",
+    "topic": "Antennas",
+    "q": "Ignoring end effects, find the length in metres of a half-wave dipole at 80 MHz. Assume speed 3 × 10⁸ m/s. Round to two decimal places.",
+    "options": [
+      "1.88",
+      "2.26",
+      "1.32",
+      "2.44"
+    ],
+    "answer": 0,
+    "explanation": "Length equals half the wavelength. Divide propagation speed by twice the frequency in Hz. Result: 1.88.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0096": {
+    "id": "IMD-EC-0096",
+    "topic": "Transmission lines",
+    "q": "A lossless line of characteristic impedance 40 Ω terminates in a pure resistance of 45 Ω. Find the magnitude of the voltage reflection coefficient. Round to two decimal places.",
+    "options": [
+      "0.36",
+      "0.16",
+      "0.26",
+      "0.06"
+    ],
+    "answer": 3,
+    "explanation": "For positive real resistances take the absolute difference divided by the sum. Result: 0.06.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0097": {
+    "id": "IMD-EC-0097",
+    "topic": "RC transients",
+    "q": "A 8 kΩ resistor charges a 9 µF capacitor. Find the time in ms for 8 time constants.",
+    "options": [
+      "576",
+      "678",
+      "729",
+      "423"
+    ],
+    "answer": 0,
+    "explanation": "One time constant is RC. Kilohms times microfarads gives milliseconds. Result: 576.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0098": {
+    "id": "IMD-EC-0098",
+    "topic": "PCM",
+    "q": "A time-division system carries 8 channels at 7 ksample/s with 8 bits per sample and one framing bit per frame. Find total kbit/s.",
+    "options": [
+      "455",
+      "335",
+      "375",
+      "575"
+    ],
+    "answer": 0,
+    "explanation": "One frame carries a sample from every channel plus one framing bit. Multiply by the frame rate. Result: 455.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0099": {
+    "id": "IMD-EC-0099",
+    "topic": "Inductors",
+    "q": "A current through a 8 mH inductor increases linearly by 9 A over 7 ms. Find the induced voltage magnitude in volts. Round to two decimal places.",
+    "options": [
+      "13.38",
+      "9.26",
+      "12.35",
+      "10.29"
+    ],
+    "answer": 3,
+    "explanation": "Use L times the rate of current change. The milli prefixes cancel. Result: 10.29.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0100": {
+    "id": "IMD-EC-0100",
+    "topic": "Resistor networks",
+    "q": "Two parallel resistors of 44 Ω and 37 Ω are in series with 13 Ω. Find input resistance in Ω. Round to two decimal places.",
+    "options": [
+      "29.79",
+      "23.17",
+      "33.1",
+      "36.41"
+    ],
+    "answer": 2,
+    "explanation": "Add the series term to the product-over-sum parallel equivalent. Result: 33.1.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0101": {
+    "id": "IMD-EC-0101",
+    "topic": "Thevenin equivalent",
+    "q": "An open-circuit voltage of 44 V and a short-circuit current of 3.7 A describe a linear resistive source. Find the matched load in Ω for maximum power. Round to two decimal places.",
+    "options": [
+      "14.27",
+      "8.32",
+      "11.89",
+      "13.08"
+    ],
+    "answer": 2,
+    "explanation": "A matched resistive load equals the Thevenin resistance, found from open voltage over short current. Result: 11.89.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0102": {
+    "id": "IMD-EC-0102",
+    "topic": "Diodes",
+    "q": "A forward diode with a constant drop of 0.7 V is in series with 37 kΩ across 44 V. What current in mA flows? Round to two decimal places.",
+    "options": [
+      "0.94",
+      "1.4",
+      "1.17",
+      "1.29"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the forward drop and divide the remaining volts by kilohms. Result: 1.17.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0103": {
+    "id": "IMD-EC-0103",
+    "topic": "Zener regulation",
+    "q": "A 5 V ideal Zener is fed from 49 V through 6 kΩ. Load draws 3.667 mA. Find Zener current in mA. Round to two decimal places.",
+    "options": [
+      "2.57",
+      "4.4",
+      "3.67",
+      "3.3"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the load current from the current through the series resistor. Result: 3.67.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0104": {
+    "id": "IMD-EC-0104",
+    "topic": "BJT",
+    "q": "In forward active operation a BJT has β = 220 and base current 37 µA. Find emitter current in µA.",
+    "options": [
+      "8177",
+      "5972",
+      "9647",
+      "6707"
+    ],
+    "answer": 0,
+    "explanation": "Emitter current is collector current plus base current, giving (β + 1) times base current. Result: 8177.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0105": {
+    "id": "IMD-EC-0105",
+    "topic": "Amplifiers",
+    "q": "A negative-feedback amplifier has open-loop gain 440 and feedback fraction 0.06. Find closed-loop voltage gain. Round to two decimal places.",
+    "options": [
+      "11.24",
+      "16.06",
+      "17.67",
+      "14.45"
+    ],
+    "answer": 1,
+    "explanation": "Divide open-loop gain A by 1 + Aβ. Result: 16.06.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0106": {
+    "id": "IMD-EC-0106",
+    "topic": "AC circuits",
+    "q": "A series AC circuit has resistance 44 Ω, inductive reactance 37 Ω and capacitive reactance 13 Ω. Find impedance magnitude in Ω. Round to two decimal places.",
+    "options": [
+      "45.11",
+      "55.13",
+      "50.12",
+      "60.14"
+    ],
+    "answer": 2,
+    "explanation": "Take the magnitude of the complex sum R + j(XL − XC). Result: 50.12.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0107": {
+    "id": "IMD-EC-0107",
+    "topic": "Resonance",
+    "q": "A tuned circuit has resonance at 4400 kHz and bandwidth 37 kHz. Find its quality factor. Round to two decimal places.",
+    "options": [
+      "118.92",
+      "142.7",
+      "83.24",
+      "154.6"
+    ],
+    "answer": 0,
+    "explanation": "Q is the resonant frequency divided by the half-power bandwidth. Result: 118.92.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0108": {
+    "id": "IMD-EC-0108",
+    "topic": "Three phase",
+    "q": "In a balanced star connection each phase has 440 V RMS. Find line voltage in V. Round to two decimal places.",
+    "options": [
+      "609.68",
+      "685.89",
+      "762.1",
+      "990.73"
+    ],
+    "answer": 2,
+    "explanation": "The line voltage is the magnitude of a difference of two phase voltages separated by 120°. Multiply by √3. Result: 762.1.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0109": {
+    "id": "IMD-EC-0109",
+    "topic": "Digital conversion",
+    "q": "An ideal 5-bit unipolar ADC spans 0 to 44 V with uniform bins. Find the bin width in mV.",
+    "options": [
+      "1621",
+      "1744",
+      "1375",
+      "1252"
+    ],
+    "answer": 2,
+    "explanation": "Divide the full span in millivolts by the number of codes. Result: 1375.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0110": {
+    "id": "IMD-EC-0110",
+    "topic": "Counters",
+    "q": "A binary ripple counter has 6 toggle stages and an input clock of 11264 kHz. Find last-stage frequency in kHz.",
+    "options": [
+      "146",
+      "176",
+      "161",
+      "221"
+    ],
+    "answer": 1,
+    "explanation": "Each toggle stage divides frequency by two. Result: 176.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0111": {
+    "id": "IMD-EC-0111",
+    "topic": "Amplitude modulation",
+    "q": "An AM carrier has power 880 W and single-tone modulation depth 74%. Find total sideband power in watts. Round to two decimal places.",
+    "options": [
+      "192.75",
+      "289.13",
+      "216.85",
+      "240.94"
+    ],
+    "answer": 3,
+    "explanation": "Both sidebands together carry carrier power times half the squared modulation index. Result: 240.94.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0112": {
+    "id": "IMD-EC-0112",
+    "topic": "Frequency modulation",
+    "q": "An FM signal has peak deviation 44 kHz and highest modulating frequency 37 kHz. Estimate bandwidth in kHz by Carson’s rule.",
+    "options": [
+      "162",
+      "190",
+      "134",
+      "204"
+    ],
+    "answer": 0,
+    "explanation": "Double the sum of peak deviation and highest modulating frequency. Result: 162.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0113": {
+    "id": "IMD-EC-0113",
+    "topic": "Sampling",
+    "q": "A real baseband signal extends to 44 kHz. At 37% above the Nyquist rate and 5 bits per sample, find the bit rate in kbit/s.",
+    "options": [
+      "783.64",
+      "602.8",
+      "421.96",
+      "542.52"
+    ],
+    "answer": 1,
+    "explanation": "Double the band edge, apply oversampling, then multiply by bits per sample. Result: 602.8.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0114": {
+    "id": "IMD-EC-0114",
+    "topic": "Antennas",
+    "q": "Ignoring end effects, find the length in metres of a half-wave dipole at 440 MHz. Assume speed 3 × 10⁸ m/s. Round to two decimal places.",
+    "options": [
+      "0.14",
+      "0.44",
+      "0.34",
+      "0.04"
+    ],
+    "answer": 2,
+    "explanation": "Length equals half the wavelength. Divide propagation speed by twice the frequency in Hz. Result: 0.34.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0115": {
+    "id": "IMD-EC-0115",
+    "topic": "Transmission lines",
+    "q": "A lossless line of characteristic impedance 220 Ω terminates in a pure resistance of 185 Ω. Find the magnitude of the voltage reflection coefficient. Round to two decimal places.",
+    "options": [
+      "0.39",
+      "0.19",
+      "0.09",
+      "0.29"
+    ],
+    "answer": 2,
+    "explanation": "For positive real resistances take the absolute difference divided by the sum. Result: 0.09.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0116": {
+    "id": "IMD-EC-0116",
+    "topic": "RC transients",
+    "q": "A 44 kΩ resistor charges a 37 µF capacitor. Find the time in ms for 6 time constants.",
+    "options": [
+      "8010",
+      "12405",
+      "8889",
+      "9768"
+    ],
+    "answer": 3,
+    "explanation": "One time constant is RC. Kilohms times microfarads gives milliseconds. Result: 9768.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0117": {
+    "id": "IMD-EC-0117",
+    "topic": "PCM",
+    "q": "A time-division system carries 44 channels at 5 ksample/s with 6 bits per sample and one framing bit per frame. Find total kbit/s.",
+    "options": [
+      "1325",
+      "1682",
+      "1444",
+      "1206"
+    ],
+    "answer": 0,
+    "explanation": "One frame carries a sample from every channel plus one framing bit. Multiply by the frame rate. Result: 1325.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0118": {
+    "id": "IMD-EC-0118",
+    "topic": "Inductors",
+    "q": "A current through a 44 mH inductor increases linearly by 37 A over 5 ms. Find the induced voltage magnitude in volts.",
+    "options": [
+      "260.48",
+      "423.28",
+      "358.16",
+      "325.6"
+    ],
+    "answer": 3,
+    "explanation": "Use L times the rate of current change. The milli prefixes cancel. Result: 325.6.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0119": {
+    "id": "IMD-EC-0119",
+    "topic": "Logic circuits",
+    "q": "A 5-input binary circuit has a high output exactly when 2 inputs are high. How many high-output truth table rows are there?",
+    "options": [
+      "10",
+      "8",
+      "11",
+      "7"
+    ],
+    "answer": 0,
+    "explanation": "Choose the positions of the high inputs using a binomial coefficient. Result: 10.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0120": {
+    "id": "IMD-EC-0120",
+    "topic": "Resistor networks",
+    "q": "Two parallel resistors of 10 Ω and 4 Ω are in series with 14 Ω. Find input resistance in Ω. Round to two decimal places.",
+    "options": [
+      "16.86",
+      "13.49",
+      "15.17",
+      "18.55"
+    ],
+    "answer": 0,
+    "explanation": "Add the series term to the product-over-sum parallel equivalent. Result: 16.86.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0121": {
+    "id": "IMD-EC-0121",
+    "topic": "Thevenin equivalent",
+    "q": "An open-circuit voltage of 10 V and a short-circuit current of 0.4 A describe a linear resistive source. Find the matched load in Ω for maximum power.",
+    "options": [
+      "25",
+      "21",
+      "23",
+      "29"
+    ],
+    "answer": 0,
+    "explanation": "A matched resistive load equals the Thevenin resistance, found from open voltage over short current. Result: 25.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0122": {
+    "id": "IMD-EC-0122",
+    "topic": "Diodes",
+    "q": "A forward diode with a constant drop of 0.7 V is in series with 4 kΩ across 10 V. What current in mA flows? Round to two decimal places.",
+    "options": [
+      "2.1",
+      "2.33",
+      "2.56",
+      "1.86"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the forward drop and divide the remaining volts by kilohms. Result: 2.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0123": {
+    "id": "IMD-EC-0123",
+    "topic": "Zener regulation",
+    "q": "A 12 V ideal Zener is fed from 22 V through 5 kΩ. Load draws 1.000 mA. Find Zener current in mA.",
+    "options": [
+      "2",
+      "1",
+      "0",
+      "4"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the load current from the current through the series resistor. Result: 1.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0124": {
+    "id": "IMD-EC-0124",
+    "topic": "BJT",
+    "q": "In forward active operation a BJT has β = 50 and base current 4 µA. Find emitter current in µA.",
+    "options": [
+      "222",
+      "150",
+      "240",
+      "204"
+    ],
+    "answer": 3,
+    "explanation": "Emitter current is collector current plus base current, giving (β + 1) times base current. Result: 204.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0125": {
+    "id": "IMD-EC-0125",
+    "topic": "Amplifiers",
+    "q": "A negative-feedback amplifier has open-loop gain 100 and feedback fraction 0.05. Find closed-loop voltage gain. Round to two decimal places.",
+    "options": [
+      "13.34",
+      "16.67",
+      "15",
+      "21.67"
+    ],
+    "answer": 1,
+    "explanation": "Divide open-loop gain A by 1 + Aβ. Result: 16.67.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0126": {
+    "id": "IMD-EC-0126",
+    "topic": "AC circuits",
+    "q": "A series AC circuit has resistance 10 Ω, inductive reactance 4 Ω and capacitive reactance 14 Ω. Find impedance magnitude in Ω. Round to two decimal places.",
+    "options": [
+      "14.14",
+      "15.55",
+      "11.31",
+      "12.73"
+    ],
+    "answer": 0,
+    "explanation": "Take the magnitude of the complex sum R + j(XL − XC). Result: 14.14.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0127": {
+    "id": "IMD-EC-0127",
+    "topic": "Resonance",
+    "q": "A tuned circuit has resonance at 1000 kHz and bandwidth 4 kHz. Find its quality factor.",
+    "options": [
+      "250",
+      "206",
+      "184",
+      "294"
+    ],
+    "answer": 0,
+    "explanation": "Q is the resonant frequency divided by the half-power bandwidth. Result: 250.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0128": {
+    "id": "IMD-EC-0128",
+    "topic": "Three phase",
+    "q": "In a balanced star connection each phase has 100 V RMS. Find line voltage in V. Round to two decimal places.",
+    "options": [
+      "207.85",
+      "173.21",
+      "155.89",
+      "190.53"
+    ],
+    "answer": 1,
+    "explanation": "The line voltage is the magnitude of a difference of two phase voltages separated by 120°. Multiply by √3. Result: 173.21.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0129": {
+    "id": "IMD-EC-0129",
+    "topic": "Digital conversion",
+    "q": "An ideal 12-bit unipolar ADC spans 0 to 10 V with uniform bins. Find the bin width in mV. Round to two decimal places.",
+    "options": [
+      "2.44",
+      "1.95",
+      "2.2",
+      "2.68"
+    ],
+    "answer": 0,
+    "explanation": "Divide the full span in millivolts by the number of codes. Result: 2.44.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0130": {
+    "id": "IMD-EC-0130",
+    "topic": "Counters",
+    "q": "A binary ripple counter has 5 toggle stages and an input clock of 2560 kHz. Find last-stage frequency in kHz.",
+    "options": [
+      "80",
+      "87",
+      "94",
+      "101"
+    ],
+    "answer": 0,
+    "explanation": "Each toggle stage divides frequency by two. Result: 80.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0131": {
+    "id": "IMD-EC-0131",
+    "topic": "Amplitude modulation",
+    "q": "An AM carrier has power 200 W and single-tone modulation depth 8%. Find total sideband power in watts.",
+    "options": [
+      "0.34",
+      "0.74",
+      "0.84",
+      "0.64"
+    ],
+    "answer": 3,
+    "explanation": "Both sidebands together carry carrier power times half the squared modulation index. Result: 0.64.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0132": {
+    "id": "IMD-EC-0132",
+    "topic": "Frequency modulation",
+    "q": "An FM signal has peak deviation 10 kHz and highest modulating frequency 4 kHz. Estimate bandwidth in kHz by Carson’s rule.",
+    "options": [
+      "28",
+      "30",
+      "32",
+      "22"
+    ],
+    "answer": 0,
+    "explanation": "Double the sum of peak deviation and highest modulating frequency. Result: 28.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0133": {
+    "id": "IMD-EC-0133",
+    "topic": "Sampling",
+    "q": "A real baseband signal extends to 10 kHz. At 4% above the Nyquist rate and 12 bits per sample, find the bit rate in kbit/s.",
+    "options": [
+      "224.64",
+      "299.52",
+      "199.68",
+      "249.6"
+    ],
+    "answer": 3,
+    "explanation": "Double the band edge, apply oversampling, then multiply by bits per sample. Result: 249.6.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0134": {
+    "id": "IMD-EC-0134",
+    "topic": "Antennas",
+    "q": "Ignoring end effects, find the length in metres of a half-wave dipole at 100 MHz. Assume speed 3 × 10⁸ m/s.",
+    "options": [
+      "1.8",
+      "1.05",
+      "1.5",
+      "1.95"
+    ],
+    "answer": 2,
+    "explanation": "Length equals half the wavelength. Divide propagation speed by twice the frequency in Hz. Result: 1.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0135": {
+    "id": "IMD-EC-0135",
+    "topic": "Transmission lines",
+    "q": "A lossless line of characteristic impedance 50 Ω terminates in a pure resistance of 20 Ω. Find the magnitude of the voltage reflection coefficient. Round to two decimal places.",
+    "options": [
+      "0.43",
+      "0.33",
+      "0.23",
+      "0.53"
+    ],
+    "answer": 0,
+    "explanation": "For positive real resistances take the absolute difference divided by the sum. Result: 0.43.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0136": {
+    "id": "IMD-EC-0136",
+    "topic": "RC transients",
+    "q": "A 10 kΩ resistor charges a 4 µF capacitor. Find the time in ms for 5 time constants.",
+    "options": [
+      "200",
+      "146",
+      "164",
+      "254"
+    ],
+    "answer": 0,
+    "explanation": "One time constant is RC. Kilohms times microfarads gives milliseconds. Result: 200.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0137": {
+    "id": "IMD-EC-0137",
+    "topic": "PCM",
+    "q": "A time-division system carries 10 channels at 12 ksample/s with 5 bits per sample and one framing bit per frame. Find total kbit/s.",
+    "options": [
+      "612",
+      "777",
+      "447",
+      "502"
+    ],
+    "answer": 0,
+    "explanation": "One frame carries a sample from every channel plus one framing bit. Multiply by the frame rate. Result: 612.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0138": {
+    "id": "IMD-EC-0138",
+    "topic": "Inductors",
+    "q": "A current through a 10 mH inductor increases linearly by 4 A over 12 ms. Find the induced voltage magnitude in volts. Round to two decimal places.",
+    "options": [
+      "2.33",
+      "4",
+      "3.33",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "Use L times the rate of current change. The milli prefixes cancel. Result: 3.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0139": {
+    "id": "IMD-EC-0139",
+    "topic": "Logic circuits",
+    "q": "A 12-input binary circuit has a high output exactly when 6 inputs are high. How many high-output truth table rows are there?",
+    "options": [
+      "675",
+      "924",
+      "758",
+      "1090"
+    ],
+    "answer": 1,
+    "explanation": "Choose the positions of the high inputs using a binomial coefficient. Result: 924.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0140": {
+    "id": "IMD-EC-0140",
+    "topic": "Resistor networks",
+    "q": "Two parallel resistors of 43 Ω and 12 Ω are in series with 7 Ω. Find input resistance in Ω. Round to two decimal places.",
+    "options": [
+      "13.1",
+      "14.74",
+      "16.38",
+      "18.02"
+    ],
+    "answer": 2,
+    "explanation": "Add the series term to the product-over-sum parallel equivalent. Result: 16.38.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0141": {
+    "id": "IMD-EC-0141",
+    "topic": "Thevenin equivalent",
+    "q": "An open-circuit voltage of 43 V and a short-circuit current of 1.2 A describe a linear resistive source. Find the matched load in Ω for maximum power. Round to two decimal places.",
+    "options": [
+      "46.58",
+      "35.83",
+      "43",
+      "28.66"
+    ],
+    "answer": 1,
+    "explanation": "A matched resistive load equals the Thevenin resistance, found from open voltage over short current. Result: 35.83.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0142": {
+    "id": "IMD-EC-0142",
+    "topic": "Diodes",
+    "q": "A forward diode with a constant drop of 0.7 V is in series with 12 kΩ across 43 V. What current in mA flows? Round to two decimal places.",
+    "options": [
+      "4.22",
+      "4.58",
+      "3.52",
+      "2.46"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the forward drop and divide the remaining volts by kilohms. Result: 3.52.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0143": {
+    "id": "IMD-EC-0143",
+    "topic": "Zener regulation",
+    "q": "A 6 V ideal Zener is fed from 49 V through 2 kΩ. Load draws 10.750 mA. Find Zener current in mA.",
+    "options": [
+      "12.9",
+      "9.68",
+      "10.75",
+      "8.6"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the load current from the current through the series resistor. Result: 10.75.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0144": {
+    "id": "IMD-EC-0144",
+    "topic": "BJT",
+    "q": "In forward active operation a BJT has β = 215 and base current 12 µA. Find emitter current in µA.",
+    "options": [
+      "3291",
+      "2825",
+      "2592",
+      "2359"
+    ],
+    "answer": 2,
+    "explanation": "Emitter current is collector current plus base current, giving (β + 1) times base current. Result: 2592.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0145": {
+    "id": "IMD-EC-0145",
+    "topic": "Amplifiers",
+    "q": "A negative-feedback amplifier has open-loop gain 430 and feedback fraction 0.02. Find closed-loop voltage gain. Round to two decimal places.",
+    "options": [
+      "53.75",
+      "40.31",
+      "31.35",
+      "44.79"
+    ],
+    "answer": 3,
+    "explanation": "Divide open-loop gain A by 1 + Aβ. Result: 44.79.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0146": {
+    "id": "IMD-EC-0146",
+    "topic": "AC circuits",
+    "q": "A series AC circuit has resistance 43 Ω, inductive reactance 12 Ω and capacitive reactance 7 Ω. Find impedance magnitude in Ω. Round to two decimal places.",
+    "options": [
+      "30.3",
+      "51.95",
+      "38.96",
+      "43.29"
+    ],
+    "answer": 3,
+    "explanation": "Take the magnitude of the complex sum R + j(XL − XC). Result: 43.29.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0147": {
+    "id": "IMD-EC-0147",
+    "topic": "Resonance",
+    "q": "A tuned circuit has resonance at 4300 kHz and bandwidth 12 kHz. Find its quality factor. Round to two decimal places.",
+    "options": [
+      "394.16",
+      "250.83",
+      "286.66",
+      "358.33"
+    ],
+    "answer": 3,
+    "explanation": "Q is the resonant frequency divided by the half-power bandwidth. Result: 358.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0148": {
+    "id": "IMD-EC-0148",
+    "topic": "Three phase",
+    "q": "In a balanced star connection each phase has 430 V RMS. Find line voltage in V. Round to two decimal places.",
+    "options": [
+      "968.21",
+      "521.35",
+      "744.78",
+      "595.82"
+    ],
+    "answer": 2,
+    "explanation": "The line voltage is the magnitude of a difference of two phase voltages separated by 120°. Multiply by √3. Result: 744.78.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0149": {
+    "id": "IMD-EC-0149",
+    "topic": "Digital conversion",
+    "q": "An ideal 6-bit unipolar ADC spans 0 to 43 V with uniform bins. Find the bin width in mV. Round to two decimal places.",
+    "options": [
+      "671.88",
+      "739.07",
+      "470.32",
+      "873.44"
+    ],
+    "answer": 0,
+    "explanation": "Divide the full span in millivolts by the number of codes. Result: 671.88.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0150": {
+    "id": "IMD-EC-0150",
+    "topic": "Counters",
+    "q": "A binary ripple counter has 2 toggle stages and an input clock of 11008 kHz. Find last-stage frequency in kHz.",
+    "options": [
+      "2258",
+      "2011",
+      "2752",
+      "3246"
+    ],
+    "answer": 2,
+    "explanation": "Each toggle stage divides frequency by two. Result: 2752.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0151": {
+    "id": "IMD-EC-0151",
+    "topic": "Amplitude modulation",
+    "q": "An AM carrier has power 860 W and single-tone modulation depth 24%. Find total sideband power in watts. Round to two decimal places.",
+    "options": [
+      "17.34",
+      "29.72",
+      "32.2",
+      "24.77"
+    ],
+    "answer": 3,
+    "explanation": "Both sidebands together carry carrier power times half the squared modulation index. Result: 24.77.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0152": {
+    "id": "IMD-EC-0152",
+    "topic": "Frequency modulation",
+    "q": "An FM signal has peak deviation 43 kHz and highest modulating frequency 12 kHz. Estimate bandwidth in kHz by Carson’s rule.",
+    "options": [
+      "119",
+      "83",
+      "110",
+      "101"
+    ],
+    "answer": 2,
+    "explanation": "Double the sum of peak deviation and highest modulating frequency. Result: 110.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0153": {
+    "id": "IMD-EC-0153",
+    "topic": "Sampling",
+    "q": "A real baseband signal extends to 43 kHz. At 12% above the Nyquist rate and 6 bits per sample, find the bit rate in kbit/s.",
+    "options": [
+      "577.92",
+      "635.71",
+      "404.54",
+      "751.3"
+    ],
+    "answer": 0,
+    "explanation": "Double the band edge, apply oversampling, then multiply by bits per sample. Result: 577.92.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0154": {
+    "id": "IMD-EC-0154",
+    "topic": "Antennas",
+    "q": "Ignoring end effects, find the length in metres of a half-wave dipole at 430 MHz. Assume speed 3 × 10⁸ m/s. Round to two decimal places.",
+    "options": [
+      "0.45",
+      "0.55",
+      "0.35",
+      "0.05"
+    ],
+    "answer": 2,
+    "explanation": "Length equals half the wavelength. Divide propagation speed by twice the frequency in Hz. Result: 0.35.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0155": {
+    "id": "IMD-EC-0155",
+    "topic": "Transmission lines",
+    "q": "A lossless line of characteristic impedance 215 Ω terminates in a pure resistance of 60 Ω. Find the magnitude of the voltage reflection coefficient. Round to two decimal places.",
+    "options": [
+      "0.26",
+      "0.86",
+      "0.66",
+      "0.56"
+    ],
+    "answer": 3,
+    "explanation": "For positive real resistances take the absolute difference divided by the sum. Result: 0.56.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0156": {
+    "id": "IMD-EC-0156",
+    "topic": "RC transients",
+    "q": "A 43 kΩ resistor charges a 12 µF capacitor. Find the time in ms for 2 time constants.",
+    "options": [
+      "848",
+      "1032",
+      "1124",
+      "756"
+    ],
+    "answer": 1,
+    "explanation": "One time constant is RC. Kilohms times microfarads gives milliseconds. Result: 1032.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0157": {
+    "id": "IMD-EC-0157",
+    "topic": "PCM",
+    "q": "A time-division system carries 43 channels at 6 ksample/s with 2 bits per sample and one framing bit per frame. Find total kbit/s.",
+    "options": [
+      "568",
+      "614",
+      "660",
+      "522"
+    ],
+    "answer": 3,
+    "explanation": "One frame carries a sample from every channel plus one framing bit. Multiply by the frame rate. Result: 522.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0158": {
+    "id": "IMD-EC-0158",
+    "topic": "Inductors",
+    "q": "A current through a 43 mH inductor increases linearly by 12 A over 6 ms. Find the induced voltage magnitude in volts.",
+    "options": [
+      "107",
+      "79",
+      "86",
+      "100"
+    ],
+    "answer": 2,
+    "explanation": "Use L times the rate of current change. The milli prefixes cancel. Result: 86.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0159": {
+    "id": "IMD-EC-0159",
+    "topic": "Logic circuits",
+    "q": "A 6-input binary circuit has a high output exactly when 3 inputs are high. How many high-output truth table rows are there?",
+    "options": [
+      "20",
+      "22",
+      "18",
+      "23"
+    ],
+    "answer": 0,
+    "explanation": "Choose the positions of the high inputs using a binomial coefficient. Result: 20.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0160": {
+    "id": "IMD-EC-0160",
+    "topic": "Resistor networks",
+    "q": "Two parallel resistors of 3 Ω and 41 Ω are in series with 34 Ω. Find input resistance in Ω. Round to two decimal places.",
+    "options": [
+      "36.8",
+      "44.16",
+      "29.44",
+      "25.76"
+    ],
+    "answer": 0,
+    "explanation": "Add the series term to the product-over-sum parallel equivalent. Result: 36.8.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0161": {
+    "id": "IMD-EC-0161",
+    "topic": "Thevenin equivalent",
+    "q": "An open-circuit voltage of 3 V and a short-circuit current of 4.1 A describe a linear resistive source. Find the matched load in Ω for maximum power. Round to two decimal places.",
+    "options": [
+      "0.53",
+      "0.93",
+      "1.03",
+      "0.73"
+    ],
+    "answer": 3,
+    "explanation": "A matched resistive load equals the Thevenin resistance, found from open voltage over short current. Result: 0.73.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0162": {
+    "id": "IMD-EC-0162",
+    "topic": "Diodes",
+    "q": "A forward diode with a constant drop of 0.7 V is in series with 41 kΩ across 3 V. What current in mA flows? Round to two decimal places.",
+    "options": [
+      "0.06",
+      "0.26",
+      "0.16",
+      "0.36"
+    ],
+    "answer": 0,
+    "explanation": "Subtract the forward drop and divide the remaining volts by kilohms. Result: 0.06.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0163": {
+    "id": "IMD-EC-0163",
+    "topic": "Zener regulation",
+    "q": "A 5 V ideal Zener is fed from 8 V through 8 kΩ. Load draws 0.188 mA. Find Zener current in mA. Round to two decimal places.",
+    "options": [
+      "0.19",
+      "0.09",
+      "0.49",
+      "0.39"
+    ],
+    "answer": 0,
+    "explanation": "Subtract the load current from the current through the series resistor. Result: 0.19.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0164": {
+    "id": "IMD-EC-0164",
+    "topic": "BJT",
+    "q": "In forward active operation a BJT has β = 15 and base current 41 µA. Find emitter current in µA.",
+    "options": [
+      "597",
+      "774",
+      "656",
+      "833"
+    ],
+    "answer": 2,
+    "explanation": "Emitter current is collector current plus base current, giving (β + 1) times base current. Result: 656.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0165": {
+    "id": "IMD-EC-0165",
+    "topic": "AC circuits",
+    "q": "A series AC circuit has resistance 3 Ω, inductive reactance 41 Ω and capacitive reactance 34 Ω. Find impedance magnitude in Ω. Round to two decimal places.",
+    "options": [
+      "6.1",
+      "9.91",
+      "6.86",
+      "7.62"
+    ],
+    "answer": 3,
+    "explanation": "Take the magnitude of the complex sum R + j(XL − XC). Result: 7.62.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0166": {
+    "id": "IMD-EC-0166",
+    "topic": "Resonance",
+    "q": "A tuned circuit has resonance at 300 kHz and bandwidth 41 kHz. Find its quality factor. Round to two decimal places.",
+    "options": [
+      "9.52",
+      "7.32",
+      "6.59",
+      "8.78"
+    ],
+    "answer": 1,
+    "explanation": "Q is the resonant frequency divided by the half-power bandwidth. Result: 7.32.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0167": {
+    "id": "IMD-EC-0167",
+    "topic": "Digital conversion",
+    "q": "An ideal 5-bit unipolar ADC spans 0 to 3 V with uniform bins. Find the bin width in mV.",
+    "options": [
+      "112.5",
+      "93.75",
+      "75",
+      "103.12"
+    ],
+    "answer": 1,
+    "explanation": "Divide the full span in millivolts by the number of codes. Result: 93.75.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0168": {
+    "id": "IMD-EC-0168",
+    "topic": "Amplitude modulation",
+    "q": "An AM carrier has power 60 W and single-tone modulation depth 82%. Find total sideband power in watts. Round to two decimal places.",
+    "options": [
+      "14.12",
+      "18.15",
+      "24.2",
+      "20.17"
+    ],
+    "answer": 3,
+    "explanation": "Both sidebands together carry carrier power times half the squared modulation index. Result: 20.17.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0169": {
+    "id": "IMD-EC-0169",
+    "topic": "Frequency modulation",
+    "q": "An FM signal has peak deviation 3 kHz and highest modulating frequency 41 kHz. Estimate bandwidth in kHz by Carson’s rule.",
+    "options": [
+      "67",
+      "109",
+      "81",
+      "88"
+    ],
+    "answer": 3,
+    "explanation": "Double the sum of peak deviation and highest modulating frequency. Result: 88.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0170": {
+    "id": "IMD-EC-0170",
+    "topic": "Sampling",
+    "q": "A real baseband signal extends to 3 kHz. At 41% above the Nyquist rate and 5 bits per sample, find the bit rate in kbit/s.",
+    "options": [
+      "54.99",
+      "42.3",
+      "33.84",
+      "38.07"
+    ],
+    "answer": 1,
+    "explanation": "Double the band edge, apply oversampling, then multiply by bits per sample. Result: 42.3.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0171": {
+    "id": "IMD-EC-0171",
+    "topic": "Transmission lines",
+    "q": "A lossless line of characteristic impedance 15 Ω terminates in a pure resistance of 205 Ω. Find the magnitude of the voltage reflection coefficient. Round to two decimal places.",
+    "options": [
+      "0.86",
+      "0.56",
+      "0.96",
+      "1.06"
+    ],
+    "answer": 0,
+    "explanation": "For positive real resistances take the absolute difference divided by the sum. Result: 0.86.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0172": {
+    "id": "IMD-EC-0172",
+    "topic": "RC transients",
+    "q": "A 3 kΩ resistor charges a 41 µF capacitor. Find the time in ms for 8 time constants.",
+    "options": [
+      "984",
+      "1248",
+      "896",
+      "1160"
+    ],
+    "answer": 0,
+    "explanation": "One time constant is RC. Kilohms times microfarads gives milliseconds. Result: 984.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0173": {
+    "id": "IMD-EC-0173",
+    "topic": "PCM",
+    "q": "A time-division system carries 3 channels at 5 ksample/s with 8 bits per sample and one framing bit per frame. Find total kbit/s.",
+    "options": [
+      "147",
+      "125",
+      "136",
+      "103"
+    ],
+    "answer": 1,
+    "explanation": "One frame carries a sample from every channel plus one framing bit. Multiply by the frame rate. Result: 125.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0174": {
+    "id": "IMD-EC-0174",
+    "topic": "Inductors",
+    "q": "A current through a 3 mH inductor increases linearly by 41 A over 5 ms. Find the induced voltage magnitude in volts.",
+    "options": [
+      "19.68",
+      "24.6",
+      "22.14",
+      "27.06"
+    ],
+    "answer": 1,
+    "explanation": "Use L times the rate of current change. The milli prefixes cancel. Result: 24.6.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0175": {
+    "id": "IMD-EC-0175",
+    "topic": "Logic circuits",
+    "q": "A 5-input binary circuit has a high output exactly when 4 inputs are high. How many high-output truth table rows are there?",
+    "options": [
+      "4",
+      "7",
+      "5",
+      "3"
+    ],
+    "answer": 2,
+    "explanation": "Choose the positions of the high inputs using a binomial coefficient. Result: 5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0176": {
+    "id": "IMD-EC-0176",
+    "topic": "Resistor networks",
+    "q": "Two parallel resistors of 19 Ω and 22 Ω are in series with 11 Ω. Find input resistance in Ω. Round to two decimal places.",
+    "options": [
+      "25.44",
+      "21.2",
+      "23.32",
+      "16.96"
+    ],
+    "answer": 1,
+    "explanation": "Add the series term to the product-over-sum parallel equivalent. Result: 21.2.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0177": {
+    "id": "IMD-EC-0177",
+    "topic": "Thevenin equivalent",
+    "q": "An open-circuit voltage of 19 V and a short-circuit current of 2.2 A describe a linear resistive source. Find the matched load in Ω for maximum power. Round to two decimal places.",
+    "options": [
+      "6.91",
+      "6.05",
+      "9.5",
+      "8.64"
+    ],
+    "answer": 3,
+    "explanation": "A matched resistive load equals the Thevenin resistance, found from open voltage over short current. Result: 8.64.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0178": {
+    "id": "IMD-EC-0178",
+    "topic": "Diodes",
+    "q": "A forward diode with a constant drop of 0.7 V is in series with 22 kΩ across 19 V. What current in mA flows? Round to two decimal places.",
+    "options": [
+      "0.53",
+      "0.83",
+      "0.93",
+      "0.73"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the forward drop and divide the remaining volts by kilohms. Result: 0.83.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0179": {
+    "id": "IMD-EC-0179",
+    "topic": "Zener regulation",
+    "q": "A 9 V ideal Zener is fed from 28 V through 9 kΩ. Load draws 1.056 mA. Find Zener current in mA. Round to two decimal places.",
+    "options": [
+      "1.17",
+      "1.06",
+      "0.74",
+      "1.38"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the load current from the current through the series resistor. Result: 1.06.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0180": {
+    "id": "IMD-EC-0180",
+    "topic": "BJT",
+    "q": "In forward active operation a BJT has β = 95 and base current 22 µA. Find emitter current in µA.",
+    "options": [
+      "2112",
+      "2492",
+      "1542",
+      "1732"
+    ],
+    "answer": 0,
+    "explanation": "Emitter current is collector current plus base current, giving (β + 1) times base current. Result: 2112.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0181": {
+    "id": "IMD-EC-0181",
+    "topic": "Amplifiers",
+    "q": "A negative-feedback amplifier has open-loop gain 190 and feedback fraction 0.09. Find closed-loop voltage gain. Round to two decimal places.",
+    "options": [
+      "13.65",
+      "9.45",
+      "11.55",
+      "10.5"
+    ],
+    "answer": 3,
+    "explanation": "Divide open-loop gain A by 1 + Aβ. Result: 10.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0182": {
+    "id": "IMD-EC-0182",
+    "topic": "AC circuits",
+    "q": "A series AC circuit has resistance 19 Ω, inductive reactance 22 Ω and capacitive reactance 11 Ω. Find impedance magnitude in Ω. Round to two decimal places.",
+    "options": [
+      "21.95",
+      "28.53",
+      "17.56",
+      "24.14"
+    ],
+    "answer": 0,
+    "explanation": "Take the magnitude of the complex sum R + j(XL − XC). Result: 21.95.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0183": {
+    "id": "IMD-EC-0183",
+    "topic": "Resonance",
+    "q": "A tuned circuit has resonance at 1900 kHz and bandwidth 22 kHz. Find its quality factor. Round to two decimal places.",
+    "options": [
+      "86.36",
+      "112.27",
+      "103.63",
+      "77.72"
+    ],
+    "answer": 0,
+    "explanation": "Q is the resonant frequency divided by the half-power bandwidth. Result: 86.36.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0184": {
+    "id": "IMD-EC-0184",
+    "topic": "Three phase",
+    "q": "In a balanced star connection each phase has 190 V RMS. Find line voltage in V. Round to two decimal places.",
+    "options": [
+      "230.36",
+      "263.27",
+      "362",
+      "329.09"
+    ],
+    "answer": 3,
+    "explanation": "The line voltage is the magnitude of a difference of two phase voltages separated by 120°. Multiply by √3. Result: 329.09.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0185": {
+    "id": "IMD-EC-0185",
+    "topic": "Digital conversion",
+    "q": "An ideal 9-bit unipolar ADC spans 0 to 19 V with uniform bins. Find the bin width in mV. Round to two decimal places.",
+    "options": [
+      "40.82",
+      "44.53",
+      "33.4",
+      "37.11"
+    ],
+    "answer": 3,
+    "explanation": "Divide the full span in millivolts by the number of codes. Result: 37.11.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0186": {
+    "id": "IMD-EC-0186",
+    "topic": "Counters",
+    "q": "A binary ripple counter has 9 toggle stages and an input clock of 4864 kHz. Find last-stage frequency in kHz.",
+    "options": [
+      "6.65",
+      "10.45",
+      "9.5",
+      "11.4"
+    ],
+    "answer": 2,
+    "explanation": "Each toggle stage divides frequency by two. Result: 9.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0187": {
+    "id": "IMD-EC-0187",
+    "topic": "Amplitude modulation",
+    "q": "An AM carrier has power 380 W and single-tone modulation depth 44%. Find total sideband power in watts. Round to two decimal places.",
+    "options": [
+      "44.14",
+      "29.42",
+      "40.46",
+      "36.78"
+    ],
+    "answer": 3,
+    "explanation": "Both sidebands together carry carrier power times half the squared modulation index. Result: 36.78.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0188": {
+    "id": "IMD-EC-0188",
+    "topic": "Frequency modulation",
+    "q": "An FM signal has peak deviation 19 kHz and highest modulating frequency 22 kHz. Estimate bandwidth in kHz by Carson’s rule.",
+    "options": [
+      "82",
+      "75",
+      "96",
+      "103"
+    ],
+    "answer": 0,
+    "explanation": "Double the sum of peak deviation and highest modulating frequency. Result: 82.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0189": {
+    "id": "IMD-EC-0189",
+    "topic": "Sampling",
+    "q": "A real baseband signal extends to 19 kHz. At 22% above the Nyquist rate and 9 bits per sample, find the bit rate in kbit/s.",
+    "options": [
+      "292.07",
+      "375.52",
+      "417.24",
+      "458.96"
+    ],
+    "answer": 2,
+    "explanation": "Double the band edge, apply oversampling, then multiply by bits per sample. Result: 417.24.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0190": {
+    "id": "IMD-EC-0190",
+    "topic": "Antennas",
+    "q": "Ignoring end effects, find the length in metres of a half-wave dipole at 190 MHz. Assume speed 3 × 10⁸ m/s. Round to two decimal places.",
+    "options": [
+      "0.79",
+      "0.69",
+      "0.49",
+      "0.89"
+    ],
+    "answer": 0,
+    "explanation": "Length equals half the wavelength. Divide propagation speed by twice the frequency in Hz. Result: 0.79.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0191": {
+    "id": "IMD-EC-0191",
+    "topic": "Transmission lines",
+    "q": "A lossless line of characteristic impedance 95 Ω terminates in a pure resistance of 110 Ω. Find the magnitude of the voltage reflection coefficient. Round to two decimal places.",
+    "options": [
+      "0.07",
+      "0.17",
+      "0.37",
+      "0.27"
+    ],
+    "answer": 0,
+    "explanation": "For positive real resistances take the absolute difference divided by the sum. Result: 0.07.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0192": {
+    "id": "IMD-EC-0192",
+    "topic": "RC transients",
+    "q": "A 19 kΩ resistor charges a 22 µF capacitor. Find the time in ms for 9 time constants.",
+    "options": [
+      "4776",
+      "3762",
+      "3086",
+      "4100"
+    ],
+    "answer": 1,
+    "explanation": "One time constant is RC. Kilohms times microfarads gives milliseconds. Result: 3762.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0193": {
+    "id": "IMD-EC-0193",
+    "topic": "PCM",
+    "q": "A time-division system carries 19 channels at 9 ksample/s with 9 bits per sample and one framing bit per frame. Find total kbit/s.",
+    "options": [
+      "1270",
+      "1965",
+      "1409",
+      "1548"
+    ],
+    "answer": 3,
+    "explanation": "One frame carries a sample from every channel plus one framing bit. Multiply by the frame rate. Result: 1548.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0194": {
+    "id": "IMD-EC-0194",
+    "topic": "Inductors",
+    "q": "A current through a 19 mH inductor increases linearly by 22 A over 9 ms. Find the induced voltage magnitude in volts. Round to two decimal places.",
+    "options": [
+      "37.15",
+      "51.08",
+      "41.8",
+      "46.44"
+    ],
+    "answer": 3,
+    "explanation": "Use L times the rate of current change. The milli prefixes cancel. Result: 46.44.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0195": {
+    "id": "IMD-EC-0195",
+    "topic": "Logic circuits",
+    "q": "A 9-input binary circuit has a high output exactly when 1 inputs are high. How many high-output truth table rows are there?",
+    "options": [
+      "12",
+      "11",
+      "7",
+      "9"
+    ],
+    "answer": 3,
+    "explanation": "Choose the positions of the high inputs using a binomial coefficient. Result: 9.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0196": {
+    "id": "IMD-EC-0196",
+    "topic": "Resistor networks",
+    "q": "Two parallel resistors of 37 Ω and 35 Ω are in series with 23 Ω. Find input resistance in Ω. Round to two decimal places.",
+    "options": [
+      "40.99",
+      "53.29",
+      "49.19",
+      "32.79"
+    ],
+    "answer": 0,
+    "explanation": "Add the series term to the product-over-sum parallel equivalent. Result: 40.99.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0197": {
+    "id": "IMD-EC-0197",
+    "topic": "Thevenin equivalent",
+    "q": "An open-circuit voltage of 37 V and a short-circuit current of 3.5 A describe a linear resistive source. Find the matched load in Ω for maximum power. Round to two decimal places.",
+    "options": [
+      "8.46",
+      "11.63",
+      "13.74",
+      "10.57"
+    ],
+    "answer": 3,
+    "explanation": "A matched resistive load equals the Thevenin resistance, found from open voltage over short current. Result: 10.57.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0198": {
+    "id": "IMD-EC-0198",
+    "topic": "Diodes",
+    "q": "A forward diode with a constant drop of 0.7 V is in series with 35 kΩ across 37 V. What current in mA flows? Round to two decimal places.",
+    "options": [
+      "0.94",
+      "1.14",
+      "1.04",
+      "1.25"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the forward drop and divide the remaining volts by kilohms. Result: 1.04.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0199": {
+    "id": "IMD-EC-0199",
+    "topic": "Zener regulation",
+    "q": "A 3 V ideal Zener is fed from 40 V through 2 kΩ. Load draws 9.250 mA. Find Zener current in mA.",
+    "options": [
+      "11.1",
+      "9.25",
+      "7.4",
+      "8.32"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the load current from the current through the series resistor. Result: 9.25.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-EC-0200": {
+    "id": "IMD-EC-0200",
+    "topic": "BJT",
+    "q": "In forward active operation a BJT has β = 185 and base current 35 µA. Find emitter current in µA.",
+    "options": [
+      "6510",
+      "4755",
+      "5925",
+      "5340"
+    ],
+    "answer": 0,
+    "explanation": "Emitter current is collector current plus base current, giving (β + 1) times base current. Result: 6510.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  }
+}

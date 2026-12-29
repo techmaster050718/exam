@@ -1,0 +1,3002 @@
+{
+  "IMD-PH-0001": {
+    "id": "IMD-PH-0001",
+    "topic": "Kinematics",
+    "q": "A body starts at 43 m/s with uniform acceleration 5 m/s² along its motion. Find displacement in metres over 10 s.",
+    "options": [
+      "619",
+      "497",
+      "680",
+      "741"
+    ],
+    "answer": 2,
+    "explanation": "Use initial speed times time plus half the acceleration times time squared. Result: 680.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0002": {
+    "id": "IMD-PH-0002",
+    "topic": "Work and energy",
+    "q": "A 10 kg cart changes speed from 43 to 72 m/s. Find the net work in joules.",
+    "options": [
+      "16675",
+      "18175",
+      "15175",
+      "21175"
+    ],
+    "answer": 0,
+    "explanation": "The work–energy theorem gives half the mass times the change in squared speed. Result: 16675.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0003": {
+    "id": "IMD-PH-0003",
+    "topic": "Momentum",
+    "q": "A 43 kg cart at 5 m/s couples to a stationary 29 kg cart. Neglect external impulse. Find common speed in m/s. Round to two decimal places.",
+    "options": [
+      "2.69",
+      "2.99",
+      "3.59",
+      "3.89"
+    ],
+    "answer": 1,
+    "explanation": "Initial momentum is mass of the moving cart times its speed. Divide by total mass. Result: 2.99.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0004": {
+    "id": "IMD-PH-0004",
+    "topic": "Rotational mechanics",
+    "q": "A solid uniform disc of mass 43 kg and radius 10 m rotates about its symmetry axis at 5 rad/s. Find angular momentum in kg m²/s.",
+    "options": [
+      "8816",
+      "11717",
+      "7849",
+      "10750"
+    ],
+    "answer": 3,
+    "explanation": "Disc moment of inertia is MR²/2. Multiply by angular speed. Result: 10750.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0005": {
+    "id": "IMD-PH-0005",
+    "topic": "Gravitation",
+    "q": "Surface gravity on a spherical planet is 43 m/s². Find gravity in m/s² at altitude 5 times the planetary radius. Round to two decimal places.",
+    "options": [
+      "1.19",
+      "1.07",
+      "1.31",
+      "0.95"
+    ],
+    "answer": 0,
+    "explanation": "Distance from centre is one radius plus altitude. Apply inverse square scaling. Result: 1.19.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0006": {
+    "id": "IMD-PH-0006",
+    "topic": "Fluids",
+    "q": "Water flows at 10 m/s along a pipe of radius 43 cm. For steady incompressible flow, find speed in m/s at radius 29 cm. Round to two decimal places.",
+    "options": [
+      "15.39",
+      "21.99",
+      "26.39",
+      "17.59"
+    ],
+    "answer": 1,
+    "explanation": "Volume flow is constant. Speed scales inversely with area. Result: 21.99.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0007": {
+    "id": "IMD-PH-0007",
+    "topic": "Hydrostatics",
+    "q": "Calculate gauge pressure in kPa at depth 43 m in a liquid of density 1160 kg/m³. Take g = 10 m/s².",
+    "options": [
+      "399.04",
+      "448.92",
+      "648.44",
+      "498.8"
+    ],
+    "answer": 3,
+    "explanation": "Use density times gravity times depth and divide pascals by 1000. Result: 498.8.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0008": {
+    "id": "IMD-PH-0008",
+    "topic": "Thermodynamics",
+    "q": "A gas absorbs 4300 J and does 145 J of work. Find its internal energy change in joules.",
+    "options": [
+      "3409",
+      "4155",
+      "3782",
+      "4901"
+    ],
+    "answer": 1,
+    "explanation": "For work done by the gas use ΔU = Q − W. Result: 4155.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0009": {
+    "id": "IMD-PH-0009",
+    "topic": "Heat engines",
+    "q": "A reversible engine runs between 493 K and 279 K. Find its ideal efficiency as a percentage. Round to two decimal places.",
+    "options": [
+      "52.09",
+      "34.73",
+      "43.41",
+      "30.39"
+    ],
+    "answer": 2,
+    "explanation": "Carnot efficiency is one minus the cold to hot absolute temperature ratio. Result: 43.41.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0010": {
+    "id": "IMD-PH-0010",
+    "topic": "Optics",
+    "q": "A converging lens has focal length 43 cm. An object is 72 cm in front of it. Find real image distance in cm. Round to two decimal places.",
+    "options": [
+      "117.44",
+      "138.79",
+      "85.41",
+      "106.76"
+    ],
+    "answer": 3,
+    "explanation": "For a real object beyond the focus, image distance is fu/(u−f) with positive distance magnitudes. Result: 106.76.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0011": {
+    "id": "IMD-PH-0011",
+    "topic": "Waves",
+    "q": "A string fixed at both ends is 10 m long and wave speed is 860 m/s. Find the frequency of harmonic 5 in Hz.",
+    "options": [
+      "177",
+      "215",
+      "196",
+      "158"
+    ],
+    "answer": 1,
+    "explanation": "The fundamental frequency is speed divided by twice the length. Multiply by the harmonic number. Result: 215.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0012": {
+    "id": "IMD-PH-0012",
+    "topic": "Electrostatics",
+    "q": "Parallel capacitors of 43 µF and 29 µF are held at 10 V. Find total charge in µC.",
+    "options": [
+      "912",
+      "528",
+      "720",
+      "656"
+    ],
+    "answer": 2,
+    "explanation": "Parallel capacitances add and Q = CV. Result: 720.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0013": {
+    "id": "IMD-PH-0013",
+    "topic": "Modern physics",
+    "q": "A radioactive sample starts with 11008 mg of parent isotope. How many mg remain after 5 half-lives?",
+    "options": [
+      "344",
+      "404",
+      "374",
+      "254"
+    ],
+    "answer": 0,
+    "explanation": "Each elapsed half-life halves the remaining parent mass. Result: 344.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0014": {
+    "id": "IMD-PH-0014",
+    "topic": "Oscillations",
+    "q": "A spring of stiffness 860 N/m is compressed by 29 cm. Find stored energy in millijoules.",
+    "options": [
+      "36163",
+      "32909",
+      "42671",
+      "39417"
+    ],
+    "answer": 0,
+    "explanation": "Use kx²/2 with displacement in metres and convert J to mJ. Result: 36163.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0015": {
+    "id": "IMD-PH-0015",
+    "topic": "Matrices",
+    "q": "Find the trace of the square of the matrix whose rows are (43, 29) and (21, 16).",
+    "options": [
+      "2426",
+      "3622",
+      "2725",
+      "3323"
+    ],
+    "answer": 3,
+    "explanation": "Add the two diagonal entries after matrix multiplication. Result: 3323.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0016": {
+    "id": "IMD-PH-0016",
+    "topic": "Vectors",
+    "q": "Find the dot product of (43, −29, 5) and (21, 16, 10).",
+    "options": [
+      "445",
+      "621",
+      "357",
+      "489"
+    ],
+    "answer": 3,
+    "explanation": "Sum products of corresponding components, including the negative second component. Result: 489.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0017": {
+    "id": "IMD-PH-0017",
+    "topic": "Interference",
+    "q": "In a double-slit experiment wavelength is 443 nm, screen distance 10 m and slit separation 5 mm. Find fringe spacing in mm. Round to two decimal places.",
+    "options": [
+      "1.09",
+      "0.79",
+      "0.89",
+      "0.69"
+    ],
+    "answer": 2,
+    "explanation": "Use wavelength times distance divided by separation, with all lengths in matching units. Result: 0.89.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0018": {
+    "id": "IMD-PH-0018",
+    "topic": "Electricity",
+    "q": "A cell of emf 10 V and internal resistance 5 Ω drives 43 Ω. Find terminal voltage in V. Round to two decimal places.",
+    "options": [
+      "7.17",
+      "10.75",
+      "9.86",
+      "8.96"
+    ],
+    "answer": 3,
+    "explanation": "Calculate current using both resistances and multiply by the external resistance. Result: 8.96.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0019": {
+    "id": "IMD-PH-0019",
+    "topic": "Sound",
+    "q": "A reflected sound returns after 4.3 s. At 349 m/s, what is the one-way range in metres?",
+    "options": [
+      "750.35",
+      "600.28",
+      "825.38",
+      "900.42"
+    ],
+    "answer": 0,
+    "explanation": "The sound travels twice the range before the echo arrives. Result: 750.35.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0020": {
+    "id": "IMD-PH-0020",
+    "topic": "Kinetic theory",
+    "q": "A gas at 303 K has pressure 290 kPa. At fixed volume and amount, what pressure in kPa follows heating to 381 K? Round to two decimal places.",
+    "options": [
+      "364.65",
+      "437.58",
+      "401.11",
+      "291.72"
+    ],
+    "answer": 0,
+    "explanation": "At fixed volume, pressure scales with absolute temperature. Result: 364.65.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0021": {
+    "id": "IMD-PH-0021",
+    "topic": "Kinematics",
+    "q": "A body starts at 36 m/s with uniform acceleration 5 m/s² along its motion. Find displacement in metres over 11 s.",
+    "options": [
+      "558.8",
+      "628.65",
+      "698.5",
+      "768.35"
+    ],
+    "answer": 2,
+    "explanation": "Use initial speed times time plus half the acceleration times time squared. Result: 698.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0022": {
+    "id": "IMD-PH-0022",
+    "topic": "Work and energy",
+    "q": "A 11 kg cart changes speed from 36 to 49 m/s. Find the net work in joules.",
+    "options": [
+      "6685.25",
+      "7900.75",
+      "6077.5",
+      "4862"
+    ],
+    "answer": 2,
+    "explanation": "The work–energy theorem gives half the mass times the change in squared speed. Result: 6077.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0023": {
+    "id": "IMD-PH-0023",
+    "topic": "Momentum",
+    "q": "A 36 kg cart at 5 m/s couples to a stationary 13 kg cart. Neglect external impulse. Find common speed in m/s. Round to two decimal places.",
+    "options": [
+      "4.04",
+      "2.94",
+      "4.4",
+      "3.67"
+    ],
+    "answer": 3,
+    "explanation": "Initial momentum is mass of the moving cart times its speed. Divide by total mass. Result: 3.67.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0024": {
+    "id": "IMD-PH-0024",
+    "topic": "Rotational mechanics",
+    "q": "A solid uniform disc of mass 36 kg and radius 11 m rotates about its symmetry axis at 5 rad/s. Find angular momentum in kg m²/s.",
+    "options": [
+      "11870",
+      "10890",
+      "9910",
+      "7950"
+    ],
+    "answer": 1,
+    "explanation": "Disc moment of inertia is MR²/2. Multiply by angular speed. Result: 10890.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0025": {
+    "id": "IMD-PH-0025",
+    "topic": "Gravitation",
+    "q": "Surface gravity on a spherical planet is 36 m/s². Find gravity in m/s² at altitude 5 times the planetary radius.",
+    "options": [
+      "1",
+      "3",
+      "4",
+      "2"
+    ],
+    "answer": 0,
+    "explanation": "Distance from centre is one radius plus altitude. Apply inverse square scaling. Result: 1.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0026": {
+    "id": "IMD-PH-0026",
+    "topic": "Fluids",
+    "q": "Water flows at 11 m/s along a pipe of radius 36 cm. For steady incompressible flow, find speed in m/s at radius 13 cm. Round to two decimal places.",
+    "options": [
+      "59.05",
+      "92.8",
+      "109.67",
+      "84.36"
+    ],
+    "answer": 3,
+    "explanation": "Volume flow is constant. Speed scales inversely with area. Result: 84.36.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0027": {
+    "id": "IMD-PH-0027",
+    "topic": "Hydrostatics",
+    "q": "Calculate gauge pressure in kPa at depth 36 m in a liquid of density 520 kg/m³. Take g = 10 m/s². Round to two decimal places.",
+    "options": [
+      "205.92",
+      "224.64",
+      "187.2",
+      "149.76"
+    ],
+    "answer": 2,
+    "explanation": "Use density times gravity times depth and divide pascals by 1000. Result: 187.2.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0028": {
+    "id": "IMD-PH-0028",
+    "topic": "Thermodynamics",
+    "q": "A gas absorbs 3600 J and does 65 J of work. Find its internal energy change in joules.",
+    "options": [
+      "3535",
+      "4489",
+      "2581",
+      "3217"
+    ],
+    "answer": 0,
+    "explanation": "For work done by the gas use ΔU = Q − W. Result: 3535.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0029": {
+    "id": "IMD-PH-0029",
+    "topic": "Heat engines",
+    "q": "A reversible engine runs between 486 K and 263 K. Find its ideal efficiency as a percentage. Round to two decimal places.",
+    "options": [
+      "50.47",
+      "32.12",
+      "45.88",
+      "41.29"
+    ],
+    "answer": 2,
+    "explanation": "Carnot efficiency is one minus the cold to hot absolute temperature ratio. Result: 45.88.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0030": {
+    "id": "IMD-PH-0030",
+    "topic": "Optics",
+    "q": "A converging lens has focal length 36 cm. An object is 49 cm in front of it. Find real image distance in cm. Round to two decimal places.",
+    "options": [
+      "108.55",
+      "176.4",
+      "135.69",
+      "149.26"
+    ],
+    "answer": 2,
+    "explanation": "For a real object beyond the focus, image distance is fu/(u−f) with positive distance magnitudes. Result: 135.69.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0031": {
+    "id": "IMD-PH-0031",
+    "topic": "Waves",
+    "q": "A string fixed at both ends is 11 m long and wave speed is 720 m/s. Find the frequency of harmonic 5 in Hz. Round to two decimal places.",
+    "options": [
+      "196.37",
+      "180",
+      "114.55",
+      "163.64"
+    ],
+    "answer": 3,
+    "explanation": "The fundamental frequency is speed divided by twice the length. Multiply by the harmonic number. Result: 163.64.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0032": {
+    "id": "IMD-PH-0032",
+    "topic": "Electrostatics",
+    "q": "Parallel capacitors of 36 µF and 13 µF are held at 11 V. Find total charge in µC.",
+    "options": [
+      "395",
+      "539",
+      "587",
+      "635"
+    ],
+    "answer": 1,
+    "explanation": "Parallel capacitances add and Q = CV. Result: 539.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0033": {
+    "id": "IMD-PH-0033",
+    "topic": "Modern physics",
+    "q": "A radioactive sample starts with 9216 mg of parent isotope. How many mg remain after 5 half-lives?",
+    "options": [
+      "263",
+      "213",
+      "288",
+      "363"
+    ],
+    "answer": 2,
+    "explanation": "Each elapsed half-life halves the remaining parent mass. Result: 288.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0034": {
+    "id": "IMD-PH-0034",
+    "topic": "Oscillations",
+    "q": "A spring of stiffness 720 N/m is compressed by 13 cm. Find stored energy in millijoules.",
+    "options": [
+      "4990",
+      "6084",
+      "6631",
+      "7178"
+    ],
+    "answer": 1,
+    "explanation": "Use kx²/2 with displacement in metres and convert J to mJ. Result: 6084.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0035": {
+    "id": "IMD-PH-0035",
+    "topic": "Matrices",
+    "q": "Find the trace of the square of the matrix whose rows are (36, 13) and (14, 44).",
+    "options": [
+      "3596",
+      "2627",
+      "4242",
+      "2950"
+    ],
+    "answer": 0,
+    "explanation": "Add the two diagonal entries after matrix multiplication. Result: 3596.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0036": {
+    "id": "IMD-PH-0036",
+    "topic": "Vectors",
+    "q": "Find the dot product of (36, −13, 5) and (14, 44, 11).",
+    "options": [
+      "-12",
+      "-15",
+      "-14",
+      "-13"
+    ],
+    "answer": 3,
+    "explanation": "Sum products of corresponding components, including the negative second component. Result: -13.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0037": {
+    "id": "IMD-PH-0037",
+    "topic": "Interference",
+    "q": "In a double-slit experiment wavelength is 436 nm, screen distance 11 m and slit separation 5 mm. Find fringe spacing in mm. Round to two decimal places.",
+    "options": [
+      "0.86",
+      "1.26",
+      "0.96",
+      "1.16"
+    ],
+    "answer": 2,
+    "explanation": "Use wavelength times distance divided by separation, with all lengths in matching units. Result: 0.96.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0038": {
+    "id": "IMD-PH-0038",
+    "topic": "Electricity",
+    "q": "A cell of emf 11 V and internal resistance 5 Ω drives 36 Ω. Find terminal voltage in V. Round to two decimal places.",
+    "options": [
+      "11.59",
+      "10.63",
+      "9.66",
+      "12.56"
+    ],
+    "answer": 2,
+    "explanation": "Calculate current using both resistances and multiply by the external resistance. Result: 9.66.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0039": {
+    "id": "IMD-PH-0039",
+    "topic": "Sound",
+    "q": "A reflected sound returns after 3.6 s. At 333 m/s, what is the one-way range in metres?",
+    "options": [
+      "599.4",
+      "539.46",
+      "479.52",
+      "779.22"
+    ],
+    "answer": 0,
+    "explanation": "The sound travels twice the range before the echo arrives. Result: 599.4.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0040": {
+    "id": "IMD-PH-0040",
+    "topic": "Kinetic theory",
+    "q": "A gas at 296 K has pressure 130 kPa. At fixed volume and amount, what pressure in kPa follows heating to 374 K? Round to two decimal places.",
+    "options": [
+      "164.26",
+      "147.83",
+      "131.41",
+      "213.54"
+    ],
+    "answer": 0,
+    "explanation": "At fixed volume, pressure scales with absolute temperature. Result: 164.26.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0041": {
+    "id": "IMD-PH-0041",
+    "topic": "Kinematics",
+    "q": "A body starts at 12 m/s with uniform acceleration 8 m/s² along its motion. Find displacement in metres over 11 s.",
+    "options": [
+      "671",
+      "726",
+      "781",
+      "616"
+    ],
+    "answer": 3,
+    "explanation": "Use initial speed times time plus half the acceleration times time squared. Result: 616.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0042": {
+    "id": "IMD-PH-0042",
+    "topic": "Work and energy",
+    "q": "A 11 kg cart changes speed from 12 to 43 m/s. Find the net work in joules.",
+    "options": [
+      "9377.5",
+      "8439.75",
+      "12190.75",
+      "6564.25"
+    ],
+    "answer": 0,
+    "explanation": "The work–energy theorem gives half the mass times the change in squared speed. Result: 9377.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0043": {
+    "id": "IMD-PH-0043",
+    "topic": "Momentum",
+    "q": "A 12 kg cart at 8 m/s couples to a stationary 31 kg cart. Neglect external impulse. Find common speed in m/s. Round to two decimal places.",
+    "options": [
+      "2.9",
+      "2.23",
+      "2.45",
+      "2.01"
+    ],
+    "answer": 1,
+    "explanation": "Initial momentum is mass of the moving cart times its speed. Divide by total mass. Result: 2.23.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0044": {
+    "id": "IMD-PH-0044",
+    "topic": "Rotational mechanics",
+    "q": "A solid uniform disc of mass 12 kg and radius 11 m rotates about its symmetry axis at 8 rad/s. Find angular momentum in kg m²/s.",
+    "options": [
+      "5808",
+      "7374",
+      "4242",
+      "6852"
+    ],
+    "answer": 0,
+    "explanation": "Disc moment of inertia is MR²/2. Multiply by angular speed. Result: 5808.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0045": {
+    "id": "IMD-PH-0045",
+    "topic": "Gravitation",
+    "q": "Surface gravity on a spherical planet is 12 m/s². Find gravity in m/s² at altitude 8 times the planetary radius. Round to two decimal places.",
+    "options": [
+      "0.35",
+      "0.05",
+      "0.15",
+      "0.25"
+    ],
+    "answer": 2,
+    "explanation": "Distance from centre is one radius plus altitude. Apply inverse square scaling. Result: 0.15.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0046": {
+    "id": "IMD-PH-0046",
+    "topic": "Fluids",
+    "q": "Water flows at 11 m/s along a pipe of radius 12 cm. For steady incompressible flow, find speed in m/s at radius 31 cm. Round to two decimal places.",
+    "options": [
+      "1.48",
+      "1.65",
+      "1.15",
+      "1.98"
+    ],
+    "answer": 1,
+    "explanation": "Volume flow is constant. Speed scales inversely with area. Result: 1.65.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0047": {
+    "id": "IMD-PH-0047",
+    "topic": "Hydrostatics",
+    "q": "Calculate gauge pressure in kPa at depth 12 m in a liquid of density 1240 kg/m³. Take g = 10 m/s².",
+    "options": [
+      "148.8",
+      "178.56",
+      "104.16",
+      "163.68"
+    ],
+    "answer": 0,
+    "explanation": "Use density times gravity times depth and divide pascals by 1000. Result: 148.8.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0048": {
+    "id": "IMD-PH-0048",
+    "topic": "Thermodynamics",
+    "q": "A gas absorbs 1200 J and does 155 J of work. Find its internal energy change in joules.",
+    "options": [
+      "1045",
+      "1233",
+      "857",
+      "951"
+    ],
+    "answer": 0,
+    "explanation": "For work done by the gas use ΔU = Q − W. Result: 1045.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0049": {
+    "id": "IMD-PH-0049",
+    "topic": "Heat engines",
+    "q": "A reversible engine runs between 462 K and 281 K. Find its ideal efficiency as a percentage. Round to two decimal places.",
+    "options": [
+      "39.18",
+      "35.26",
+      "27.43",
+      "47.02"
+    ],
+    "answer": 0,
+    "explanation": "Carnot efficiency is one minus the cold to hot absolute temperature ratio. Result: 39.18.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0050": {
+    "id": "IMD-PH-0050",
+    "topic": "Optics",
+    "q": "A converging lens has focal length 12 cm. An object is 43 cm in front of it. Find real image distance in cm. Round to two decimal places.",
+    "options": [
+      "19.98",
+      "14.98",
+      "18.31",
+      "16.65"
+    ],
+    "answer": 3,
+    "explanation": "For a real object beyond the focus, image distance is fu/(u−f) with positive distance magnitudes. Result: 16.65.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0051": {
+    "id": "IMD-PH-0051",
+    "topic": "Waves",
+    "q": "A string fixed at both ends is 11 m long and wave speed is 240 m/s. Find the frequency of harmonic 8 in Hz. Round to two decimal places.",
+    "options": [
+      "87.27",
+      "113.45",
+      "61.09",
+      "69.82"
+    ],
+    "answer": 0,
+    "explanation": "The fundamental frequency is speed divided by twice the length. Multiply by the harmonic number. Result: 87.27.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0052": {
+    "id": "IMD-PH-0052",
+    "topic": "Electrostatics",
+    "q": "Parallel capacitors of 12 µF and 31 µF are held at 11 V. Find total charge in µC.",
+    "options": [
+      "473",
+      "557",
+      "347",
+      "389"
+    ],
+    "answer": 0,
+    "explanation": "Parallel capacitances add and Q = CV. Result: 473.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0053": {
+    "id": "IMD-PH-0053",
+    "topic": "Modern physics",
+    "q": "A radioactive sample starts with 3072 mg of parent isotope. How many mg remain after 8 half-lives?",
+    "options": [
+      "14",
+      "15",
+      "13",
+      "12"
+    ],
+    "answer": 3,
+    "explanation": "Each elapsed half-life halves the remaining parent mass. Result: 12.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0054": {
+    "id": "IMD-PH-0054",
+    "topic": "Oscillations",
+    "q": "A spring of stiffness 240 N/m is compressed by 31 cm. Find stored energy in millijoules.",
+    "options": [
+      "11532",
+      "12569",
+      "9458",
+      "13606"
+    ],
+    "answer": 0,
+    "explanation": "Use kx²/2 with displacement in metres and convert J to mJ. Result: 11532.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0055": {
+    "id": "IMD-PH-0055",
+    "topic": "Matrices",
+    "q": "Find the trace of the square of the matrix whose rows are (12, 31) and (28, 10).",
+    "options": [
+      "1624",
+      "1802",
+      "1980",
+      "2336"
+    ],
+    "answer": 2,
+    "explanation": "Add the two diagonal entries after matrix multiplication. Result: 1980.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0056": {
+    "id": "IMD-PH-0056",
+    "topic": "Vectors",
+    "q": "Find the dot product of (12, −31, 8) and (28, 10, 11).",
+    "options": [
+      "94",
+      "124",
+      "84",
+      "114"
+    ],
+    "answer": 3,
+    "explanation": "Sum products of corresponding components, including the negative second component. Result: 114.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0057": {
+    "id": "IMD-PH-0057",
+    "topic": "Interference",
+    "q": "In a double-slit experiment wavelength is 412 nm, screen distance 11 m and slit separation 8 mm. Find fringe spacing in mm. Round to two decimal places.",
+    "options": [
+      "0.67",
+      "0.57",
+      "0.47",
+      "0.77"
+    ],
+    "answer": 1,
+    "explanation": "Use wavelength times distance divided by separation, with all lengths in matching units. Result: 0.57.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0058": {
+    "id": "IMD-PH-0058",
+    "topic": "Electricity",
+    "q": "A cell of emf 11 V and internal resistance 8 Ω drives 12 Ω. Find terminal voltage in V.",
+    "options": [
+      "5.28",
+      "8.58",
+      "7.92",
+      "6.6"
+    ],
+    "answer": 3,
+    "explanation": "Calculate current using both resistances and multiply by the external resistance. Result: 6.6.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0059": {
+    "id": "IMD-PH-0059",
+    "topic": "Sound",
+    "q": "A reflected sound returns after 1.2 s. At 351 m/s, what is the one-way range in metres?",
+    "options": [
+      "210.6",
+      "189.54",
+      "273.78",
+      "231.66"
+    ],
+    "answer": 0,
+    "explanation": "The sound travels twice the range before the echo arrives. Result: 210.6.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0060": {
+    "id": "IMD-PH-0060",
+    "topic": "Kinetic theory",
+    "q": "A gas at 272 K has pressure 310 kPa. At fixed volume and amount, what pressure in kPa follows heating to 388 K? Round to two decimal places.",
+    "options": [
+      "530.65",
+      "574.87",
+      "486.43",
+      "442.21"
+    ],
+    "answer": 3,
+    "explanation": "At fixed volume, pressure scales with absolute temperature. Result: 442.21.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0061": {
+    "id": "IMD-PH-0061",
+    "topic": "Kinematics",
+    "q": "A body starts at 15 m/s with uniform acceleration 7 m/s² along its motion. Find displacement in metres over 11 s.",
+    "options": [
+      "470.8",
+      "647.35",
+      "588.5",
+      "706.2"
+    ],
+    "answer": 2,
+    "explanation": "Use initial speed times time plus half the acceleration times time squared. Result: 588.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0062": {
+    "id": "IMD-PH-0062",
+    "topic": "Work and energy",
+    "q": "A 11 kg cart changes speed from 15 to 19 m/s. Find the net work in joules.",
+    "options": [
+      "882",
+      "815",
+      "547",
+      "748"
+    ],
+    "answer": 3,
+    "explanation": "The work–energy theorem gives half the mass times the change in squared speed. Result: 748.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0063": {
+    "id": "IMD-PH-0063",
+    "topic": "Momentum",
+    "q": "A 15 kg cart at 7 m/s couples to a stationary 4 kg cart. Neglect external impulse. Find common speed in m/s. Round to two decimal places.",
+    "options": [
+      "3.87",
+      "7.19",
+      "4.42",
+      "5.53"
+    ],
+    "answer": 3,
+    "explanation": "Initial momentum is mass of the moving cart times its speed. Divide by total mass. Result: 5.53.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0064": {
+    "id": "IMD-PH-0064",
+    "topic": "Rotational mechanics",
+    "q": "A solid uniform disc of mass 15 kg and radius 11 m rotates about its symmetry axis at 7 rad/s. Find angular momentum in kg m²/s.",
+    "options": [
+      "4446.75",
+      "5717.25",
+      "6352.5",
+      "8258.25"
+    ],
+    "answer": 2,
+    "explanation": "Disc moment of inertia is MR²/2. Multiply by angular speed. Result: 6352.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0065": {
+    "id": "IMD-PH-0065",
+    "topic": "Gravitation",
+    "q": "Surface gravity on a spherical planet is 15 m/s². Find gravity in m/s² at altitude 7 times the planetary radius. Round to two decimal places.",
+    "options": [
+      "0.43",
+      "0.13",
+      "0.23",
+      "0.03"
+    ],
+    "answer": 2,
+    "explanation": "Distance from centre is one radius plus altitude. Apply inverse square scaling. Result: 0.23.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0066": {
+    "id": "IMD-PH-0066",
+    "topic": "Fluids",
+    "q": "Water flows at 11 m/s along a pipe of radius 15 cm. For steady incompressible flow, find speed in m/s at radius 4 cm. Round to two decimal places.",
+    "options": [
+      "123.75",
+      "170.16",
+      "139.22",
+      "154.69"
+    ],
+    "answer": 3,
+    "explanation": "Volume flow is constant. Speed scales inversely with area. Result: 154.69.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0067": {
+    "id": "IMD-PH-0067",
+    "topic": "Hydrostatics",
+    "q": "Calculate gauge pressure in kPa at depth 15 m in a liquid of density 160 kg/m³. Take g = 10 m/s².",
+    "options": [
+      "28",
+      "22",
+      "20",
+      "24"
+    ],
+    "answer": 3,
+    "explanation": "Use density times gravity times depth and divide pascals by 1000. Result: 24.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0068": {
+    "id": "IMD-PH-0068",
+    "topic": "Thermodynamics",
+    "q": "A gas absorbs 1500 J and does 20 J of work. Find its internal energy change in joules.",
+    "options": [
+      "1347",
+      "1480",
+      "1746",
+      "1214"
+    ],
+    "answer": 1,
+    "explanation": "For work done by the gas use ΔU = Q − W. Result: 1480.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0069": {
+    "id": "IMD-PH-0069",
+    "topic": "Heat engines",
+    "q": "A reversible engine runs between 465 K and 254 K. Find its ideal efficiency as a percentage. Round to two decimal places.",
+    "options": [
+      "36.3",
+      "45.38",
+      "40.84",
+      "54.46"
+    ],
+    "answer": 1,
+    "explanation": "Carnot efficiency is one minus the cold to hot absolute temperature ratio. Result: 45.38.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0070": {
+    "id": "IMD-PH-0070",
+    "topic": "Optics",
+    "q": "A converging lens has focal length 15 cm. An object is 19 cm in front of it. Find real image distance in cm.",
+    "options": [
+      "71.25",
+      "85.5",
+      "49.88",
+      "64.12"
+    ],
+    "answer": 0,
+    "explanation": "For a real object beyond the focus, image distance is fu/(u−f) with positive distance magnitudes. Result: 71.25.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0071": {
+    "id": "IMD-PH-0071",
+    "topic": "Waves",
+    "q": "A string fixed at both ends is 11 m long and wave speed is 300 m/s. Find the frequency of harmonic 7 in Hz. Round to two decimal places.",
+    "options": [
+      "95.45",
+      "124.09",
+      "66.81",
+      "105"
+    ],
+    "answer": 0,
+    "explanation": "The fundamental frequency is speed divided by twice the length. Multiply by the harmonic number. Result: 95.45.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0072": {
+    "id": "IMD-PH-0072",
+    "topic": "Electrostatics",
+    "q": "Parallel capacitors of 15 µF and 4 µF are held at 11 V. Find total charge in µC.",
+    "options": [
+      "227",
+      "191",
+      "245",
+      "209"
+    ],
+    "answer": 3,
+    "explanation": "Parallel capacitances add and Q = CV. Result: 209.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0073": {
+    "id": "IMD-PH-0073",
+    "topic": "Modern physics",
+    "q": "A radioactive sample starts with 3840 mg of parent isotope. How many mg remain after 7 half-lives?",
+    "options": [
+      "36",
+      "32",
+      "30",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "Each elapsed half-life halves the remaining parent mass. Result: 30.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0074": {
+    "id": "IMD-PH-0074",
+    "topic": "Oscillations",
+    "q": "A spring of stiffness 300 N/m is compressed by 4 cm. Find stored energy in millijoules.",
+    "options": [
+      "240",
+      "219",
+      "282",
+      "177"
+    ],
+    "answer": 0,
+    "explanation": "Use kx²/2 with displacement in metres and convert J to mJ. Result: 240.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0075": {
+    "id": "IMD-PH-0075",
+    "topic": "Matrices",
+    "q": "Find the trace of the square of the matrix whose rows are (15, 4) and (25, 17).",
+    "options": [
+      "586",
+      "842",
+      "906",
+      "714"
+    ],
+    "answer": 3,
+    "explanation": "Add the two diagonal entries after matrix multiplication. Result: 714.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0076": {
+    "id": "IMD-PH-0076",
+    "topic": "Vectors",
+    "q": "Find the dot product of (15, −4, 7) and (25, 17, 11).",
+    "options": [
+      "350",
+      "316",
+      "486",
+      "384"
+    ],
+    "answer": 3,
+    "explanation": "Sum products of corresponding components, including the negative second component. Result: 384.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0077": {
+    "id": "IMD-PH-0077",
+    "topic": "Interference",
+    "q": "In a double-slit experiment wavelength is 415 nm, screen distance 11 m and slit separation 7 mm. Find fringe spacing in mm. Round to two decimal places.",
+    "options": [
+      "0.65",
+      "0.35",
+      "0.75",
+      "0.55"
+    ],
+    "answer": 0,
+    "explanation": "Use wavelength times distance divided by separation, with all lengths in matching units. Result: 0.65.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0078": {
+    "id": "IMD-PH-0078",
+    "topic": "Electricity",
+    "q": "A cell of emf 11 V and internal resistance 7 Ω drives 15 Ω. Find terminal voltage in V.",
+    "options": [
+      "7.5",
+      "9",
+      "8.25",
+      "6.75"
+    ],
+    "answer": 0,
+    "explanation": "Calculate current using both resistances and multiply by the external resistance. Result: 7.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0079": {
+    "id": "IMD-PH-0079",
+    "topic": "Sound",
+    "q": "A reflected sound returns after 1.5 s. At 324 m/s, what is the one-way range in metres?",
+    "options": [
+      "222",
+      "243",
+      "180",
+      "264"
+    ],
+    "answer": 1,
+    "explanation": "The sound travels twice the range before the echo arrives. Result: 243.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0080": {
+    "id": "IMD-PH-0080",
+    "topic": "Kinetic theory",
+    "q": "A gas at 275 K has pressure 40 kPa. At fixed volume and amount, what pressure in kPa follows heating to 385 K?",
+    "options": [
+      "56",
+      "66",
+      "41",
+      "61"
+    ],
+    "answer": 0,
+    "explanation": "At fixed volume, pressure scales with absolute temperature. Result: 56.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0081": {
+    "id": "IMD-PH-0081",
+    "topic": "Kinematics",
+    "q": "A body starts at 9 m/s with uniform acceleration 6 m/s² along its motion. Find displacement in metres over 4 s.",
+    "options": [
+      "77",
+      "91",
+      "63",
+      "84"
+    ],
+    "answer": 3,
+    "explanation": "Use initial speed times time plus half the acceleration times time squared. Result: 84.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0082": {
+    "id": "IMD-PH-0082",
+    "topic": "Work and energy",
+    "q": "A 4 kg cart changes speed from 9 to 43 m/s. Find the net work in joules.",
+    "options": [
+      "2900",
+      "2582",
+      "3536",
+      "4490"
+    ],
+    "answer": 2,
+    "explanation": "The work–energy theorem gives half the mass times the change in squared speed. Result: 3536.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0083": {
+    "id": "IMD-PH-0083",
+    "topic": "Momentum",
+    "q": "A 9 kg cart at 6 m/s couples to a stationary 34 kg cart. Neglect external impulse. Find common speed in m/s. Round to two decimal places.",
+    "options": [
+      "1.01",
+      "0.88",
+      "1.26",
+      "1.51"
+    ],
+    "answer": 2,
+    "explanation": "Initial momentum is mass of the moving cart times its speed. Divide by total mass. Result: 1.26.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0084": {
+    "id": "IMD-PH-0084",
+    "topic": "Rotational mechanics",
+    "q": "A solid uniform disc of mass 9 kg and radius 4 m rotates about its symmetry axis at 6 rad/s. Find angular momentum in kg m²/s.",
+    "options": [
+      "546",
+      "356",
+      "318",
+      "432"
+    ],
+    "answer": 3,
+    "explanation": "Disc moment of inertia is MR²/2. Multiply by angular speed. Result: 432.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0085": {
+    "id": "IMD-PH-0085",
+    "topic": "Gravitation",
+    "q": "Surface gravity on a spherical planet is 9 m/s². Find gravity in m/s² at altitude 6 times the planetary radius. Round to two decimal places.",
+    "options": [
+      "0.28",
+      "0.48",
+      "0.38",
+      "0.18"
+    ],
+    "answer": 3,
+    "explanation": "Distance from centre is one radius plus altitude. Apply inverse square scaling. Result: 0.18.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0086": {
+    "id": "IMD-PH-0086",
+    "topic": "Fluids",
+    "q": "Water flows at 4 m/s along a pipe of radius 9 cm. For steady incompressible flow, find speed in m/s at radius 34 cm. Round to two decimal places.",
+    "options": [
+      "0.38",
+      "0.18",
+      "0.28",
+      "0.48"
+    ],
+    "answer": 2,
+    "explanation": "Volume flow is constant. Speed scales inversely with area. Result: 0.28.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0087": {
+    "id": "IMD-PH-0087",
+    "topic": "Hydrostatics",
+    "q": "Calculate gauge pressure in kPa at depth 9 m in a liquid of density 1360 kg/m³. Take g = 10 m/s².",
+    "options": [
+      "159.12",
+      "122.4",
+      "85.68",
+      "110.16"
+    ],
+    "answer": 1,
+    "explanation": "Use density times gravity times depth and divide pascals by 1000. Result: 122.4.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0088": {
+    "id": "IMD-PH-0088",
+    "topic": "Thermodynamics",
+    "q": "A gas absorbs 900 J and does 170 J of work. Find its internal energy change in joules.",
+    "options": [
+      "730",
+      "600",
+      "795",
+      "860"
+    ],
+    "answer": 0,
+    "explanation": "For work done by the gas use ΔU = Q − W. Result: 730.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0089": {
+    "id": "IMD-PH-0089",
+    "topic": "Heat engines",
+    "q": "A reversible engine runs between 459 K and 284 K. Find its ideal efficiency as a percentage. Round to two decimal places.",
+    "options": [
+      "49.57",
+      "34.32",
+      "38.13",
+      "30.5"
+    ],
+    "answer": 2,
+    "explanation": "Carnot efficiency is one minus the cold to hot absolute temperature ratio. Result: 38.13.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0090": {
+    "id": "IMD-PH-0090",
+    "topic": "Optics",
+    "q": "A converging lens has focal length 9 cm. An object is 43 cm in front of it. Find real image distance in cm. Round to two decimal places.",
+    "options": [
+      "12.52",
+      "7.97",
+      "11.38",
+      "10.24"
+    ],
+    "answer": 2,
+    "explanation": "For a real object beyond the focus, image distance is fu/(u−f) with positive distance magnitudes. Result: 11.38.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0091": {
+    "id": "IMD-PH-0091",
+    "topic": "Waves",
+    "q": "A string fixed at both ends is 4 m long and wave speed is 180 m/s. Find the frequency of harmonic 6 in Hz.",
+    "options": [
+      "147",
+      "123",
+      "135",
+      "171"
+    ],
+    "answer": 2,
+    "explanation": "The fundamental frequency is speed divided by twice the length. Multiply by the harmonic number. Result: 135.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0092": {
+    "id": "IMD-PH-0092",
+    "topic": "Electrostatics",
+    "q": "Parallel capacitors of 9 µF and 34 µF are held at 4 V. Find total charge in µC.",
+    "options": [
+      "142",
+      "172",
+      "202",
+      "217"
+    ],
+    "answer": 1,
+    "explanation": "Parallel capacitances add and Q = CV. Result: 172.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0093": {
+    "id": "IMD-PH-0093",
+    "topic": "Modern physics",
+    "q": "A radioactive sample starts with 2304 mg of parent isotope. How many mg remain after 6 half-lives?",
+    "options": [
+      "36",
+      "39",
+      "45",
+      "33"
+    ],
+    "answer": 0,
+    "explanation": "Each elapsed half-life halves the remaining parent mass. Result: 36.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0094": {
+    "id": "IMD-PH-0094",
+    "topic": "Oscillations",
+    "q": "A spring of stiffness 180 N/m is compressed by 34 cm. Find stored energy in millijoules.",
+    "options": [
+      "9468",
+      "7596",
+      "10404",
+      "8532"
+    ],
+    "answer": 2,
+    "explanation": "Use kx²/2 with displacement in metres and convert J to mJ. Result: 10404.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0095": {
+    "id": "IMD-PH-0095",
+    "topic": "Matrices",
+    "q": "Find the trace of the square of the matrix whose rows are (9, 34) and (31, 19).",
+    "options": [
+      "2550",
+      "1863",
+      "3008",
+      "3237"
+    ],
+    "answer": 0,
+    "explanation": "Add the two diagonal entries after matrix multiplication. Result: 2550.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0096": {
+    "id": "IMD-PH-0096",
+    "topic": "Vectors",
+    "q": "Find the dot product of (9, −34, 6) and (31, 19, 4).",
+    "options": [
+      "-253",
+      "-343",
+      "-373",
+      "-403"
+    ],
+    "answer": 1,
+    "explanation": "Sum products of corresponding components, including the negative second component. Result: -343.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0097": {
+    "id": "IMD-PH-0097",
+    "topic": "Interference",
+    "q": "In a double-slit experiment wavelength is 409 nm, screen distance 4 m and slit separation 6 mm. Find fringe spacing in mm. Round to two decimal places.",
+    "options": [
+      "0.07",
+      "0.37",
+      "0.57",
+      "0.27"
+    ],
+    "answer": 3,
+    "explanation": "Use wavelength times distance divided by separation, with all lengths in matching units. Result: 0.27.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0098": {
+    "id": "IMD-PH-0098",
+    "topic": "Electricity",
+    "q": "A cell of emf 4 V and internal resistance 6 Ω drives 9 Ω. Find terminal voltage in V.",
+    "options": [
+      "3.12",
+      "2.4",
+      "2.64",
+      "2.16"
+    ],
+    "answer": 1,
+    "explanation": "Calculate current using both resistances and multiply by the external resistance. Result: 2.4.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0099": {
+    "id": "IMD-PH-0099",
+    "topic": "Sound",
+    "q": "A reflected sound returns after 0.9 s. At 354 m/s, what is the one-way range in metres?",
+    "options": [
+      "111.51",
+      "159.3",
+      "207.09",
+      "127.44"
+    ],
+    "answer": 1,
+    "explanation": "The sound travels twice the range before the echo arrives. Result: 159.3.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0100": {
+    "id": "IMD-PH-0100",
+    "topic": "Kinetic theory",
+    "q": "A gas at 269 K has pressure 340 kPa. At fixed volume and amount, what pressure in kPa follows heating to 391 K? Round to two decimal places.",
+    "options": [
+      "642.46",
+      "494.2",
+      "444.78",
+      "395.36"
+    ],
+    "answer": 1,
+    "explanation": "At fixed volume, pressure scales with absolute temperature. Result: 494.2.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0101": {
+    "id": "IMD-PH-0101",
+    "topic": "Kinematics",
+    "q": "A body starts at 9 m/s with uniform acceleration 7 m/s² along its motion. Find displacement in metres over 5 s.",
+    "options": [
+      "92.75",
+      "106",
+      "145.75",
+      "132.5"
+    ],
+    "answer": 3,
+    "explanation": "Use initial speed times time plus half the acceleration times time squared. Result: 132.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0102": {
+    "id": "IMD-PH-0102",
+    "topic": "Work and energy",
+    "q": "A 5 kg cart changes speed from 9 to 19 m/s. Find the net work in joules.",
+    "options": [
+      "763",
+      "700",
+      "637",
+      "574"
+    ],
+    "answer": 1,
+    "explanation": "The work–energy theorem gives half the mass times the change in squared speed. Result: 700.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0103": {
+    "id": "IMD-PH-0103",
+    "topic": "Momentum",
+    "q": "A 9 kg cart at 7 m/s couples to a stationary 10 kg cart. Neglect external impulse. Find common speed in m/s. Round to two decimal places.",
+    "options": [
+      "2.66",
+      "3.65",
+      "2.32",
+      "3.32"
+    ],
+    "answer": 3,
+    "explanation": "Initial momentum is mass of the moving cart times its speed. Divide by total mass. Result: 3.32.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0104": {
+    "id": "IMD-PH-0104",
+    "topic": "Rotational mechanics",
+    "q": "A solid uniform disc of mass 9 kg and radius 5 m rotates about its symmetry axis at 7 rad/s. Find angular momentum in kg m²/s.",
+    "options": [
+      "866.25",
+      "787.5",
+      "630",
+      "708.75"
+    ],
+    "answer": 1,
+    "explanation": "Disc moment of inertia is MR²/2. Multiply by angular speed. Result: 787.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0105": {
+    "id": "IMD-PH-0105",
+    "topic": "Gravitation",
+    "q": "Surface gravity on a spherical planet is 9 m/s². Find gravity in m/s² at altitude 7 times the planetary radius. Round to two decimal places.",
+    "options": [
+      "0.04",
+      "0.14",
+      "0.34",
+      "0.44"
+    ],
+    "answer": 1,
+    "explanation": "Distance from centre is one radius plus altitude. Apply inverse square scaling. Result: 0.14.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0106": {
+    "id": "IMD-PH-0106",
+    "topic": "Fluids",
+    "q": "Water flows at 5 m/s along a pipe of radius 9 cm. For steady incompressible flow, find speed in m/s at radius 10 cm. Round to two decimal places.",
+    "options": [
+      "3.64",
+      "4.05",
+      "5.26",
+      "3.24"
+    ],
+    "answer": 1,
+    "explanation": "Volume flow is constant. Speed scales inversely with area. Result: 4.05.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0107": {
+    "id": "IMD-PH-0107",
+    "topic": "Hydrostatics",
+    "q": "Calculate gauge pressure in kPa at depth 9 m in a liquid of density 400 kg/m³. Take g = 10 m/s².",
+    "options": [
+      "33",
+      "30",
+      "27",
+      "36"
+    ],
+    "answer": 3,
+    "explanation": "Use density times gravity times depth and divide pascals by 1000. Result: 36.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0108": {
+    "id": "IMD-PH-0108",
+    "topic": "Thermodynamics",
+    "q": "A gas absorbs 900 J and does 50 J of work. Find its internal energy change in joules.",
+    "options": [
+      "1002",
+      "774",
+      "926",
+      "850"
+    ],
+    "answer": 3,
+    "explanation": "For work done by the gas use ΔU = Q − W. Result: 850.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0109": {
+    "id": "IMD-PH-0109",
+    "topic": "Heat engines",
+    "q": "A reversible engine runs between 459 K and 260 K. Find its ideal efficiency as a percentage. Round to two decimal places.",
+    "options": [
+      "43.36",
+      "52.03",
+      "39.02",
+      "56.37"
+    ],
+    "answer": 0,
+    "explanation": "Carnot efficiency is one minus the cold to hot absolute temperature ratio. Result: 43.36.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0110": {
+    "id": "IMD-PH-0110",
+    "topic": "Optics",
+    "q": "A converging lens has focal length 9 cm. An object is 19 cm in front of it. Find real image distance in cm.",
+    "options": [
+      "15.39",
+      "17.1",
+      "22.23",
+      "11.97"
+    ],
+    "answer": 1,
+    "explanation": "For a real object beyond the focus, image distance is fu/(u−f) with positive distance magnitudes. Result: 17.1.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0111": {
+    "id": "IMD-PH-0111",
+    "topic": "Waves",
+    "q": "A string fixed at both ends is 5 m long and wave speed is 180 m/s. Find the frequency of harmonic 7 in Hz.",
+    "options": [
+      "137",
+      "115",
+      "126",
+      "93"
+    ],
+    "answer": 2,
+    "explanation": "The fundamental frequency is speed divided by twice the length. Multiply by the harmonic number. Result: 126.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0112": {
+    "id": "IMD-PH-0112",
+    "topic": "Electrostatics",
+    "q": "Parallel capacitors of 9 µF and 10 µF are held at 5 V. Find total charge in µC.",
+    "options": [
+      "95",
+      "79",
+      "103",
+      "119"
+    ],
+    "answer": 0,
+    "explanation": "Parallel capacitances add and Q = CV. Result: 95.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0113": {
+    "id": "IMD-PH-0113",
+    "topic": "Modern physics",
+    "q": "A radioactive sample starts with 2304 mg of parent isotope. How many mg remain after 7 half-lives?",
+    "options": [
+      "19",
+      "18",
+      "21",
+      "15"
+    ],
+    "answer": 1,
+    "explanation": "Each elapsed half-life halves the remaining parent mass. Result: 18.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0114": {
+    "id": "IMD-PH-0114",
+    "topic": "Oscillations",
+    "q": "A spring of stiffness 180 N/m is compressed by 10 cm. Find stored energy in millijoules.",
+    "options": [
+      "657",
+      "900",
+      "981",
+      "819"
+    ],
+    "answer": 1,
+    "explanation": "Use kx²/2 with displacement in metres and convert J to mJ. Result: 900.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0115": {
+    "id": "IMD-PH-0115",
+    "topic": "Matrices",
+    "q": "Find the trace of the square of the matrix whose rows are (9, 10) and (39, 24).",
+    "options": [
+      "1179",
+      "1437",
+      "1824",
+      "1308"
+    ],
+    "answer": 1,
+    "explanation": "Add the two diagonal entries after matrix multiplication. Result: 1437.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0116": {
+    "id": "IMD-PH-0116",
+    "topic": "Vectors",
+    "q": "Find the dot product of (9, −10, 7) and (39, 24, 5).",
+    "options": [
+      "185",
+      "172",
+      "159",
+      "146"
+    ],
+    "answer": 3,
+    "explanation": "Sum products of corresponding components, including the negative second component. Result: 146.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0117": {
+    "id": "IMD-PH-0117",
+    "topic": "Interference",
+    "q": "In a double-slit experiment wavelength is 409 nm, screen distance 5 m and slit separation 7 mm. Find fringe spacing in mm. Round to two decimal places.",
+    "options": [
+      "0.29",
+      "0.09",
+      "0.19",
+      "0.49"
+    ],
+    "answer": 0,
+    "explanation": "Use wavelength times distance divided by separation, with all lengths in matching units. Result: 0.29.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0118": {
+    "id": "IMD-PH-0118",
+    "topic": "Electricity",
+    "q": "A cell of emf 5 V and internal resistance 7 Ω drives 9 Ω. Find terminal voltage in V. Round to two decimal places.",
+    "options": [
+      "3.37",
+      "3.65",
+      "1.97",
+      "2.81"
+    ],
+    "answer": 3,
+    "explanation": "Calculate current using both resistances and multiply by the external resistance. Result: 2.81.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0119": {
+    "id": "IMD-PH-0119",
+    "topic": "Sound",
+    "q": "A reflected sound returns after 0.9 s. At 330 m/s, what is the one-way range in metres?",
+    "options": [
+      "163.35",
+      "193.05",
+      "133.65",
+      "148.5"
+    ],
+    "answer": 3,
+    "explanation": "The sound travels twice the range before the echo arrives. Result: 148.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0120": {
+    "id": "IMD-PH-0120",
+    "topic": "Kinetic theory",
+    "q": "A gas at 269 K has pressure 100 kPa. At fixed volume and amount, what pressure in kPa follows heating to 399 K? Round to two decimal places.",
+    "options": [
+      "118.66",
+      "148.33",
+      "178",
+      "133.5"
+    ],
+    "answer": 1,
+    "explanation": "At fixed volume, pressure scales with absolute temperature. Result: 148.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0121": {
+    "id": "IMD-PH-0121",
+    "topic": "Kinematics",
+    "q": "A body starts at 7 m/s with uniform acceleration 6 m/s² along its motion. Find displacement in metres over 12 s.",
+    "options": [
+      "470",
+      "516",
+      "424",
+      "562"
+    ],
+    "answer": 1,
+    "explanation": "Use initial speed times time plus half the acceleration times time squared. Result: 516.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0122": {
+    "id": "IMD-PH-0122",
+    "topic": "Work and energy",
+    "q": "A 12 kg cart changes speed from 7 to 24 m/s. Find the net work in joules.",
+    "options": [
+      "3162",
+      "2310",
+      "4014",
+      "2878"
+    ],
+    "answer": 0,
+    "explanation": "The work–energy theorem gives half the mass times the change in squared speed. Result: 3162.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0123": {
+    "id": "IMD-PH-0123",
+    "topic": "Momentum",
+    "q": "A 7 kg cart at 6 m/s couples to a stationary 17 kg cart. Neglect external impulse. Find common speed in m/s.",
+    "options": [
+      "2.1",
+      "1.75",
+      "1.93",
+      "1.57"
+    ],
+    "answer": 1,
+    "explanation": "Initial momentum is mass of the moving cart times its speed. Divide by total mass. Result: 1.75.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0124": {
+    "id": "IMD-PH-0124",
+    "topic": "Rotational mechanics",
+    "q": "A solid uniform disc of mass 7 kg and radius 12 m rotates about its symmetry axis at 6 rad/s. Find angular momentum in kg m²/s.",
+    "options": [
+      "3568",
+      "3024",
+      "3840",
+      "2752"
+    ],
+    "answer": 1,
+    "explanation": "Disc moment of inertia is MR²/2. Multiply by angular speed. Result: 3024.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0125": {
+    "id": "IMD-PH-0125",
+    "topic": "Gravitation",
+    "q": "Surface gravity on a spherical planet is 7 m/s². Find gravity in m/s² at altitude 6 times the planetary radius. Round to two decimal places.",
+    "options": [
+      "0.24",
+      "0.44",
+      "0.14",
+      "0.34"
+    ],
+    "answer": 2,
+    "explanation": "Distance from centre is one radius plus altitude. Apply inverse square scaling. Result: 0.14.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0126": {
+    "id": "IMD-PH-0126",
+    "topic": "Fluids",
+    "q": "Water flows at 12 m/s along a pipe of radius 7 cm. For steady incompressible flow, find speed in m/s at radius 17 cm. Round to two decimal places.",
+    "options": [
+      "1.42",
+      "2.44",
+      "2.03",
+      "1.83"
+    ],
+    "answer": 2,
+    "explanation": "Volume flow is constant. Speed scales inversely with area. Result: 2.03.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0127": {
+    "id": "IMD-PH-0127",
+    "topic": "Hydrostatics",
+    "q": "Calculate gauge pressure in kPa at depth 7 m in a liquid of density 680 kg/m³. Take g = 10 m/s².",
+    "options": [
+      "38.08",
+      "52.36",
+      "61.88",
+      "47.6"
+    ],
+    "answer": 3,
+    "explanation": "Use density times gravity times depth and divide pascals by 1000. Result: 47.6.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0128": {
+    "id": "IMD-PH-0128",
+    "topic": "Thermodynamics",
+    "q": "A gas absorbs 700 J and does 85 J of work. Find its internal energy change in joules.",
+    "options": [
+      "560",
+      "615",
+      "780",
+      "505"
+    ],
+    "answer": 1,
+    "explanation": "For work done by the gas use ΔU = Q − W. Result: 615.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0129": {
+    "id": "IMD-PH-0129",
+    "topic": "Heat engines",
+    "q": "A reversible engine runs between 457 K and 267 K. Find its ideal efficiency as a percentage. Round to two decimal places.",
+    "options": [
+      "41.58",
+      "54.05",
+      "45.74",
+      "49.9"
+    ],
+    "answer": 0,
+    "explanation": "Carnot efficiency is one minus the cold to hot absolute temperature ratio. Result: 41.58.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0130": {
+    "id": "IMD-PH-0130",
+    "topic": "Optics",
+    "q": "A converging lens has focal length 7 cm. An object is 24 cm in front of it. Find real image distance in cm. Round to two decimal places.",
+    "options": [
+      "8.89",
+      "9.88",
+      "6.92",
+      "11.86"
+    ],
+    "answer": 1,
+    "explanation": "For a real object beyond the focus, image distance is fu/(u−f) with positive distance magnitudes. Result: 9.88.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0131": {
+    "id": "IMD-PH-0131",
+    "topic": "Waves",
+    "q": "A string fixed at both ends is 12 m long and wave speed is 140 m/s. Find the frequency of harmonic 6 in Hz.",
+    "options": [
+      "38",
+      "41",
+      "32",
+      "35"
+    ],
+    "answer": 3,
+    "explanation": "The fundamental frequency is speed divided by twice the length. Multiply by the harmonic number. Result: 35.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0132": {
+    "id": "IMD-PH-0132",
+    "topic": "Electrostatics",
+    "q": "Parallel capacitors of 7 µF and 17 µF are held at 12 V. Find total charge in µC.",
+    "options": [
+      "338",
+      "213",
+      "313",
+      "288"
+    ],
+    "answer": 3,
+    "explanation": "Parallel capacitances add and Q = CV. Result: 288.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0133": {
+    "id": "IMD-PH-0133",
+    "topic": "Modern physics",
+    "q": "A radioactive sample starts with 1792 mg of parent isotope. How many mg remain after 6 half-lives?",
+    "options": [
+      "24",
+      "26",
+      "30",
+      "28"
+    ],
+    "answer": 3,
+    "explanation": "Each elapsed half-life halves the remaining parent mass. Result: 28.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0134": {
+    "id": "IMD-PH-0134",
+    "topic": "Oscillations",
+    "q": "A spring of stiffness 140 N/m is compressed by 17 cm. Find stored energy in millijoules.",
+    "options": [
+      "2205",
+      "2023",
+      "2569",
+      "1477"
+    ],
+    "answer": 1,
+    "explanation": "Use kx²/2 with displacement in metres and convert J to mJ. Result: 2023.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0135": {
+    "id": "IMD-PH-0135",
+    "topic": "Matrices",
+    "q": "Find the trace of the square of the matrix whose rows are (7, 17) and (44, 10).",
+    "options": [
+      "1941",
+      "1201",
+      "1645",
+      "1349"
+    ],
+    "answer": 2,
+    "explanation": "Add the two diagonal entries after matrix multiplication. Result: 1645.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0136": {
+    "id": "IMD-PH-0136",
+    "topic": "Vectors",
+    "q": "Find the dot product of (7, −17, 6) and (44, 10, 12).",
+    "options": [
+      "192",
+      "264",
+      "210",
+      "174"
+    ],
+    "answer": 2,
+    "explanation": "Sum products of corresponding components, including the negative second component. Result: 210.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0137": {
+    "id": "IMD-PH-0137",
+    "topic": "Interference",
+    "q": "In a double-slit experiment wavelength is 407 nm, screen distance 12 m and slit separation 6 mm. Find fringe spacing in mm. Round to two decimal places.",
+    "options": [
+      "0.51",
+      "0.81",
+      "1.01",
+      "0.91"
+    ],
+    "answer": 1,
+    "explanation": "Use wavelength times distance divided by separation, with all lengths in matching units. Result: 0.81.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0138": {
+    "id": "IMD-PH-0138",
+    "topic": "Electricity",
+    "q": "A cell of emf 12 V and internal resistance 6 Ω drives 7 Ω. Find terminal voltage in V. Round to two decimal places.",
+    "options": [
+      "5.81",
+      "6.46",
+      "5.17",
+      "7.75"
+    ],
+    "answer": 1,
+    "explanation": "Calculate current using both resistances and multiply by the external resistance. Result: 6.46.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0139": {
+    "id": "IMD-PH-0139",
+    "topic": "Sound",
+    "q": "A reflected sound returns after 0.7 s. At 337 m/s, what is the one-way range in metres?",
+    "options": [
+      "94.36",
+      "129.75",
+      "106.16",
+      "117.95"
+    ],
+    "answer": 3,
+    "explanation": "The sound travels twice the range before the echo arrives. Result: 117.95.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0140": {
+    "id": "IMD-PH-0140",
+    "topic": "Kinetic theory",
+    "q": "A gas at 267 K has pressure 170 kPa. At fixed volume and amount, what pressure in kPa follows heating to 404 K? Round to two decimal places.",
+    "options": [
+      "205.78",
+      "231.51",
+      "257.23",
+      "308.68"
+    ],
+    "answer": 2,
+    "explanation": "At fixed volume, pressure scales with absolute temperature. Result: 257.23.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0141": {
+    "id": "IMD-PH-0141",
+    "topic": "Kinematics",
+    "q": "A body starts at 25 m/s with uniform acceleration 4 m/s² along its motion. Find displacement in metres over 4 s.",
+    "options": [
+      "132",
+      "143",
+      "110",
+      "165"
+    ],
+    "answer": 0,
+    "explanation": "Use initial speed times time plus half the acceleration times time squared. Result: 132.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0142": {
+    "id": "IMD-PH-0142",
+    "topic": "Work and energy",
+    "q": "A 4 kg cart changes speed from 25 to 43 m/s. Find the net work in joules.",
+    "options": [
+      "2448",
+      "2228",
+      "2008",
+      "2888"
+    ],
+    "answer": 0,
+    "explanation": "The work–energy theorem gives half the mass times the change in squared speed. Result: 2448.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0143": {
+    "id": "IMD-PH-0143",
+    "topic": "Momentum",
+    "q": "A 25 kg cart at 4 m/s couples to a stationary 18 kg cart. Neglect external impulse. Find common speed in m/s. Round to two decimal places.",
+    "options": [
+      "2.1",
+      "2.56",
+      "2.33",
+      "2.8"
+    ],
+    "answer": 2,
+    "explanation": "Initial momentum is mass of the moving cart times its speed. Divide by total mass. Result: 2.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0144": {
+    "id": "IMD-PH-0144",
+    "topic": "Rotational mechanics",
+    "q": "A solid uniform disc of mass 25 kg and radius 4 m rotates about its symmetry axis at 4 rad/s. Find angular momentum in kg m²/s.",
+    "options": [
+      "1016",
+      "584",
+      "800",
+      "656"
+    ],
+    "answer": 2,
+    "explanation": "Disc moment of inertia is MR²/2. Multiply by angular speed. Result: 800.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0145": {
+    "id": "IMD-PH-0145",
+    "topic": "Gravitation",
+    "q": "Surface gravity on a spherical planet is 25 m/s². Find gravity in m/s² at altitude 4 times the planetary radius.",
+    "options": [
+      "0",
+      "3",
+      "4",
+      "1"
+    ],
+    "answer": 3,
+    "explanation": "Distance from centre is one radius plus altitude. Apply inverse square scaling. Result: 1.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0146": {
+    "id": "IMD-PH-0146",
+    "topic": "Fluids",
+    "q": "Water flows at 4 m/s along a pipe of radius 25 cm. For steady incompressible flow, find speed in m/s at radius 18 cm. Round to two decimal places.",
+    "options": [
+      "5.4",
+      "8.49",
+      "7.72",
+      "9.26"
+    ],
+    "answer": 2,
+    "explanation": "Volume flow is constant. Speed scales inversely with area. Result: 7.72.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0147": {
+    "id": "IMD-PH-0147",
+    "topic": "Hydrostatics",
+    "q": "Calculate gauge pressure in kPa at depth 25 m in a liquid of density 720 kg/m³. Take g = 10 m/s².",
+    "options": [
+      "212",
+      "180",
+      "148",
+      "196"
+    ],
+    "answer": 1,
+    "explanation": "Use density times gravity times depth and divide pascals by 1000. Result: 180.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0148": {
+    "id": "IMD-PH-0148",
+    "topic": "Thermodynamics",
+    "q": "A gas absorbs 2500 J and does 90 J of work. Find its internal energy change in joules.",
+    "options": [
+      "2626",
+      "2410",
+      "1762",
+      "2194"
+    ],
+    "answer": 1,
+    "explanation": "For work done by the gas use ΔU = Q − W. Result: 2410.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0149": {
+    "id": "IMD-PH-0149",
+    "topic": "Heat engines",
+    "q": "A reversible engine runs between 475 K and 268 K. Find its ideal efficiency as a percentage. Round to two decimal places.",
+    "options": [
+      "47.94",
+      "56.65",
+      "39.22",
+      "43.58"
+    ],
+    "answer": 3,
+    "explanation": "Carnot efficiency is one minus the cold to hot absolute temperature ratio. Result: 43.58.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0150": {
+    "id": "IMD-PH-0150",
+    "topic": "Optics",
+    "q": "A converging lens has focal length 25 cm. An object is 43 cm in front of it. Find real image distance in cm. Round to two decimal places.",
+    "options": [
+      "41.8",
+      "59.72",
+      "47.78",
+      "65.69"
+    ],
+    "answer": 1,
+    "explanation": "For a real object beyond the focus, image distance is fu/(u−f) with positive distance magnitudes. Result: 59.72.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0151": {
+    "id": "IMD-PH-0151",
+    "topic": "Waves",
+    "q": "A string fixed at both ends is 4 m long and wave speed is 500 m/s. Find the frequency of harmonic 4 in Hz.",
+    "options": [
+      "228",
+      "206",
+      "250",
+      "272"
+    ],
+    "answer": 2,
+    "explanation": "The fundamental frequency is speed divided by twice the length. Multiply by the harmonic number. Result: 250.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0152": {
+    "id": "IMD-PH-0152",
+    "topic": "Electrostatics",
+    "q": "Parallel capacitors of 25 µF and 18 µF are held at 4 V. Find total charge in µC.",
+    "options": [
+      "172",
+      "157",
+      "202",
+      "187"
+    ],
+    "answer": 0,
+    "explanation": "Parallel capacitances add and Q = CV. Result: 172.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0153": {
+    "id": "IMD-PH-0153",
+    "topic": "Modern physics",
+    "q": "A radioactive sample starts with 6400 mg of parent isotope. How many mg remain after 4 half-lives?",
+    "options": [
+      "328",
+      "400",
+      "508",
+      "472"
+    ],
+    "answer": 1,
+    "explanation": "Each elapsed half-life halves the remaining parent mass. Result: 400.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0154": {
+    "id": "IMD-PH-0154",
+    "topic": "Oscillations",
+    "q": "A spring of stiffness 500 N/m is compressed by 18 cm. Find stored energy in millijoules.",
+    "options": [
+      "9558",
+      "7371",
+      "8100",
+      "8829"
+    ],
+    "answer": 2,
+    "explanation": "Use kx²/2 with displacement in metres and convert J to mJ. Result: 8100.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0155": {
+    "id": "IMD-PH-0155",
+    "topic": "Matrices",
+    "q": "Find the trace of the square of the matrix whose rows are (25, 18) and (8, 40).",
+    "options": [
+      "1835",
+      "2965",
+      "2513",
+      "3191"
+    ],
+    "answer": 2,
+    "explanation": "Add the two diagonal entries after matrix multiplication. Result: 2513.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0156": {
+    "id": "IMD-PH-0156",
+    "topic": "Vectors",
+    "q": "Find the dot product of (25, −18, 4) and (8, 40, 4).",
+    "options": [
+      "-414",
+      "-504",
+      "-369",
+      "-639"
+    ],
+    "answer": 1,
+    "explanation": "Sum products of corresponding components, including the negative second component. Result: -504.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0157": {
+    "id": "IMD-PH-0157",
+    "topic": "Interference",
+    "q": "In a double-slit experiment wavelength is 425 nm, screen distance 4 m and slit separation 4 mm. Find fringe spacing in mm. Round to two decimal places.",
+    "options": [
+      "0.32",
+      "0.62",
+      "0.52",
+      "0.42"
+    ],
+    "answer": 3,
+    "explanation": "Use wavelength times distance divided by separation, with all lengths in matching units. Result: 0.42.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0158": {
+    "id": "IMD-PH-0158",
+    "topic": "Electricity",
+    "q": "A cell of emf 4 V and internal resistance 4 Ω drives 25 Ω. Find terminal voltage in V. Round to two decimal places.",
+    "options": [
+      "3.45",
+      "3.8",
+      "4.49",
+      "2.76"
+    ],
+    "answer": 0,
+    "explanation": "Calculate current using both resistances and multiply by the external resistance. Result: 3.45.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0159": {
+    "id": "IMD-PH-0159",
+    "topic": "Sound",
+    "q": "A reflected sound returns after 2.5 s. At 338 m/s, what is the one-way range in metres?",
+    "options": [
+      "549.25",
+      "295.75",
+      "380.25",
+      "422.5"
+    ],
+    "answer": 3,
+    "explanation": "The sound travels twice the range before the echo arrives. Result: 422.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0160": {
+    "id": "IMD-PH-0160",
+    "topic": "Kinetic theory",
+    "q": "A gas at 285 K has pressure 180 kPa. At fixed volume and amount, what pressure in kPa follows heating to 368 K? Round to two decimal places.",
+    "options": [
+      "162.69",
+      "302.15",
+      "232.42",
+      "185.94"
+    ],
+    "answer": 2,
+    "explanation": "At fixed volume, pressure scales with absolute temperature. Result: 232.42.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0161": {
+    "id": "IMD-PH-0161",
+    "topic": "Kinematics",
+    "q": "A body starts at 18 m/s with uniform acceleration 5 m/s² along its motion. Find displacement in metres over 12 s.",
+    "options": [
+      "576",
+      "678",
+      "423",
+      "474"
+    ],
+    "answer": 0,
+    "explanation": "Use initial speed times time plus half the acceleration times time squared. Result: 576.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0162": {
+    "id": "IMD-PH-0162",
+    "topic": "Work and energy",
+    "q": "A 12 kg cart changes speed from 18 to 22 m/s. Find the net work in joules.",
+    "options": [
+      "874",
+      "702",
+      "1132",
+      "960"
+    ],
+    "answer": 3,
+    "explanation": "The work–energy theorem gives half the mass times the change in squared speed. Result: 960.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0163": {
+    "id": "IMD-PH-0163",
+    "topic": "Momentum",
+    "q": "A 18 kg cart at 5 m/s couples to a stationary 4 kg cart. Neglect external impulse. Find common speed in m/s. Round to two decimal places.",
+    "options": [
+      "4.5",
+      "4.09",
+      "3.27",
+      "3.68"
+    ],
+    "answer": 1,
+    "explanation": "Initial momentum is mass of the moving cart times its speed. Divide by total mass. Result: 4.09.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0164": {
+    "id": "IMD-PH-0164",
+    "topic": "Rotational mechanics",
+    "q": "A solid uniform disc of mass 18 kg and radius 12 m rotates about its symmetry axis at 5 rad/s. Find angular momentum in kg m²/s.",
+    "options": [
+      "6480",
+      "7063",
+      "5897",
+      "5314"
+    ],
+    "answer": 0,
+    "explanation": "Disc moment of inertia is MR²/2. Multiply by angular speed. Result: 6480.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0165": {
+    "id": "IMD-PH-0165",
+    "topic": "Gravitation",
+    "q": "Surface gravity on a spherical planet is 18 m/s². Find gravity in m/s² at altitude 5 times the planetary radius.",
+    "options": [
+      "0.6",
+      "0.3",
+      "0.4",
+      "0.5"
+    ],
+    "answer": 3,
+    "explanation": "Distance from centre is one radius plus altitude. Apply inverse square scaling. Result: 0.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0166": {
+    "id": "IMD-PH-0166",
+    "topic": "Fluids",
+    "q": "Water flows at 12 m/s along a pipe of radius 18 cm. For steady incompressible flow, find speed in m/s at radius 4 cm.",
+    "options": [
+      "222",
+      "243",
+      "306",
+      "180"
+    ],
+    "answer": 1,
+    "explanation": "Volume flow is constant. Speed scales inversely with area. Result: 243.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0167": {
+    "id": "IMD-PH-0167",
+    "topic": "Hydrostatics",
+    "q": "Calculate gauge pressure in kPa at depth 18 m in a liquid of density 160 kg/m³. Take g = 10 m/s².",
+    "options": [
+      "20.16",
+      "31.68",
+      "25.92",
+      "28.8"
+    ],
+    "answer": 3,
+    "explanation": "Use density times gravity times depth and divide pascals by 1000. Result: 28.8.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0168": {
+    "id": "IMD-PH-0168",
+    "topic": "Thermodynamics",
+    "q": "A gas absorbs 1800 J and does 20 J of work. Find its internal energy change in joules.",
+    "options": [
+      "1780",
+      "2260",
+      "1620",
+      "1940"
+    ],
+    "answer": 0,
+    "explanation": "For work done by the gas use ΔU = Q − W. Result: 1780.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0169": {
+    "id": "IMD-PH-0169",
+    "topic": "Heat engines",
+    "q": "A reversible engine runs between 468 K and 254 K. Find its ideal efficiency as a percentage. Round to two decimal places.",
+    "options": [
+      "32.01",
+      "45.73",
+      "50.3",
+      "36.58"
+    ],
+    "answer": 1,
+    "explanation": "Carnot efficiency is one minus the cold to hot absolute temperature ratio. Result: 45.73.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0170": {
+    "id": "IMD-PH-0170",
+    "topic": "Optics",
+    "q": "A converging lens has focal length 18 cm. An object is 22 cm in front of it. Find real image distance in cm.",
+    "options": [
+      "123",
+      "75",
+      "83",
+      "99"
+    ],
+    "answer": 3,
+    "explanation": "For a real object beyond the focus, image distance is fu/(u−f) with positive distance magnitudes. Result: 99.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0171": {
+    "id": "IMD-PH-0171",
+    "topic": "Waves",
+    "q": "A string fixed at both ends is 12 m long and wave speed is 360 m/s. Find the frequency of harmonic 5 in Hz.",
+    "options": [
+      "75",
+      "57",
+      "87",
+      "93"
+    ],
+    "answer": 0,
+    "explanation": "The fundamental frequency is speed divided by twice the length. Multiply by the harmonic number. Result: 75.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0172": {
+    "id": "IMD-PH-0172",
+    "topic": "Electrostatics",
+    "q": "Parallel capacitors of 18 µF and 4 µF are held at 12 V. Find total charge in µC.",
+    "options": [
+      "264",
+      "287",
+      "218",
+      "241"
+    ],
+    "answer": 0,
+    "explanation": "Parallel capacitances add and Q = CV. Result: 264.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0173": {
+    "id": "IMD-PH-0173",
+    "topic": "Modern physics",
+    "q": "A radioactive sample starts with 4608 mg of parent isotope. How many mg remain after 5 half-lives?",
+    "options": [
+      "144",
+      "120",
+      "108",
+      "132"
+    ],
+    "answer": 0,
+    "explanation": "Each elapsed half-life halves the remaining parent mass. Result: 144.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0174": {
+    "id": "IMD-PH-0174",
+    "topic": "Oscillations",
+    "q": "A spring of stiffness 360 N/m is compressed by 4 cm. Find stored energy in millijoules.",
+    "options": [
+      "363",
+      "263",
+      "288",
+      "238"
+    ],
+    "answer": 2,
+    "explanation": "Use kx²/2 with displacement in metres and convert J to mJ. Result: 288.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0175": {
+    "id": "IMD-PH-0175",
+    "topic": "Matrices",
+    "q": "Find the trace of the square of the matrix whose rows are (18, 4) and (14, 40).",
+    "options": [
+      "2402",
+      "2585",
+      "2036",
+      "1670"
+    ],
+    "answer": 2,
+    "explanation": "Add the two diagonal entries after matrix multiplication. Result: 2036.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0176": {
+    "id": "IMD-PH-0176",
+    "topic": "Vectors",
+    "q": "Find the dot product of (18, −4, 5) and (14, 40, 12).",
+    "options": [
+      "165",
+      "126",
+      "113",
+      "152"
+    ],
+    "answer": 3,
+    "explanation": "Sum products of corresponding components, including the negative second component. Result: 152.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0177": {
+    "id": "IMD-PH-0177",
+    "topic": "Interference",
+    "q": "In a double-slit experiment wavelength is 418 nm, screen distance 12 m and slit separation 5 mm. Find fringe spacing in mm. Round to two decimal places.",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "3"
+    ],
+    "answer": 0,
+    "explanation": "Use wavelength times distance divided by separation, with all lengths in matching units. Result: 1.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0178": {
+    "id": "IMD-PH-0178",
+    "topic": "Electricity",
+    "q": "A cell of emf 12 V and internal resistance 5 Ω drives 18 Ω. Find terminal voltage in V. Round to two decimal places.",
+    "options": [
+      "8.45",
+      "6.57",
+      "7.51",
+      "9.39"
+    ],
+    "answer": 3,
+    "explanation": "Calculate current using both resistances and multiply by the external resistance. Result: 9.39.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0179": {
+    "id": "IMD-PH-0179",
+    "topic": "Sound",
+    "q": "A reflected sound returns after 1.8 s. At 324 m/s, what is the one-way range in metres?",
+    "options": [
+      "291.6",
+      "379.08",
+      "233.28",
+      "349.92"
+    ],
+    "answer": 0,
+    "explanation": "The sound travels twice the range before the echo arrives. Result: 291.6.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0180": {
+    "id": "IMD-PH-0180",
+    "topic": "Kinetic theory",
+    "q": "A gas at 278 K has pressure 40 kPa. At fixed volume and amount, what pressure in kPa follows heating to 374 K? Round to two decimal places.",
+    "options": [
+      "43.05",
+      "48.43",
+      "69.95",
+      "53.81"
+    ],
+    "answer": 3,
+    "explanation": "At fixed volume, pressure scales with absolute temperature. Result: 53.81.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0181": {
+    "id": "IMD-PH-0181",
+    "topic": "Kinematics",
+    "q": "A body starts at 35 m/s with uniform acceleration 2 m/s² along its motion. Find displacement in metres over 12 s.",
+    "options": [
+      "464",
+      "664",
+      "714",
+      "564"
+    ],
+    "answer": 3,
+    "explanation": "Use initial speed times time plus half the acceleration times time squared. Result: 564.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0182": {
+    "id": "IMD-PH-0182",
+    "topic": "Work and energy",
+    "q": "A 12 kg cart changes speed from 35 to 71 m/s. Find the net work in joules.",
+    "options": [
+      "24956",
+      "22896",
+      "20836",
+      "27016"
+    ],
+    "answer": 1,
+    "explanation": "The work–energy theorem gives half the mass times the change in squared speed. Result: 22896.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0183": {
+    "id": "IMD-PH-0183",
+    "topic": "Momentum",
+    "q": "A 35 kg cart at 2 m/s couples to a stationary 36 kg cart. Neglect external impulse. Find common speed in m/s. Round to two decimal places.",
+    "options": [
+      "0.89",
+      "1.19",
+      "1.09",
+      "0.99"
+    ],
+    "answer": 3,
+    "explanation": "Initial momentum is mass of the moving cart times its speed. Divide by total mass. Result: 0.99.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0184": {
+    "id": "IMD-PH-0184",
+    "topic": "Rotational mechanics",
+    "q": "A solid uniform disc of mass 35 kg and radius 12 m rotates about its symmetry axis at 2 rad/s. Find angular momentum in kg m²/s.",
+    "options": [
+      "3681",
+      "5493",
+      "5946",
+      "5040"
+    ],
+    "answer": 3,
+    "explanation": "Disc moment of inertia is MR²/2. Multiply by angular speed. Result: 5040.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0185": {
+    "id": "IMD-PH-0185",
+    "topic": "Gravitation",
+    "q": "Surface gravity on a spherical planet is 35 m/s². Find gravity in m/s² at altitude 2 times the planetary radius. Round to two decimal places.",
+    "options": [
+      "4.28",
+      "2.72",
+      "3.11",
+      "3.89"
+    ],
+    "answer": 3,
+    "explanation": "Distance from centre is one radius plus altitude. Apply inverse square scaling. Result: 3.89.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0186": {
+    "id": "IMD-PH-0186",
+    "topic": "Fluids",
+    "q": "Water flows at 12 m/s along a pipe of radius 35 cm. For steady incompressible flow, find speed in m/s at radius 36 cm. Round to two decimal places.",
+    "options": [
+      "12.47",
+      "14.74",
+      "11.34",
+      "9.07"
+    ],
+    "answer": 2,
+    "explanation": "Volume flow is constant. Speed scales inversely with area. Result: 11.34.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0187": {
+    "id": "IMD-PH-0187",
+    "topic": "Hydrostatics",
+    "q": "Calculate gauge pressure in kPa at depth 35 m in a liquid of density 1440 kg/m³. Take g = 10 m/s².",
+    "options": [
+      "594",
+      "504",
+      "369",
+      "414"
+    ],
+    "answer": 1,
+    "explanation": "Use density times gravity times depth and divide pascals by 1000. Result: 504.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0188": {
+    "id": "IMD-PH-0188",
+    "topic": "Thermodynamics",
+    "q": "A gas absorbs 3500 J and does 180 J of work. Find its internal energy change in joules.",
+    "options": [
+      "2724",
+      "2426",
+      "3320",
+      "4214"
+    ],
+    "answer": 2,
+    "explanation": "For work done by the gas use ΔU = Q − W. Result: 3320.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0189": {
+    "id": "IMD-PH-0189",
+    "topic": "Heat engines",
+    "q": "A reversible engine runs between 485 K and 286 K. Find its ideal efficiency as a percentage. Round to two decimal places.",
+    "options": [
+      "49.24",
+      "53.34",
+      "41.03",
+      "28.72"
+    ],
+    "answer": 2,
+    "explanation": "Carnot efficiency is one minus the cold to hot absolute temperature ratio. Result: 41.03.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0190": {
+    "id": "IMD-PH-0190",
+    "topic": "Optics",
+    "q": "A converging lens has focal length 35 cm. An object is 71 cm in front of it. Find real image distance in cm. Round to two decimal places.",
+    "options": [
+      "89.74",
+      "69.03",
+      "48.32",
+      "62.13"
+    ],
+    "answer": 1,
+    "explanation": "For a real object beyond the focus, image distance is fu/(u−f) with positive distance magnitudes. Result: 69.03.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0191": {
+    "id": "IMD-PH-0191",
+    "topic": "Waves",
+    "q": "A string fixed at both ends is 12 m long and wave speed is 700 m/s. Find the frequency of harmonic 2 in Hz. Round to two decimal places.",
+    "options": [
+      "75.83",
+      "70",
+      "52.5",
+      "58.33"
+    ],
+    "answer": 3,
+    "explanation": "The fundamental frequency is speed divided by twice the length. Multiply by the harmonic number. Result: 58.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0192": {
+    "id": "IMD-PH-0192",
+    "topic": "Electrostatics",
+    "q": "Parallel capacitors of 35 µF and 36 µF are held at 12 V. Find total charge in µC.",
+    "options": [
+      "776",
+      "1004",
+      "1080",
+      "852"
+    ],
+    "answer": 3,
+    "explanation": "Parallel capacitances add and Q = CV. Result: 852.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0193": {
+    "id": "IMD-PH-0193",
+    "topic": "Modern physics",
+    "q": "A radioactive sample starts with 8960 mg of parent isotope. How many mg remain after 2 half-lives?",
+    "options": [
+      "1637",
+      "2441",
+      "2240",
+      "2843"
+    ],
+    "answer": 2,
+    "explanation": "Each elapsed half-life halves the remaining parent mass. Result: 2240.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0194": {
+    "id": "IMD-PH-0194",
+    "topic": "Oscillations",
+    "q": "A spring of stiffness 700 N/m is compressed by 36 cm. Find stored energy in millijoules.",
+    "options": [
+      "53524",
+      "33114",
+      "45360",
+      "37196"
+    ],
+    "answer": 2,
+    "explanation": "Use kx²/2 with displacement in metres and convert J to mJ. Result: 45360.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0195": {
+    "id": "IMD-PH-0195",
+    "topic": "Matrices",
+    "q": "Find the trace of the square of the matrix whose rows are (35, 36) and (28, 14).",
+    "options": [
+      "2819",
+      "3437",
+      "4055",
+      "2510"
+    ],
+    "answer": 1,
+    "explanation": "Add the two diagonal entries after matrix multiplication. Result: 3437.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0196": {
+    "id": "IMD-PH-0196",
+    "topic": "Vectors",
+    "q": "Find the dot product of (35, −36, 2) and (28, 14, 12).",
+    "options": [
+      "410",
+      "635",
+      "500",
+      "455"
+    ],
+    "answer": 2,
+    "explanation": "Sum products of corresponding components, including the negative second component. Result: 500.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0197": {
+    "id": "IMD-PH-0197",
+    "topic": "Interference",
+    "q": "In a double-slit experiment wavelength is 435 nm, screen distance 12 m and slit separation 2 mm. Find fringe spacing in mm.",
+    "options": [
+      "2.87",
+      "2.09",
+      "2.35",
+      "2.61"
+    ],
+    "answer": 3,
+    "explanation": "Use wavelength times distance divided by separation, with all lengths in matching units. Result: 2.61.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0198": {
+    "id": "IMD-PH-0198",
+    "topic": "Electricity",
+    "q": "A cell of emf 12 V and internal resistance 2 Ω drives 35 Ω. Find terminal voltage in V. Round to two decimal places.",
+    "options": [
+      "14.75",
+      "11.35",
+      "9.08",
+      "7.94"
+    ],
+    "answer": 1,
+    "explanation": "Calculate current using both resistances and multiply by the external resistance. Result: 11.35.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0199": {
+    "id": "IMD-PH-0199",
+    "topic": "Sound",
+    "q": "A reflected sound returns after 3.5 s. At 356 m/s, what is the one-way range in metres?",
+    "options": [
+      "623",
+      "735",
+      "511",
+      "567"
+    ],
+    "answer": 0,
+    "explanation": "The sound travels twice the range before the echo arrives. Result: 623.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-PH-0200": {
+    "id": "IMD-PH-0200",
+    "topic": "Kinetic theory",
+    "q": "A gas at 295 K has pressure 360 kPa. At fixed volume and amount, what pressure in kPa follows heating to 388 K? Round to two decimal places.",
+    "options": [
+      "378.79",
+      "520.84",
+      "568.19",
+      "473.49"
+    ],
+    "answer": 3,
+    "explanation": "At fixed volume, pressure scales with absolute temperature. Result: 473.49.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  }
+}

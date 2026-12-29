@@ -1,0 +1,7817 @@
+[
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-R-037",
+    "canonicalId": "SCPO-R-190",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-R-045",
+    "canonicalId": "SCPO-R-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-R-046",
+    "canonicalId": "SCPO-R-193",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-R-047",
+    "canonicalId": "SCPO-R-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-R-048",
+    "canonicalId": "SCPO-R-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-R-050",
+    "canonicalId": "SCPO-R-194",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-G-036",
+    "canonicalId": "GA-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-G-037",
+    "canonicalId": "GA-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-G-038",
+    "canonicalId": "GA-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-G-039",
+    "canonicalId": "SCPO-G-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-G-040",
+    "canonicalId": "GA-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-G-041",
+    "canonicalId": "SCPO-G-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-G-042",
+    "canonicalId": "GA-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-G-043",
+    "canonicalId": "GA-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-G-044",
+    "canonicalId": "GA-12",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-G-045",
+    "canonicalId": "GA-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-G-046",
+    "canonicalId": "GA-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-G-047",
+    "canonicalId": "GA-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-G-048",
+    "canonicalId": "GA-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-G-049",
+    "canonicalId": "GA-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-G-050",
+    "canonicalId": "GA-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-Q-042",
+    "canonicalId": "SCPO-Q-197",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-Q-043",
+    "canonicalId": "SCPO-Q-200",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-Q-044",
+    "canonicalId": "SCPO-Q-187",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-Q-045",
+    "canonicalId": "SCPO-Q-190",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-Q-046",
+    "canonicalId": "SCPO-Q-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-Q-047",
+    "canonicalId": "SCPO-Q-194",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-Q-048",
+    "canonicalId": "SCPO-Q-184",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-Q-049",
+    "canonicalId": "SCPO-Q-181",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-Q-050",
+    "canonicalId": "SCPO-Q-186",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-E-041",
+    "canonicalId": "EN-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-E-042",
+    "canonicalId": "cloze-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-E-043",
+    "canonicalId": "cloze-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-E-046",
+    "canonicalId": "cloze-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-E-047",
+    "canonicalId": "cloze-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-E-048",
+    "canonicalId": "cloze-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-E-049",
+    "canonicalId": "EN-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-E-050",
+    "canonicalId": "EN-62",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-E-051",
+    "canonicalId": "SCPO-E-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-E-052",
+    "canonicalId": "EN-69",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-E-053",
+    "canonicalId": "EN-57",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-E-054",
+    "canonicalId": "EN-49",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-01-SCPO-E-055",
+    "canonicalId": "EN-78",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-R-067",
+    "canonicalId": "SCPO-R-197",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-R-070",
+    "canonicalId": "SCPO-R-188",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-R-071",
+    "canonicalId": "SCPO-R-190",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-R-072",
+    "canonicalId": "SCPO-R-195",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-R-073",
+    "canonicalId": "SCPO-R-194",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-R-074",
+    "canonicalId": "SCPO-R-193",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-R-075",
+    "canonicalId": "SCPO-R-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-G-061",
+    "canonicalId": "GA-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-G-062",
+    "canonicalId": "SCPO-G-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-G-063",
+    "canonicalId": "GA-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-G-064",
+    "canonicalId": "GA-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-G-065",
+    "canonicalId": "GA-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-G-066",
+    "canonicalId": "GA-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-G-067",
+    "canonicalId": "GA-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-G-068",
+    "canonicalId": "GA-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-G-069",
+    "canonicalId": "GA-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-G-070",
+    "canonicalId": "SCPO-G-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-G-071",
+    "canonicalId": "GA-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-G-072",
+    "canonicalId": "GA-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-G-073",
+    "canonicalId": "GA-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-G-074",
+    "canonicalId": "GA-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-G-075",
+    "canonicalId": "GA-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-Q-067",
+    "canonicalId": "SCPO-Q-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-Q-068",
+    "canonicalId": "SCPO-Q-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-Q-069",
+    "canonicalId": "SCPO-Q-182",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-Q-070",
+    "canonicalId": "SCPO-Q-195",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-Q-071",
+    "canonicalId": "SCPO-Q-184",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-Q-072",
+    "canonicalId": "SCPO-Q-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-Q-073",
+    "canonicalId": "SCPO-Q-188",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-Q-074",
+    "canonicalId": "SCPO-Q-187",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-Q-075",
+    "canonicalId": "SCPO-Q-190",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-E-071",
+    "canonicalId": "EN-38",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-E-072",
+    "canonicalId": "rc-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-E-073",
+    "canonicalId": "rc-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-E-076",
+    "canonicalId": "rc-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-E-077",
+    "canonicalId": "rc-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-E-078",
+    "canonicalId": "rc-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-E-079",
+    "canonicalId": "EN-77",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-E-080",
+    "canonicalId": "EN-53",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-E-081",
+    "canonicalId": "EN-43",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-E-082",
+    "canonicalId": "rc-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-E-083",
+    "canonicalId": "rc-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-E-084",
+    "canonicalId": "rc-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-02-SCPO-E-085",
+    "canonicalId": "rc-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-R-087",
+    "canonicalId": "SCPO-R-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-R-095",
+    "canonicalId": "SCPO-R-194",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-R-096",
+    "canonicalId": "SCPO-R-190",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-R-097",
+    "canonicalId": "SCPO-R-189",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-R-098",
+    "canonicalId": "SCPO-R-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-R-100",
+    "canonicalId": "SCPO-R-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-G-086",
+    "canonicalId": "GA-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-G-087",
+    "canonicalId": "GA-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-G-088",
+    "canonicalId": "GA-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-G-089",
+    "canonicalId": "GA-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-G-090",
+    "canonicalId": "GA-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-G-091",
+    "canonicalId": "GA-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-G-092",
+    "canonicalId": "GA-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-G-093",
+    "canonicalId": "SCPO-G-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-G-094",
+    "canonicalId": "GA-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-G-095",
+    "canonicalId": "GA-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-G-096",
+    "canonicalId": "SCPO-G-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-G-097",
+    "canonicalId": "GA-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-G-098",
+    "canonicalId": "GA-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-G-099",
+    "canonicalId": "GA-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-G-100",
+    "canonicalId": "GA-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-Q-092",
+    "canonicalId": "SCPO-Q-187",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-Q-093",
+    "canonicalId": "SCPO-Q-182",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-Q-094",
+    "canonicalId": "SCPO-Q-181",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-Q-095",
+    "canonicalId": "SCPO-Q-194",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-Q-096",
+    "canonicalId": "SCPO-Q-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-Q-097",
+    "canonicalId": "SCPO-Q-186",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-Q-098",
+    "canonicalId": "SCPO-Q-197",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-Q-099",
+    "canonicalId": "SCPO-Q-193",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-Q-100",
+    "canonicalId": "SCPO-Q-190",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-E-101",
+    "canonicalId": "EN-64",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-E-102",
+    "canonicalId": "EN-37",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-E-103",
+    "canonicalId": "rc-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-E-106",
+    "canonicalId": "rc-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-E-107",
+    "canonicalId": "rc-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-E-108",
+    "canonicalId": "rc-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-E-109",
+    "canonicalId": "rc-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-E-110",
+    "canonicalId": "rc-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-E-111",
+    "canonicalId": "rc-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-E-112",
+    "canonicalId": "rc-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-E-113",
+    "canonicalId": "rc-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-E-114",
+    "canonicalId": "rc-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-03-SCPO-E-115",
+    "canonicalId": "EN-53",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-R-117",
+    "canonicalId": "SCPO-R-190",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-R-120",
+    "canonicalId": "SCPO-R-196",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-R-121",
+    "canonicalId": "SCPO-R-187",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-R-122",
+    "canonicalId": "SCPO-R-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-R-123",
+    "canonicalId": "SCPO-R-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-R-124",
+    "canonicalId": "SCPO-R-197",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-R-125",
+    "canonicalId": "SCPO-R-186",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-G-111",
+    "canonicalId": "GA-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-G-112",
+    "canonicalId": "GA-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-G-113",
+    "canonicalId": "GA-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-G-114",
+    "canonicalId": "GA-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-G-115",
+    "canonicalId": "GA-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-G-116",
+    "canonicalId": "SCPO-G-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-G-117",
+    "canonicalId": "GA-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-G-118",
+    "canonicalId": "GA-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-G-119",
+    "canonicalId": "GA-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-G-120",
+    "canonicalId": "GA-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-G-121",
+    "canonicalId": "GA-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-G-122",
+    "canonicalId": "GA-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-G-123",
+    "canonicalId": "GA-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-G-124",
+    "canonicalId": "GA-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-G-125",
+    "canonicalId": "GA-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-Q-117",
+    "canonicalId": "SCPO-Q-200",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-Q-118",
+    "canonicalId": "SCPO-Q-185",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-Q-119",
+    "canonicalId": "SCPO-Q-197",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-Q-120",
+    "canonicalId": "SCPO-Q-183",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-Q-121",
+    "canonicalId": "SCPO-Q-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-Q-122",
+    "canonicalId": "SCPO-Q-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-Q-123",
+    "canonicalId": "SCPO-Q-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-Q-124",
+    "canonicalId": "SCPO-Q-193",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-Q-125",
+    "canonicalId": "SCPO-Q-184",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-E-131",
+    "canonicalId": "SCPO-E-197",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-E-132",
+    "canonicalId": "cloze-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-E-133",
+    "canonicalId": "cloze-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-E-136",
+    "canonicalId": "cloze-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-E-137",
+    "canonicalId": "cloze-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-E-138",
+    "canonicalId": "cloze-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-E-139",
+    "canonicalId": "EN-78",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-E-140",
+    "canonicalId": "EN-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-E-141",
+    "canonicalId": "EN-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-E-142",
+    "canonicalId": "EN-52",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-E-143",
+    "canonicalId": "EN-55",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-E-144",
+    "canonicalId": "rc-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-04-SCPO-E-145",
+    "canonicalId": "rc-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-R-137",
+    "canonicalId": "SCPO-R-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-R-145",
+    "canonicalId": "SCPO-R-197",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-R-146",
+    "canonicalId": "SCPO-R-187",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-R-147",
+    "canonicalId": "SCPO-R-194",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-R-148",
+    "canonicalId": "SCPO-R-190",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-R-150",
+    "canonicalId": "SCPO-R-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-G-136",
+    "canonicalId": "GA-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-G-137",
+    "canonicalId": "GA-12",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-G-138",
+    "canonicalId": "GA-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-G-139",
+    "canonicalId": "SCPO-G-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-G-140",
+    "canonicalId": "GA-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-G-141",
+    "canonicalId": "SCPO-G-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-G-142",
+    "canonicalId": "GA-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-G-143",
+    "canonicalId": "GA-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-G-144",
+    "canonicalId": "GA-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-G-145",
+    "canonicalId": "GA-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-G-146",
+    "canonicalId": "GA-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-G-147",
+    "canonicalId": "GA-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-G-148",
+    "canonicalId": "SCPO-G-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-G-149",
+    "canonicalId": "GA-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-G-150",
+    "canonicalId": "GA-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-Q-142",
+    "canonicalId": "SCPO-Q-181",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-Q-143",
+    "canonicalId": "SCPO-Q-187",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-Q-144",
+    "canonicalId": "SCPO-Q-196",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-Q-145",
+    "canonicalId": "SCPO-Q-182",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-Q-146",
+    "canonicalId": "SCPO-Q-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-Q-147",
+    "canonicalId": "SCPO-Q-193",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-Q-148",
+    "canonicalId": "SCPO-Q-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-Q-149",
+    "canonicalId": "SCPO-Q-195",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-Q-150",
+    "canonicalId": "SCPO-Q-190",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-E-161",
+    "canonicalId": "EN-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-E-162",
+    "canonicalId": "rc-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-E-163",
+    "canonicalId": "rc-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-E-166",
+    "canonicalId": "rc-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-E-167",
+    "canonicalId": "rc-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-E-168",
+    "canonicalId": "rc-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-E-169",
+    "canonicalId": "EN-24",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-E-170",
+    "canonicalId": "EN-54",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-E-171",
+    "canonicalId": "EN-25",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-E-172",
+    "canonicalId": "EN-31",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-E-173",
+    "canonicalId": "SCPO-E-191",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-E-174",
+    "canonicalId": "EN-77",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-05-SCPO-E-175",
+    "canonicalId": "EN-79",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-R-167",
+    "canonicalId": "SCPO-R-192",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-R-170",
+    "canonicalId": "SCPO-R-200",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-R-171",
+    "canonicalId": "SCPO-R-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-R-172",
+    "canonicalId": "SCPO-R-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-R-173",
+    "canonicalId": "SCPO-R-186",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-R-174",
+    "canonicalId": "SCPO-R-188",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-R-175",
+    "canonicalId": "SCPO-R-187",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-G-161",
+    "canonicalId": "GA-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-G-162",
+    "canonicalId": "GA-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-G-163",
+    "canonicalId": "GA-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-G-164",
+    "canonicalId": "GA-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-G-165",
+    "canonicalId": "GA-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-G-166",
+    "canonicalId": "GA-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-G-167",
+    "canonicalId": "GA-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-G-168",
+    "canonicalId": "GA-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-G-169",
+    "canonicalId": "GA-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-G-170",
+    "canonicalId": "GA-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-G-171",
+    "canonicalId": "GA-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-G-172",
+    "canonicalId": "SCPO-G-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-G-173",
+    "canonicalId": "SCPO-G-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-G-174",
+    "canonicalId": "GA-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-G-175",
+    "canonicalId": "GA-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-Q-167",
+    "canonicalId": "SCPO-Q-183",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-Q-168",
+    "canonicalId": "SCPO-Q-193",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-Q-169",
+    "canonicalId": "SCPO-Q-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-Q-170",
+    "canonicalId": "SCPO-Q-186",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-Q-171",
+    "canonicalId": "SCPO-Q-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-Q-172",
+    "canonicalId": "SCPO-Q-181",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-Q-173",
+    "canonicalId": "SCPO-Q-187",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-Q-174",
+    "canonicalId": "SCPO-Q-188",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-Q-175",
+    "canonicalId": "SCPO-Q-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-E-191",
+    "canonicalId": "EN-80",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-E-192",
+    "canonicalId": "EN-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-E-193",
+    "canonicalId": "cloze-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-E-196",
+    "canonicalId": "cloze-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-E-197",
+    "canonicalId": "cloze-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-E-198",
+    "canonicalId": "cloze-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-E-199",
+    "canonicalId": "cloze-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-E-200",
+    "canonicalId": "EN-59",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-E-001",
+    "canonicalId": "EN-47",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-E-002",
+    "canonicalId": "EN-29",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-E-003",
+    "canonicalId": "EN-56",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-E-004",
+    "canonicalId": "rc-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-06-SCPO-E-005",
+    "canonicalId": "rc-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-R-187",
+    "canonicalId": "SCPO-R-188",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-R-195",
+    "canonicalId": "SCPO-R-194",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-R-196",
+    "canonicalId": "SCPO-R-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-R-197",
+    "canonicalId": "SCPO-R-193",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-R-198",
+    "canonicalId": "SCPO-R-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-R-200",
+    "canonicalId": "SCPO-R-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-G-186",
+    "canonicalId": "GA-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-G-187",
+    "canonicalId": "GA-12",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-G-188",
+    "canonicalId": "SCPO-G-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-G-189",
+    "canonicalId": "SCPO-G-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-G-190",
+    "canonicalId": "GA-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-G-191",
+    "canonicalId": "GA-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-G-192",
+    "canonicalId": "GA-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-G-193",
+    "canonicalId": "GA-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-G-194",
+    "canonicalId": "GA-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-G-195",
+    "canonicalId": "GA-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-G-196",
+    "canonicalId": "SCPO-G-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-G-197",
+    "canonicalId": "GA-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-G-198",
+    "canonicalId": "GA-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-G-199",
+    "canonicalId": "GA-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-G-200",
+    "canonicalId": "GA-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-Q-192",
+    "canonicalId": "SCPO-Q-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-Q-193",
+    "canonicalId": "SCPO-Q-181",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-Q-194",
+    "canonicalId": "SCPO-Q-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-Q-195",
+    "canonicalId": "SCPO-Q-200",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-Q-196",
+    "canonicalId": "SCPO-Q-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-Q-197",
+    "canonicalId": "SCPO-Q-185",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-Q-198",
+    "canonicalId": "SCPO-Q-184",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-Q-199",
+    "canonicalId": "SCPO-Q-194",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-Q-200",
+    "canonicalId": "SCPO-Q-183",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-E-021",
+    "canonicalId": "EN-43",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-E-022",
+    "canonicalId": "EN-33",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-E-023",
+    "canonicalId": "EN-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-E-026",
+    "canonicalId": "EN-37",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-E-027",
+    "canonicalId": "rc-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-E-028",
+    "canonicalId": "rc-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-E-029",
+    "canonicalId": "rc-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-E-030",
+    "canonicalId": "rc-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-E-031",
+    "canonicalId": "rc-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-E-032",
+    "canonicalId": "SCPO-E-189",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-E-033",
+    "canonicalId": "EN-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-E-034",
+    "canonicalId": "EN-55",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-07-SCPO-E-035",
+    "canonicalId": "EN-25",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-R-017",
+    "canonicalId": "SCPO-R-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-R-020",
+    "canonicalId": "SCPO-R-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-R-021",
+    "canonicalId": "SCPO-R-188",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-R-022",
+    "canonicalId": "SCPO-R-200",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-R-023",
+    "canonicalId": "SCPO-R-190",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-R-024",
+    "canonicalId": "SCPO-R-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-R-025",
+    "canonicalId": "SCPO-R-194",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-G-011",
+    "canonicalId": "GA-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-G-012",
+    "canonicalId": "GA-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-G-013",
+    "canonicalId": "GA-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-G-014",
+    "canonicalId": "GA-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-G-015",
+    "canonicalId": "GA-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-G-016",
+    "canonicalId": "GA-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-G-017",
+    "canonicalId": "SCPO-G-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-G-018",
+    "canonicalId": "GA-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-G-019",
+    "canonicalId": "GA-12",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-G-020",
+    "canonicalId": "GA-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-G-021",
+    "canonicalId": "GA-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-G-022",
+    "canonicalId": "GA-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-G-023",
+    "canonicalId": "GA-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-G-024",
+    "canonicalId": "GA-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-G-025",
+    "canonicalId": "GA-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-Q-017",
+    "canonicalId": "SCPO-Q-195",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-Q-018",
+    "canonicalId": "SCPO-Q-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-Q-019",
+    "canonicalId": "SCPO-Q-194",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-Q-020",
+    "canonicalId": "SCPO-Q-193",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-Q-021",
+    "canonicalId": "SCPO-Q-197",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-Q-022",
+    "canonicalId": "SCPO-Q-184",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-Q-023",
+    "canonicalId": "SCPO-Q-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-Q-024",
+    "canonicalId": "SCPO-Q-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-Q-025",
+    "canonicalId": "SCPO-Q-187",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-E-051",
+    "canonicalId": "EN-46",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-E-052",
+    "canonicalId": "EN-59",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-E-053",
+    "canonicalId": "EN-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-E-056",
+    "canonicalId": "EN-40",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-E-057",
+    "canonicalId": "EN-50",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-E-058",
+    "canonicalId": "SCPO-E-189",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-E-059",
+    "canonicalId": "EN-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-E-060",
+    "canonicalId": "rc-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-E-061",
+    "canonicalId": "rc-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-E-062",
+    "canonicalId": "rc-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-E-063",
+    "canonicalId": "rc-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-E-064",
+    "canonicalId": "rc-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-08-SCPO-E-065",
+    "canonicalId": "EN-32",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-R-037",
+    "canonicalId": "SCPO-R-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-R-045",
+    "canonicalId": "SCPO-R-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-R-046",
+    "canonicalId": "SCPO-R-190",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-R-047",
+    "canonicalId": "SCPO-R-196",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-R-048",
+    "canonicalId": "SCPO-R-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-R-050",
+    "canonicalId": "SCPO-R-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-G-036",
+    "canonicalId": "GA-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-G-037",
+    "canonicalId": "GA-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-G-038",
+    "canonicalId": "GA-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-G-039",
+    "canonicalId": "GA-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-G-040",
+    "canonicalId": "SCPO-G-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-G-041",
+    "canonicalId": "GA-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-G-042",
+    "canonicalId": "GA-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-G-043",
+    "canonicalId": "GA-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-G-044",
+    "canonicalId": "GA-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-G-045",
+    "canonicalId": "GA-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-G-046",
+    "canonicalId": "GA-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-G-047",
+    "canonicalId": "GA-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-G-048",
+    "canonicalId": "GA-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-G-049",
+    "canonicalId": "GA-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-G-050",
+    "canonicalId": "GA-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-Q-042",
+    "canonicalId": "SCPO-Q-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-Q-043",
+    "canonicalId": "SCPO-Q-181",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-Q-044",
+    "canonicalId": "SCPO-Q-186",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-Q-045",
+    "canonicalId": "SCPO-Q-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-Q-046",
+    "canonicalId": "SCPO-Q-200",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-Q-047",
+    "canonicalId": "SCPO-Q-187",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-Q-048",
+    "canonicalId": "SCPO-Q-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-Q-049",
+    "canonicalId": "SCPO-Q-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-Q-050",
+    "canonicalId": "SCPO-Q-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-E-081",
+    "canonicalId": "cloze-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-E-082",
+    "canonicalId": "cloze-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-E-083",
+    "canonicalId": "cloze-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-E-086",
+    "canonicalId": "cloze-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-E-087",
+    "canonicalId": "cloze-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-E-088",
+    "canonicalId": "EN-71",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-E-089",
+    "canonicalId": "rc-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-E-090",
+    "canonicalId": "rc-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-E-091",
+    "canonicalId": "rc-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-E-092",
+    "canonicalId": "rc-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-E-093",
+    "canonicalId": "rc-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-E-094",
+    "canonicalId": "EN-40",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-09-SCPO-E-095",
+    "canonicalId": "EN-41",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-R-067",
+    "canonicalId": "SCPO-R-195",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-R-070",
+    "canonicalId": "SCPO-R-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-R-071",
+    "canonicalId": "SCPO-R-200",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-R-072",
+    "canonicalId": "SCPO-R-193",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-R-073",
+    "canonicalId": "SCPO-R-189",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-R-074",
+    "canonicalId": "SCPO-R-186",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-R-075",
+    "canonicalId": "SCPO-R-194",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-G-061",
+    "canonicalId": "GA-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-G-062",
+    "canonicalId": "SCPO-G-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-G-063",
+    "canonicalId": "GA-12",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-G-064",
+    "canonicalId": "GA-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-G-065",
+    "canonicalId": "GA-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-G-066",
+    "canonicalId": "GA-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-G-067",
+    "canonicalId": "SCPO-G-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-G-068",
+    "canonicalId": "GA-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-G-069",
+    "canonicalId": "SCPO-G-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-G-070",
+    "canonicalId": "GA-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-G-071",
+    "canonicalId": "GA-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-G-072",
+    "canonicalId": "GA-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-G-073",
+    "canonicalId": "GA-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-G-074",
+    "canonicalId": "GA-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-G-075",
+    "canonicalId": "GA-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-Q-067",
+    "canonicalId": "SCPO-Q-200",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-Q-068",
+    "canonicalId": "SCPO-Q-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-Q-069",
+    "canonicalId": "SCPO-Q-190",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-Q-070",
+    "canonicalId": "SCPO-Q-197",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-Q-071",
+    "canonicalId": "SCPO-Q-194",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-Q-072",
+    "canonicalId": "SCPO-Q-195",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-Q-073",
+    "canonicalId": "SCPO-Q-183",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-Q-074",
+    "canonicalId": "SCPO-Q-196",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-Q-075",
+    "canonicalId": "SCPO-Q-188",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-E-111",
+    "canonicalId": "rc-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-E-112",
+    "canonicalId": "rc-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-E-113",
+    "canonicalId": "rc-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-E-116",
+    "canonicalId": "rc-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-E-117",
+    "canonicalId": "rc-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-E-118",
+    "canonicalId": "EN-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-E-119",
+    "canonicalId": "EN-59",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-E-120",
+    "canonicalId": "EN-67",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-E-121",
+    "canonicalId": "EN-66",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-E-122",
+    "canonicalId": "rc-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-E-123",
+    "canonicalId": "rc-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-E-124",
+    "canonicalId": "rc-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-i-10-SCPO-E-125",
+    "canonicalId": "rc-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-R-035",
+    "canonicalId": "SCPO-R-200",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-R-036",
+    "canonicalId": "SCPO-R-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-R-037",
+    "canonicalId": "SCPO-R-196",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-R-038",
+    "canonicalId": "SCPO-R-187",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-R-040",
+    "canonicalId": "SCPO-R-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-G-031",
+    "canonicalId": "GA-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-G-032",
+    "canonicalId": "GA-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-G-033",
+    "canonicalId": "GA-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-G-034",
+    "canonicalId": "GA-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-G-035",
+    "canonicalId": "GA-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-G-036",
+    "canonicalId": "GA-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-G-037",
+    "canonicalId": "GA-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-G-038",
+    "canonicalId": "GA-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-G-039",
+    "canonicalId": "SCPO-G-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-G-040",
+    "canonicalId": "SCPO-G-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-Q-032",
+    "canonicalId": "SCPO-Q-186",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-Q-033",
+    "canonicalId": "SCPO-Q-183",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-Q-034",
+    "canonicalId": "SCPO-Q-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-Q-035",
+    "canonicalId": "SCPO-Q-195",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-Q-036",
+    "canonicalId": "SCPO-Q-194",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-Q-037",
+    "canonicalId": "SCPO-Q-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-Q-038",
+    "canonicalId": "SCPO-Q-181",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-Q-039",
+    "canonicalId": "SCPO-Q-196",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-Q-040",
+    "canonicalId": "SCPO-Q-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-116",
+    "canonicalId": "rc-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-117",
+    "canonicalId": "rc-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-118",
+    "canonicalId": "rc-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-119",
+    "canonicalId": "rc-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-120",
+    "canonicalId": "rc-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-121",
+    "canonicalId": "EN-42",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-122",
+    "canonicalId": "EN-50",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-123",
+    "canonicalId": "EN-64",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-126",
+    "canonicalId": "rc-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-127",
+    "canonicalId": "rc-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-128",
+    "canonicalId": "rc-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-129",
+    "canonicalId": "rc-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-130",
+    "canonicalId": "rc-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-131",
+    "canonicalId": "cloze-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-132",
+    "canonicalId": "cloze-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-133",
+    "canonicalId": "cloze-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-134",
+    "canonicalId": "cloze-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-135",
+    "canonicalId": "cloze-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-136",
+    "canonicalId": "EN-26",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-137",
+    "canonicalId": "rc-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-138",
+    "canonicalId": "rc-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-139",
+    "canonicalId": "rc-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-140",
+    "canonicalId": "rc-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-141",
+    "canonicalId": "rc-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-142",
+    "canonicalId": "EN-61",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-143",
+    "canonicalId": "EN-75",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-144",
+    "canonicalId": "EN-37",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-145",
+    "canonicalId": "EN-44",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-146",
+    "canonicalId": "EN-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-147",
+    "canonicalId": "EN-40",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-148",
+    "canonicalId": "EN-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-149",
+    "canonicalId": "EN-32",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-150",
+    "canonicalId": "EN-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-151",
+    "canonicalId": "EN-76",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-152",
+    "canonicalId": "EN-38",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-153",
+    "canonicalId": "EN-65",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-154",
+    "canonicalId": "SCPO-E-197",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-155",
+    "canonicalId": "SCPO-E-194",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-156",
+    "canonicalId": "EN-81",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-157",
+    "canonicalId": "cloze-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-158",
+    "canonicalId": "cloze-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-159",
+    "canonicalId": "cloze-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-160",
+    "canonicalId": "cloze-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-161",
+    "canonicalId": "cloze-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-162",
+    "canonicalId": "EN-74",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-163",
+    "canonicalId": "EN-34",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-164",
+    "canonicalId": "EN-73",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-165",
+    "canonicalId": "EN-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-166",
+    "canonicalId": "EN-59",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-167",
+    "canonicalId": "EN-36",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-168",
+    "canonicalId": "EN-77",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-169",
+    "canonicalId": "EN-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-170",
+    "canonicalId": "EN-56",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-171",
+    "canonicalId": "EN-78",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-172",
+    "canonicalId": "EN-25",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-173",
+    "canonicalId": "rc-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-174",
+    "canonicalId": "rc-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-175",
+    "canonicalId": "rc-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-176",
+    "canonicalId": "rc-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-177",
+    "canonicalId": "rc-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-178",
+    "canonicalId": "EN-30",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-179",
+    "canonicalId": "EN-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-180",
+    "canonicalId": "EN-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-181",
+    "canonicalId": "EN-24",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-182",
+    "canonicalId": "SCPO-E-195",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-183",
+    "canonicalId": "EN-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-184",
+    "canonicalId": "EN-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-185",
+    "canonicalId": "SCPO-E-192",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-186",
+    "canonicalId": "SCPO-E-193",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-187",
+    "canonicalId": "EN-51",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-188",
+    "canonicalId": "SCPO-E-196",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-189",
+    "canonicalId": "EN-33",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-190",
+    "canonicalId": "EN-68",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-191",
+    "canonicalId": "EN-71",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-192",
+    "canonicalId": "EN-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-193",
+    "canonicalId": "EN-47",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-194",
+    "canonicalId": "EN-70",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-195",
+    "canonicalId": "EN-29",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-196",
+    "canonicalId": "EN-31",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-197",
+    "canonicalId": "EN-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-198",
+    "canonicalId": "EN-12",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-199",
+    "canonicalId": "SCPO-E-191",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-200",
+    "canonicalId": "EN-39",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-001",
+    "canonicalId": "EN-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-002",
+    "canonicalId": "EN-41",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-003",
+    "canonicalId": "SCPO-E-189",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-004",
+    "canonicalId": "SCPO-E-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-01-SCPO-E-005",
+    "canonicalId": "EN-69",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-R-055",
+    "canonicalId": "SCPO-R-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-R-056",
+    "canonicalId": "SCPO-R-197",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-R-057",
+    "canonicalId": "SCPO-R-186",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-R-058",
+    "canonicalId": "SCPO-R-188",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-R-060",
+    "canonicalId": "SCPO-R-195",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-G-051",
+    "canonicalId": "GA-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-G-052",
+    "canonicalId": "SCPO-G-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-G-053",
+    "canonicalId": "GA-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-G-054",
+    "canonicalId": "GA-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-G-055",
+    "canonicalId": "GA-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-G-056",
+    "canonicalId": "GA-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-G-057",
+    "canonicalId": "GA-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-G-058",
+    "canonicalId": "SCPO-G-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-G-059",
+    "canonicalId": "GA-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-G-060",
+    "canonicalId": "GA-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-Q-052",
+    "canonicalId": "SCPO-Q-181",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-Q-053",
+    "canonicalId": "SCPO-Q-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-Q-054",
+    "canonicalId": "SCPO-Q-185",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-Q-055",
+    "canonicalId": "SCPO-Q-195",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-Q-056",
+    "canonicalId": "SCPO-Q-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-Q-057",
+    "canonicalId": "SCPO-Q-190",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-Q-058",
+    "canonicalId": "SCPO-Q-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-Q-059",
+    "canonicalId": "SCPO-Q-183",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-Q-060",
+    "canonicalId": "SCPO-Q-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-021",
+    "canonicalId": "EN-45",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-022",
+    "canonicalId": "SCPO-E-195",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-023",
+    "canonicalId": "EN-40",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-026",
+    "canonicalId": "EN-77",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-027",
+    "canonicalId": "EN-24",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-028",
+    "canonicalId": "rc-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-029",
+    "canonicalId": "rc-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-030",
+    "canonicalId": "rc-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-031",
+    "canonicalId": "rc-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-032",
+    "canonicalId": "rc-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-033",
+    "canonicalId": "rc-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-034",
+    "canonicalId": "rc-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-035",
+    "canonicalId": "rc-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-036",
+    "canonicalId": "rc-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-037",
+    "canonicalId": "rc-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-038",
+    "canonicalId": "EN-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-039",
+    "canonicalId": "EN-74",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-040",
+    "canonicalId": "rc-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-041",
+    "canonicalId": "rc-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-042",
+    "canonicalId": "rc-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-043",
+    "canonicalId": "rc-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-044",
+    "canonicalId": "rc-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-045",
+    "canonicalId": "EN-48",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-046",
+    "canonicalId": "EN-35",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-047",
+    "canonicalId": "SCPO-E-192",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-048",
+    "canonicalId": "SCPO-E-193",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-049",
+    "canonicalId": "EN-59",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-050",
+    "canonicalId": "SCPO-E-190",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-051",
+    "canonicalId": "EN-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-052",
+    "canonicalId": "EN-49",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-053",
+    "canonicalId": "cloze-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-054",
+    "canonicalId": "cloze-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-055",
+    "canonicalId": "cloze-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-056",
+    "canonicalId": "cloze-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-057",
+    "canonicalId": "cloze-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-058",
+    "canonicalId": "EN-50",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-059",
+    "canonicalId": "EN-47",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-060",
+    "canonicalId": "SCPO-E-196",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-061",
+    "canonicalId": "EN-26",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-062",
+    "canonicalId": "EN-46",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-063",
+    "canonicalId": "EN-38",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-064",
+    "canonicalId": "EN-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-065",
+    "canonicalId": "EN-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-066",
+    "canonicalId": "EN-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-067",
+    "canonicalId": "cloze-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-068",
+    "canonicalId": "cloze-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-069",
+    "canonicalId": "cloze-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-070",
+    "canonicalId": "cloze-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-071",
+    "canonicalId": "cloze-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-072",
+    "canonicalId": "EN-41",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-073",
+    "canonicalId": "EN-72",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-074",
+    "canonicalId": "EN-63",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-075",
+    "canonicalId": "EN-66",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-076",
+    "canonicalId": "SCPO-E-191",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-077",
+    "canonicalId": "EN-30",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-078",
+    "canonicalId": "SCPO-E-197",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-079",
+    "canonicalId": "EN-79",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-080",
+    "canonicalId": "SCPO-E-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-081",
+    "canonicalId": "rc-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-082",
+    "canonicalId": "rc-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-083",
+    "canonicalId": "rc-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-084",
+    "canonicalId": "rc-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-085",
+    "canonicalId": "rc-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-086",
+    "canonicalId": "EN-65",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-087",
+    "canonicalId": "EN-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-088",
+    "canonicalId": "EN-34",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-089",
+    "canonicalId": "EN-71",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-090",
+    "canonicalId": "EN-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-091",
+    "canonicalId": "EN-53",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-092",
+    "canonicalId": "EN-60",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-093",
+    "canonicalId": "EN-43",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-094",
+    "canonicalId": "EN-37",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-095",
+    "canonicalId": "EN-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-096",
+    "canonicalId": "EN-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-097",
+    "canonicalId": "EN-36",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-098",
+    "canonicalId": "EN-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-099",
+    "canonicalId": "EN-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-100",
+    "canonicalId": "SCPO-E-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-101",
+    "canonicalId": "EN-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-102",
+    "canonicalId": "EN-29",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-103",
+    "canonicalId": "EN-44",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-104",
+    "canonicalId": "EN-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-105",
+    "canonicalId": "EN-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-106",
+    "canonicalId": "EN-42",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-107",
+    "canonicalId": "EN-58",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-108",
+    "canonicalId": "EN-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-109",
+    "canonicalId": "EN-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-02-SCPO-E-110",
+    "canonicalId": "EN-76",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-R-075",
+    "canonicalId": "SCPO-R-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-R-076",
+    "canonicalId": "SCPO-R-187",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-R-077",
+    "canonicalId": "SCPO-R-188",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-R-078",
+    "canonicalId": "SCPO-R-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-R-080",
+    "canonicalId": "SCPO-R-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-G-071",
+    "canonicalId": "GA-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-G-072",
+    "canonicalId": "GA-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-G-073",
+    "canonicalId": "GA-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-G-074",
+    "canonicalId": "SCPO-G-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-G-075",
+    "canonicalId": "GA-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-G-076",
+    "canonicalId": "GA-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-G-077",
+    "canonicalId": "GA-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-G-078",
+    "canonicalId": "GA-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-G-079",
+    "canonicalId": "GA-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-G-080",
+    "canonicalId": "GA-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-Q-072",
+    "canonicalId": "SCPO-Q-183",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-Q-073",
+    "canonicalId": "SCPO-Q-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-Q-074",
+    "canonicalId": "SCPO-Q-182",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-Q-075",
+    "canonicalId": "SCPO-Q-190",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-Q-076",
+    "canonicalId": "SCPO-Q-186",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-Q-077",
+    "canonicalId": "SCPO-Q-197",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-Q-078",
+    "canonicalId": "SCPO-Q-195",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-Q-079",
+    "canonicalId": "SCPO-Q-193",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-Q-080",
+    "canonicalId": "SCPO-Q-194",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-126",
+    "canonicalId": "EN-53",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-127",
+    "canonicalId": "EN-69",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-128",
+    "canonicalId": "cloze-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-129",
+    "canonicalId": "cloze-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-130",
+    "canonicalId": "cloze-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-131",
+    "canonicalId": "cloze-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-132",
+    "canonicalId": "cloze-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-133",
+    "canonicalId": "EN-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-136",
+    "canonicalId": "rc-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-137",
+    "canonicalId": "rc-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-138",
+    "canonicalId": "rc-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-139",
+    "canonicalId": "rc-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-140",
+    "canonicalId": "rc-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-141",
+    "canonicalId": "rc-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-142",
+    "canonicalId": "rc-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-143",
+    "canonicalId": "rc-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-144",
+    "canonicalId": "rc-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-145",
+    "canonicalId": "rc-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-146",
+    "canonicalId": "EN-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-147",
+    "canonicalId": "cloze-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-148",
+    "canonicalId": "cloze-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-149",
+    "canonicalId": "cloze-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-150",
+    "canonicalId": "cloze-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-151",
+    "canonicalId": "cloze-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-152",
+    "canonicalId": "EN-30",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-153",
+    "canonicalId": "EN-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-154",
+    "canonicalId": "EN-41",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-155",
+    "canonicalId": "rc-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-156",
+    "canonicalId": "rc-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-157",
+    "canonicalId": "rc-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-158",
+    "canonicalId": "rc-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-159",
+    "canonicalId": "rc-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-160",
+    "canonicalId": "rc-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-161",
+    "canonicalId": "rc-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-162",
+    "canonicalId": "rc-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-163",
+    "canonicalId": "rc-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-164",
+    "canonicalId": "rc-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-165",
+    "canonicalId": "EN-27",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-166",
+    "canonicalId": "EN-73",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-167",
+    "canonicalId": "EN-80",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-168",
+    "canonicalId": "EN-78",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-169",
+    "canonicalId": "EN-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-170",
+    "canonicalId": "SCPO-E-194",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-171",
+    "canonicalId": "EN-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-172",
+    "canonicalId": "SCPO-E-190",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-173",
+    "canonicalId": "EN-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-174",
+    "canonicalId": "EN-31",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-175",
+    "canonicalId": "EN-40",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-176",
+    "canonicalId": "EN-57",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-177",
+    "canonicalId": "EN-55",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-178",
+    "canonicalId": "EN-12",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-179",
+    "canonicalId": "EN-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-180",
+    "canonicalId": "EN-67",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-181",
+    "canonicalId": "SCPO-E-192",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-182",
+    "canonicalId": "SCPO-E-193",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-183",
+    "canonicalId": "SCPO-E-197",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-184",
+    "canonicalId": "EN-24",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-185",
+    "canonicalId": "EN-71",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-186",
+    "canonicalId": "SCPO-E-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-187",
+    "canonicalId": "EN-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-188",
+    "canonicalId": "EN-39",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-189",
+    "canonicalId": "EN-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-190",
+    "canonicalId": "EN-54",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-191",
+    "canonicalId": "EN-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-192",
+    "canonicalId": "EN-66",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-193",
+    "canonicalId": "EN-26",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-194",
+    "canonicalId": "EN-58",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-195",
+    "canonicalId": "EN-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-196",
+    "canonicalId": "EN-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-197",
+    "canonicalId": "EN-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-198",
+    "canonicalId": "EN-49",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-199",
+    "canonicalId": "EN-37",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-200",
+    "canonicalId": "EN-34",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-001",
+    "canonicalId": "EN-68",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-002",
+    "canonicalId": "EN-29",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-003",
+    "canonicalId": "EN-51",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-004",
+    "canonicalId": "EN-36",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-005",
+    "canonicalId": "EN-33",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-006",
+    "canonicalId": "EN-48",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-007",
+    "canonicalId": "SCPO-E-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-008",
+    "canonicalId": "SCPO-E-189",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-009",
+    "canonicalId": "EN-72",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-010",
+    "canonicalId": "EN-46",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-011",
+    "canonicalId": "EN-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-012",
+    "canonicalId": "EN-62",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-013",
+    "canonicalId": "EN-70",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-014",
+    "canonicalId": "EN-79",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-03-SCPO-E-015",
+    "canonicalId": "EN-61",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-R-095",
+    "canonicalId": "SCPO-R-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-R-096",
+    "canonicalId": "SCPO-R-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-R-097",
+    "canonicalId": "SCPO-R-188",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-R-098",
+    "canonicalId": "SCPO-R-200",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-R-100",
+    "canonicalId": "SCPO-R-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-G-091",
+    "canonicalId": "GA-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-G-092",
+    "canonicalId": "GA-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-G-093",
+    "canonicalId": "GA-12",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-G-094",
+    "canonicalId": "GA-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-G-095",
+    "canonicalId": "GA-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-G-096",
+    "canonicalId": "GA-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-G-097",
+    "canonicalId": "SCPO-G-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-G-098",
+    "canonicalId": "GA-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-G-099",
+    "canonicalId": "GA-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-G-100",
+    "canonicalId": "GA-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-Q-092",
+    "canonicalId": "SCPO-Q-187",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-Q-093",
+    "canonicalId": "SCPO-Q-188",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-Q-094",
+    "canonicalId": "SCPO-Q-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-Q-095",
+    "canonicalId": "SCPO-Q-197",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-Q-096",
+    "canonicalId": "SCPO-Q-185",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-Q-097",
+    "canonicalId": "SCPO-Q-196",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-Q-098",
+    "canonicalId": "SCPO-Q-184",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-Q-099",
+    "canonicalId": "SCPO-Q-190",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-Q-100",
+    "canonicalId": "SCPO-Q-186",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-031",
+    "canonicalId": "EN-47",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-032",
+    "canonicalId": "rc-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-033",
+    "canonicalId": "rc-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-036",
+    "canonicalId": "rc-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-037",
+    "canonicalId": "rc-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-038",
+    "canonicalId": "rc-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-039",
+    "canonicalId": "EN-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-040",
+    "canonicalId": "rc-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-041",
+    "canonicalId": "rc-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-042",
+    "canonicalId": "rc-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-043",
+    "canonicalId": "rc-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-044",
+    "canonicalId": "rc-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-045",
+    "canonicalId": "EN-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-046",
+    "canonicalId": "EN-71",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-047",
+    "canonicalId": "EN-36",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-048",
+    "canonicalId": "EN-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-049",
+    "canonicalId": "EN-72",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-050",
+    "canonicalId": "EN-38",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-051",
+    "canonicalId": "EN-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-052",
+    "canonicalId": "cloze-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-053",
+    "canonicalId": "cloze-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-054",
+    "canonicalId": "cloze-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-055",
+    "canonicalId": "cloze-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-056",
+    "canonicalId": "cloze-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-057",
+    "canonicalId": "rc-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-058",
+    "canonicalId": "rc-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-059",
+    "canonicalId": "rc-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-060",
+    "canonicalId": "rc-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-061",
+    "canonicalId": "rc-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-062",
+    "canonicalId": "EN-24",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-063",
+    "canonicalId": "SCPO-E-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-064",
+    "canonicalId": "EN-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-065",
+    "canonicalId": "EN-31",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-066",
+    "canonicalId": "EN-44",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-067",
+    "canonicalId": "rc-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-068",
+    "canonicalId": "rc-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-069",
+    "canonicalId": "rc-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-070",
+    "canonicalId": "rc-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-071",
+    "canonicalId": "rc-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-072",
+    "canonicalId": "EN-79",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-073",
+    "canonicalId": "EN-42",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-074",
+    "canonicalId": "EN-49",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-075",
+    "canonicalId": "SCPO-E-191",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-076",
+    "canonicalId": "EN-48",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-077",
+    "canonicalId": "EN-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-078",
+    "canonicalId": "EN-66",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-079",
+    "canonicalId": "EN-67",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-080",
+    "canonicalId": "EN-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-081",
+    "canonicalId": "SCPO-E-197",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-082",
+    "canonicalId": "SCPO-E-190",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-083",
+    "canonicalId": "EN-65",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-084",
+    "canonicalId": "EN-51",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-085",
+    "canonicalId": "EN-40",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-086",
+    "canonicalId": "SCPO-E-196",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-087",
+    "canonicalId": "EN-46",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-088",
+    "canonicalId": "EN-43",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-089",
+    "canonicalId": "EN-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-090",
+    "canonicalId": "EN-29",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-091",
+    "canonicalId": "EN-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-092",
+    "canonicalId": "EN-33",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-093",
+    "canonicalId": "EN-39",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-094",
+    "canonicalId": "EN-34",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-095",
+    "canonicalId": "EN-75",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-096",
+    "canonicalId": "EN-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-097",
+    "canonicalId": "EN-26",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-098",
+    "canonicalId": "EN-45",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-099",
+    "canonicalId": "EN-12",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-100",
+    "canonicalId": "SCPO-E-194",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-101",
+    "canonicalId": "EN-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-102",
+    "canonicalId": "EN-52",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-103",
+    "canonicalId": "EN-69",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-104",
+    "canonicalId": "EN-61",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-105",
+    "canonicalId": "EN-37",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-106",
+    "canonicalId": "cloze-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-107",
+    "canonicalId": "cloze-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-108",
+    "canonicalId": "cloze-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-109",
+    "canonicalId": "cloze-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-110",
+    "canonicalId": "cloze-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-111",
+    "canonicalId": "EN-59",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-112",
+    "canonicalId": "EN-27",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-113",
+    "canonicalId": "EN-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-114",
+    "canonicalId": "EN-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-115",
+    "canonicalId": "EN-53",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-116",
+    "canonicalId": "EN-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-117",
+    "canonicalId": "EN-28",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-118",
+    "canonicalId": "EN-56",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-119",
+    "canonicalId": "EN-41",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-04-SCPO-E-120",
+    "canonicalId": "EN-80",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-R-115",
+    "canonicalId": "SCPO-R-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-R-116",
+    "canonicalId": "SCPO-R-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-R-117",
+    "canonicalId": "SCPO-R-186",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-R-118",
+    "canonicalId": "SCPO-R-197",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-R-120",
+    "canonicalId": "SCPO-R-196",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-G-111",
+    "canonicalId": "GA-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-G-112",
+    "canonicalId": "GA-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-G-113",
+    "canonicalId": "GA-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-G-114",
+    "canonicalId": "SCPO-G-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-G-115",
+    "canonicalId": "GA-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-G-116",
+    "canonicalId": "GA-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-G-117",
+    "canonicalId": "GA-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-G-118",
+    "canonicalId": "GA-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-G-119",
+    "canonicalId": "GA-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-G-120",
+    "canonicalId": "GA-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-Q-112",
+    "canonicalId": "SCPO-Q-197",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-Q-113",
+    "canonicalId": "SCPO-Q-188",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-Q-114",
+    "canonicalId": "SCPO-Q-184",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-Q-115",
+    "canonicalId": "SCPO-Q-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-Q-116",
+    "canonicalId": "SCPO-Q-195",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-Q-117",
+    "canonicalId": "SCPO-Q-196",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-Q-118",
+    "canonicalId": "SCPO-Q-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-Q-119",
+    "canonicalId": "SCPO-Q-193",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-Q-120",
+    "canonicalId": "SCPO-Q-187",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-136",
+    "canonicalId": "EN-78",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-137",
+    "canonicalId": "EN-63",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-138",
+    "canonicalId": "EN-45",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-139",
+    "canonicalId": "EN-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-140",
+    "canonicalId": "EN-77",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-141",
+    "canonicalId": "EN-79",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-142",
+    "canonicalId": "EN-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-143",
+    "canonicalId": "EN-31",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-146",
+    "canonicalId": "SCPO-E-194",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-147",
+    "canonicalId": "rc-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-148",
+    "canonicalId": "rc-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-149",
+    "canonicalId": "rc-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-150",
+    "canonicalId": "rc-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-151",
+    "canonicalId": "rc-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-152",
+    "canonicalId": "cloze-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-153",
+    "canonicalId": "cloze-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-154",
+    "canonicalId": "cloze-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-155",
+    "canonicalId": "cloze-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-156",
+    "canonicalId": "cloze-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-157",
+    "canonicalId": "EN-41",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-158",
+    "canonicalId": "EN-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-159",
+    "canonicalId": "EN-44",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-160",
+    "canonicalId": "EN-40",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-161",
+    "canonicalId": "EN-61",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-162",
+    "canonicalId": "EN-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-163",
+    "canonicalId": "EN-39",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-164",
+    "canonicalId": "EN-67",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-165",
+    "canonicalId": "EN-32",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-166",
+    "canonicalId": "EN-72",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-167",
+    "canonicalId": "rc-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-168",
+    "canonicalId": "rc-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-169",
+    "canonicalId": "rc-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-170",
+    "canonicalId": "rc-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-171",
+    "canonicalId": "rc-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-172",
+    "canonicalId": "EN-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-173",
+    "canonicalId": "EN-71",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-174",
+    "canonicalId": "EN-81",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-175",
+    "canonicalId": "EN-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-176",
+    "canonicalId": "EN-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-177",
+    "canonicalId": "EN-42",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-178",
+    "canonicalId": "EN-64",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-179",
+    "canonicalId": "EN-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-180",
+    "canonicalId": "EN-57",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-181",
+    "canonicalId": "EN-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-182",
+    "canonicalId": "EN-76",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-183",
+    "canonicalId": "EN-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-184",
+    "canonicalId": "EN-56",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-185",
+    "canonicalId": "EN-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-186",
+    "canonicalId": "rc-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-187",
+    "canonicalId": "rc-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-188",
+    "canonicalId": "rc-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-189",
+    "canonicalId": "rc-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-190",
+    "canonicalId": "rc-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-191",
+    "canonicalId": "EN-70",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-192",
+    "canonicalId": "EN-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-193",
+    "canonicalId": "EN-24",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-194",
+    "canonicalId": "EN-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-195",
+    "canonicalId": "EN-37",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-196",
+    "canonicalId": "rc-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-197",
+    "canonicalId": "rc-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-198",
+    "canonicalId": "rc-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-199",
+    "canonicalId": "rc-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-200",
+    "canonicalId": "rc-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-001",
+    "canonicalId": "EN-33",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-002",
+    "canonicalId": "EN-55",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-003",
+    "canonicalId": "EN-26",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-004",
+    "canonicalId": "EN-28",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-005",
+    "canonicalId": "EN-27",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-006",
+    "canonicalId": "EN-58",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-007",
+    "canonicalId": "EN-50",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-008",
+    "canonicalId": "EN-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-009",
+    "canonicalId": "SCPO-E-192",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-010",
+    "canonicalId": "SCPO-E-193",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-011",
+    "canonicalId": "EN-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-012",
+    "canonicalId": "EN-49",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-013",
+    "canonicalId": "EN-35",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-014",
+    "canonicalId": "SCPO-E-189",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-015",
+    "canonicalId": "EN-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-016",
+    "canonicalId": "SCPO-E-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-017",
+    "canonicalId": "EN-65",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-018",
+    "canonicalId": "cloze-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-019",
+    "canonicalId": "cloze-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-020",
+    "canonicalId": "cloze-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-021",
+    "canonicalId": "cloze-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-022",
+    "canonicalId": "cloze-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-023",
+    "canonicalId": "EN-59",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-024",
+    "canonicalId": "EN-80",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-05-SCPO-E-025",
+    "canonicalId": "EN-36",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-R-135",
+    "canonicalId": "SCPO-R-190",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-R-136",
+    "canonicalId": "SCPO-R-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-R-137",
+    "canonicalId": "SCPO-R-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-R-138",
+    "canonicalId": "SCPO-R-186",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-R-140",
+    "canonicalId": "SCPO-R-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-G-131",
+    "canonicalId": "GA-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-G-132",
+    "canonicalId": "GA-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-G-133",
+    "canonicalId": "GA-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-G-134",
+    "canonicalId": "GA-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-G-135",
+    "canonicalId": "GA-12",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-G-136",
+    "canonicalId": "GA-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-G-137",
+    "canonicalId": "GA-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-G-138",
+    "canonicalId": "GA-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-G-139",
+    "canonicalId": "GA-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-G-140",
+    "canonicalId": "GA-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-Q-132",
+    "canonicalId": "SCPO-Q-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-Q-133",
+    "canonicalId": "SCPO-Q-196",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-Q-134",
+    "canonicalId": "SCPO-Q-181",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-Q-135",
+    "canonicalId": "SCPO-Q-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-Q-136",
+    "canonicalId": "SCPO-Q-186",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-Q-137",
+    "canonicalId": "SCPO-Q-200",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-Q-138",
+    "canonicalId": "SCPO-Q-183",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-Q-139",
+    "canonicalId": "SCPO-Q-182",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-Q-140",
+    "canonicalId": "SCPO-Q-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-041",
+    "canonicalId": "EN-70",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-042",
+    "canonicalId": "SCPO-E-192",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-043",
+    "canonicalId": "SCPO-E-193",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-046",
+    "canonicalId": "EN-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-047",
+    "canonicalId": "EN-67",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-048",
+    "canonicalId": "cloze-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-049",
+    "canonicalId": "cloze-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-050",
+    "canonicalId": "cloze-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-051",
+    "canonicalId": "cloze-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-052",
+    "canonicalId": "cloze-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-053",
+    "canonicalId": "EN-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-054",
+    "canonicalId": "EN-39",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-055",
+    "canonicalId": "EN-24",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-056",
+    "canonicalId": "EN-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-057",
+    "canonicalId": "rc-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-058",
+    "canonicalId": "rc-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-059",
+    "canonicalId": "rc-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-060",
+    "canonicalId": "rc-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-061",
+    "canonicalId": "rc-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-062",
+    "canonicalId": "EN-74",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-063",
+    "canonicalId": "EN-79",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-064",
+    "canonicalId": "EN-47",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-065",
+    "canonicalId": "EN-28",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-066",
+    "canonicalId": "EN-27",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-067",
+    "canonicalId": "EN-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-068",
+    "canonicalId": "EN-72",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-069",
+    "canonicalId": "rc-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-070",
+    "canonicalId": "rc-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-071",
+    "canonicalId": "rc-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-072",
+    "canonicalId": "rc-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-073",
+    "canonicalId": "rc-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-074",
+    "canonicalId": "SCPO-E-197",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-075",
+    "canonicalId": "cloze-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-076",
+    "canonicalId": "cloze-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-077",
+    "canonicalId": "cloze-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-078",
+    "canonicalId": "cloze-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-079",
+    "canonicalId": "cloze-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-080",
+    "canonicalId": "EN-81",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-081",
+    "canonicalId": "EN-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-082",
+    "canonicalId": "EN-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-083",
+    "canonicalId": "EN-26",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-084",
+    "canonicalId": "EN-29",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-085",
+    "canonicalId": "EN-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-086",
+    "canonicalId": "EN-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-087",
+    "canonicalId": "EN-58",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-088",
+    "canonicalId": "SCPO-E-194",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-089",
+    "canonicalId": "EN-54",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-090",
+    "canonicalId": "EN-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-091",
+    "canonicalId": "EN-44",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-092",
+    "canonicalId": "EN-51",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-093",
+    "canonicalId": "SCPO-E-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-094",
+    "canonicalId": "SCPO-E-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-095",
+    "canonicalId": "EN-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-096",
+    "canonicalId": "EN-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-097",
+    "canonicalId": "EN-57",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-098",
+    "canonicalId": "EN-63",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-099",
+    "canonicalId": "EN-76",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-100",
+    "canonicalId": "EN-55",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-101",
+    "canonicalId": "EN-60",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-102",
+    "canonicalId": "rc-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-103",
+    "canonicalId": "rc-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-104",
+    "canonicalId": "rc-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-105",
+    "canonicalId": "rc-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-106",
+    "canonicalId": "rc-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-107",
+    "canonicalId": "EN-35",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-108",
+    "canonicalId": "SCPO-E-190",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-109",
+    "canonicalId": "EN-53",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-110",
+    "canonicalId": "SCPO-E-191",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-111",
+    "canonicalId": "EN-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-112",
+    "canonicalId": "EN-33",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-113",
+    "canonicalId": "SCPO-E-196",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-114",
+    "canonicalId": "rc-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-115",
+    "canonicalId": "rc-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-116",
+    "canonicalId": "rc-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-117",
+    "canonicalId": "rc-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-118",
+    "canonicalId": "rc-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-119",
+    "canonicalId": "EN-41",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-120",
+    "canonicalId": "EN-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-121",
+    "canonicalId": "EN-61",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-122",
+    "canonicalId": "EN-43",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-123",
+    "canonicalId": "EN-80",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-124",
+    "canonicalId": "EN-30",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-125",
+    "canonicalId": "EN-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-126",
+    "canonicalId": "EN-65",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-127",
+    "canonicalId": "EN-56",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-128",
+    "canonicalId": "EN-77",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-129",
+    "canonicalId": "EN-42",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-06-SCPO-E-130",
+    "canonicalId": "EN-50",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-R-155",
+    "canonicalId": "SCPO-R-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-R-156",
+    "canonicalId": "SCPO-R-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-R-157",
+    "canonicalId": "SCPO-R-190",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-R-158",
+    "canonicalId": "SCPO-R-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-R-160",
+    "canonicalId": "SCPO-R-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-G-151",
+    "canonicalId": "SCPO-G-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-G-152",
+    "canonicalId": "GA-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-G-153",
+    "canonicalId": "GA-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-G-154",
+    "canonicalId": "GA-12",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-G-155",
+    "canonicalId": "GA-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-G-156",
+    "canonicalId": "GA-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-G-157",
+    "canonicalId": "GA-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-G-158",
+    "canonicalId": "GA-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-G-159",
+    "canonicalId": "GA-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-G-160",
+    "canonicalId": "GA-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-Q-152",
+    "canonicalId": "SCPO-Q-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-Q-153",
+    "canonicalId": "SCPO-Q-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-Q-154",
+    "canonicalId": "SCPO-Q-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-Q-155",
+    "canonicalId": "SCPO-Q-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-Q-156",
+    "canonicalId": "SCPO-Q-194",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-Q-157",
+    "canonicalId": "SCPO-Q-193",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-Q-158",
+    "canonicalId": "SCPO-Q-188",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-Q-159",
+    "canonicalId": "SCPO-Q-186",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-Q-160",
+    "canonicalId": "SCPO-Q-182",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-146",
+    "canonicalId": "EN-74",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-147",
+    "canonicalId": "EN-76",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-148",
+    "canonicalId": "rc-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-149",
+    "canonicalId": "rc-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-150",
+    "canonicalId": "rc-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-151",
+    "canonicalId": "rc-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-152",
+    "canonicalId": "rc-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-153",
+    "canonicalId": "EN-44",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-156",
+    "canonicalId": "EN-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-157",
+    "canonicalId": "EN-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-158",
+    "canonicalId": "EN-27",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-159",
+    "canonicalId": "EN-52",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-160",
+    "canonicalId": "SCPO-E-196",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-161",
+    "canonicalId": "EN-35",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-162",
+    "canonicalId": "cloze-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-163",
+    "canonicalId": "cloze-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-164",
+    "canonicalId": "cloze-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-165",
+    "canonicalId": "cloze-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-166",
+    "canonicalId": "cloze-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-167",
+    "canonicalId": "EN-65",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-168",
+    "canonicalId": "cloze-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-169",
+    "canonicalId": "cloze-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-170",
+    "canonicalId": "cloze-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-171",
+    "canonicalId": "cloze-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-172",
+    "canonicalId": "cloze-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-173",
+    "canonicalId": "EN-47",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-174",
+    "canonicalId": "EN-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-175",
+    "canonicalId": "EN-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-176",
+    "canonicalId": "SCPO-E-197",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-177",
+    "canonicalId": "EN-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-178",
+    "canonicalId": "rc-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-179",
+    "canonicalId": "rc-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-180",
+    "canonicalId": "rc-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-181",
+    "canonicalId": "rc-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-182",
+    "canonicalId": "rc-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-183",
+    "canonicalId": "EN-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-184",
+    "canonicalId": "EN-43",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-185",
+    "canonicalId": "EN-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-186",
+    "canonicalId": "rc-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-187",
+    "canonicalId": "rc-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-188",
+    "canonicalId": "rc-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-189",
+    "canonicalId": "rc-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-190",
+    "canonicalId": "rc-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-191",
+    "canonicalId": "EN-31",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-192",
+    "canonicalId": "EN-68",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-193",
+    "canonicalId": "EN-45",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-194",
+    "canonicalId": "EN-58",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-195",
+    "canonicalId": "EN-26",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-196",
+    "canonicalId": "SCPO-E-192",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-197",
+    "canonicalId": "SCPO-E-193",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-198",
+    "canonicalId": "EN-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-199",
+    "canonicalId": "EN-40",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-200",
+    "canonicalId": "EN-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-001",
+    "canonicalId": "EN-25",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-002",
+    "canonicalId": "EN-24",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-003",
+    "canonicalId": "EN-38",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-004",
+    "canonicalId": "rc-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-005",
+    "canonicalId": "rc-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-006",
+    "canonicalId": "rc-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-007",
+    "canonicalId": "rc-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-008",
+    "canonicalId": "rc-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-009",
+    "canonicalId": "EN-69",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-010",
+    "canonicalId": "EN-72",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-011",
+    "canonicalId": "EN-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-012",
+    "canonicalId": "EN-73",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-013",
+    "canonicalId": "EN-63",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-014",
+    "canonicalId": "EN-61",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-015",
+    "canonicalId": "EN-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-016",
+    "canonicalId": "EN-36",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-017",
+    "canonicalId": "SCPO-E-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-018",
+    "canonicalId": "EN-62",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-019",
+    "canonicalId": "EN-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-020",
+    "canonicalId": "EN-50",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-021",
+    "canonicalId": "SCPO-E-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-022",
+    "canonicalId": "EN-78",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-023",
+    "canonicalId": "EN-32",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-024",
+    "canonicalId": "EN-53",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-025",
+    "canonicalId": "EN-54",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-026",
+    "canonicalId": "EN-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-027",
+    "canonicalId": "EN-48",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-028",
+    "canonicalId": "EN-30",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-029",
+    "canonicalId": "EN-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-030",
+    "canonicalId": "EN-39",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-031",
+    "canonicalId": "EN-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-032",
+    "canonicalId": "EN-37",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-033",
+    "canonicalId": "EN-55",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-034",
+    "canonicalId": "EN-75",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-07-SCPO-E-035",
+    "canonicalId": "EN-33",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-R-175",
+    "canonicalId": "SCPO-R-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-R-176",
+    "canonicalId": "SCPO-R-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-R-177",
+    "canonicalId": "SCPO-R-194",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-R-178",
+    "canonicalId": "SCPO-R-200",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-R-180",
+    "canonicalId": "SCPO-R-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-G-171",
+    "canonicalId": "GA-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-G-172",
+    "canonicalId": "GA-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-G-173",
+    "canonicalId": "GA-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-G-174",
+    "canonicalId": "GA-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-G-175",
+    "canonicalId": "GA-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-G-176",
+    "canonicalId": "GA-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-G-177",
+    "canonicalId": "GA-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-G-178",
+    "canonicalId": "SCPO-G-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-G-179",
+    "canonicalId": "GA-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-G-180",
+    "canonicalId": "GA-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-Q-172",
+    "canonicalId": "SCPO-Q-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-Q-173",
+    "canonicalId": "SCPO-Q-197",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-Q-174",
+    "canonicalId": "SCPO-Q-187",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-Q-175",
+    "canonicalId": "SCPO-Q-200",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-Q-176",
+    "canonicalId": "SCPO-Q-183",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-Q-177",
+    "canonicalId": "SCPO-Q-185",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-Q-178",
+    "canonicalId": "SCPO-Q-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-Q-179",
+    "canonicalId": "SCPO-Q-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-Q-180",
+    "canonicalId": "SCPO-Q-184",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-051",
+    "canonicalId": "SCPO-E-192",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-052",
+    "canonicalId": "SCPO-E-193",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-053",
+    "canonicalId": "rc-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-056",
+    "canonicalId": "rc-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-057",
+    "canonicalId": "rc-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-058",
+    "canonicalId": "rc-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-059",
+    "canonicalId": "rc-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-060",
+    "canonicalId": "EN-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-061",
+    "canonicalId": "EN-36",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-062",
+    "canonicalId": "EN-45",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-063",
+    "canonicalId": "EN-52",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-064",
+    "canonicalId": "EN-49",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-065",
+    "canonicalId": "rc-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-066",
+    "canonicalId": "rc-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-067",
+    "canonicalId": "rc-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-068",
+    "canonicalId": "rc-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-069",
+    "canonicalId": "rc-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-070",
+    "canonicalId": "EN-42",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-071",
+    "canonicalId": "EN-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-072",
+    "canonicalId": "EN-30",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-073",
+    "canonicalId": "EN-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-074",
+    "canonicalId": "SCPO-E-190",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-075",
+    "canonicalId": "EN-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-076",
+    "canonicalId": "SCPO-E-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-077",
+    "canonicalId": "EN-51",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-078",
+    "canonicalId": "rc-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-079",
+    "canonicalId": "rc-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-080",
+    "canonicalId": "rc-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-081",
+    "canonicalId": "rc-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-082",
+    "canonicalId": "rc-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-083",
+    "canonicalId": "EN-39",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-084",
+    "canonicalId": "EN-27",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-085",
+    "canonicalId": "EN-29",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-086",
+    "canonicalId": "EN-41",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-087",
+    "canonicalId": "EN-48",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-088",
+    "canonicalId": "EN-75",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-089",
+    "canonicalId": "EN-31",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-090",
+    "canonicalId": "EN-80",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-091",
+    "canonicalId": "SCPO-E-189",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-092",
+    "canonicalId": "EN-37",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-093",
+    "canonicalId": "EN-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-094",
+    "canonicalId": "EN-73",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-095",
+    "canonicalId": "rc-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-096",
+    "canonicalId": "rc-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-097",
+    "canonicalId": "rc-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-098",
+    "canonicalId": "rc-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-099",
+    "canonicalId": "rc-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-100",
+    "canonicalId": "cloze-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-101",
+    "canonicalId": "cloze-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-102",
+    "canonicalId": "cloze-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-103",
+    "canonicalId": "cloze-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-104",
+    "canonicalId": "cloze-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-105",
+    "canonicalId": "EN-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-106",
+    "canonicalId": "EN-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-107",
+    "canonicalId": "EN-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-108",
+    "canonicalId": "EN-50",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-109",
+    "canonicalId": "EN-65",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-110",
+    "canonicalId": "EN-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-111",
+    "canonicalId": "EN-67",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-112",
+    "canonicalId": "EN-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-113",
+    "canonicalId": "EN-47",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-114",
+    "canonicalId": "SCPO-E-196",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-115",
+    "canonicalId": "EN-71",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-116",
+    "canonicalId": "EN-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-117",
+    "canonicalId": "EN-28",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-118",
+    "canonicalId": "EN-57",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-119",
+    "canonicalId": "EN-33",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-120",
+    "canonicalId": "EN-44",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-121",
+    "canonicalId": "EN-54",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-122",
+    "canonicalId": "SCPO-E-195",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-123",
+    "canonicalId": "EN-79",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-124",
+    "canonicalId": "EN-76",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-125",
+    "canonicalId": "EN-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-126",
+    "canonicalId": "cloze-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-127",
+    "canonicalId": "cloze-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-128",
+    "canonicalId": "cloze-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-129",
+    "canonicalId": "cloze-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-130",
+    "canonicalId": "cloze-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-131",
+    "canonicalId": "EN-55",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-132",
+    "canonicalId": "SCPO-E-197",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-133",
+    "canonicalId": "EN-46",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-134",
+    "canonicalId": "EN-61",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-135",
+    "canonicalId": "EN-63",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-136",
+    "canonicalId": "EN-70",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-137",
+    "canonicalId": "EN-40",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-138",
+    "canonicalId": "EN-62",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-139",
+    "canonicalId": "EN-34",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-08-SCPO-E-140",
+    "canonicalId": "EN-56",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-R-195",
+    "canonicalId": "SCPO-R-193",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-R-196",
+    "canonicalId": "SCPO-R-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-R-197",
+    "canonicalId": "SCPO-R-195",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-R-198",
+    "canonicalId": "SCPO-R-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-R-200",
+    "canonicalId": "SCPO-R-194",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-G-191",
+    "canonicalId": "GA-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-G-192",
+    "canonicalId": "SCPO-G-198",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-G-193",
+    "canonicalId": "SCPO-G-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-G-194",
+    "canonicalId": "GA-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-G-195",
+    "canonicalId": "GA-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-G-196",
+    "canonicalId": "GA-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-G-197",
+    "canonicalId": "GA-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-G-198",
+    "canonicalId": "GA-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-G-199",
+    "canonicalId": "SCPO-G-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-G-200",
+    "canonicalId": "GA-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-Q-192",
+    "canonicalId": "SCPO-Q-188",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-Q-193",
+    "canonicalId": "SCPO-Q-189",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-Q-194",
+    "canonicalId": "SCPO-Q-200",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-Q-195",
+    "canonicalId": "SCPO-Q-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-Q-196",
+    "canonicalId": "SCPO-Q-197",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-Q-197",
+    "canonicalId": "SCPO-Q-195",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-Q-198",
+    "canonicalId": "SCPO-Q-190",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-Q-199",
+    "canonicalId": "SCPO-Q-186",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-Q-200",
+    "canonicalId": "SCPO-Q-184",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-156",
+    "canonicalId": "EN-79",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-157",
+    "canonicalId": "EN-49",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-158",
+    "canonicalId": "EN-71",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-159",
+    "canonicalId": "cloze-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-160",
+    "canonicalId": "cloze-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-161",
+    "canonicalId": "cloze-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-162",
+    "canonicalId": "cloze-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-163",
+    "canonicalId": "cloze-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-166",
+    "canonicalId": "EN-37",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-167",
+    "canonicalId": "EN-43",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-168",
+    "canonicalId": "EN-47",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-169",
+    "canonicalId": "EN-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-170",
+    "canonicalId": "SCPO-E-192",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-171",
+    "canonicalId": "SCPO-E-193",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-172",
+    "canonicalId": "SCPO-E-196",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-173",
+    "canonicalId": "cloze-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-174",
+    "canonicalId": "cloze-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-175",
+    "canonicalId": "cloze-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-176",
+    "canonicalId": "cloze-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-177",
+    "canonicalId": "cloze-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-178",
+    "canonicalId": "EN-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-179",
+    "canonicalId": "EN-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-180",
+    "canonicalId": "rc-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-181",
+    "canonicalId": "rc-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-182",
+    "canonicalId": "rc-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-183",
+    "canonicalId": "rc-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-184",
+    "canonicalId": "rc-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-185",
+    "canonicalId": "EN-58",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-186",
+    "canonicalId": "EN-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-187",
+    "canonicalId": "EN-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-188",
+    "canonicalId": "rc-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-189",
+    "canonicalId": "rc-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-190",
+    "canonicalId": "rc-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-191",
+    "canonicalId": "rc-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-192",
+    "canonicalId": "rc-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-193",
+    "canonicalId": "EN-50",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-194",
+    "canonicalId": "EN-51",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-195",
+    "canonicalId": "EN-25",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-196",
+    "canonicalId": "rc-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-197",
+    "canonicalId": "rc-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-198",
+    "canonicalId": "rc-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-199",
+    "canonicalId": "rc-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-200",
+    "canonicalId": "rc-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-001",
+    "canonicalId": "EN-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-002",
+    "canonicalId": "EN-56",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-003",
+    "canonicalId": "EN-73",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-004",
+    "canonicalId": "rc-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-005",
+    "canonicalId": "rc-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-006",
+    "canonicalId": "rc-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-007",
+    "canonicalId": "rc-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-008",
+    "canonicalId": "rc-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-009",
+    "canonicalId": "EN-32",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-010",
+    "canonicalId": "SCPO-E-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-011",
+    "canonicalId": "EN-52",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-012",
+    "canonicalId": "EN-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-013",
+    "canonicalId": "EN-59",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-014",
+    "canonicalId": "EN-62",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-015",
+    "canonicalId": "EN-26",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-016",
+    "canonicalId": "EN-53",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-017",
+    "canonicalId": "EN-78",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-018",
+    "canonicalId": "EN-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-019",
+    "canonicalId": "EN-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-020",
+    "canonicalId": "SCPO-E-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-021",
+    "canonicalId": "EN-33",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-022",
+    "canonicalId": "EN-76",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-023",
+    "canonicalId": "EN-12",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-024",
+    "canonicalId": "EN-81",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-025",
+    "canonicalId": "EN-30",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-026",
+    "canonicalId": "SCPO-E-189",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-027",
+    "canonicalId": "EN-66",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-028",
+    "canonicalId": "EN-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-029",
+    "canonicalId": "EN-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-030",
+    "canonicalId": "EN-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-031",
+    "canonicalId": "EN-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-032",
+    "canonicalId": "EN-40",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-033",
+    "canonicalId": "EN-67",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-034",
+    "canonicalId": "EN-54",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-035",
+    "canonicalId": "EN-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-036",
+    "canonicalId": "EN-77",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-037",
+    "canonicalId": "SCPO-E-190",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-038",
+    "canonicalId": "EN-48",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-039",
+    "canonicalId": "EN-60",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-040",
+    "canonicalId": "EN-39",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-041",
+    "canonicalId": "EN-35",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-042",
+    "canonicalId": "EN-61",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-043",
+    "canonicalId": "EN-46",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-044",
+    "canonicalId": "EN-41",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-09-SCPO-E-045",
+    "canonicalId": "EN-72",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-R-015",
+    "canonicalId": "SCPO-R-195",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-R-016",
+    "canonicalId": "SCPO-R-190",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-R-017",
+    "canonicalId": "SCPO-R-197",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-R-018",
+    "canonicalId": "SCPO-R-198",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-R-020",
+    "canonicalId": "SCPO-R-199",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-G-011",
+    "canonicalId": "GA-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-G-012",
+    "canonicalId": "SCPO-G-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-G-013",
+    "canonicalId": "GA-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-G-014",
+    "canonicalId": "GA-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-G-015",
+    "canonicalId": "GA-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-G-016",
+    "canonicalId": "GA-12",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-G-017",
+    "canonicalId": "SCPO-G-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-G-018",
+    "canonicalId": "GA-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-G-019",
+    "canonicalId": "GA-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-G-020",
+    "canonicalId": "GA-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-Q-012",
+    "canonicalId": "SCPO-Q-184",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-Q-013",
+    "canonicalId": "SCPO-Q-185",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-Q-014",
+    "canonicalId": "SCPO-Q-183",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-Q-015",
+    "canonicalId": "SCPO-Q-193",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-Q-016",
+    "canonicalId": "SCPO-Q-195",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-Q-017",
+    "canonicalId": "SCPO-Q-182",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-Q-018",
+    "canonicalId": "SCPO-Q-192",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-Q-019",
+    "canonicalId": "SCPO-Q-191",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-Q-020",
+    "canonicalId": "SCPO-Q-186",
+    "reason": "broader coverage"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-061",
+    "canonicalId": "EN-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-062",
+    "canonicalId": "cloze-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-063",
+    "canonicalId": "cloze-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-066",
+    "canonicalId": "cloze-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-067",
+    "canonicalId": "cloze-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-068",
+    "canonicalId": "cloze-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-069",
+    "canonicalId": "EN-59",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-070",
+    "canonicalId": "EN-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-071",
+    "canonicalId": "EN-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-072",
+    "canonicalId": "EN-79",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-073",
+    "canonicalId": "EN-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-074",
+    "canonicalId": "EN-12",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-075",
+    "canonicalId": "EN-42",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-076",
+    "canonicalId": "SCPO-E-191",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-077",
+    "canonicalId": "EN-78",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-078",
+    "canonicalId": "EN-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-079",
+    "canonicalId": "EN-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-080",
+    "canonicalId": "rc-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-081",
+    "canonicalId": "rc-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-082",
+    "canonicalId": "rc-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-083",
+    "canonicalId": "rc-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-084",
+    "canonicalId": "rc-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-085",
+    "canonicalId": "EN-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-086",
+    "canonicalId": "EN-47",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-087",
+    "canonicalId": "rc-19",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-088",
+    "canonicalId": "rc-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-089",
+    "canonicalId": "rc-21",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-090",
+    "canonicalId": "rc-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-091",
+    "canonicalId": "rc-23",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-092",
+    "canonicalId": "EN-39",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-093",
+    "canonicalId": "EN-32",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-094",
+    "canonicalId": "EN-68",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-095",
+    "canonicalId": "EN-72",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-096",
+    "canonicalId": "EN-22",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-097",
+    "canonicalId": "EN-54",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-098",
+    "canonicalId": "EN-49",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-099",
+    "canonicalId": "EN-81",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-100",
+    "canonicalId": "EN-25",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-101",
+    "canonicalId": "EN-74",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-102",
+    "canonicalId": "EN-76",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-103",
+    "canonicalId": "rc-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-104",
+    "canonicalId": "rc-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-105",
+    "canonicalId": "rc-7",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-106",
+    "canonicalId": "rc-8",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-107",
+    "canonicalId": "rc-9",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-108",
+    "canonicalId": "EN-18",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-109",
+    "canonicalId": "SCPO-E-200",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-110",
+    "canonicalId": "EN-63",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-111",
+    "canonicalId": "EN-24",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-112",
+    "canonicalId": "rc-13",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-113",
+    "canonicalId": "rc-14",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-114",
+    "canonicalId": "rc-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-115",
+    "canonicalId": "rc-16",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-116",
+    "canonicalId": "rc-17",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-117",
+    "canonicalId": "EN-27",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-118",
+    "canonicalId": "SCPO-E-192",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-119",
+    "canonicalId": "SCPO-E-193",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-120",
+    "canonicalId": "SCPO-E-189",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-121",
+    "canonicalId": "EN-61",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-122",
+    "canonicalId": "EN-48",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-123",
+    "canonicalId": "SCPO-E-197",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-124",
+    "canonicalId": "EN-30",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-125",
+    "canonicalId": "EN-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-126",
+    "canonicalId": "EN-15",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-127",
+    "canonicalId": "EN-10",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-128",
+    "canonicalId": "SCPO-E-195",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-129",
+    "canonicalId": "EN-58",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-130",
+    "canonicalId": "EN-67",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-131",
+    "canonicalId": "EN-66",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-132",
+    "canonicalId": "SCPO-E-196",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-133",
+    "canonicalId": "EN-33",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-134",
+    "canonicalId": "EN-31",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-135",
+    "canonicalId": "SCPO-E-199",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-136",
+    "canonicalId": "SCPO-E-194",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-137",
+    "canonicalId": "cloze-1",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-138",
+    "canonicalId": "cloze-2",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-139",
+    "canonicalId": "cloze-3",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-140",
+    "canonicalId": "cloze-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-141",
+    "canonicalId": "cloze-5",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-142",
+    "canonicalId": "EN-43",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-143",
+    "canonicalId": "EN-20",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-144",
+    "canonicalId": "EN-56",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-145",
+    "canonicalId": "EN-73",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-146",
+    "canonicalId": "EN-11",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-147",
+    "canonicalId": "EN-35",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-148",
+    "canonicalId": "EN-4",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-149",
+    "canonicalId": "EN-6",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-150",
+    "canonicalId": "EN-75",
+    "reason": "within-paper repeat"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-G-003",
+    "reason": "broader coverage",
+    "canonicalId": "CPO-COVER-0"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-G-004",
+    "reason": "broader coverage",
+    "canonicalId": "CPO-COVER-1"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-054",
+    "reason": "broader coverage",
+    "canonicalId": "CPO-COVER-2"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-055",
+    "reason": "broader coverage",
+    "canonicalId": "CPO-COVER-3"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-056",
+    "reason": "broader coverage",
+    "canonicalId": "CPO-COVER-4"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-057",
+    "reason": "broader coverage",
+    "canonicalId": "CPO-COVER-5"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-058",
+    "reason": "broader coverage",
+    "canonicalId": "CPO-COVER-6"
+  },
+  {
+    "id": "ssc-cpo-paper-ii-10-SCPO-E-059",
+    "reason": "broader coverage",
+    "canonicalId": "CPO-COVER-7"
+  }
+]

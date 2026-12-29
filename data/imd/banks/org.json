@@ -1,0 +1,1502 @@
+{
+  "IMD-ORG-0001": {
+    "id": "IMD-ORG-0001",
+    "topic": "IMD services",
+    "q": "Which option gives the year the India Meteorological Department was established?",
+    "options": [
+      "Pune",
+      "six",
+      "Ministry of Earth Sciences",
+      "1875"
+    ],
+    "answer": 3,
+    "explanation": "1875 gives the year the India Meteorological Department was established.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0002": {
+    "id": "IMD-ORG-0002",
+    "topic": "IMD services",
+    "q": "Which option is the parent ministry of IMD?",
+    "options": [
+      "Guwahati",
+      "Pune",
+      "Ministry of Earth Sciences",
+      "1875"
+    ],
+    "answer": 2,
+    "explanation": "Ministry of Earth Sciences is the parent ministry of IMD.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0003": {
+    "id": "IMD-ORG-0003",
+    "topic": "IMD services",
+    "q": "Which option is the location of IMD headquarters?",
+    "options": [
+      "New Delhi",
+      "Ministry of Earth Sciences",
+      "1875",
+      "Pune"
+    ],
+    "answer": 0,
+    "explanation": "New Delhi is the location of IMD headquarters.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0004": {
+    "id": "IMD-ORG-0004",
+    "topic": "IMD services",
+    "q": "Which option gives the number of IMD regional meteorological centres?",
+    "options": [
+      "Ministry of Earth Sciences",
+      "1875",
+      "Pune",
+      "six"
+    ],
+    "answer": 3,
+    "explanation": "six gives the number of IMD regional meteorological centres.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0005": {
+    "id": "IMD-ORG-0005",
+    "topic": "IMD services",
+    "q": "Which option hosts the regional meteorological centre in the Northeast?",
+    "options": [
+      "Ministry of Earth Sciences",
+      "New Delhi",
+      "Guwahati",
+      "1875"
+    ],
+    "answer": 2,
+    "explanation": "Guwahati hosts the regional meteorological centre in the Northeast.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0006": {
+    "id": "IMD-ORG-0006",
+    "topic": "IMD services",
+    "q": "Which option hosts IMD’s Office of Climate Research and Services?",
+    "options": [
+      "Pune",
+      "six",
+      "Ministry of Earth Sciences",
+      "New Delhi"
+    ],
+    "answer": 0,
+    "explanation": "Pune hosts IMD’s Office of Climate Research and Services.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0007": {
+    "id": "IMD-ORG-0007",
+    "topic": "Forecast delivery",
+    "q": "Which option links expected weather to sowing and irrigation decisions?",
+    "options": [
+      "agrometeorological advisory",
+      "nowcasting",
+      "marine forecast",
+      "climate monitoring"
+    ],
+    "answer": 0,
+    "explanation": "agrometeorological advisory links expected weather to sowing and irrigation decisions.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0008": {
+    "id": "IMD-ORG-0008",
+    "topic": "Forecast delivery",
+    "q": "Which option supports flight planning with visibility and wind information?",
+    "options": [
+      "nowcasting",
+      "climate monitoring",
+      "agrometeorological advisory",
+      "aviation meteorology"
+    ],
+    "answer": 3,
+    "explanation": "aviation meteorology supports flight planning with visibility and wind information.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0009": {
+    "id": "IMD-ORG-0009",
+    "topic": "Forecast delivery",
+    "q": "Which option communicates storm position and likely coastal impact?",
+    "options": [
+      "cyclone warning",
+      "marine forecast",
+      "aviation meteorology",
+      "nowcasting"
+    ],
+    "answer": 0,
+    "explanation": "cyclone warning communicates storm position and likely coastal impact.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0010": {
+    "id": "IMD-ORG-0010",
+    "topic": "Forecast delivery",
+    "q": "Which option compares long series of observations with reference normals?",
+    "options": [
+      "marine forecast",
+      "climate monitoring",
+      "aviation meteorology",
+      "cyclone warning"
+    ],
+    "answer": 1,
+    "explanation": "climate monitoring compares long series of observations with reference normals.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0011": {
+    "id": "IMD-ORG-0011",
+    "topic": "Forecast delivery",
+    "q": "Which option emphasises immediate local conditions over the next few hours?",
+    "options": [
+      "nowcasting",
+      "agrometeorological advisory",
+      "marine forecast",
+      "cyclone warning"
+    ],
+    "answer": 0,
+    "explanation": "nowcasting emphasises immediate local conditions over the next few hours.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0012": {
+    "id": "IMD-ORG-0012",
+    "topic": "Forecast delivery",
+    "q": "Which option guides sea users on winds and waves?",
+    "options": [
+      "climate monitoring",
+      "nowcasting",
+      "marine forecast",
+      "agrometeorological advisory"
+    ],
+    "answer": 2,
+    "explanation": "marine forecast guides sea users on winds and waves.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0013": {
+    "id": "IMD-ORG-0013",
+    "topic": "IMD weather warnings",
+    "q": "Which option means no warning in the four-colour warning scheme?",
+    "options": [
+      "orange",
+      "green",
+      "red",
+      "yellow"
+    ],
+    "answer": 1,
+    "explanation": "green means no warning in the four-colour warning scheme.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0014": {
+    "id": "IMD-ORG-0014",
+    "topic": "IMD weather warnings",
+    "q": "Which option indicates a weather watch and calls for awareness?",
+    "options": [
+      "red",
+      "green",
+      "orange",
+      "yellow"
+    ],
+    "answer": 3,
+    "explanation": "yellow indicates a weather watch and calls for awareness.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0015": {
+    "id": "IMD-ORG-0015",
+    "topic": "IMD weather warnings",
+    "q": "Which option signals an alert to be prepared?",
+    "options": [
+      "red",
+      "orange",
+      "yellow",
+      "green"
+    ],
+    "answer": 1,
+    "explanation": "orange signals an alert to be prepared.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0016": {
+    "id": "IMD-ORG-0016",
+    "topic": "IMD weather warnings",
+    "q": "Which option signals a warning to take action?",
+    "options": [
+      "yellow",
+      "green",
+      "orange",
+      "red"
+    ],
+    "answer": 3,
+    "explanation": "red signals a warning to take action.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0017": {
+    "id": "IMD-ORG-0017",
+    "topic": "Surface instruments",
+    "q": "Which option senses air pressure through deformation of an evacuated capsule?",
+    "options": [
+      "sunshine recorder",
+      "psychrometer",
+      "tipping bucket",
+      "aneroid barometer"
+    ],
+    "answer": 3,
+    "explanation": "aneroid barometer senses air pressure through deformation of an evacuated capsule.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0018": {
+    "id": "IMD-ORG-0018",
+    "topic": "Surface instruments",
+    "q": "Which option uses expansion of a liquid column to indicate temperature?",
+    "options": [
+      "liquid-in-glass thermometer",
+      "evaporation pan",
+      "sunshine recorder",
+      "pyranometer"
+    ],
+    "answer": 0,
+    "explanation": "liquid-in-glass thermometer uses expansion of a liquid column to indicate temperature.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0019": {
+    "id": "IMD-ORG-0019",
+    "topic": "Surface instruments",
+    "q": "Which option uses a humidity-dependent change in electrical capacitance?",
+    "options": [
+      "cup anemometer",
+      "tipping bucket",
+      "capacitive hygrometer",
+      "sunshine recorder"
+    ],
+    "answer": 2,
+    "explanation": "capacitive hygrometer uses a humidity-dependent change in electrical capacitance.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0020": {
+    "id": "IMD-ORG-0020",
+    "topic": "Surface instruments",
+    "q": "Which option infers humidity by comparing dry and ventilated wet bulbs?",
+    "options": [
+      "sunshine recorder",
+      "aneroid barometer",
+      "wind vane",
+      "psychrometer"
+    ],
+    "answer": 3,
+    "explanation": "psychrometer infers humidity by comparing dry and ventilated wet bulbs.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0021": {
+    "id": "IMD-ORG-0021",
+    "topic": "Surface instruments",
+    "q": "Which option uses rotor speed to infer wind speed?",
+    "options": [
+      "cup anemometer",
+      "sunshine recorder",
+      "aneroid barometer",
+      "liquid-in-glass thermometer"
+    ],
+    "answer": 0,
+    "explanation": "cup anemometer uses rotor speed to infer wind speed.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0022": {
+    "id": "IMD-ORG-0022",
+    "topic": "Surface instruments",
+    "q": "Which option aligns a pivoting pointer with the direction of incoming wind?",
+    "options": [
+      "sunshine recorder",
+      "cup anemometer",
+      "tipping bucket",
+      "wind vane"
+    ],
+    "answer": 3,
+    "explanation": "wind vane aligns a pivoting pointer with the direction of incoming wind.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0023": {
+    "id": "IMD-ORG-0023",
+    "topic": "Surface instruments",
+    "q": "Which option counts fixed-volume tips to estimate accumulated precipitation?",
+    "options": [
+      "tipping bucket",
+      "wind vane",
+      "evaporation pan",
+      "liquid-in-glass thermometer"
+    ],
+    "answer": 0,
+    "explanation": "tipping bucket counts fixed-volume tips to estimate accumulated precipitation.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0024": {
+    "id": "IMD-ORG-0024",
+    "topic": "Surface instruments",
+    "q": "Which option measures hemispheric shortwave irradiance on a plane?",
+    "options": [
+      "cup anemometer",
+      "pyranometer",
+      "liquid-in-glass thermometer",
+      "capacitive hygrometer"
+    ],
+    "answer": 1,
+    "explanation": "pyranometer measures hemispheric shortwave irradiance on a plane.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0025": {
+    "id": "IMD-ORG-0025",
+    "topic": "Surface instruments",
+    "q": "Which option records bright sunshine duration?",
+    "options": [
+      "cup anemometer",
+      "sunshine recorder",
+      "pyranometer",
+      "tipping bucket"
+    ],
+    "answer": 1,
+    "explanation": "sunshine recorder records bright sunshine duration.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0026": {
+    "id": "IMD-ORG-0026",
+    "topic": "Surface instruments",
+    "q": "Which option uses the corrected drop of an exposed water surface to estimate evaporation?",
+    "options": [
+      "aneroid barometer",
+      "liquid-in-glass thermometer",
+      "evaporation pan",
+      "tipping bucket"
+    ],
+    "answer": 2,
+    "explanation": "evaporation pan uses the corrected drop of an exposed water surface to estimate evaporation.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0027": {
+    "id": "IMD-ORG-0027",
+    "topic": "Remote measurements",
+    "q": "Which option uses returned light to locate the base of clouds overhead?",
+    "options": [
+      "Doppler radar",
+      "satellite imager",
+      "ceilometer",
+      "satellite sounder"
+    ],
+    "answer": 2,
+    "explanation": "ceilometer uses returned light to locate the base of clouds overhead.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0028": {
+    "id": "IMD-ORG-0028",
+    "topic": "Remote measurements",
+    "q": "Which option transmits vertical profiles of temperature and humidity during a balloon ascent?",
+    "options": [
+      "disdrometer",
+      "radiosonde",
+      "satellite sounder",
+      "Doppler radar"
+    ],
+    "answer": 1,
+    "explanation": "radiosonde transmits vertical profiles of temperature and humidity during a balloon ascent.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0029": {
+    "id": "IMD-ORG-0029",
+    "topic": "Remote measurements",
+    "q": "Which option estimates radial motion of scatterers from a microwave frequency shift?",
+    "options": [
+      "disdrometer",
+      "ceilometer",
+      "Doppler radar",
+      "radiosonde"
+    ],
+    "answer": 2,
+    "explanation": "Doppler radar estimates radial motion of scatterers from a microwave frequency shift.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0030": {
+    "id": "IMD-ORG-0030",
+    "topic": "Remote measurements",
+    "q": "Which option uses several spectral bands to infer vertical profiles over wide areas?",
+    "options": [
+      "radiosonde",
+      "Doppler radar",
+      "satellite sounder",
+      "disdrometer"
+    ],
+    "answer": 2,
+    "explanation": "satellite sounder uses several spectral bands to infer vertical profiles over wide areas.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0031": {
+    "id": "IMD-ORG-0031",
+    "topic": "Remote measurements",
+    "q": "Which option maps clouds repeatedly in different spectral channels from orbit?",
+    "options": [
+      "Doppler radar",
+      "radiosonde",
+      "satellite imager",
+      "disdrometer"
+    ],
+    "answer": 2,
+    "explanation": "satellite imager maps clouds repeatedly in different spectral channels from orbit.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0032": {
+    "id": "IMD-ORG-0032",
+    "topic": "Remote measurements",
+    "q": "Which option records the distribution of falling raindrop sizes at a point?",
+    "options": [
+      "satellite imager",
+      "ceilometer",
+      "disdrometer",
+      "Doppler radar"
+    ],
+    "answer": 2,
+    "explanation": "disdrometer records the distribution of falling raindrop sizes at a point.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0033": {
+    "id": "IMD-ORG-0033",
+    "topic": "Instrument exposure",
+    "q": "Which option reduces solar heating of a temperature sensor while admitting air?",
+    "options": [
+      "level gauge rim",
+      "radiation shield",
+      "open fetch",
+      "wet muslin wick"
+    ],
+    "answer": 1,
+    "explanation": "radiation shield reduces solar heating of a temperature sensor while admitting air.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0034": {
+    "id": "IMD-ORG-0034",
+    "topic": "Instrument exposure",
+    "q": "Which option keeps the effective catch opening horizontal?",
+    "options": [
+      "desiccant",
+      "level gauge rim",
+      "radiation shield",
+      "wet muslin wick"
+    ],
+    "answer": 1,
+    "explanation": "level gauge rim keeps the effective catch opening horizontal.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0035": {
+    "id": "IMD-ORG-0035",
+    "topic": "Instrument exposure",
+    "q": "Which option fixes the zero of wind azimuth after vane installation?",
+    "options": [
+      "wet muslin wick",
+      "desiccant",
+      "open fetch",
+      "true north reference"
+    ],
+    "answer": 3,
+    "explanation": "true north reference fixes the zero of wind azimuth after vane installation.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0036": {
+    "id": "IMD-ORG-0036",
+    "topic": "Instrument exposure",
+    "q": "Which option reduces wind distortion from nearby buildings?",
+    "options": [
+      "level gauge rim",
+      "open fetch",
+      "wet muslin wick",
+      "true north reference"
+    ],
+    "answer": 1,
+    "explanation": "open fetch reduces wind distortion from nearby buildings.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0037": {
+    "id": "IMD-ORG-0037",
+    "topic": "Instrument exposure",
+    "q": "Which option maintains evaporative cooling on a psychrometer bulb?",
+    "options": [
+      "true north reference",
+      "wet muslin wick",
+      "open fetch",
+      "radiation shield"
+    ],
+    "answer": 1,
+    "explanation": "wet muslin wick maintains evaporative cooling on a psychrometer bulb.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0038": {
+    "id": "IMD-ORG-0038",
+    "topic": "Instrument exposure",
+    "q": "Which option prevents condensation inside many instrument housings?",
+    "options": [
+      "radiation shield",
+      "desiccant",
+      "open fetch",
+      "wet muslin wick"
+    ],
+    "answer": 1,
+    "explanation": "desiccant prevents condensation inside many instrument housings.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0039": {
+    "id": "IMD-ORG-0039",
+    "topic": "Observation networks",
+    "q": "Which option time-stamps readings at an unattended weather station?",
+    "options": [
+      "buddy check",
+      "data logger",
+      "persistence check",
+      "station metadata"
+    ],
+    "answer": 1,
+    "explanation": "data logger time-stamps readings at an unattended weather station.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0040": {
+    "id": "IMD-ORG-0040",
+    "topic": "Observation networks",
+    "q": "Which option carries observations from a remote station to a receiving centre?",
+    "options": [
+      "station metadata",
+      "telemetry",
+      "data logger",
+      "buddy check"
+    ],
+    "answer": 1,
+    "explanation": "telemetry carries observations from a remote station to a receiving centre.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0041": {
+    "id": "IMD-ORG-0041",
+    "topic": "Observation networks",
+    "q": "Which option compares a sensor response against a traceable reference?",
+    "options": [
+      "automatic weather station",
+      "calibration",
+      "station metadata",
+      "range check"
+    ],
+    "answer": 1,
+    "explanation": "calibration compares a sensor response against a traceable reference.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0042": {
+    "id": "IMD-ORG-0042",
+    "topic": "Observation networks",
+    "q": "Which option flags a value outside its permitted physical bounds?",
+    "options": [
+      "range check",
+      "station metadata",
+      "automatic weather station",
+      "persistence check"
+    ],
+    "answer": 0,
+    "explanation": "range check flags a value outside its permitted physical bounds.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0043": {
+    "id": "IMD-ORG-0043",
+    "topic": "Observation networks",
+    "q": "Which option flags a long run of suspiciously unchanged readings?",
+    "options": [
+      "range check",
+      "buddy check",
+      "persistence check",
+      "data logger"
+    ],
+    "answer": 2,
+    "explanation": "persistence check flags a long run of suspiciously unchanged readings.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0044": {
+    "id": "IMD-ORG-0044",
+    "topic": "Observation networks",
+    "q": "Which option compares observations from neighbouring stations?",
+    "options": [
+      "buddy check",
+      "persistence check",
+      "data logger",
+      "telemetry"
+    ],
+    "answer": 0,
+    "explanation": "buddy check compares observations from neighbouring stations.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0045": {
+    "id": "IMD-ORG-0045",
+    "topic": "Observation networks",
+    "q": "Which option documents changes of location and instrument exposure?",
+    "options": [
+      "range check",
+      "persistence check",
+      "buddy check",
+      "station metadata"
+    ],
+    "answer": 3,
+    "explanation": "station metadata documents changes of location and instrument exposure.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0046": {
+    "id": "IMD-ORG-0046",
+    "topic": "Observation networks",
+    "q": "Which option combines sensors, power, logging and often communications at one site?",
+    "options": [
+      "station metadata",
+      "telemetry",
+      "data logger",
+      "automatic weather station"
+    ],
+    "answer": 3,
+    "explanation": "automatic weather station combines sensors, power, logging and often communications at one site.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0047": {
+    "id": "IMD-ORG-0047",
+    "topic": "Weather technology",
+    "q": "Which option is the meteorological satellite launched by GSLV-F14?",
+    "options": [
+      "GIS",
+      "radial velocity",
+      "INSAT-3DS",
+      "radar mosaic"
+    ],
+    "answer": 2,
+    "explanation": "INSAT-3DS is the meteorological satellite launched by GSLV-F14.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0048": {
+    "id": "IMD-ORG-0048",
+    "topic": "Weather technology",
+    "q": "Which option forwards readings collected at remote ground platforms through a satellite?",
+    "options": [
+      "beam blockage",
+      "data relay transponder",
+      "ground clutter",
+      "reflectivity"
+    ],
+    "answer": 1,
+    "explanation": "data relay transponder forwards readings collected at remote ground platforms through a satellite.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0049": {
+    "id": "IMD-ORG-0049",
+    "topic": "Weather technology",
+    "q": "Which option is an unwanted radar echo from terrain or buildings?",
+    "options": [
+      "radial velocity",
+      "INSAT-3DS",
+      "radar mosaic",
+      "ground clutter"
+    ],
+    "answer": 3,
+    "explanation": "ground clutter is an unwanted radar echo from terrain or buildings.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0050": {
+    "id": "IMD-ORG-0050",
+    "topic": "Weather technology",
+    "q": "Which option occurs when a mountain obscures part of a radar scan?",
+    "options": [
+      "ground clutter",
+      "GIS",
+      "beam blockage",
+      "reflectivity"
+    ],
+    "answer": 2,
+    "explanation": "beam blockage occurs when a mountain obscures part of a radar scan.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0051": {
+    "id": "IMD-ORG-0051",
+    "topic": "Weather technology",
+    "q": "Which option merges fields from several radars into a common map?",
+    "options": [
+      "radial velocity",
+      "INSAT-3DS",
+      "radar mosaic",
+      "ground clutter"
+    ],
+    "answer": 2,
+    "explanation": "radar mosaic merges fields from several radars into a common map.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0052": {
+    "id": "IMD-ORG-0052",
+    "topic": "Weather technology",
+    "q": "Which option is the radar variable commonly displayed in dBZ?",
+    "options": [
+      "reflectivity",
+      "radar mosaic",
+      "GIS",
+      "INSAT-3DS"
+    ],
+    "answer": 0,
+    "explanation": "reflectivity is the radar variable commonly displayed in dBZ.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0053": {
+    "id": "IMD-ORG-0053",
+    "topic": "Weather technology",
+    "q": "Which option is zero for ideal motion perpendicular to the radar beam?",
+    "options": [
+      "data relay transponder",
+      "radial velocity",
+      "beam blockage",
+      "reflectivity"
+    ],
+    "answer": 1,
+    "explanation": "radial velocity is zero for ideal motion perpendicular to the radar beam.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0054": {
+    "id": "IMD-ORG-0054",
+    "topic": "Weather technology",
+    "q": "Which option overlays georeferenced flood zones with district boundaries?",
+    "options": [
+      "reflectivity",
+      "INSAT-3DS",
+      "data relay transponder",
+      "GIS"
+    ],
+    "answer": 3,
+    "explanation": "GIS overlays georeferenced flood zones with district boundaries.",
+    "difficulty": "Moderate",
+    "auditMethod": "editorial"
+  },
+  "IMD-ORG-0055": {
+    "id": "IMD-ORG-0055",
+    "topic": "Rain gauge",
+    "q": "A gauge opening of 90 cm² collects 114 cm³ of water without loss. Find the equivalent rainfall in mm. Round to two decimal places.",
+    "options": [
+      "15.2",
+      "10.14",
+      "12.67",
+      "16.47"
+    ],
+    "answer": 2,
+    "explanation": "Volume divided by area gives centimetres. Multiply by ten for mm. Result: 12.67.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0056": {
+    "id": "IMD-ORG-0056",
+    "topic": "Pressure calibration",
+    "q": "A pressure sensor reads 959 hPa but its reading exceeds the standard by 0.6 hPa. Find corrected pressure in hPa.",
+    "options": [
+      "1054.24",
+      "958.4",
+      "862.56",
+      "1150.08"
+    ],
+    "answer": 1,
+    "explanation": "A positive reading bias must be subtracted. Result: 958.4.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0057": {
+    "id": "IMD-ORG-0057",
+    "topic": "Anemometer",
+    "q": "Wind speed equals 0.5 plus 0.6 times rotor frequency in Hz. Find m/s for 54 revolutions in 6 s.",
+    "options": [
+      "7.67",
+      "5.9",
+      "4.72",
+      "6.49"
+    ],
+    "answer": 1,
+    "explanation": "Divide turns by seconds before applying the slope and intercept. Result: 5.9.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0058": {
+    "id": "IMD-ORG-0058",
+    "topic": "AWS telemetry",
+    "q": "An AWS records 6 variables of 6 bytes each every five minutes. Excluding headers, find bytes sent over 9 complete hours.",
+    "options": [
+      "2841",
+      "3539",
+      "4586",
+      "3888"
+    ],
+    "answer": 3,
+    "explanation": "There are twelve samples per hour per variable. Result: 3888.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0059": {
+    "id": "IMD-ORG-0059",
+    "topic": "Radiosonde",
+    "q": "A balloon climbs from 90 m at 6 m/s. Find altitude in metres after 6 minutes.",
+    "options": [
+      "2250",
+      "1644",
+      "2856",
+      "2654"
+    ],
+    "answer": 0,
+    "explanation": "Add ascent rate times elapsed seconds to launch altitude. Result: 2250.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0060": {
+    "id": "IMD-ORG-0060",
+    "topic": "Ceilometer",
+    "q": "A vertical laser pulse returns in 6 microseconds. Take light speed as 300 m per microsecond. Find cloud base in metres above the instrument.",
+    "options": [
+      "819",
+      "900",
+      "738",
+      "1062"
+    ],
+    "answer": 1,
+    "explanation": "Divide the round-trip distance by two. Result: 900.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0061": {
+    "id": "IMD-ORG-0061",
+    "topic": "Pyranometer",
+    "q": "A pyranometer produces 54 µV at sensitivity 6 µV per W/m². How much energy in J/m² arrives in 6 seconds at this constant flux?",
+    "options": [
+      "50",
+      "58",
+      "54",
+      "66"
+    ],
+    "answer": 2,
+    "explanation": "Divide signal by sensitivity for irradiance, then multiply by seconds. Result: 54.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0062": {
+    "id": "IMD-ORG-0062",
+    "topic": "Weather radar",
+    "q": "Find the greatest unambiguous range in km for a simple radar with 450 pulses/s. Use c = 300000 km/s. Round to two decimal places.",
+    "options": [
+      "233.33",
+      "333.33",
+      "433.33",
+      "400"
+    ],
+    "answer": 1,
+    "explanation": "The round trip must fit within one pulse interval. Divide light speed by twice the pulse frequency. Result: 333.33.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0063": {
+    "id": "IMD-ORG-0063",
+    "topic": "Rain gauge",
+    "q": "A gauge opening of 330 cm² collects 330 cm³ of water without loss. Find the equivalent rainfall in mm.",
+    "options": [
+      "11",
+      "9",
+      "10",
+      "8"
+    ],
+    "answer": 2,
+    "explanation": "Volume divided by area gives centimetres. Multiply by ten for mm. Result: 10.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0064": {
+    "id": "IMD-ORG-0064",
+    "topic": "Pressure calibration",
+    "q": "A pressure sensor reads 983 hPa but its reading exceeds the standard by 0.5 hPa. Find corrected pressure in hPa.",
+    "options": [
+      "1080.75",
+      "1277.25",
+      "982.5",
+      "786"
+    ],
+    "answer": 2,
+    "explanation": "A positive reading bias must be subtracted. Result: 982.5.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0065": {
+    "id": "IMD-ORG-0065",
+    "topic": "Anemometer",
+    "q": "Wind speed equals 0.5 plus 1.1 times rotor frequency in Hz. Find m/s for 165 revolutions in 5 s.",
+    "options": [
+      "44.16",
+      "36.8",
+      "33.12",
+      "25.76"
+    ],
+    "answer": 1,
+    "explanation": "Divide turns by seconds before applying the slope and intercept. Result: 36.8.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0066": {
+    "id": "IMD-ORG-0066",
+    "topic": "AWS telemetry",
+    "q": "An AWS records 11 variables of 5 bytes each every five minutes. Excluding headers, find bytes sent over 33 complete hours.",
+    "options": [
+      "17860",
+      "21780",
+      "25700",
+      "23740"
+    ],
+    "answer": 1,
+    "explanation": "There are twelve samples per hour per variable. Result: 21780.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0067": {
+    "id": "IMD-ORG-0067",
+    "topic": "Radiosonde",
+    "q": "A balloon climbs from 330 m at 5 m/s. Find altitude in metres after 11 minutes.",
+    "options": [
+      "2652",
+      "4282",
+      "3956",
+      "3630"
+    ],
+    "answer": 3,
+    "explanation": "Add ascent rate times elapsed seconds to launch altitude. Result: 3630.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0068": {
+    "id": "IMD-ORG-0068",
+    "topic": "Ceilometer",
+    "q": "A vertical laser pulse returns in 11 microseconds. Take light speed as 300 m per microsecond. Find cloud base in metres above the instrument.",
+    "options": [
+      "1946",
+      "1502",
+      "2094",
+      "1650"
+    ],
+    "answer": 3,
+    "explanation": "Divide the round-trip distance by two. Result: 1650.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0069": {
+    "id": "IMD-ORG-0069",
+    "topic": "Pyranometer",
+    "q": "A pyranometer produces 165 µV at sensitivity 5 µV per W/m². How much energy in J/m² arrives in 11 seconds at this constant flux?",
+    "options": [
+      "363",
+      "267",
+      "395",
+      "331"
+    ],
+    "answer": 0,
+    "explanation": "Divide signal by sensitivity for irradiance, then multiply by seconds. Result: 363.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0070": {
+    "id": "IMD-ORG-0070",
+    "topic": "Weather radar",
+    "q": "Find the greatest unambiguous range in km for a simple radar with 1650 pulses/s. Use c = 300000 km/s. Round to two decimal places.",
+    "options": [
+      "81.82",
+      "118.18",
+      "100",
+      "90.91"
+    ],
+    "answer": 3,
+    "explanation": "The round trip must fit within one pulse interval. Divide light speed by twice the pulse frequency. Result: 90.91.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0071": {
+    "id": "IMD-ORG-0071",
+    "topic": "Rain gauge",
+    "q": "A gauge opening of 40 cm² collects 168 cm³ of water without loss. Find the equivalent rainfall in mm.",
+    "options": [
+      "42",
+      "39",
+      "48",
+      "51"
+    ],
+    "answer": 0,
+    "explanation": "Volume divided by area gives centimetres. Multiply by ten for mm. Result: 42.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0072": {
+    "id": "IMD-ORG-0072",
+    "topic": "Pressure calibration",
+    "q": "A pressure sensor reads 954 hPa but its reading exceeds the standard by 0.9 hPa. Find corrected pressure in hPa.",
+    "options": [
+      "1143.72",
+      "762.48",
+      "1048.41",
+      "953.1"
+    ],
+    "answer": 3,
+    "explanation": "A positive reading bias must be subtracted. Result: 953.1.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0073": {
+    "id": "IMD-ORG-0073",
+    "topic": "Anemometer",
+    "q": "Wind speed equals 0.5 plus 1.4 times rotor frequency in Hz. Find m/s for 36 revolutions in 9 s.",
+    "options": [
+      "6.1",
+      "4.27",
+      "5.49",
+      "4.88"
+    ],
+    "answer": 0,
+    "explanation": "Divide turns by seconds before applying the slope and intercept. Result: 6.1.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0074": {
+    "id": "IMD-ORG-0074",
+    "topic": "AWS telemetry",
+    "q": "An AWS records 14 variables of 9 bytes each every five minutes. Excluding headers, find bytes sent over 4 complete hours.",
+    "options": [
+      "4960",
+      "6048",
+      "6592",
+      "4416"
+    ],
+    "answer": 1,
+    "explanation": "There are twelve samples per hour per variable. Result: 6048.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0075": {
+    "id": "IMD-ORG-0075",
+    "topic": "Radiosonde",
+    "q": "A balloon climbs from 40 m at 9 m/s. Find altitude in metres after 14 minutes.",
+    "options": [
+      "6916",
+      "9652",
+      "7600",
+      "6232"
+    ],
+    "answer": 2,
+    "explanation": "Add ascent rate times elapsed seconds to launch altitude. Result: 7600.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0076": {
+    "id": "IMD-ORG-0076",
+    "topic": "Ceilometer",
+    "q": "A vertical laser pulse returns in 14 microseconds. Take light speed as 300 m per microsecond. Find cloud base in metres above the instrument.",
+    "options": [
+      "2100",
+      "1911",
+      "2667",
+      "1722"
+    ],
+    "answer": 0,
+    "explanation": "Divide the round-trip distance by two. Result: 2100.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0077": {
+    "id": "IMD-ORG-0077",
+    "topic": "Pyranometer",
+    "q": "A pyranometer produces 36 µV at sensitivity 9 µV per W/m². How much energy in J/m² arrives in 14 seconds at this constant flux?",
+    "options": [
+      "56",
+      "41",
+      "61",
+      "51"
+    ],
+    "answer": 0,
+    "explanation": "Divide signal by sensitivity for irradiance, then multiply by seconds. Result: 56.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0078": {
+    "id": "IMD-ORG-0078",
+    "topic": "Weather radar",
+    "q": "Find the greatest unambiguous range in km for a simple radar with 200 pulses/s. Use c = 300000 km/s.",
+    "options": [
+      "951",
+      "549",
+      "884",
+      "750"
+    ],
+    "answer": 3,
+    "explanation": "The round trip must fit within one pulse interval. Divide light speed by twice the pulse frequency. Result: 750.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0079": {
+    "id": "IMD-ORG-0079",
+    "topic": "Rain gauge",
+    "q": "A gauge opening of 50 cm² collects 84 cm³ of water without loss. Find the equivalent rainfall in mm.",
+    "options": [
+      "11.76",
+      "16.8",
+      "20.16",
+      "18.48"
+    ],
+    "answer": 1,
+    "explanation": "Volume divided by area gives centimetres. Multiply by ten for mm. Result: 16.8.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0080": {
+    "id": "IMD-ORG-0080",
+    "topic": "Pressure calibration",
+    "q": "A pressure sensor reads 955 hPa but its reading exceeds the standard by 0.3 hPa. Find corrected pressure in hPa.",
+    "options": [
+      "1050.17",
+      "954.7",
+      "1145.64",
+      "1241.11"
+    ],
+    "answer": 1,
+    "explanation": "A positive reading bias must be subtracted. Result: 954.7.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0081": {
+    "id": "IMD-ORG-0081",
+    "topic": "Anemometer",
+    "q": "Wind speed equals 0.5 plus 0.3 times rotor frequency in Hz. Find m/s for 15 revolutions in 3 s.",
+    "options": [
+      "4",
+      "3",
+      "1",
+      "2"
+    ],
+    "answer": 3,
+    "explanation": "Divide turns by seconds before applying the slope and intercept. Result: 2.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0082": {
+    "id": "IMD-ORG-0082",
+    "topic": "AWS telemetry",
+    "q": "An AWS records 3 variables of 3 bytes each every five minutes. Excluding headers, find bytes sent over 5 complete hours.",
+    "options": [
+      "396",
+      "492",
+      "444",
+      "540"
+    ],
+    "answer": 3,
+    "explanation": "There are twelve samples per hour per variable. Result: 540.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0083": {
+    "id": "IMD-ORG-0083",
+    "topic": "Radiosonde",
+    "q": "A balloon climbs from 50 m at 3 m/s. Find altitude in metres after 3 minutes.",
+    "options": [
+      "643",
+      "696",
+      "590",
+      "749"
+    ],
+    "answer": 2,
+    "explanation": "Add ascent rate times elapsed seconds to launch altitude. Result: 590.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0084": {
+    "id": "IMD-ORG-0084",
+    "topic": "Ceilometer",
+    "q": "A vertical laser pulse returns in 3 microseconds. Take light speed as 300 m per microsecond. Find cloud base in metres above the instrument.",
+    "options": [
+      "410",
+      "530",
+      "490",
+      "450"
+    ],
+    "answer": 3,
+    "explanation": "Divide the round-trip distance by two. Result: 450.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0085": {
+    "id": "IMD-ORG-0085",
+    "topic": "Pyranometer",
+    "q": "A pyranometer produces 15 µV at sensitivity 3 µV per W/m². How much energy in J/m² arrives in 3 seconds at this constant flux?",
+    "options": [
+      "14",
+      "16",
+      "15",
+      "13"
+    ],
+    "answer": 2,
+    "explanation": "Divide signal by sensitivity for irradiance, then multiply by seconds. Result: 15.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0086": {
+    "id": "IMD-ORG-0086",
+    "topic": "Weather radar",
+    "q": "Find the greatest unambiguous range in km for a simple radar with 250 pulses/s. Use c = 300000 km/s.",
+    "options": [
+      "600",
+      "708",
+      "654",
+      "492"
+    ],
+    "answer": 0,
+    "explanation": "The round trip must fit within one pulse interval. Divide light speed by twice the pulse frequency. Result: 600.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0087": {
+    "id": "IMD-ORG-0087",
+    "topic": "Rain gauge",
+    "q": "A gauge opening of 410 cm² collects 150 cm³ of water without loss. Find the equivalent rainfall in mm. Round to two decimal places.",
+    "options": [
+      "3.66",
+      "4.39",
+      "4.03",
+      "4.76"
+    ],
+    "answer": 0,
+    "explanation": "Volume divided by area gives centimetres. Multiply by ten for mm. Result: 3.66.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0088": {
+    "id": "IMD-ORG-0088",
+    "topic": "Pressure calibration",
+    "q": "A pressure sensor reads 991 hPa but its reading exceeds the standard by 0.6 hPa. Find corrected pressure in hPa.",
+    "options": [
+      "990.4",
+      "792.32",
+      "1188.48",
+      "1089.44"
+    ],
+    "answer": 0,
+    "explanation": "A positive reading bias must be subtracted. Result: 990.4.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0089": {
+    "id": "IMD-ORG-0089",
+    "topic": "Anemometer",
+    "q": "Wind speed equals 0.5 plus 0.6 times rotor frequency in Hz. Find m/s for 246 revolutions in 6 s.",
+    "options": [
+      "27.61",
+      "32.63",
+      "22.59",
+      "25.1"
+    ],
+    "answer": 3,
+    "explanation": "Divide turns by seconds before applying the slope and intercept. Result: 25.1.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0090": {
+    "id": "IMD-ORG-0090",
+    "topic": "AWS telemetry",
+    "q": "An AWS records 6 variables of 6 bytes each every five minutes. Excluding headers, find bytes sent over 41 complete hours.",
+    "options": [
+      "16118",
+      "22494",
+      "17712",
+      "19306"
+    ],
+    "answer": 2,
+    "explanation": "There are twelve samples per hour per variable. Result: 17712.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0091": {
+    "id": "IMD-ORG-0091",
+    "topic": "Radiosonde",
+    "q": "A balloon climbs from 410 m at 6 m/s. Find altitude in metres after 6 minutes.",
+    "options": [
+      "2570",
+      "2339",
+      "1877",
+      "3263"
+    ],
+    "answer": 0,
+    "explanation": "Add ascent rate times elapsed seconds to launch altitude. Result: 2570.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0092": {
+    "id": "IMD-ORG-0092",
+    "topic": "Pyranometer",
+    "q": "A pyranometer produces 246 µV at sensitivity 6 µV per W/m². How much energy in J/m² arrives in 6 seconds at this constant flux?",
+    "options": [
+      "312",
+      "202",
+      "246",
+      "224"
+    ],
+    "answer": 2,
+    "explanation": "Divide signal by sensitivity for irradiance, then multiply by seconds. Result: 246.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0093": {
+    "id": "IMD-ORG-0093",
+    "topic": "Weather radar",
+    "q": "Find the greatest unambiguous range in km for a simple radar with 2050 pulses/s. Use c = 300000 km/s. Round to two decimal places.",
+    "options": [
+      "51.22",
+      "80.49",
+      "73.17",
+      "95.12"
+    ],
+    "answer": 2,
+    "explanation": "The round trip must fit within one pulse interval. Divide light speed by twice the pulse frequency. Result: 73.17.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0094": {
+    "id": "IMD-ORG-0094",
+    "topic": "Rain gauge",
+    "q": "A gauge opening of 220 cm² collects 48 cm³ of water without loss. Find the equivalent rainfall in mm. Round to two decimal places.",
+    "options": [
+      "2.4",
+      "2.18",
+      "1.53",
+      "1.96"
+    ],
+    "answer": 1,
+    "explanation": "Volume divided by area gives centimetres. Multiply by ten for mm. Result: 2.18.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0095": {
+    "id": "IMD-ORG-0095",
+    "topic": "Pressure calibration",
+    "q": "A pressure sensor reads 972 hPa but its reading exceeds the standard by 0.9 hPa. Find corrected pressure in hPa.",
+    "options": [
+      "776.88",
+      "873.99",
+      "971.1",
+      "1262.43"
+    ],
+    "answer": 2,
+    "explanation": "A positive reading bias must be subtracted. Result: 971.1.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0096": {
+    "id": "IMD-ORG-0096",
+    "topic": "Anemometer",
+    "q": "Wind speed equals 0.5 plus 0.3 times rotor frequency in Hz. Find m/s for 198 revolutions in 9 s.",
+    "options": [
+      "5.68",
+      "9.23",
+      "7.1",
+      "6.39"
+    ],
+    "answer": 2,
+    "explanation": "Divide turns by seconds before applying the slope and intercept. Result: 7.1.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0097": {
+    "id": "IMD-ORG-0097",
+    "topic": "AWS telemetry",
+    "q": "An AWS records 3 variables of 9 bytes each every five minutes. Excluding headers, find bytes sent over 22 complete hours.",
+    "options": [
+      "7128",
+      "5846",
+      "6487",
+      "9051"
+    ],
+    "answer": 0,
+    "explanation": "There are twelve samples per hour per variable. Result: 7128.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0098": {
+    "id": "IMD-ORG-0098",
+    "topic": "Radiosonde",
+    "q": "A balloon climbs from 220 m at 9 m/s. Find altitude in metres after 3 minutes.",
+    "options": [
+      "2005",
+      "1840",
+      "2170",
+      "1510"
+    ],
+    "answer": 1,
+    "explanation": "Add ascent rate times elapsed seconds to launch altitude. Result: 1840.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0099": {
+    "id": "IMD-ORG-0099",
+    "topic": "Pyranometer",
+    "q": "A pyranometer produces 198 µV at sensitivity 9 µV per W/m². How much energy in J/m² arrives in 3 seconds at this constant flux?",
+    "options": [
+      "71",
+      "61",
+      "81",
+      "66"
+    ],
+    "answer": 3,
+    "explanation": "Divide signal by sensitivity for irradiance, then multiply by seconds. Result: 66.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  },
+  "IMD-ORG-0100": {
+    "id": "IMD-ORG-0100",
+    "topic": "Weather radar",
+    "q": "Find the greatest unambiguous range in km for a simple radar with 1100 pulses/s. Use c = 300000 km/s. Round to two decimal places.",
+    "options": [
+      "122.72",
+      "136.36",
+      "109.09",
+      "163.63"
+    ],
+    "answer": 1,
+    "explanation": "The round trip must fit within one pulse interval. Divide light speed by twice the pulse frequency. Result: 136.36.",
+    "difficulty": "Moderate",
+    "auditMethod": "calculated"
+  }
+}

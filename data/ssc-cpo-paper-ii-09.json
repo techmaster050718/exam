@@ -1,0 +1,2968 @@
+{
+  "id": "ssc-cpo-paper-ii-09",
+  "title": "SSC CPO Paper-II Mock 09 — Practice",
+  "paperType": "Paper-II",
+  "difficultyLevel": "Practice",
+  "sscCpo": true,
+  "patternStatus": "SSC_2026",
+  "sections": [
+    {
+      "name": "General Intelligence & Reasoning",
+      "durationMin": 20,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-181",
+          "options": [
+            "34",
+            "30",
+            "23",
+            "33"
+          ],
+          "answer": 3,
+          "topic": "Number Series",
+          "difficulty": "Easy",
+          "explanation": "Each term increases by 5. Add this to 28 to get 33.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Find the next number: 8, 13, 18, 23, 28, ?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-182",
+          "options": [
+            "24",
+            "34",
+            "35",
+            "31"
+          ],
+          "answer": 1,
+          "topic": "Number Series",
+          "difficulty": "Easy",
+          "explanation": "Each term increases by 5. Add this to 29 to get 34.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Find the next number: 9, 14, 19, 24, 29, ?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-183",
+          "topic": "Blood relations",
+          "q": "Leela is the sister of Dev. Dev is the father of Aman. What is Leela’s relationship to Aman?",
+          "options": [
+            "Grandmother",
+            "Maternal aunt",
+            "Paternal aunt",
+            "Sister"
+          ],
+          "answer": 2,
+          "explanation": "She is the sister of Aman’s father.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "CPO-EXT-49"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-184",
+          "options": [
+            "North-East",
+            "South-West",
+            "North-West",
+            "South-East"
+          ],
+          "answer": 0,
+          "topic": "Direction & Distance",
+          "difficulty": "Easy",
+          "explanation": "Relative to R, P has both a positive eastward displacement and a positive northward displacement.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "P is 11 km east of Q. Q is 5 km north of R. What is the direction of P from R?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-185",
+          "options": [
+            "21",
+            "22",
+            "20",
+            "4"
+          ],
+          "answer": 2,
+          "topic": "Ranking & Ordering",
+          "difficulty": "Easy",
+          "explanation": "Count the student only once. There are 11 above and 8 below, giving 20 in all.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "With no ties, a student ranks 12 from the top and 9 from the bottom. How many students are there?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-186",
+          "options": [
+            "85",
+            "50",
+            "75",
+            "45"
+          ],
+          "answer": 3,
+          "topic": "Clock",
+          "difficulty": "Moderate",
+          "explanation": "The minute hand is at 180° and the hour hand at 135°. The smaller angle is 45°.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "At 4:30, how many degrees separate the hands of a clock along the smaller arc?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-187",
+          "options": [
+            "No officer is disciplined",
+            "Ravi is honest",
+            "Some disciplined persons are not officers",
+            "Some officers are disciplined"
+          ],
+          "answer": 1,
+          "topic": "Syllogism",
+          "difficulty": "Easy",
+          "explanation": "Every officer is honest by premise. Ravi belongs to this group. Discipline is unspecified.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Statements: All officers are honest. Ravi is an officer. Which conclusion is valid?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-188",
+          "options": [
+            "At the same rank",
+            "Below A",
+            "9 ranks above A",
+            "Cannot be determined"
+          ],
+          "answer": 2,
+          "topic": "Seating & Ranking",
+          "difficulty": "Moderate",
+          "explanation": "From D, move down 3, down 8, then up 2 to reach A. D is 9 ranks above A.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "A is 2 ranks above B. B is 8 ranks below C. C is 3 ranks below D. What is D relative to A?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-189",
+          "options": [
+            "up",
+            "down",
+            "left",
+            "right"
+          ],
+          "answer": 1,
+          "topic": "Visual Series",
+          "difficulty": "Easy",
+          "explanation": "Each turn is 270° clockwise. Turning from left gives down.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "img": "images/ssc-cpo/rotation-2-3.svg",
+          "imgAlt": "down, right, up, left, ?",
+          "q": "An arrow rotates clockwise through a fixed angle at each step. Which direction comes next?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-190",
+          "options": [
+            "16",
+            "18",
+            "19",
+            "17"
+          ],
+          "answer": 3,
+          "topic": "Missing Numbers",
+          "difficulty": "Moderate",
+          "explanation": "Even positions increase by 6, so the missing term is 23 − 6 = 17.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Missing number: 3, ?, 12, 23, 21, 29. Find ? if odd and even positions each form an arithmetic progression."
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-191",
+          "options": [
+            "30",
+            "35",
+            "22",
+            "34"
+          ],
+          "answer": 3,
+          "topic": "Number Series",
+          "difficulty": "Easy",
+          "explanation": "Each term increases by 6. Add this to 28 to get 34.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Find the next number: 4, 10, 16, 22, 28, ?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-192",
+          "options": [
+            "36",
+            "31",
+            "23",
+            "35"
+          ],
+          "answer": 3,
+          "topic": "Number Series",
+          "difficulty": "Easy",
+          "explanation": "Each term increases by 6. Add this to 29 to get 35.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Find the next number: 5, 11, 17, 23, 29, ?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-193",
+          "options": [
+            "O",
+            "P",
+            "L",
+            "Q"
+          ],
+          "answer": 1,
+          "topic": "Coding-Decoding",
+          "difficulty": "Easy",
+          "explanation": "A to D advances three places. Moving three places from M gives P.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Each letter moves forward by the same number of places in the alphabet. If A becomes D, what does M become?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-194",
+          "options": [
+            "South-East",
+            "North-West",
+            "North-East",
+            "South-West"
+          ],
+          "answer": 2,
+          "topic": "Direction & Distance",
+          "difficulty": "Easy",
+          "explanation": "Relative to R, P has both a positive eastward displacement and a positive northward displacement.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "P is 10 km east of Q. Q is 6 km north of R. What is the direction of P from R?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-195",
+          "q": "If 1 January of a leap year is Monday, what day is 1 March of that year?",
+          "options": [
+            "Wednesday",
+            "Saturday",
+            "Friday",
+            "Thursday"
+          ],
+          "answer": 2,
+          "explanation": "January and February contain 60 days together. The remainder on division by seven is four.",
+          "topic": "Calendar",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-R-193"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-196",
+          "q": "On a cube, face X shares edges with A, B, C and D. The sixth face is E. Which face is opposite X?",
+          "options": [
+            "A",
+            "D",
+            "E",
+            "B"
+          ],
+          "answer": 2,
+          "explanation": "Each face has four adjacent faces and one opposite face. Only E is left.",
+          "topic": "Dice",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-R-192"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-197",
+          "q": "A square sheet is folded in half left to right and then bottom to top. A single hole is punched through all layers away from the edges and folds. What shape must the four holes form after unfolding?",
+          "options": [
+            "A rectangle, possibly a square",
+            "A straight line",
+            "A non-rectangular rhombus",
+            "A trapezium with exactly one parallel pair"
+          ],
+          "answer": 0,
+          "explanation": "Reflections across perpendicular midlines produce two distinct horizontal and two distinct vertical coordinates.",
+          "topic": "Spatial folding",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-R-195"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-198",
+          "q": "Kiran’s brother Ajay is the father of Veena. Veena’s mother is the only child of Ravi. How is Ravi related to Veena?",
+          "options": [
+            "Brother",
+            "Paternal grandfather",
+            "Maternal grandfather",
+            "Uncle"
+          ],
+          "answer": 2,
+          "explanation": "Ravi is the father of Veena’s mother. Kiran’s relationship is irrelevant.",
+          "topic": "Blood relations",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-R-199"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-199",
+          "options": [
+            "right",
+            "down",
+            "left",
+            "up"
+          ],
+          "answer": 1,
+          "topic": "Visual Series",
+          "difficulty": "Easy",
+          "explanation": "Each turn is 90° clockwise. Turning from right gives down.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "img": "images/ssc-cpo/rotation-2-1.svg",
+          "imgAlt": "down, left, up, right, ?",
+          "q": "An arrow rotates clockwise through a fixed angle at each step. Which direction comes next?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-R-200",
+          "q": "Every file cleared today has a digital signature. Some signed files are confidential. Which statement must follow?",
+          "options": [
+            "No unsigned file was cleared today",
+            "No confidential file was cleared today",
+            "Every signed file was cleared today",
+            "Some files cleared today are confidential"
+          ],
+          "answer": 0,
+          "explanation": "The first premise excludes unsigned files from today’s clearances. The confidential subset need not overlap those clearances.",
+          "topic": "Statement and conclusion",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-R-194"
+        }
+      ]
+    },
+    {
+      "name": "General Knowledge & Awareness",
+      "durationMin": 20,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-181",
+          "options": [
+            "Article 370",
+            "Article 19",
+            "Article 21",
+            "Article 32"
+          ],
+          "answer": 2,
+          "topic": "Polity",
+          "difficulty": "Easy",
+          "explanation": "Article 21 requires a procedure established by law before either can be taken away.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which article of the Indian Constitution protects life and personal liberty?",
+          "referenceUrl": "https://www.indiacode.nic.in/bitstream/123456789/16124/1/the_constitution_of_india.pdf?fm=pdf#page=28"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-182",
+          "options": [
+            "11",
+            "10",
+            "13",
+            "12"
+          ],
+          "answer": 0,
+          "topic": "Polity",
+          "difficulty": "Easy",
+          "explanation": "Ten duties were included initially. The 86th Amendment added the eleventh.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "How many Fundamental Duties are listed in Article 51A?",
+          "referenceUrl": "https://jnanabhumi.ap.gov.in/files/Materials24/Meterial_20240208_191536.pdf#page=47"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-183",
+          "options": [
+            "1856",
+            "1857",
+            "1764",
+            "1757"
+          ],
+          "answer": 2,
+          "topic": "History",
+          "difficulty": "Easy",
+          "explanation": "The East India Company fought the combined armies at Buxar in October 1764. Plassey was in 1757.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "In which year was the Battle of Buxar fought?",
+          "referenceUrl": "https://censusindia.gov.in/nada/index.php/catalog/262/download/698/DH_2011_1030_PART_A_DCHB_BUXAR.pdf#page=7"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-184",
+          "options": [
+            "Harsha",
+            "Ashoka",
+            "Samudragupta",
+            "Chandragupta Maurya"
+          ],
+          "answer": 3,
+          "topic": "History",
+          "difficulty": "Easy",
+          "explanation": "Chandragupta Maurya displaced the Nanda dynasty. Ashoka ruled later.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Who founded the Mauryan Empire?",
+          "referenceUrl": "https://eastgodavari.ap.gov.in/about-district/history/"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-185",
+          "options": [
+            "Arctic Circle",
+            "Tropic of Cancer",
+            "Equator",
+            "Tropic of Capricorn"
+          ],
+          "answer": 1,
+          "topic": "Geography",
+          "difficulty": "Easy",
+          "explanation": "The Tropic of Cancer crosses the district near Ormanjhi, about 23.5° north of the equator.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which line of latitude passes through the Ranchi district of Jharkhand?",
+          "referenceUrl": "https://tourism.jharkhand.gov.in/destinationDetails/196"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-186",
+          "options": [
+            "Reserve Bank of India",
+            "Ministry of Finance",
+            "SEBI",
+            "NITI Aayog"
+          ],
+          "answer": 0,
+          "topic": "Economics",
+          "difficulty": "Easy",
+          "explanation": "The RBI announces the committee’s decisions on the policy repo rate.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which institution publishes the monetary policy resolutions of India’s Monetary Policy Committee?",
+          "referenceUrl": "https://rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=64116"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-187",
+          "options": [
+            "Coulomb",
+            "Ohm",
+            "Volt",
+            "Ampere"
+          ],
+          "answer": 1,
+          "topic": "Science",
+          "difficulty": "Easy",
+          "explanation": "One ohm is one volt per ampere, from R = V/I.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "What is the SI derived unit of electrical resistance?",
+          "referenceUrl": "https://www.nist.gov/glossary-term/28441"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-188",
+          "options": [
+            "Ribosome",
+            "Golgi apparatus",
+            "Chloroplast",
+            "Mitochondria"
+          ],
+          "answer": 2,
+          "topic": "Science",
+          "difficulty": "Easy",
+          "explanation": "Chloroplasts contain chlorophyll, which absorbs light for photosynthesis.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "In which organelle of a green leaf cell does photosynthesis occur?",
+          "referenceUrl": "https://ncert.nic.in/textbook/pdf/iesc102.pdf#page=11"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-189",
+          "options": [
+            "Tamil Nadu",
+            "Kerala",
+            "Assam",
+            "Odisha"
+          ],
+          "answer": 0,
+          "topic": "Culture",
+          "difficulty": "Easy",
+          "explanation": "Bharatanatyam belongs to the classical dance tradition of Tamil Nadu.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "With which Indian state is Bharatanatyam traditionally associated?",
+          "referenceUrl": "https://www.indiainfiji.gov.in/images/Indian-Classical-Dance-BHARATNATYAM-01.pdf#page=1"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-190",
+          "options": [
+            "BSF",
+            "SSB",
+            "ITBP",
+            "CISF"
+          ],
+          "answer": 0,
+          "topic": "Defence",
+          "difficulty": "Easy",
+          "explanation": "The Border Security Force guards these borders. The ITBP guards the India–China frontier.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which force primarily guards India’s international borders with Pakistan and Bangladesh in peacetime?",
+          "referenceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344931&lang=2&reg=48"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-191",
+          "topic": "Culture",
+          "q": "Which classical dance form is associated with the monastic traditions of Assam?",
+          "options": [
+            "Manipuri",
+            "Odissi",
+            "Sattriya",
+            "Kathakali"
+          ],
+          "answer": 2,
+          "explanation": "Sattriya developed in the religious institutions of Assam.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/experiences/art/dance-forms.html",
+          "canonicalId": "GA-20"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-192",
+          "q": "Which city is the capital of Nepal?",
+          "options": [
+            "Colombo",
+            "Kathmandu",
+            "Thimphu",
+            "Dhaka"
+          ],
+          "answer": 1,
+          "explanation": "Kathmandu is Nepal’s capital. Thimphu and Dhaka are the capitals of Bhutan and Bangladesh respectively.",
+          "topic": "Neighbouring countries",
+          "difficulty": "Easy",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://nic.gov.np/files/new_files/constitution-of-nepal.pdf#page=193",
+          "canonicalId": "SCPO-G-198"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-193",
+          "q": "Which team did India defeat in the 2024 ICC Men’s T20 World Cup final?",
+          "options": [
+            "New Zealand",
+            "South Africa",
+            "England",
+            "Australia"
+          ],
+          "answer": 1,
+          "explanation": "India won the final against South Africa by seven runs.",
+          "topic": "Sports",
+          "difficulty": "Easy",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://www.icc-cricket.com/tournaments/t20cricketworldcup/news/live-india-and-south-africa-face-off-in-t20-world-cup-final",
+          "canonicalId": "SCPO-G-200"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-194",
+          "topic": "Science",
+          "q": "A laboratory records a temperature of 300 K. What is its value on the Celsius scale?",
+          "options": [
+            "27.85 °C",
+            "26.85 °C",
+            "−26.85 °C",
+            "573.15 °C"
+          ],
+          "answer": 1,
+          "explanation": "Subtract 273.15 from the kelvin value to obtain 26.85 °C.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+          "canonicalId": "GA-5"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-195",
+          "topic": "Polity",
+          "q": "Who must cause Finance Commission recommendations and an explanatory memorandum on action taken to be laid before both Houses under Article 281?",
+          "options": [
+            "Finance Secretary",
+            "Prime Minister",
+            "President",
+            "Comptroller and Auditor General"
+          ],
+          "answer": 2,
+          "explanation": "Article 281 assigns this responsibility to the President.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://indiacode.gov.in/server/api/core/bitstreams/2bd776ff-891e-444c-9344-f63df7b299fc/content",
+          "canonicalId": "GA-14"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-196",
+          "topic": "Culture",
+          "q": "Which folk dance and state are mismatched?",
+          "options": [
+            "Lavani and Maharashtra",
+            "Bhangra and Punjab",
+            "Garba and Gujarat",
+            "Lavani and Punjab"
+          ],
+          "answer": 3,
+          "explanation": "Lavani is associated with Maharashtra. Bhangra is associated with Punjab.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/experiences/art/dance-forms.html",
+          "canonicalId": "GA-21"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-197",
+          "topic": "Polity",
+          "q": "Which constitutional provision expressly abolishes untouchability?",
+          "options": [
+            "Article 18",
+            "Article 17",
+            "Article 23",
+            "Article 14"
+          ],
+          "answer": 1,
+          "explanation": "Article 17 prohibits the practice of untouchability in any form. Article 18 concerns titles.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://indiacode.gov.in/server/api/core/bitstreams/2bd776ff-891e-444c-9344-f63df7b299fc/content",
+          "canonicalId": "GA-9"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-198",
+          "topic": "Polity",
+          "q": "Which schedule lists 29 subjects relevant to the functions of Panchayats?",
+          "options": [
+            "Seventh",
+            "Eleventh",
+            "Tenth",
+            "Twelfth"
+          ],
+          "answer": 1,
+          "explanation": "The Eleventh Schedule accompanies the provisions for rural local government.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://secforuts.mha.gov.in/documents/",
+          "canonicalId": "GA-16"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-199",
+          "q": "Which ISRO mission demonstrated docking of two Indian satellites on 16 January 2025?",
+          "options": [
+            "Aditya-L1",
+            "Chandrayaan-2",
+            "AstroSat",
+            "SpaDeX"
+          ],
+          "answer": 3,
+          "explanation": "SpaDeX demonstrated in-orbit docking of the two spacecraft in January 2025.",
+          "topic": "Current affairs",
+          "difficulty": "Easy",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://www.isro.gov.in/spadex_docking.html",
+          "canonicalId": "SCPO-G-199"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-G-200",
+          "topic": "Current affairs",
+          "q": "On 6 January 2024, which Indian observatory entered a halo orbit around the Sun–Earth L1 point?",
+          "options": [
+            "Chandrayaan-3",
+            "Mars Orbiter Mission",
+            "AstroSat",
+            "Aditya-L1"
+          ],
+          "answer": 3,
+          "explanation": "ISRO completed halo-orbit insertion for the solar observatory Aditya-L1 on that date.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://www.isro.gov.in/halo-orbit-insertion-adtya-l1.html?trk=public_post_comment-text",
+          "canonicalId": "GA-2"
+        }
+      ]
+    },
+    {
+      "name": "Quantitative Aptitude",
+      "durationMin": 20,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-181",
+          "options": [
+            "₹814",
+            "₹800",
+            "₹688",
+            "₹912"
+          ],
+          "answer": 3,
+          "topic": "Percentage & Profit",
+          "difficulty": "Easy",
+          "explanation": "Profit is ₹112. Add it to ₹800 to obtain ₹912.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "An article costs ₹800. At what selling price does the profit become 14%?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-182",
+          "options": [
+            "16.5",
+            "15",
+            "17",
+            "16"
+          ],
+          "answer": 3,
+          "topic": "Average",
+          "difficulty": "Easy",
+          "explanation": "The endpoints are 10 and 22. Their midpoint is 16.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "What is the mean of 13 consecutive integers starting at 10?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-183",
+          "topic": "Geometry",
+          "q": "Two triangles have corresponding sides of 5 cm and 8 cm, with an included angle of 40° in each. Which criterion directly proves congruence?",
+          "options": [
+            "RHS",
+            "ASA",
+            "SAS",
+            "AAA"
+          ],
+          "answer": 2,
+          "explanation": "Two sides and their included angle agree. No right angle or second equal angle is specified.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "CPO-EXT-19"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-184",
+          "options": [
+            "534",
+            "157",
+            "943",
+            "377"
+          ],
+          "answer": 0,
+          "topic": "Mensuration",
+          "difficulty": "Moderate",
+          "explanation": "Two bases and the curved wall give 2πr(r+h) = 44 × 5 × 17 / 7 ≈ 534 cm².",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Find the total surface area of a closed cylinder with radius 5 cm and height 12 cm (use π=22/7 and round to the nearest square centimetre)."
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-185",
+          "options": [
+            "2.00 km/h",
+            "72.00 km/h",
+            "6.00 km/h",
+            "18.00 km/h"
+          ],
+          "answer": 0,
+          "topic": "Time, Speed & Distance",
+          "difficulty": "Easy",
+          "explanation": "Divide distance by elapsed time. 12 km / 6 h gives 2.00 km/h to two decimal places.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "A vehicle covers 12 km in 6 hours. What is its average speed? Give the answer to two decimal places."
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-186",
+          "options": [
+            "₹1050",
+            "₹1249.5",
+            "₹1069",
+            "₹850.5"
+          ],
+          "answer": 1,
+          "topic": "Percentage & Profit",
+          "difficulty": "Easy",
+          "explanation": "Profit is ₹199.5. Add it to ₹1050 to obtain ₹1249.5.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "An article costs ₹1050. At what selling price does the profit become 19%?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-187",
+          "options": [
+            "25.5",
+            "25",
+            "24.5",
+            "23.5"
+          ],
+          "answer": 2,
+          "topic": "Average",
+          "difficulty": "Easy",
+          "explanation": "The endpoints are 16 and 33. Their midpoint is 24.5.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "What is the mean of 18 consecutive integers starting at 16?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-188",
+          "options": [
+            "44",
+            "120",
+            "130",
+            "164"
+          ],
+          "answer": 3,
+          "topic": "Algebraic Identities",
+          "difficulty": "Easy",
+          "explanation": "Apply the difference of squares to get 144 − 100 + 120 = 164.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Simplify: (12+10)(12−10) + 120."
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-189",
+          "options": [
+            "629",
+            "2829",
+            "1194",
+            "566"
+          ],
+          "answer": 2,
+          "topic": "Mensuration",
+          "difficulty": "Moderate",
+          "explanation": "Two bases and the curved wall give 2πr(r+h) = 44 × 10 × 19 / 7 ≈ 1194 cm².",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Find the total surface area of a closed cylinder with radius 10 cm and height 9 cm (use π=22/7 and round to the nearest square centimetre)."
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-190",
+          "options": [
+            "1.00 km/h",
+            "0.00 km/h",
+            "12.00 km/h",
+            "36.00 km/h"
+          ],
+          "answer": 0,
+          "topic": "Time, Speed & Distance",
+          "difficulty": "Easy",
+          "explanation": "Divide distance by elapsed time. 6 km / 6 h gives 1.00 km/h to two decimal places.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "A vehicle covers 6 km in 6 hours. What is its average speed? Give the answer to two decimal places."
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-191",
+          "options": [
+            "₹646",
+            "₹850",
+            "₹1054",
+            "₹874"
+          ],
+          "answer": 2,
+          "topic": "Percentage & Profit",
+          "difficulty": "Easy",
+          "explanation": "Profit is ₹204. Add it to ₹850 to obtain ₹1054.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "An article costs ₹850. At what selling price does the profit become 24%?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-192",
+          "q": "A vessel contains 40 L of pure milk. Twice, 10 L of the well-mixed contents is removed and replaced with water. How much milk remains?",
+          "options": [
+            "25 L",
+            "20 L",
+            "30 L",
+            "22.5 L"
+          ],
+          "answer": 3,
+          "explanation": "Each replacement retains three quarters of the milk. Multiply 40 by (3/4)².",
+          "topic": "Mixtures",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-188"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-193",
+          "q": "A and B invest in the ratio 3 to 5. After four months A doubles the investment and B withdraws one fifth. What is A’s share of ₹28,000 annual profit, proportional to capital multiplied by time?",
+          "options": [
+            "₹13,000",
+            "₹10,500",
+            "₹16,800",
+            "₹15,000"
+          ],
+          "answer": 3,
+          "explanation": "Capital-months are 3 × 4 + 6 × 8 = 60 and 5 × 4 + 4 × 8 = 52. A receives 15/28.",
+          "topic": "Ratio",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-189"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-194",
+          "q": "For acute θ, tan θ = 3/4. Find (sin θ + cos θ)².",
+          "options": [
+            "25/49",
+            "49/25",
+            "7/5",
+            "1/25"
+          ],
+          "answer": 1,
+          "explanation": "A right triangle with legs 3 and 4 has hypotenuse 5. Squaring (3 + 4)/5 gives 49/25.",
+          "topic": "Trigonometry",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-200"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-195",
+          "q": "An inlet fills a tank in 6 hours. With a leak it takes 8 hours. How long would the leak alone take to empty half a full tank at constant rate?",
+          "options": [
+            "12 hours",
+            "16 hours",
+            "4 hours",
+            "24 hours"
+          ],
+          "answer": 0,
+          "explanation": "The leak drains 1/6 − 1/8 = 1/24 tank per hour. Half a tank takes 12 hours.",
+          "topic": "Work and time",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-192"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-196",
+          "q": "From an external point P, a tangent PT to a circle is 12 cm long. A secant through P first meets the circle at A, 8 cm away, then at B. Find AB.",
+          "options": [
+            "6 cm",
+            "18 cm",
+            "16 cm",
+            "10 cm"
+          ],
+          "answer": 3,
+          "explanation": "PT² = PA × PB gives PB = 144/8 = 18 cm. Subtract PA to get 10 cm.",
+          "topic": "Geometry",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-197"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-197",
+          "q": "A centre registered 240 applicants in April, 300 in May and 360 in June. Attendance was 75%, 80% and 85% respectively. What fraction of all registrants attended?",
+          "options": [
+            "79/100",
+            "41/50",
+            "4/5",
+            "121/150"
+          ],
+          "answer": 3,
+          "explanation": "Attendance was 180 + 240 + 306 = 726 out of 900. Reducing by 6 gives 121/150.",
+          "topic": "Data interpretation",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-195"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-198",
+          "q": "A loan grows to ₹6,900 after 3 years and ₹8,100 after 5 years at simple interest. What was the principal?",
+          "options": [
+            "₹5,100",
+            "₹5,700",
+            "₹4,800",
+            "₹6,300"
+          ],
+          "answer": 0,
+          "explanation": "Two years add ₹1,200. Subtract three years of ₹600 each from ₹6,900.",
+          "topic": "Interest",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-190"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-199",
+          "q": "What is the least positive integer greater than 7 that leaves remainder 7 when divided by each of 12, 18 and 30?",
+          "options": [
+            "97",
+            "187",
+            "367",
+            "127"
+          ],
+          "answer": 1,
+          "explanation": "Subtracting 7 must give a positive multiple of LCM(12,18,30) = 180.",
+          "topic": "Number systems",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-186"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-Q-200",
+          "q": "A trader marks goods 40% above cost, then allows successive discounts of 10% and 15%. What is the profit percentage?",
+          "options": [
+            "11.5%",
+            "9%",
+            "7.1%",
+            "5%"
+          ],
+          "answer": 2,
+          "explanation": "The selling price relative to cost is 1.4 × 0.9 × 0.85 = 1.071.",
+          "topic": "Discount",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-184"
+        }
+      ]
+    },
+    {
+      "name": "English Language & Comprehension",
+      "durationMin": 60,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-146",
+          "options": [
+            "A pair of shoes were missing.",
+            "The proposals is acceptable.",
+            "Each of the proposals are acceptable.",
+            "Neither of the proposals is acceptable."
+          ],
+          "answer": 3,
+          "topic": "Grammar",
+          "difficulty": "Easy",
+          "explanation": "Neither and each take singular verbs here. The plural proposals requires are as a subject, and pair requires was.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which sentence follows formal subject–verb agreement?",
+          "referenceUrl": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-147",
+          "options": [
+            "accomodation",
+            "acommodation",
+            "accommodation",
+            "accommadation"
+          ],
+          "answer": 2,
+          "topic": "Spelling",
+          "difficulty": "Easy",
+          "explanation": "Accommodation contains both a double c and a double m.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Select the correctly spelt word.",
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/accommodation"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-148",
+          "options": [
+            "Raise the bar",
+            "Drop the ball",
+            "Call off",
+            "Carry forward"
+          ],
+          "answer": 2,
+          "topic": "Idioms & Phrases",
+          "difficulty": "Easy",
+          "explanation": "To call off a meeting is to cancel it. To carry it forward is to continue it.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which phrasal verb means to cancel a scheduled event?",
+          "referenceUrl": "https://dictionary.cambridge.org/thesaurus/articles/to-cancel-something"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-149",
+          "options": [
+            "between",
+            "at",
+            "in",
+            "of"
+          ],
+          "answer": 2,
+          "topic": "Prepositions",
+          "difficulty": "Easy",
+          "explanation": "The fixed expression is “in consultation with”, meaning after discussing the matter with someone.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Choose the correct preposition: “The decision was taken ___ consultation with the advisory board.”",
+          "referenceUrl": "https://dictionary.cambridge.org/us/dictionary/english/in-consultation-with"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-150",
+          "options": [
+            "R P S Q",
+            "R Q P S",
+            "R S P Q",
+            "R S Q P"
+          ],
+          "answer": 2,
+          "topic": "Sentence Rearrangement",
+          "difficulty": "Easy",
+          "explanation": "The board approved the policy after a detailed review. The direct object follows approved.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Arrange P (the policy), Q (after a detailed review), R (the board) and S (approved) to say what the board did. Begin with R."
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-151",
+          "options": [
+            "Transparency and timely execution sustain institutions",
+            "Public institutions need secrecy",
+            "Rules replace accountability",
+            "Transparency delays administration"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "passage": "Reliable public institutions depend on transparent decisions and accessible rules. When procedures are clear, citizens can plan their actions and hold officials accountable. However, transparency must be paired with timely execution; a published rule that remains ignored is little more than rhetoric.",
+          "explanation": "The author values accessible rules but warns that publication alone cannot ensure implementation.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which statement best summarises the passage?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-152",
+          "options": [
+            "Evidence and testing improve scientific conclusions",
+            "Tradition is more reliable than measurement",
+            "Popularity proves scientific truth",
+            "Hypotheses need no revision"
+          ],
+          "answer": 0,
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "passage": "Science progresses through disciplined doubt. A hypothesis must be tested against evidence, repeated under comparable conditions, and revised when observations contradict it. Popularity is not proof, and tradition does not replace measurement.",
+          "explanation": "The author calls for repeated tests and revision when observations conflict with a hypothesis.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which statement best summarises the passage?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-153",
+          "options": [
+            "Only factories pollute rivers",
+            "Policy must combine regulation, infrastructure and participation",
+            "Rivers clean themselves",
+            "Citizens should avoid reporting pollution"
+          ],
+          "answer": 1,
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "passage": "Urban rivers often fail because waste flows are treated as someone else’s problem. Effective water policy combines monitoring, industrial accountability, sewage treatment and public participation. Clean water is therefore a shared administrative and civic responsibility.",
+          "explanation": "Monitoring and industrial accountability require sewage treatment and citizen participation as well.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which statement best summarises the passage?"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-154",
+          "options": [
+            "ample",
+            "plentiful",
+            "numerous",
+            "belated"
+          ],
+          "answer": 3,
+          "topic": "Vocabulary",
+          "difficulty": "Easy",
+          "explanation": "Belated describes something that comes late. Timely means occurring at the appropriate time.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Choose the antonym of “timely”.",
+          "referenceUrl": "https://dictionary.cambridge.org/us/dictionary/english/belated"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-155",
+          "options": [
+            "Visible",
+            "Tangible",
+            "Audible",
+            "Legible"
+          ],
+          "answer": 2,
+          "topic": "One-word Substitution",
+          "difficulty": "Easy",
+          "explanation": "Audible means capable of being heard.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which word means “capable of being heard”?",
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/audible"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-156",
+          "topic": "Idioms & Phrases",
+          "q": "“Her explanation hit the nail on the head.” What did it do?",
+          "options": [
+            "Avoided the question",
+            "Identified the issue exactly",
+            "Delayed the decision",
+            "Made the problem worse"
+          ],
+          "answer": 1,
+          "explanation": "The phrase means to describe the exact cause or issue.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/hit-the-nail-on-the-head",
+          "canonicalId": "EN-79"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-157",
+          "topic": "Error spotting",
+          "q": "Find the incorrect segment. “She did not / knew the answer / to the final / question.”",
+          "options": [
+            "She did not",
+            "to the final",
+            "question",
+            "knew the answer"
+          ],
+          "answer": 3,
+          "explanation": "Did already carries the past tense. Use know.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-49"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-158",
+          "topic": "Vocabulary",
+          "q": "“The assessor remained impartial despite pressure from both sides.” Select the antonym of impartial.",
+          "options": [
+            "Fair",
+            "Biased",
+            "Neutral",
+            "Objective"
+          ],
+          "answer": 1,
+          "explanation": "A biased assessor favours one side.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/impartial",
+          "canonicalId": "EN-71"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-159",
+          "topic": "Cloze",
+          "q": "Choose the best completion for blank (4).",
+          "options": [
+            "was",
+            "were",
+            "has",
+            "is being"
+          ],
+          "answer": 0,
+          "explanation": "A singular past passive needs was before repaired.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "When the lights (1) ___ out, the supervisor asked everyone (2) ___ remain seated. A technician, (3) ___ had been working nearby, checked the circuit. Within minutes the fault (4) ___ repaired, and the meeting resumed (5) ___ further interruption.",
+          "canonicalId": "cloze-10"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-160",
+          "topic": "Cloze",
+          "q": "Choose the best completion for blank (5).",
+          "options": [
+            "without",
+            "along",
+            "between",
+            "beside"
+          ],
+          "answer": 0,
+          "explanation": "Without further interruption means that the meeting continued uninterrupted.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "When the lights (1) ___ out, the supervisor asked everyone (2) ___ remain seated. A technician, (3) ___ had been working nearby, checked the circuit. Within minutes the fault (4) ___ repaired, and the meeting resumed (5) ___ further interruption.",
+          "canonicalId": "cloze-11"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-161",
+          "topic": "Cloze",
+          "q": "Choose the best completion for blank (1).",
+          "options": [
+            "gone",
+            "went",
+            "going",
+            "goes"
+          ],
+          "answer": 1,
+          "explanation": "The simple past went matches the completed incident.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "When the lights (1) ___ out, the supervisor asked everyone (2) ___ remain seated. A technician, (3) ___ had been working nearby, checked the circuit. Within minutes the fault (4) ___ repaired, and the meeting resumed (5) ___ further interruption.",
+          "canonicalId": "cloze-7"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-162",
+          "topic": "Cloze",
+          "q": "Choose the best completion for blank (2).",
+          "options": [
+            "at",
+            "to",
+            "for",
+            "with"
+          ],
+          "answer": 1,
+          "explanation": "Ask someone to do something takes a to-infinitive.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "When the lights (1) ___ out, the supervisor asked everyone (2) ___ remain seated. A technician, (3) ___ had been working nearby, checked the circuit. Within minutes the fault (4) ___ repaired, and the meeting resumed (5) ___ further interruption.",
+          "canonicalId": "cloze-8"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-163",
+          "topic": "Cloze",
+          "q": "Choose the best completion for blank (3).",
+          "options": [
+            "which",
+            "whose",
+            "whom",
+            "who"
+          ],
+          "answer": 3,
+          "explanation": "Who is the subject of had been working and refers to a person.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "When the lights (1) ___ out, the supervisor asked everyone (2) ___ remain seated. A technician, (3) ___ had been working nearby, checked the circuit. Within minutes the fault (4) ___ repaired, and the meeting resumed (5) ___ further interruption.",
+          "canonicalId": "cloze-9"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-164",
+          "options": [
+            "numerous",
+            "verbose",
+            "plentiful",
+            "ample"
+          ],
+          "answer": 1,
+          "topic": "Vocabulary",
+          "difficulty": "Easy",
+          "explanation": "Verbose means using more words than necessary, the opposite of concise.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Choose the antonym of “concise”.",
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/verbose"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-165",
+          "options": [
+            "Psephologist",
+            "Palaeontologist",
+            "Philologist",
+            "Cartographer"
+          ],
+          "answer": 0,
+          "topic": "One-word Substitution",
+          "difficulty": "Easy",
+          "explanation": "Psephologist means a person who studies elections and voting statistics.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which word means “a person who studies elections and voting statistics”?",
+          "referenceUrl": "https://dictionary.cambridge.org/us/dictionary/english-portuguese/psephologist"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-166",
+          "topic": "Voice",
+          "q": "Change “Who wrote this note?” to a formal passive question.",
+          "options": [
+            "By whom was this note written?",
+            "Whom wrote this note?",
+            "By whom is this note writing?",
+            "Who was this note wrote by?"
+          ],
+          "answer": 0,
+          "explanation": "The agent appears after by in objective case, and the passive uses was written.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/active-passive-voice?page=1",
+          "canonicalId": "EN-37"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-167",
+          "topic": "Narration",
+          "q": "Choose the reported form of “Have you checked the lock?” she asked me. Use backshift.",
+          "options": [
+            "She asked me whether I had checked the lock.",
+            "She told me to check the lock.",
+            "She asked me had I checked the lock.",
+            "She asked me whether have I checked the lock."
+          ],
+          "answer": 0,
+          "explanation": "Whether introduces a yes-or-no question in statement order. Present perfect becomes past perfect.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/reported-speech",
+          "canonicalId": "EN-43"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-168",
+          "topic": "Pronouns",
+          "q": "Choose the correct reflexive pronoun. “The two runners blamed ___ for the delay.”",
+          "options": [
+            "themselves",
+            "ourselves",
+            "himself",
+            "herself"
+          ],
+          "answer": 0,
+          "explanation": "A plural third-person subject needs themselves when the action refers back to it.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-47"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-169",
+          "topic": "Articles",
+          "q": "Complete the conventional expression. “She plays ___ violin in the orchestra.” Choose the definite article.",
+          "options": [
+            "an",
+            "the",
+            "no article",
+            "a"
+          ],
+          "answer": 1,
+          "explanation": "The is the definite article used in the conventional expression play the violin.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the?page=0",
+          "canonicalId": "EN-13"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-170",
+          "q": "Which word fits blank (2)?",
+          "options": [
+            "among",
+            "during",
+            "until",
+            "despite"
+          ],
+          "answer": 2,
+          "explanation": "Until introduces the clause that defines when the waiting ended.",
+          "topic": "Cloze",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "(1) ___ the first weather warning was mild, the crew decided to postpone the crossing. They waited (2) ___ the harbour master confirmed that the channel was safe.",
+          "canonicalId": "SCPO-E-192"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-171",
+          "q": "Which word fits blank (1)?",
+          "options": [
+            "During",
+            "Although",
+            "Despite",
+            "Because of"
+          ],
+          "answer": 1,
+          "explanation": "Although introduces a finite concessive clause contrasting the warning with the decision.",
+          "topic": "Cloze",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "(1) ___ the first weather warning was mild, the crew decided to postpone the crossing. They waited (2) ___ the harbour master confirmed that the channel was safe.",
+          "canonicalId": "SCPO-E-193"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-172",
+          "q": "Choose the past perfect form. “By the time the team arrived, the witness ___.”",
+          "options": [
+            "leaves",
+            "had left",
+            "has left",
+            "was leaving"
+          ],
+          "answer": 1,
+          "explanation": "Had plus the past participle marks the departure as earlier than the arrival.",
+          "topic": "Tenses",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/b1-b2/past-perfect",
+          "canonicalId": "SCPO-E-196"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-173",
+          "topic": "Cloze",
+          "q": "Choose the best completion for blank (1).",
+          "options": [
+            "did",
+            "were",
+            "was",
+            "has"
+          ],
+          "answer": 2,
+          "explanation": "The singular committee takes was in the simple past passive.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "The committee (1) ___ formed after several residents complained (2) ___ the noise. Its first task was (3) ___ identify the busiest hours. The members collected data (4) ___ three weeks and submitted a report (5) ___ the council.",
+          "canonicalId": "cloze-1"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-174",
+          "topic": "Cloze",
+          "q": "Choose the best completion for blank (2).",
+          "options": [
+            "along",
+            "between",
+            "during",
+            "about"
+          ],
+          "answer": 3,
+          "explanation": "Complain about introduces the subject of a complaint.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "The committee (1) ___ formed after several residents complained (2) ___ the noise. Its first task was (3) ___ identify the busiest hours. The members collected data (4) ___ three weeks and submitted a report (5) ___ the council.",
+          "canonicalId": "cloze-2"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-175",
+          "topic": "Cloze",
+          "q": "Choose the best completion for blank (3).",
+          "options": [
+            "by",
+            "to",
+            "of",
+            "from"
+          ],
+          "answer": 1,
+          "explanation": "The infinitive to identify states the task.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "The committee (1) ___ formed after several residents complained (2) ___ the noise. Its first task was (3) ___ identify the busiest hours. The members collected data (4) ___ three weeks and submitted a report (5) ___ the council.",
+          "canonicalId": "cloze-3"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-176",
+          "topic": "Cloze",
+          "q": "Choose the best completion for blank (4).",
+          "options": [
+            "by",
+            "among",
+            "since",
+            "for"
+          ],
+          "answer": 3,
+          "explanation": "For introduces a duration of three weeks.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "The committee (1) ___ formed after several residents complained (2) ___ the noise. Its first task was (3) ___ identify the busiest hours. The members collected data (4) ___ three weeks and submitted a report (5) ___ the council.",
+          "canonicalId": "cloze-4"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-177",
+          "topic": "Cloze",
+          "q": "Choose the best completion for blank (5).",
+          "options": [
+            "across",
+            "to",
+            "among",
+            "under"
+          ],
+          "answer": 1,
+          "explanation": "The council receives the report, so the construction is submit something to someone.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "The committee (1) ___ formed after several residents complained (2) ___ the noise. Its first task was (3) ___ identify the busiest hours. The members collected data (4) ___ three weeks and submitted a report (5) ___ the council.",
+          "canonicalId": "cloze-5"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-178",
+          "topic": "Prepositions",
+          "q": "The accused was acquitted ___ all charges.",
+          "options": [
+            "from",
+            "by",
+            "in",
+            "of"
+          ],
+          "answer": 3,
+          "explanation": "The standard legal expression is acquitted of a charge.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-19"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-179",
+          "topic": "Prepositions",
+          "q": "The chair objected ___ postponing the hearing.",
+          "options": [
+            "to",
+            "for",
+            "with",
+            "on"
+          ],
+          "answer": 0,
+          "explanation": "Object takes the preposition to followed by a noun or gerund.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-17"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-180",
+          "topic": "Reading Comprehension",
+          "q": "What does “diverted” mean in context?",
+          "options": [
+            "Redirected",
+            "Stopped permanently",
+            "Accelerated",
+            "Recorded"
+          ],
+          "answer": 0,
+          "explanation": "Traffic moved to a different road.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "After a road was resurfaced, recorded collisions fell by a third. During the same period, however, a bridge closure diverted much of the traffic to a parallel road. Engineers proposed comparing collisions per million vehicle journeys on both routes before and after the work. Even this comparison, they added, should take account of the unusually dry winter, because slippery surfaces had contributed to several earlier incidents.",
+          "canonicalId": "rc-10"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-181",
+          "topic": "Reading Comprehension",
+          "q": "Which conclusion is justified by the available evidence?",
+          "options": [
+            "Bridge closures always reduce collisions.",
+            "The independent effect of resurfacing remains uncertain.",
+            "The parallel road became safer.",
+            "Resurfacing prevented exactly a third of all possible collisions."
+          ],
+          "answer": 1,
+          "explanation": "Several changes occurred together, so the independent effect is unclear.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "After a road was resurfaced, recorded collisions fell by a third. During the same period, however, a bridge closure diverted much of the traffic to a parallel road. Engineers proposed comparing collisions per million vehicle journeys on both routes before and after the work. Even this comparison, they added, should take account of the unusually dry winter, because slippery surfaces had contributed to several earlier incidents.",
+          "canonicalId": "rc-11"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-182",
+          "topic": "Reading Comprehension",
+          "q": "Why might the raw fall in collisions be misleading?",
+          "options": [
+            "The bridge had been widened.",
+            "All earlier collisions went unreported.",
+            "The road was never reopened.",
+            "Fewer vehicles may have used the resurfaced road."
+          ],
+          "answer": 3,
+          "explanation": "The diversion reduced exposure to the risk of a collision.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "After a road was resurfaced, recorded collisions fell by a third. During the same period, however, a bridge closure diverted much of the traffic to a parallel road. Engineers proposed comparing collisions per million vehicle journeys on both routes before and after the work. Even this comparison, they added, should take account of the unusually dry winter, because slippery surfaces had contributed to several earlier incidents.",
+          "canonicalId": "rc-7"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-183",
+          "topic": "Reading Comprehension",
+          "q": "Which comparison do the engineers favour?",
+          "options": [
+            "The length of the bridge compared with the road",
+            "The number of licences issued each year",
+            "Only the cost of repairs",
+            "Collision rates adjusted for traffic volume across both routes"
+          ],
+          "answer": 3,
+          "explanation": "The proposed denominator is a million vehicle journeys.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "After a road was resurfaced, recorded collisions fell by a third. During the same period, however, a bridge closure diverted much of the traffic to a parallel road. Engineers proposed comparing collisions per million vehicle journeys on both routes before and after the work. Even this comparison, they added, should take account of the unusually dry winter, because slippery surfaces had contributed to several earlier incidents.",
+          "canonicalId": "rc-8"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-184",
+          "topic": "Reading Comprehension",
+          "q": "Why is the dry winter mentioned?",
+          "options": [
+            "The traffic diversion caused drought.",
+            "Dry weather damaged the bridge.",
+            "Weather could independently affect collision risk.",
+            "The resurfacing was done in summer."
+          ],
+          "answer": 2,
+          "explanation": "Slippery surfaces had contributed to past incidents.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "After a road was resurfaced, recorded collisions fell by a third. During the same period, however, a bridge closure diverted much of the traffic to a parallel road. Engineers proposed comparing collisions per million vehicle journeys on both routes before and after the work. Even this comparison, they added, should take account of the unusually dry winter, because slippery surfaces had contributed to several earlier incidents.",
+          "canonicalId": "rc-9"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-185",
+          "topic": "Sentence improvement",
+          "q": "Choose the parallel list after “The role involves”.",
+          "options": [
+            "planning, to check and reporting",
+            "plan, checking and to report",
+            "planning, checking and reporting",
+            "to plan, checking and report"
+          ],
+          "answer": 2,
+          "explanation": "All three coordinated duties take the same gerund form.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-58"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-186",
+          "topic": "Articles",
+          "q": "Choose the indefinite article. “The witness gave ___ honest account.”",
+          "options": [
+            "an",
+            "a",
+            "the only",
+            "no article"
+          ],
+          "answer": 0,
+          "explanation": "Honest begins with a vowel sound. The intended meaning is one account among possible accounts.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the?page=0",
+          "canonicalId": "EN-11"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-187",
+          "topic": "Grammar",
+          "q": "Choose the correct pair. “The number of applicants ___ rising, and a number of interviewers ___ needed.”",
+          "options": [
+            "is, is",
+            "are, is",
+            "are, are",
+            "is, are"
+          ],
+          "answer": 3,
+          "explanation": "The number denotes a single figure. A number of means several.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+          "canonicalId": "EN-5"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-188",
+          "topic": "Reading Comprehension",
+          "q": "What was the initial obstacle?",
+          "options": [
+            "High fees for soil tests",
+            "A shortage of soil samples",
+            "Inaccurate laboratory equipment",
+            "Limited local availability of the recommended products"
+          ],
+          "answer": 3,
+          "explanation": "The reports named products that shops rarely carried.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "A cooperative offered farmers free soil tests. The reports were accurate, but many recommendations named fertilisers that local shops rarely stocked. After shopkeepers joined the planning meetings, the cooperative began listing equivalent products available nearby. More farmers followed the advice, although the testing method remained unchanged. The organisers concluded that a technically sound recommendation can fail if its intended users cannot act on it.",
+          "canonicalId": "rc-13"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-189",
+          "topic": "Reading Comprehension",
+          "q": "What stayed constant after the planning meetings changed?",
+          "options": [
+            "The list of recommended products",
+            "The number of farmers following advice",
+            "The composition of the meetings",
+            "The method of testing soil"
+          ],
+          "answer": 3,
+          "explanation": "The passage explicitly says that the testing method was unchanged.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "A cooperative offered farmers free soil tests. The reports were accurate, but many recommendations named fertilisers that local shops rarely stocked. After shopkeepers joined the planning meetings, the cooperative began listing equivalent products available nearby. More farmers followed the advice, although the testing method remained unchanged. The organisers concluded that a technically sound recommendation can fail if its intended users cannot act on it.",
+          "canonicalId": "rc-14"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-190",
+          "topic": "Reading Comprehension",
+          "q": "Why were shopkeepers useful to the cooperative?",
+          "options": [
+            "They eliminated the need for fertilisers.",
+            "They paid farmers to attend meetings.",
+            "They knew which equivalent products were locally available.",
+            "They replaced the laboratory staff."
+          ],
+          "answer": 2,
+          "explanation": "The revised reports included locally stocked alternatives.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "A cooperative offered farmers free soil tests. The reports were accurate, but many recommendations named fertilisers that local shops rarely stocked. After shopkeepers joined the planning meetings, the cooperative began listing equivalent products available nearby. More farmers followed the advice, although the testing method remained unchanged. The organisers concluded that a technically sound recommendation can fail if its intended users cannot act on it.",
+          "canonicalId": "rc-15"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-191",
+          "topic": "Reading Comprehension",
+          "q": "Which title best captures the passage?",
+          "options": [
+            "Making Technical Advice Usable",
+            "The Cost of Laboratory Errors",
+            "Why All Fertilisers Are Identical",
+            "The Decline of Soil Testing"
+          ],
+          "answer": 0,
+          "explanation": "The cooperative improved practical access to its recommendations.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "A cooperative offered farmers free soil tests. The reports were accurate, but many recommendations named fertilisers that local shops rarely stocked. After shopkeepers joined the planning meetings, the cooperative began listing equivalent products available nearby. More farmers followed the advice, although the testing method remained unchanged. The organisers concluded that a technically sound recommendation can fail if its intended users cannot act on it.",
+          "canonicalId": "rc-16"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-192",
+          "topic": "Reading Comprehension",
+          "q": "Which claim goes beyond the evidence?",
+          "options": [
+            "Some products were difficult to obtain.",
+            "The revised advice increased crop yields.",
+            "Shopkeepers attended planning meetings.",
+            "More farmers acted on the later advice."
+          ],
+          "answer": 1,
+          "explanation": "The passage reports adoption of advice without measuring crop yields.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "A cooperative offered farmers free soil tests. The reports were accurate, but many recommendations named fertilisers that local shops rarely stocked. After shopkeepers joined the planning meetings, the cooperative began listing equivalent products available nearby. More farmers followed the advice, although the testing method remained unchanged. The organisers concluded that a technically sound recommendation can fail if its intended users cannot act on it.",
+          "canonicalId": "rc-17"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-193",
+          "topic": "Error spotting",
+          "q": "Find the incorrect segment. “One of / the employee / has requested / a transfer.”",
+          "options": [
+            "One of",
+            "a transfer",
+            "has requested",
+            "the employee"
+          ],
+          "answer": 3,
+          "explanation": "One of selects a member of a plural group. Use employees.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-50"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-194",
+          "topic": "Error spotting",
+          "q": "Find the incorrect segment. “The information / supplied by them / were incomplete / in several respects.”",
+          "options": [
+            "supplied by them",
+            "in several respects",
+            "The information",
+            "were incomplete"
+          ],
+          "answer": 3,
+          "explanation": "Information is uncountable and takes was here.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-51"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-195",
+          "topic": "Tenses",
+          "q": "By next July, I ___ here for ten years. Choose the future perfect.",
+          "options": [
+            "had worked",
+            "will have worked",
+            "have worked",
+            "work"
+          ],
+          "answer": 1,
+          "explanation": "Will have worked measures completed duration at a future point.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-25"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-196",
+          "topic": "Reading Comprehension",
+          "q": "Why did the office preserve the scanned originals beside transcriptions?",
+          "options": [
+            "To allow uncertain readings to be checked",
+            "To replace every older script",
+            "To prove the software was always correct",
+            "To prevent people from searching"
+          ],
+          "answer": 0,
+          "explanation": "The original image allows a disputed transcription to be verified.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "A records office digitised its archive and made scanned pages searchable. Names written in older scripts were often misread by the software. Instead of overwriting uncertain entries, archivists kept images of the originals beside proposed transcriptions and invited corrections with supporting evidence. Searches became faster, but the office continued to treat the original page as the final authority whenever two readings conflicted.",
+          "canonicalId": "rc-19"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-197",
+          "topic": "Reading Comprehension",
+          "q": "Which submissions did the archivists encourage?",
+          "options": [
+            "Anonymous changes without explanation",
+            "Corrections backed by evidence",
+            "Only complaints about search speed",
+            "Requests to destroy paper records"
+          ],
+          "answer": 1,
+          "explanation": "Supporting evidence was a condition for proposed corrections.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "A records office digitised its archive and made scanned pages searchable. Names written in older scripts were often misread by the software. Instead of overwriting uncertain entries, archivists kept images of the originals beside proposed transcriptions and invited corrections with supporting evidence. Searches became faster, but the office continued to treat the original page as the final authority whenever two readings conflicted.",
+          "canonicalId": "rc-20"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-198",
+          "topic": "Reading Comprehension",
+          "q": "What does “final authority” refer to in this passage?",
+          "options": [
+            "The newest proposed spelling",
+            "The fastest search result",
+            "The person who designed the software",
+            "The source used to resolve conflicting readings"
+          ],
+          "answer": 3,
+          "explanation": "The office relied on the original page when interpretations differed.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "A records office digitised its archive and made scanned pages searchable. Names written in older scripts were often misread by the software. Instead of overwriting uncertain entries, archivists kept images of the originals beside proposed transcriptions and invited corrections with supporting evidence. Searches became faster, but the office continued to treat the original page as the final authority whenever two readings conflicted.",
+          "canonicalId": "rc-21"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-199",
+          "topic": "Reading Comprehension",
+          "q": "What trade-off does the passage explore?",
+          "options": [
+            "Search efficiency and fidelity to the original",
+            "Staff salaries and office rent",
+            "Public access and ticket pricing",
+            "Handwriting speed and paper quality"
+          ],
+          "answer": 0,
+          "explanation": "Digitisation improved speed while transcription errors created accuracy concerns.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "A records office digitised its archive and made scanned pages searchable. Names written in older scripts were often misread by the software. Instead of overwriting uncertain entries, archivists kept images of the originals beside proposed transcriptions and invited corrections with supporting evidence. Searches became faster, but the office continued to treat the original page as the final authority whenever two readings conflicted.",
+          "canonicalId": "rc-22"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-200",
+          "topic": "Reading Comprehension",
+          "q": "Which policy best reflects the office’s approach?",
+          "options": [
+            "Allow reviewable corrections while retaining original evidence",
+            "Discard images once searchable text exists",
+            "Accept only the most recent reading",
+            "Reject every correction automatically"
+          ],
+          "answer": 0,
+          "explanation": "The process permits revision while keeping the original available for verification.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "A records office digitised its archive and made scanned pages searchable. Names written in older scripts were often misread by the software. Instead of overwriting uncertain entries, archivists kept images of the originals beside proposed transcriptions and invited corrections with supporting evidence. Searches became faster, but the office continued to treat the original page as the final authority whenever two readings conflicted.",
+          "canonicalId": "rc-23"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-001",
+          "topic": "Grammar",
+          "q": "Either the chief or both deputies ___ required to attend.",
+          "options": [
+            "are",
+            "has",
+            "was",
+            "is"
+          ],
+          "answer": 0,
+          "explanation": "In this construction the verb agrees with the nearer subject, both deputies.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+          "canonicalId": "EN-8"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-002",
+          "topic": "Sentence improvement",
+          "q": "Replace “for five years ago” in “She joined the force for five years ago.”",
+          "options": [
+            "since five years",
+            "five years ago",
+            "from five years ago",
+            "five year ago"
+          ],
+          "answer": 1,
+          "explanation": "Ago locates a point in the past. For specifies a duration.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-56"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-003",
+          "topic": "Vocabulary",
+          "q": "Which word best contrasts with “temporary” in “a temporary arrangement”?",
+          "options": [
+            "Interim",
+            "Permanent",
+            "Short-lived",
+            "Provisional"
+          ],
+          "answer": 1,
+          "explanation": "A permanent arrangement is intended to last.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/temporary",
+          "canonicalId": "EN-73"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-004",
+          "topic": "Reading Comprehension",
+          "q": "What distinction is central to the librarian’s warning?",
+          "options": [
+            "Visit frequency and the number of individual readers",
+            "The cost of books and the cost of wages",
+            "Borrowing and returning books",
+            "Night work and unemployment"
+          ],
+          "answer": 0,
+          "explanation": "More visits can come from the same readers.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "The district library extended its opening hours after students said they needed a place to study at night. Evening visits rose sharply, yet the number of different people using the library barely changed. A survey showed that most evening readers had previously visited during the afternoon. The extension helped them fit study around work, but the librarian cautioned against using visits alone to claim that the library had reached a wider population.",
+          "canonicalId": "rc-1"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-005",
+          "topic": "Reading Comprehension",
+          "q": "Which finding most directly explains the limited increase in distinct users?",
+          "options": [
+            "Fewer books were available.",
+            "The students had stopped working.",
+            "Most evening readers were already afternoon users.",
+            "The library charged a fee."
+          ],
+          "answer": 2,
+          "explanation": "The survey indicates a shift in visiting time among existing users.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "The district library extended its opening hours after students said they needed a place to study at night. Evening visits rose sharply, yet the number of different people using the library barely changed. A survey showed that most evening readers had previously visited during the afternoon. The extension helped them fit study around work, but the librarian cautioned against using visits alone to claim that the library had reached a wider population.",
+          "canonicalId": "rc-2"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-006",
+          "topic": "Reading Comprehension",
+          "q": "What benefit is supported even without growth in the user base?",
+          "options": [
+            "Book circulation doubled.",
+            "Operating costs fell.",
+            "Readers could combine work and study more easily.",
+            "Every student received employment."
+          ],
+          "answer": 2,
+          "explanation": "The text explicitly mentions greater flexibility around work.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "The district library extended its opening hours after students said they needed a place to study at night. Evening visits rose sharply, yet the number of different people using the library barely changed. A survey showed that most evening readers had previously visited during the afternoon. The extension helped them fit study around work, but the librarian cautioned against using visits alone to claim that the library had reached a wider population.",
+          "canonicalId": "rc-3"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-007",
+          "topic": "Reading Comprehension",
+          "q": "Which measure would best test whether new people used the service?",
+          "options": [
+            "The count of first-time users after the extension",
+            "The total hours of electricity use",
+            "The number of chairs in the library",
+            "The number of evening staff"
+          ],
+          "answer": 0,
+          "explanation": "First-time users are direct evidence of new reach.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "The district library extended its opening hours after students said they needed a place to study at night. Evening visits rose sharply, yet the number of different people using the library barely changed. A survey showed that most evening readers had previously visited during the afternoon. The extension helped them fit study around work, but the librarian cautioned against using visits alone to claim that the library had reached a wider population.",
+          "canonicalId": "rc-4"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-008",
+          "topic": "Reading Comprehension",
+          "q": "What is the author’s attitude towards the extension?",
+          "options": [
+            "Positive about flexibility but cautious about wider reach",
+            "Indifferent to readers’ schedules",
+            "Certain that attendance figures were fabricated",
+            "Hostile to all evening services"
+          ],
+          "answer": 0,
+          "explanation": "The passage recognises a benefit while qualifying a broader claim.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "The district library extended its opening hours after students said they needed a place to study at night. Evening visits rose sharply, yet the number of different people using the library barely changed. A survey showed that most evening readers had previously visited during the afternoon. The extension helped them fit study around work, but the librarian cautioned against using visits alone to claim that the library had reached a wider population.",
+          "canonicalId": "rc-5"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-009",
+          "topic": "Voice",
+          "q": "Change “The auditors are examining the accounts” to the passive.",
+          "options": [
+            "The accounts are examining the auditors.",
+            "The accounts were examined by the auditors.",
+            "The accounts are being examined by the auditors.",
+            "The accounts have examined the auditors."
+          ],
+          "answer": 2,
+          "explanation": "Present continuous passive uses are being examined.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/active-passive-voice?page=1",
+          "canonicalId": "EN-32"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-010",
+          "q": "Choose the passive form of “The panel will have reviewed every file by Friday.”",
+          "options": [
+            "Every file will be reviewing the panel by Friday.",
+            "Every file has been reviewed by the panel by Friday.",
+            "Every file will have been reviewed by the panel by Friday.",
+            "Every file would be reviewed by the panel by Friday."
+          ],
+          "answer": 2,
+          "explanation": "The future perfect passive uses will have been followed by the past participle.",
+          "topic": "Voice",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/active-passive-voice?page=1",
+          "canonicalId": "SCPO-E-200"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-011",
+          "topic": "Error spotting",
+          "q": "Find the incorrect segment. “Several students / have submitted / their applications / yesterday.” Choose the verb segment that must change.",
+          "options": [
+            "have submitted",
+            "Several students",
+            "their applications",
+            "yesterday"
+          ],
+          "answer": 0,
+          "explanation": "With the finished time yesterday, use the simple past submitted.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-52"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-012",
+          "topic": "Prepositions",
+          "q": "The panel congratulated her ___ winning the scholarship.",
+          "options": [
+            "on",
+            "into",
+            "to",
+            "from"
+          ],
+          "answer": 0,
+          "explanation": "The usual construction is congratulate someone on an achievement.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-22"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-013",
+          "topic": "Sentence improvement",
+          "q": "Complete “I look forward to ___ from you.”",
+          "options": [
+            "have hear",
+            "hear",
+            "hearing",
+            "heard"
+          ],
+          "answer": 2,
+          "explanation": "To functions as a preposition in look forward to, so the following verb takes the gerund form.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-59"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-014",
+          "topic": "Spelling",
+          "q": "Select the correct spelling of the word meaning essential.",
+          "options": [
+            "neccessary",
+            "necessary",
+            "necesary",
+            "necessery"
+          ],
+          "answer": 1,
+          "explanation": "Necessary has one c and two successive s letters.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/necessary",
+          "canonicalId": "EN-62"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-015",
+          "topic": "Tenses",
+          "q": "She ___ the same ledger since 2020 and still updates it daily. Choose the present perfect continuous.",
+          "options": [
+            "had been maintaining",
+            "has been maintaining",
+            "was maintaining",
+            "maintains"
+          ],
+          "answer": 1,
+          "explanation": "Has been maintaining describes activity continuing from the past to the present.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-26"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-016",
+          "topic": "Error spotting",
+          "q": "Find the incorrect segment. “The new rule / will affect / all those / who works here.”",
+          "options": [
+            "The new rule",
+            "will affect",
+            "who works here",
+            "all those"
+          ],
+          "answer": 2,
+          "explanation": "Who refers to the plural those and requires work.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-53"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-017",
+          "topic": "Idioms & Phrases",
+          "q": "“The witnesses were at odds over the timing.” What does at odds mean?",
+          "options": [
+            "Under oath",
+            "In a queue",
+            "Out of danger",
+            "In disagreement"
+          ],
+          "answer": 3,
+          "explanation": "The witnesses disagreed about when the event occurred.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/at-odds-with",
+          "canonicalId": "EN-78"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-018",
+          "topic": "Prepositions",
+          "q": "The new regulations apply ___ all applicants.",
+          "options": [
+            "to",
+            "at",
+            "between",
+            "into"
+          ],
+          "answer": 0,
+          "explanation": "Apply to identifies the people affected by a rule.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-18"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-019",
+          "topic": "Prepositions",
+          "q": "She has been responsible ___ maintaining these records since May.",
+          "options": [
+            "for",
+            "over",
+            "to",
+            "with"
+          ],
+          "answer": 0,
+          "explanation": "Responsible for introduces a duty. Responsible to would identify an authority.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-20"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-020",
+          "q": "On Tuesday, Meera reported Monday’s statement “I finished the report yesterday.” Choose the version with conventional backshift and an explicit day.",
+          "options": [
+            "Meera said that she had finished the report on Sunday.",
+            "Meera said that she has finished the report on Tuesday.",
+            "Meera said that I had finished the report on Monday.",
+            "Meera said that she will finish the report on Tuesday."
+          ],
+          "answer": 0,
+          "explanation": "Yesterday referred to Sunday. The past simple moves to the past perfect in the requested backshift.",
+          "topic": "Narration",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/reported-speech",
+          "canonicalId": "SCPO-E-199"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-021",
+          "topic": "Voice",
+          "q": "Change “Someone stole the documents last night” to the passive without naming the agent.",
+          "options": [
+            "The documents are stolen last night.",
+            "The documents had stolen last night.",
+            "The documents were stolen last night.",
+            "The documents were stealing last night."
+          ],
+          "answer": 2,
+          "explanation": "The simple past passive uses were and the participle stolen.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/active-passive-voice?page=1",
+          "canonicalId": "EN-33"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-022",
+          "topic": "One-word Substitution",
+          "q": "Which adjective describes a person who can use both hands equally well?",
+          "options": [
+            "Ambivalent",
+            "Amphibious",
+            "Ambiguous",
+            "Ambidextrous"
+          ],
+          "answer": 3,
+          "explanation": "Ambidextrous describes equal skill with either hand.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/ambidextrous",
+          "canonicalId": "EN-76"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-023",
+          "topic": "Articles",
+          "q": "Choose the indefinite article before “European delegate”.",
+          "options": [
+            "a",
+            "the",
+            "no article",
+            "an"
+          ],
+          "answer": 0,
+          "explanation": "European begins with a consonant sound like the initial sound in you.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2-grammar/articles-a-an-the?page=0",
+          "canonicalId": "EN-12"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-024",
+          "topic": "Idioms & Phrases",
+          "q": "“The delay was a blessing in disguise.” What does this imply?",
+          "options": [
+            "It was never explained.",
+            "It seemed unfortunate but brought a benefit.",
+            "It caused a permanent loss.",
+            "It was planned in secret."
+          ],
+          "answer": 1,
+          "explanation": "The eventual benefit was hidden by the initial setback.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/blessing-in-disguise",
+          "canonicalId": "EN-81"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-025",
+          "topic": "Tenses",
+          "q": "Choose the correct inversion. “Hardly ___ the room when the bell rang.”",
+          "options": [
+            "had she entered",
+            "she had entered",
+            "she enters",
+            "did she entered"
+          ],
+          "answer": 0,
+          "explanation": "Fronted hardly triggers subject–auxiliary inversion. The earlier action takes the past perfect.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-30"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-026",
+          "q": "Choose the verb pair. “Neither the supervisor nor the clerks ___ available, but each of the files ___ complete.”",
+          "options": [
+            "was, was",
+            "were, were",
+            "was, were",
+            "were, was"
+          ],
+          "answer": 3,
+          "explanation": "The nearer subject clerks takes were. Each takes the singular was.",
+          "topic": "Grammar",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-E-189"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-027",
+          "topic": "Vocabulary",
+          "q": "“The circular was deliberately terse, occupying only two lines.” What does terse mean here?",
+          "options": [
+            "Ornate",
+            "Confidential",
+            "Inaccurate",
+            "Brief"
+          ],
+          "answer": 3,
+          "explanation": "The short length signals brevity.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://dictionary.cambridge.org/us/dictionary/english/terse",
+          "canonicalId": "EN-66"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-028",
+          "topic": "Grammar",
+          "q": "The captain, together with two aides, ___ arrived.",
+          "options": [
+            "are",
+            "have",
+            "were",
+            "has"
+          ],
+          "answer": 3,
+          "explanation": "Together with introduces supplementary information. The subject remains the captain.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+          "canonicalId": "EN-9"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-029",
+          "topic": "Prepositions",
+          "q": "The investigation was conducted ___ accordance with the guidelines.",
+          "options": [
+            "in",
+            "at",
+            "on",
+            "by"
+          ],
+          "answer": 0,
+          "explanation": "The fixed expression is in accordance with.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-16"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-030",
+          "topic": "Grammar",
+          "q": "Which sentence uses standard agreement?",
+          "options": [
+            "There has several discrepancies.",
+            "There are several discrepancies.",
+            "There were a discrepancy.",
+            "There is several discrepancies."
+          ],
+          "answer": 1,
+          "explanation": "In an existential construction the verb agrees with the following plural noun discrepancies.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+          "canonicalId": "EN-10"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-031",
+          "topic": "Grammar",
+          "q": "Neither the clerks nor the manager ___ willing to sign yesterday.",
+          "options": [
+            "were",
+            "was",
+            "have been",
+            "are"
+          ],
+          "answer": 1,
+          "explanation": "The nearer subject manager is singular. Yesterday fixes the past tense.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+          "canonicalId": "EN-4"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-032",
+          "topic": "Narration",
+          "q": "Report “Do not touch the wire,” the officer said to us, as a warning.",
+          "options": [
+            "The officer warned us that touch the wire.",
+            "The officer asked us did we touch the wire.",
+            "The officer warned us not to touch the wire.",
+            "The officer warned us to not touched the wire."
+          ],
+          "answer": 2,
+          "explanation": "A negative command after warned takes object plus not to and the base verb.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/reported-speech",
+          "canonicalId": "EN-40"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-033",
+          "topic": "Vocabulary",
+          "q": "“The second witness corroborated the first account by supplying matching details.” What did the witness do?",
+          "options": [
+            "Contradicted it",
+            "Concealed it",
+            "Withdrew it",
+            "Confirmed it"
+          ],
+          "answer": 3,
+          "explanation": "Matching details support the earlier account.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/corroborate",
+          "canonicalId": "EN-67"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-034",
+          "topic": "Error spotting",
+          "q": "Choose the segment containing a redundant comparative. “This route / is more shorter / than the road / through town.”",
+          "options": [
+            "is more shorter",
+            "through town",
+            "This route",
+            "than the road"
+          ],
+          "answer": 0,
+          "explanation": "Shorter already marks the comparative. Remove more.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-54"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-035",
+          "topic": "Grammar",
+          "q": "Ten kilometres ___ too far for a single warm-up run in this plan.",
+          "options": [
+            "are",
+            "be",
+            "is",
+            "have"
+          ],
+          "answer": 2,
+          "explanation": "The phrase denotes one distance, so it takes a singular verb.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+          "canonicalId": "EN-7"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-036",
+          "topic": "One-word Substitution",
+          "q": "What is a written account of a person’s life written by that same person called?",
+          "options": [
+            "Autobiography",
+            "Anthology",
+            "Obituary",
+            "Bibliography"
+          ],
+          "answer": 0,
+          "explanation": "An autobiography is written by its subject.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/autobiography",
+          "canonicalId": "EN-77"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-037",
+          "q": "In “The jury found the witness’s account internally inconsistent”, which word best replaces inconsistent?",
+          "options": [
+            "Chronological",
+            "Contradictory",
+            "Concise",
+            "Corroborated"
+          ],
+          "answer": 1,
+          "explanation": "An internally inconsistent account contains claims that conflict with one another.",
+          "topic": "Vocabulary",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-E-190"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-038",
+          "topic": "Pronouns",
+          "q": "In formal English, complete “To ___ should this letter be addressed?”",
+          "options": [
+            "whom",
+            "which person’s",
+            "who",
+            "whose"
+          ],
+          "answer": 0,
+          "explanation": "An interrogative pronoun following the preposition to takes objective case.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-48"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-039",
+          "topic": "Spelling",
+          "q": "Which word is correctly spelt?",
+          "options": [
+            "maintenance",
+            "maintenence",
+            "maintanance",
+            "maintainance"
+          ],
+          "answer": 0,
+          "explanation": "The noun ends in tenance after main.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/maintenance",
+          "canonicalId": "EN-60"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-040",
+          "topic": "Narration",
+          "q": "Report Arun’s question “Where do you live?” addressed to me, using conventional backshift.",
+          "options": [
+            "Arun asked me where I lived.",
+            "Arun asked me where I live tomorrow.",
+            "Arun told me where do you live.",
+            "Arun asked me where did I live."
+          ],
+          "answer": 0,
+          "explanation": "Reported questions use statement order. Present simple becomes past simple here.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/reported-speech",
+          "canonicalId": "EN-39"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-041",
+          "topic": "Voice",
+          "q": "Turn “They must complete the survey today” into the passive.",
+          "options": [
+            "The survey must complete today.",
+            "The survey must be completed today.",
+            "The survey must have completed today.",
+            "The survey was completed today."
+          ],
+          "answer": 1,
+          "explanation": "The modal must is followed by be and the past participle.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/active-passive-voice?page=1",
+          "canonicalId": "EN-35"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-042",
+          "topic": "Spelling",
+          "q": "Choose the correctly spelt word for a written set of questions.",
+          "options": [
+            "questionnair",
+            "questionaire",
+            "quessionnaire",
+            "questionnaire"
+          ],
+          "answer": 3,
+          "explanation": "Questionnaire has a double n and ends in aire.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/questionnaire",
+          "canonicalId": "EN-61"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-043",
+          "topic": "Pronouns",
+          "q": "Choose the relative pronoun showing possession. “The officer ___ bicycle was damaged filed a report.”",
+          "options": [
+            "who",
+            "whom",
+            "whose",
+            "which"
+          ],
+          "answer": 2,
+          "explanation": "Whose links the bicycle to its owner.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-46"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-044",
+          "topic": "Narration",
+          "q": "Report the request “Please wait outside,” she said to him.",
+          "options": [
+            "She asked him waiting outside.",
+            "She asked him that wait outside.",
+            "She asked him whether he waited outside.",
+            "She asked him to wait outside."
+          ],
+          "answer": 3,
+          "explanation": "A request can be reported using asked plus object plus to-infinitive.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/reported-speech",
+          "canonicalId": "EN-41"
+        },
+        {
+          "id": "ssc-cpo-paper-ii-09-SCPO-E-045",
+          "topic": "Vocabulary",
+          "q": "Choose the closest meaning of “meticulous” in “She checked every entry twice and kept meticulous records.”",
+          "options": [
+            "Outdated",
+            "Careless",
+            "Deliberately incomplete",
+            "Very careful"
+          ],
+          "answer": 3,
+          "explanation": "Repeated checking indicates great attention to detail.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/meticulous?q=meticulous",
+          "canonicalId": "EN-72"
+        }
+      ]
+    }
+  ]
+}

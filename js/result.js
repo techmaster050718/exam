@@ -60,6 +60,18 @@
         if (subtopicParam) params.set('cgcat-subtopic', subtopicParam);
         if (timedMode) params.set('timed', '1');
         practiceQuery = params.toString();
+      } else if (paperMeta.sscCpo) {
+        document.body.classList.add('cpo-result');
+        const cpoSectionParam = paperId.endsWith('subject-practice') ? App.getParam('cpo-section') : null;
+        const timedMode = true;
+        paperStateKey = `${paperId}::ssc-cpo-v2::${cpoSectionParam || 'all'}::${timedMode ? 'timed' : 'practice'}`;
+        const params = new URLSearchParams();
+        if (timedMode) params.set('timed', '1');
+        if (cpoSectionParam) params.set('cpo-section', cpoSectionParam);
+        practiceQuery = params.toString();
+      } else if (paperMeta.militaryTest) {
+        paperStateKey = `${paperId}::military::mixed::timed`;
+        practiceQuery = 'military=1';
       } else {
         paperStateKey = paperId;
       }
@@ -70,6 +82,7 @@
         return;
       }
 
+      if (paperMeta.imd) document.body.classList.add('imd-result');
       paperData = await App.loadPaper(paperMeta.file);
       if (paperMeta.answerKey) {
         const answerKey = await App.loadAnswerKey(paperMeta.answerKey);
@@ -96,6 +109,25 @@
             ),
           })).filter((section) => section.questions.length),
         };
+      } else if (paperMeta.sscCpo) {
+        const cpoSectionParam = paperId.endsWith('subject-practice') ? App.getParam('cpo-section') : null;
+        if (cpoSectionParam) {
+          paperData = {
+            ...paperData,
+            sections: paperData.sections.filter((section) => section.name === cpoSectionParam),
+          };
+        }
+      } else if (paperMeta.militaryTest) {
+        let filtered = App.flattenQuestions(paperData);
+        if (paperId === 'military-mottos-quick') filtered = filtered.slice(0, 15);
+        else if (paperId === 'military-mottos-war-cries') filtered = filtered.filter((question) => question.category === 'War Cries').slice(0, 25);
+        else if (paperId === 'military-mottos-armed-capf') filtered = filtered.filter((question) => ['Armed Forces','CAPF','Special Force'].includes(question.category)).slice(0, 25);
+        else if (paperId === 'military-mottos-regiments') filtered = filtered.filter((question) => question.category === 'Regiment').slice(0, 25);
+        else if (paperId === 'military-mottos-special-corps') filtered = filtered.filter((question) => ['Special Force','Army Corps','Special Formation'].includes(question.category)).slice(0, 25);
+        else if (paperId === 'military-mottos-advanced') filtered = filtered.filter((question) => question.category === 'Advanced Statement and Matching').slice(0, 30);
+        else if (paperId === 'military-mottos-mixed') filtered = filtered.slice(0, 50);
+        else if (paperId === 'military-mottos-master') filtered = filtered.slice(0, 100);
+        paperData = { sections: [{ name: 'Military Mottos & War Cries', questions: filtered }] };
       }
       questions = App.flattenQuestions(paperData);
 
@@ -103,7 +135,7 @@
       const validSubjects = new Set(subjects.map((s) => s.id));
       subjectId = paperMeta.subject && validSubjects.has(paperMeta.subject) ? paperMeta.subject : 'general';
       const paperSubject = (p) => p.subject && validSubjects.has(p.subject) ? p.subject : 'general';
-      const nextP = papers.find((p) => p.file && paperSubject(p) === subjectId && p.id !== paperId && App.getPaperState(p.id)?.status !== 'submitted') || null;
+      const nextP = papers.find((p) => p.file && paperSubject(p) === subjectId && (!paperMeta.imd || p.imdTrack === paperMeta.imdTrack) && p.id !== paperId && App.getPaperState(p.id)?.status !== 'submitted') || null;
 
       render(root, nextP, papers);
       App.Sound?.playResult(Number(state.percentage) || 0);
@@ -125,6 +157,22 @@
     root.innerHTML = '';
 
     root.appendChild(buildScoreHero());
+    root.appendChild(buildCutoffAnalysis());
+    if (paperMeta.imd) {
+      const summary = App.el('section', { className: 'section-box glass' }, App.el('h2', {}, 'IMD analysis'));
+      if (state.sectionStats.length > 1) {
+        const sections = state.sectionStats;
+        const general = sections.slice(0, -1).reduce((sum, section) => sum + section.marks, 0);
+        summary.appendChild(App.el('p', {}, `General aptitude ${general}/100 · CS & IT ${sections.at(-1).marks}/100`));
+      }
+      const weak = Object.entries(state.attempts.at(-1).topicTotals || {})
+        .filter(([, totals]) => totals.wrong).sort((a, b) => b[1].wrong - a[1].wrong).slice(0, 3);
+      for (const [topic, totals] of weak) {
+        summary.appendChild(App.el('p', {}, `Revise ${topic} · ${totals.correct}/${totals.correct + totals.wrong} correct`));
+      }
+      summary.appendChild(App.el('a', { href: 'revision.html?module=imd-scientific-assistant-revision' }, 'Revise IMD topics →'));
+      root.appendChild(summary);
+    }
     root.appendChild(buildSubjectTable());
     root.appendChild(buildAttemptHistory());
     root.appendChild(buildAnswerReview());
@@ -174,6 +222,170 @@
     });
 
     wrap.appendChild(grid);
+    return wrap;
+  }
+
+  /* ── Qualification & Cutoff Analysis ────────────────────── */
+  function buildCutoffAnalysis() {
+    const wrap = App.el('section', { className: 'section-box glass', id: 'cutoff-analysis-panel' });
+    wrap.appendChild(App.el('h2', { className: 'section-box-title' }, '🎯 Sectional & Overall Cutoff Analysis'));
+    const body = App.el('div', { id: 'cutoff-analysis-body' }, 'Loading qualification rules…');
+    wrap.appendChild(body);
+
+    const evaluator = window.QualificationEvaluator;
+    if (!evaluator) {
+      body.textContent = 'Qualification evaluator unavailable.';
+      return wrap;
+    }
+
+    const renderWithData = (rulesData, benchmarks) => {
+      const savedCategory = (() => {
+        try { return localStorage.getItem('lakshya_benchmark_category') || ''; }
+        catch { return ''; }
+      })();
+      const sections = (state.sectionStats || App.computeSectionStats(questions, state.answers, paperMeta))
+        .map((s) => ({ name: s.name, obtained: Number(s.marks || 0), maximum: Number(s.totalMarks || 0) }));
+
+      const evaluation = evaluator.evaluateQualification({
+        examId: paperMeta.examId || paperMeta.subject,
+        paperId: paperMeta.id,
+        paperMeta,
+        stage: paperMeta.stage || null,
+        cycle: paperMeta.year || null,
+        category: savedCategory || 'General/UR',
+        sections,
+        overallObtained: Number(state.score || 0),
+        overallMax: Number(state.totalMark || 0),
+        benchmarks,
+      }, rulesData);
+
+      const fmt = (v) => (v === null || v === undefined ? '—' : String(evaluator.roundDisplay(v)));
+      const fmtGap = (v) => {
+        if (v === null || v === undefined) return '—';
+        const r = evaluator.roundDisplay(v);
+        return r > 0 ? `+${r}` : String(r);
+      };
+
+      const statusBadgeColor = (st) => {
+        if (st === 'CLEARED') return 'var(--success)';
+        if (st === 'NOT CLEARED') return 'var(--danger)';
+        if (st === 'NOT APPLICABLE') return 'var(--text-muted)';
+        return 'var(--warning, #b7791f)';
+      };
+
+      body.innerHTML = '';
+
+      // Category selector (updates evaluation without altering original marks)
+      const controls = App.el('div', { style: { display: 'flex', flexWrap: 'wrap', gap: '12px', alignItems: 'center', marginBottom: '12px' } });
+      const label = App.el('label', { for: 'result-cutoff-category', style: { fontWeight: '600' } }, 'Category: ');
+      const select = App.el('select', { id: 'result-cutoff-category', className: 'language-mode-select' });
+      const cats = (rulesData && rulesData.categories) || ['General/UR', 'EWS', 'OBC-NCL', 'SC', 'ST', 'PwBD', 'Ex-servicemen'];
+      cats.forEach((c) => {
+        const opt = document.createElement('option');
+        opt.value = c;
+        opt.textContent = c;
+        if (c === evaluation.category) opt.selected = true;
+        select.appendChild(opt);
+      });
+      select.addEventListener('change', () => {
+        try { localStorage.setItem('lakshya_benchmark_category', select.value); } catch {}
+        renderWithData(rulesData, benchmarks);
+      });
+      controls.appendChild(label);
+      controls.appendChild(select);
+      controls.appendChild(App.el('span', { style: { fontSize: 'var(--text-xs)', color: 'var(--text-muted)' } }, `Source: ${evaluation.sourceRef || 'Unavailable'} (${evaluation.verificationStatus})`));
+      body.appendChild(controls);
+
+      // Prominent final mock assessment
+      const verdictBox = App.el('div', {
+        style: {
+          padding: '12px 14px',
+          borderRadius: '10px',
+          marginBottom: '14px',
+          borderLeft: `4px solid ${statusBadgeColor(evaluation.finalStatus)}`,
+          background: 'rgba(128,128,128,0.08)',
+        }
+      },
+        App.el('div', { style: { fontWeight: '800', color: statusBadgeColor(evaluation.finalStatus) } }, `MOCK ASSESSMENT: ${evaluation.finalStatus}`),
+        App.el('p', { style: { margin: '4px 0 0' } }, evaluation.finalVerdict)
+      );
+      body.appendChild(verdictBox);
+
+      // Sectional Cutoff Analysis table
+      body.appendChild(App.el('h3', { style: { fontSize: 'var(--text-sm)', margin: '10px 0 6px' } }, 'SECTIONAL CUTOFF ANALYSIS'));
+      const secTable = App.el('table', { className: 'subj-table' });
+      secTable.appendChild(App.el('thead', {}, App.el('tr', {},
+        App.el('th', {}, 'Section'),
+        App.el('th', {}, 'Obtained'),
+        App.el('th', {}, 'Maximum'),
+        App.el('th', {}, 'Minimum Required'),
+        App.el('th', {}, 'Historical Cutoff'),
+        App.el('th', {}, 'Gap'),
+        App.el('th', {}, 'Status')
+      )));
+      const secBody = App.el('tbody');
+      evaluation.sections.forEach((s) => {
+        secBody.appendChild(App.el('tr', {},
+          App.el('td', {}, s.name),
+          App.el('td', {}, fmt(s.obtained)),
+          App.el('td', {}, fmt(s.maximum)),
+          App.el('td', {}, fmt(s.minRequired)),
+          App.el('td', {}, fmt(s.historicalCutoff)),
+          App.el('td', {}, fmtGap(s.gap)),
+          App.el('td', { style: { fontWeight: '700', color: statusBadgeColor(s.status) } }, s.status)
+        ));
+      });
+      secTable.appendChild(secBody);
+      const secWrap = App.el('div', { className: 'subj-table-wrap', style: { overflowX: 'auto', WebkitOverflowScrolling: 'touch', width: '100%' } });
+      secWrap.appendChild(secTable);
+      body.appendChild(secWrap);
+
+      // Overall Cutoff Analysis table
+      body.appendChild(App.el('h3', { style: { fontSize: 'var(--text-sm)', margin: '14px 0 6px' } }, 'OVERALL CUTOFF ANALYSIS'));
+      const ov = evaluation.overall;
+      const ovTable = App.el('table', { className: 'subj-table' });
+      ovTable.appendChild(App.el('thead', {}, App.el('tr', {},
+        App.el('th', {}, 'Metric'),
+        App.el('th', {}, 'Value')
+      )));
+      const ovRows = [
+        ['Obtained marks', fmt(ov.obtained)],
+        ['Maximum marks', fmt(ov.maximum)],
+        ['Minimum qualifying marks', fmt(ov.minRequired)],
+        ['Historical selection cutoff', fmt(ov.historicalCutoff)],
+        ['Category', evaluation.category],
+        ['Cutoff year', evaluation.benchmarkYear ? String(evaluation.benchmarkYear) : 'Not verified'],
+        ['Additional marks required', fmt(ov.additionalMarksRequired)],
+        ['Mock status', evaluation.finalStatus],
+      ];
+      const ovBody = App.el('tbody');
+      ovRows.forEach(([k, v]) => {
+        ovBody.appendChild(App.el('tr', {},
+          App.el('td', { style: { fontWeight: '600' } }, k),
+          App.el('td', {}, v)
+        ));
+      });
+      ovTable.appendChild(ovBody);
+      const ovWrap = App.el('div', { className: 'subj-table-wrap', style: { overflowX: 'auto', WebkitOverflowScrolling: 'touch', width: '100%' } });
+      ovWrap.appendChild(ovTable);
+      body.appendChild(ovWrap);
+
+      if (evaluation.warnings && evaluation.warnings.length) {
+        const note = App.el('div', { style: { marginTop: '10px', fontSize: 'var(--text-xs)', color: 'var(--text-muted)' } });
+        evaluation.warnings.forEach((w) => note.appendChild(App.el('p', { style: { margin: '2px 0' } }, `• ${w}`)));
+        body.appendChild(note);
+      }
+      body.appendChild(App.el('p', { style: { marginTop: '8px', fontSize: 'var(--text-xs)', color: 'var(--text-muted)' } },
+        'Disclaimer: Mock benchmark evaluations are for preparation tracking only and never represent official recruitment selection.'));
+    };
+
+    Promise.all([
+      fetch('data/qualification-rules.json').then((r) => r.ok ? r.json() : null).catch(() => null),
+      fetch('data/exam-benchmarks.json').then((r) => r.ok ? r.json() : { records: [] }).catch(() => ({ records: [] })),
+    ]).then(([rulesData, bm]) => {
+      renderWithData(rulesData, bm.records || bm.benchmarks || []);
+    });
+
     return wrap;
   }
 
@@ -384,8 +596,16 @@
           App.renderBilingualText(q.passage)
         ));
       }
+      if ((paperMeta.sscCpo || paperMeta.imd) && q.img) {
+        card.appendChild(App.el('img', { src: q.img, alt: q.imgAlt, loading: 'lazy' }));
+      }
       const qText = App.el('div', { className: 'review-q-text' });
-      qText.appendChild(App.renderBilingualText(q.q));
+      qText.appendChild(paperMeta.imd && q.language
+        ? App.el('pre', { className: 'imd-code' }, q.q)
+        : App.renderBilingualText(q.q));
+      if (paperMeta.imd && q.referenceUrl?.startsWith('https://')) {
+        qText.appendChild(App.el('a', { href: q.referenceUrl, target: '_blank', rel: 'noopener noreferrer' }, ' View source'));
+      }
       card.appendChild(qText);
 
       const oirVisual = App.renderOirVisual(q);
@@ -495,7 +715,7 @@
 
     const homeBtn = App.el('a', { href: 'index.html', className: 'btn btn-secondary btn-lg' }, '⌂ Home');
     wrap.appendChild(homeBtn);
-    wrap.appendChild(App.el('a', { href: `subject.html?subject=${encodeURIComponent(subjectId)}`, className: 'btn btn-secondary btn-lg' }, '← Back to Subject'));
+    wrap.appendChild(App.el('a', { href: paperMeta.imd ? 'imd.html#performance' : paperMeta.sscCpo ? 'ssc-cpo.html' : `subject.html?subject=${encodeURIComponent(subjectId)}`, className: 'btn btn-secondary btn-lg' }, '← Back to Subject'));
 
     const retakeBtn = App.el('button', { className: 'btn btn-secondary btn-lg' }, '🔄 Retake Paper');
     retakeBtn.addEventListener('click', () => {
@@ -520,6 +740,10 @@
         `Next: ${nextPaper.title} →`
       );
       nextBtn.addEventListener('click', async () => {
+        if (nextPaper.sscCpo) {
+          window.location.href = nextPaper.id.endsWith('subject-practice') ? 'ssc-cpo.html#practice' : `test.html?paper=${nextPaper.id}&timed=1`;
+          return;
+        }
         App.showToast('Loading next paper…');
         try {
           const data = await App.loadPaper(nextPaper.file);

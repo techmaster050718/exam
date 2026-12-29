@@ -1,0 +1,415 @@
+{
+  "version": "1.0",
+  "verificationNote": "Historical rule references provided for mock benchmark evaluation. Values are marked HISTORICAL_REFERENCE_UNVERIFIED unless backed by a matched authoritative official record in data/exam-benchmarks.json. Never treat mock qualification as official recruitment selection.",
+  "statuses": [
+    "CLEARED",
+    "NOT CLEARED",
+    "NOT APPLICABLE",
+    "NOT VERIFIED",
+    "INSUFFICIENT DATA",
+    "NOT DIRECTLY COMPARABLE"
+  ],
+  "defaultCategory": "General/UR",
+  "categories": [
+    "General/UR",
+    "EWS",
+    "OBC-NCL",
+    "SC",
+    "ST",
+    "PwBD",
+    "Ex-servicemen"
+  ],
+  "exams": {
+    "cds": {
+      "name": "UPSC CDS",
+      "aliases": ["cds", "combined defence services"],
+      "sectionalPolicy": "FIXED_MARKS",
+      "sectionalSummary": "Historically 20% (20/100) in each applicable subject.",
+      "overallPolicy": "ACADEMY_COMBINED",
+      "overallSummary": "IMA/INA/AFA: 300 max; OTA: 200 max. Academy-wise combined written cutoff.",
+      "requireFullPaperForCombined": true,
+      "subjectMaxMarks": 100,
+      "sectionalRules": [
+        { "key": "english", "match": ["english"], "maxMarks": 100, "minPercent": 20, "minMarks": 20 },
+        { "key": "gk", "match": ["general knowledge", "gk", "general awareness"], "maxMarks": 100, "minPercent": 20, "minMarks": 20 },
+        { "key": "maths", "match": ["elementary mathematics", "mathematics", "maths", "quant"], "maxMarks": 100, "minPercent": 20, "minMarks": 20 }
+      ],
+      "academies": {
+        "IMA/INA/AFA": { "maxMarks": 300, "subjects": ["english", "gk", "maths"] },
+        "OTA": { "maxMarks": 200, "subjects": ["english", "gk"] }
+      },
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "Historical UPSC CDS scheme reference"
+    },
+    "cgcat-ac": {
+      "name": "CGCAT Assistant Commandant",
+      "aliases": ["cgcat", "assistant commandant", "indian-coast-guard-cgcat"],
+      "excludeAliases": ["navik", "yantrik", "cgept"],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Use verified branch/cycle-specific rules; otherwise NOT VERIFIED. Never apply Navik/Yantrik CGEPT marks.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Category/branch-wise cutoff not verified in central dataset.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "Indian Coast Guard Assistant Commandant (CGCAT)"
+    },
+    "icg-navik-gd": {
+      "name": "ICG Navik GD",
+      "aliases": ["navik gd", "icg-navik-gd"],
+      "sectionalPolicy": "FIXED_MARKS_BY_CATEGORY",
+      "sectionalSummary": "Sections I (60) and II (50) separately qualifying under historical CGEPT scheme.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Applicable recruitment merit cutoff varies by cycle.",
+      "sectionalRules": [
+        { "key": "section-i", "match": ["section i", "section 1"], "maxMarks": 60, "minMarksByCategory": { "General/UR": 30, "EWS": 30, "OBC-NCL": 30, "SC": 27, "ST": 27 } },
+        { "key": "section-ii", "match": ["section ii", "section 2"], "maxMarks": 50, "minMarksByCategory": { "General/UR": 20, "EWS": 20, "OBC-NCL": 20, "SC": 17, "ST": 17 } }
+      ],
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "Historical CGEPT Navik GD reference"
+    },
+    "icg-navik-db": {
+      "name": "ICG Navik DB",
+      "aliases": ["navik db", "icg-navik-db"],
+      "sectionalPolicy": "FIXED_MARKS_BY_CATEGORY",
+      "sectionalSummary": "Section I (60) qualifying under historical CGEPT scheme.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Applicable recruitment merit cutoff varies by cycle.",
+      "sectionalRules": [
+        { "key": "section-i", "match": ["section i", "section 1"], "maxMarks": 60, "minMarksByCategory": { "General/UR": 30, "EWS": 30, "OBC-NCL": 30, "SC": 27, "ST": 27 } }
+      ],
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "Historical CGEPT Navik DB reference"
+    },
+    "icg-yantrik": {
+      "name": "ICG Yantrik",
+      "aliases": ["yantrik", "icg-yantrik"],
+      "sectionalPolicy": "FIXED_MARKS_BY_CATEGORY",
+      "sectionalSummary": "Section I (60) and applicable technical section (III/IV/V, 50 each) separately qualifying.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Applicable recruitment merit cutoff varies by cycle.",
+      "sectionalRules": [
+        { "key": "section-i", "match": ["section i", "section 1"], "maxMarks": 60, "minMarksByCategory": { "General/UR": 30, "EWS": 30, "OBC-NCL": 30, "SC": 27, "ST": 27 } },
+        { "key": "section-iii", "match": ["section iii", "section 3", "electrical"], "maxMarks": 50, "minMarksByCategory": { "General/UR": 20, "EWS": 20, "OBC-NCL": 20, "SC": 17, "ST": 17 } },
+        { "key": "section-iv", "match": ["section iv", "section 4", "electronics"], "maxMarks": 50, "minMarksByCategory": { "General/UR": 20, "EWS": 20, "OBC-NCL": 20, "SC": 17, "ST": 17 } },
+        { "key": "section-v", "match": ["section v", "section 5", "mechanical"], "maxMarks": 50, "minMarksByCategory": { "General/UR": 20, "EWS": 20, "OBC-NCL": 20, "SC": 17, "ST": 17 } }
+      ],
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "Historical CGEPT Yantrik reference"
+    },
+    "imd-scientific-assistant": {
+      "name": "IMD Scientific Assistant",
+      "aliases": ["imd", "scientific assistant", "imd-scientific-assistant", "imd-2022"],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Use verified Part-I/Part-II rules; do not assume individual subject cutoffs.",
+      "overallPolicy": "BENCHMARK_ONLY_NORMALIZED",
+      "overallSummary": "Official 2022 final result cutoffs are normalised references; raw practice scores are not directly comparable.",
+      "scoreType": "NORMALIZED_OFFICIAL",
+      "verificationStatus": "OFFICIAL_NORMALIZED_REFERENCE",
+      "sourceRef": "data/exam-benchmarks.json (imd-2022)"
+    },
+    "upsc-cse": {
+      "name": "UPSC CSE Prelims",
+      "aliases": ["upsc cse", "upsc-cse", "civil services"],
+      "sectionalPolicy": "CSAT_QUALIFYING",
+      "sectionalSummary": "CSAT (Paper II): 33% of 200 = 66 marks qualifying. CSAT marks are not added to GS-I.",
+      "overallPolicy": "GSI_ONLY",
+      "overallSummary": "GS-I maximum 200 marks; category/year-wise cutoff from verified database when available.",
+      "csatMaxMarks": 200,
+      "csatMinMarks": 66,
+      "csatMinPercent": 33,
+      "gsIMaxMarks": 200,
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "Historical UPSC CSE Prelims scheme reference"
+    },
+    "capf-ac": {
+      "name": "UPSC CAPF AC",
+      "aliases": ["capf", "capf-ac"],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Paper-I and Paper-II qualifying rules determined by UPSC.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Combined written cutoff requires verified cycle-specific record.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "UPSC CAPF AC"
+    },
+    "ibps-so-it": {
+      "name": "IBPS SO IT",
+      "aliases": ["ibps so", "ibps-so-it"],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Individual test cutoffs (Prelims) / Professional Knowledge qualifying cutoff (Mains); numeric thresholds not verified.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Overall cutoff requires verified cycle-specific record.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "IBPS SO IT"
+    },
+    "ibps-po": {
+      "name": "IBPS PO",
+      "aliases": ["ibps po", "ibps-po"],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Individual test cutoffs apply; cycle-specific numeric thresholds not verified.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Overall cutoff requires verified cycle-specific record.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "IBPS PO"
+    },
+    "ibps-clerk": {
+      "name": "IBPS Clerk/CSA",
+      "aliases": ["ibps clerk", "ibps-clerk"],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Individual test requirements as applicable; numeric values not verified.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "State/category-wise cutoff requires verified record.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "IBPS Clerk/CSA"
+    },
+    "ibps-rrb-officer": {
+      "name": "IBPS RRB Officer",
+      "aliases": ["ibps rrb officer", "ibps-rrb-officer"],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Individual test requirements; numeric values not verified.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Overall cutoff requires verified record.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "IBPS RRB Officer"
+    },
+    "ibps-rrb-assistant": {
+      "name": "IBPS RRB Assistant",
+      "aliases": ["ibps rrb assistant", "ibps-rrb-assistant"],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Individual test requirements; numeric values not verified.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "State/category-wise cutoff requires verified record.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "IBPS RRB Assistant"
+    },
+    "sbi-po": {
+      "name": "SBI PO",
+      "aliases": ["sbi po", "sbi-po"],
+      "sectionalPolicy": "NONE",
+      "sectionalSummary": "Historically no sectional cutoff in Prelims; Mains cycle-specific (NOT VERIFIED).",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Overall cutoff requires verified cycle-specific record.",
+      "stageOverrides": {
+        "Mains": { "sectionalPolicy": "NOT_VERIFIED" }
+      },
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "SBI PO historical scheme reference"
+    },
+    "sbi-clerk": {
+      "name": "SBI Clerk",
+      "aliases": ["sbi clerk", "sbi-clerk"],
+      "sectionalPolicy": "NONE",
+      "sectionalSummary": "Historically no individual test cutoff.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "State/category-wise aggregate cutoff requires verified record.",
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "SBI Clerk historical scheme reference"
+    },
+    "sbi-so": {
+      "name": "SBI SO",
+      "aliases": ["sbi so", "sbi-so"],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Post-specific qualifying rules; not verified.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Post/category-specific cutoff not verified.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "SBI SO"
+    },
+    "rbi-grade-b": {
+      "name": "RBI Grade B",
+      "aliases": ["rbi grade b", "rbi-grade-b"],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Individual section cutoffs (Phase I) / paper-wise requirements (Phase II); numeric values not verified.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Aggregate cutoff requires verified cycle-specific record.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "RBI Grade B"
+    },
+    "rbi-assistant": {
+      "name": "RBI Assistant",
+      "aliases": ["rbi assistant", "rbi-assistant"],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Individual test qualifying requirements; numeric values not verified.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Office/category-wise cutoff not verified.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "RBI Assistant"
+    },
+    "afcat": {
+      "name": "AFCAT",
+      "aliases": ["afcat"],
+      "sectionalPolicy": "NONE",
+      "sectionalSummary": "Historically no sectional cutoff.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Overall cutoff requires verified cycle-specific record.",
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "AFCAT historical scheme reference"
+    },
+    "nda-na": {
+      "name": "NDA & NA",
+      "aliases": ["nda", "nda-na"],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "UPSC-prescribed subject-wise qualifying requirements; cycle-specific numeric values not verified.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Combined written cutoff requires verified record.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "UPSC NDA"
+    },
+    "ssc-cpo-dp-si": {
+      "name": "SSC CPO SI",
+      "aliases": ["ssc cpo", "ssc-cpo", "ssc-cpo-dp-si"],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Cycle-specific minimum qualifying rules (historical: UR 30%, OBC/EWS 25%, Others 20% for applicable papers).",
+      "overallPolicy": "PERCENT_BY_CATEGORY",
+      "overallSummary": "Category/gender/stage-wise cutoff; historical minimum qualifying percentages shown as reference only.",
+      "overallMinPercentByCategory": { "General/UR": 30, "EWS": 25, "OBC-NCL": 25, "SC": 20, "ST": 20, "PwBD": 20, "Ex-servicemen": 20 },
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "Historical SSC CPO scheme reference"
+    },
+    "ssc-cgl": {
+      "name": "SSC CGL",
+      "aliases": ["ssc cgl", "ssc-cgl"],
+      "sectionalPolicy": "NONE",
+      "sectionalSummary": "Tier I: historically no individual subject cutoff. Tier II: section/module qualifying rules (stage-specific).",
+      "overallPolicy": "PERCENT_BY_CATEGORY",
+      "overallSummary": "Historical minimum qualifying percentages (UR 30%, OBC/EWS 25%, Others 20%); selection cutoff not verified.",
+      "overallMinPercentByCategory": { "General/UR": 30, "EWS": 25, "OBC-NCL": 25, "SC": 20, "ST": 20, "PwBD": 20, "Ex-servicemen": 20 },
+      "stageOverrides": {
+        "Tier II": { "sectionalPolicy": "NOT_VERIFIED" }
+      },
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "Historical SSC CGL scheme reference"
+    },
+    "ssc-chsl": {
+      "name": "SSC CHSL",
+      "aliases": ["ssc chsl", "ssc-chsl"],
+      "sectionalPolicy": "NONE",
+      "sectionalSummary": "Tier I: historically no individual subject cutoff. Tier II: section/module qualifying rules (stage-specific).",
+      "overallPolicy": "PERCENT_BY_CATEGORY",
+      "overallSummary": "Historical minimum qualifying percentages (UR 30%, OBC/EWS 25%, Others 20%); selection cutoff not verified.",
+      "overallMinPercentByCategory": { "General/UR": 30, "EWS": 25, "OBC-NCL": 25, "SC": 20, "ST": 20, "PwBD": 20, "Ex-servicemen": 20 },
+      "stageOverrides": {
+        "Tier II": { "sectionalPolicy": "NOT_VERIFIED" }
+      },
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "Historical SSC CHSL scheme reference"
+    },
+    "ssc-gd": {
+      "name": "SSC GD",
+      "aliases": ["ssc gd", "ssc-gd"],
+      "sectionalPolicy": "NONE",
+      "sectionalSummary": "No individual subject cutoff under historical scheme.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Category/state/force-wise cutoff not verified.",
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "Historical SSC GD scheme reference"
+    },
+    "up-police-si": {
+      "name": "UP Police SI",
+      "aliases": ["up police si", "up-police-si"],
+      "sectionalPolicy": "FIXED_PERCENT",
+      "sectionalSummary": "Historically 35% (35/100) in each of the 4 sections (400-mark scheme).",
+      "sectionalMinPercent": 35,
+      "overallPolicy": "FIXED_PERCENT",
+      "overallMinPercent": 50,
+      "overallMaxMarks": 400,
+      "overallSummary": "50% aggregate minimum (200/400) plus category selection cutoff.",
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "Historical UP Police SI 400-mark scheme reference"
+    },
+    "uttarakhand-si": {
+      "name": "Uttarakhand SI",
+      "aliases": ["uttarakhand si", "uttarakhand-si"],
+      "sectionalPolicy": "NOT_VERIFIED",
+      "sectionalSummary": "Recruitment-specific requirements; not verified.",
+      "overallPolicy": "NOT_VERIFIED",
+      "overallSummary": "Category-wise cutoff not verified.",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "Uttarakhand SI"
+    },
+    "rrb-alp": {
+      "name": "RRB ALP",
+      "aliases": ["rrb alp", "rrb-alp"],
+      "sectionalPolicy": "NONE",
+      "sectionalSummary": "CBT-1: no individual subject cutoff. CBT-2: Part A category-wise min, Part B 35%. CBAT: min T-score 42 per battery (not MCQ comparable).",
+      "overallPolicy": "PERCENT_BY_CATEGORY",
+      "overallMinPercentByCategory": { "General/UR": 40, "EWS": 40, "OBC-NCL": 30, "SC": 30, "ST": 25 },
+      "overallSummary": "Historical minimum qualifying %: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%.",
+      "stageOverrides": {
+        "CBT 2": {
+          "sectionalPolicy": "PART_B_35",
+          "partBMinPercent": 35
+        },
+        "CBAT": {
+          "scoreType": "T_SCORE",
+          "sectionalPolicy": "NOT_DIRECTLY_COMPARABLE",
+          "overallPolicy": "NOT_DIRECTLY_COMPARABLE",
+          "sectionalSummary": "Minimum T-score 42 in each test battery. MCQ mock scores cannot be compared against T-scores."
+        }
+      },
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "Historical RRB ALP scheme reference"
+    },
+    "rrb-ntpc": {
+      "name": "RRB NTPC",
+      "aliases": ["rrb ntpc", "rrb-ntpc"],
+      "sectionalPolicy": "NONE",
+      "sectionalSummary": "No individual subject cutoff under historical scheme.",
+      "overallPolicy": "PERCENT_BY_CATEGORY",
+      "overallMinPercentByCategory": { "General/UR": 40, "EWS": 40, "OBC-NCL": 30, "SC": 30, "ST": 25 },
+      "overallSummary": "Historical minimum qualifying %: UR/EWS 40%, OBC-NCL/SC 30%, ST 25%.",
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "Historical RRB NTPC scheme reference"
+    },
+    "rrb-technician": {
+      "name": "RRB Technician",
+      "aliases": ["rrb technician", "rrb-technician"],
+      "sectionalPolicy": "NONE",
+      "sectionalSummary": "No individual subject cutoff under historical scheme.",
+      "overallPolicy": "PERCENT_BY_CATEGORY",
+      "overallMinPercentByCategory": { "General/UR": 40, "EWS": 40, "OBC-NCL": 30, "SC": 30, "ST": 30 },
+      "overallSummary": "Historical minimum qualifying %: UR/EWS 40%, OBC-NCL/SC/ST 30%.",
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "Historical RRB Technician scheme reference"
+    },
+    "rrb-group-d": {
+      "name": "RRB Group D",
+      "aliases": ["rrb group d", "rrb-group-d"],
+      "sectionalPolicy": "NONE",
+      "sectionalSummary": "No individual subject cutoff under historical scheme.",
+      "overallPolicy": "PERCENT_BY_CATEGORY",
+      "overallMinPercentByCategory": { "General/UR": 40, "EWS": 40, "OBC-NCL": 30, "SC": 30, "ST": 30 },
+      "overallSummary": "Historical minimum qualifying %: UR/EWS 40%, OBC-NCL/SC/ST 30%.",
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "Historical RRB Group D scheme reference"
+    },
+    "rpf-si": {
+      "name": "RPF SI",
+      "aliases": ["rpf si", "rpf-si"],
+      "sectionalPolicy": "NONE",
+      "sectionalSummary": "No individual subject cutoff under historical scheme.",
+      "overallPolicy": "PERCENT_BY_CATEGORY",
+      "overallMinPercentByCategory": { "General/UR": 35, "EWS": 35, "OBC-NCL": 35, "SC": 30, "ST": 30 },
+      "overallSummary": "Historical minimum qualifying %: UR/EWS/OBC-NCL 35%, SC/ST 30%.",
+      "verificationStatus": "HISTORICAL_REFERENCE_UNVERIFIED",
+      "sourceRef": "Historical RPF SI scheme reference"
+    },
+    "gate-cse": {
+      "name": "GATE CSE",
+      "aliases": ["gate cse", "gate-cse", "gate"],
+      "sectionalPolicy": "NONE",
+      "sectionalSummary": "No individual subject cutoff.",
+      "overallPolicy": "ANNUAL_PUBLISHED_ONLY",
+      "overallSummary": "Use published annual category-wise qualifying marks. Never compute from mock scores or compare raw marks to 1000-point GATE score.",
+      "scoreType": "RAW_MARKS_VS_PUBLISHED_QUALIFYING",
+      "verificationStatus": "NOT_VERIFIED",
+      "sourceRef": "GATE annual qualifying marks (never computed from mock population)"
+    },
+    "isro": { "name": "ISRO Scientist/Engineer", "aliases": ["isro"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Recruitment-specific requirements.", "overallSummary": "Post/discipline-wise cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "ISRO" },
+    "drdo-ceptam": { "name": "DRDO CEPTAM", "aliases": ["drdo", "ceptam"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Tier/post-specific requirements.", "overallSummary": "Category/post-wise cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "DRDO CEPTAM" },
+    "nic-nielit": { "name": "NIC/NIELIT", "aliases": ["nic", "nielit"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Post-specific requirements.", "overallSummary": "Category-wise cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "NIC/NIELIT" },
+    "bel": { "name": "BEL", "aliases": ["bel"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Recruitment-specific requirements.", "overallSummary": "Post/category-wise cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "BEL" },
+    "hal": { "name": "HAL", "aliases": ["hal"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Recruitment-specific requirements.", "overallSummary": "Post/category-wise cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "HAL" },
+    "barc-oces": { "name": "BARC OCES", "aliases": ["barc"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Official screening rules.", "overallSummary": "Discipline-wise screening cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "BARC OCES" },
+    "npcil": { "name": "NPCIL", "aliases": ["npcil"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Recruitment-specific requirements.", "overallSummary": "Category/post-wise cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "NPCIL" },
+    "uppcl": { "name": "UPPCL", "aliases": ["uppcl"], "sectionalPolicy": "NOT_VERIFIED", "overallPolicy": "NOT_VERIFIED", "sectionalSummary": "Technical/other qualifying requirements where applicable.", "overallSummary": "Category/post-wise cutoff not verified.", "verificationStatus": "NOT_VERIFIED", "sourceRef": "UPPCL" }
+  }
+}

@@ -338,7 +338,11 @@
       const res = await fetch(mod.file);
       if (!res.ok) throw new Error(`Could not load ${mod.file}`);
       const markdown = await res.text();
-      const renderedHtml = renderMarkdown(markdown);
+      let renderedHtml = renderMarkdown(markdown);
+      if (modId === 'ssc-cpo-si-revision' || modId === 'imd-scientific-assistant-revision') {
+        renderedHtml = renderedHtml.replace(/\[([^<>\]]+)\]\((https:\/\/[a-zA-Z0-9._%/?=-]+)\)/g,
+          '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>');
+      }
 
       mainContainer.innerHTML = `
         <div class="revision-meta-bar">

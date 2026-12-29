@@ -5,6 +5,7 @@
   let subjects = [];
   let topicStats = new Map();
   let cutoffBenchmarks = [];
+  let qualificationRules = null;
   let learningResources = null;
   let lastStats = null;
 
@@ -49,9 +50,10 @@
 
     try {
       [papers, subjects] = await Promise.all([App.loadPapersList(), App.loadSubjects()]);
-      [learningResources, cutoffBenchmarks] = await Promise.all([
+      [learningResources, cutoffBenchmarks, qualificationRules] = await Promise.all([
         fetch('data/learning-resource-search-links.json').then((response) => response.ok ? response.json() : null),
         fetch('data/exam-benchmarks.json').then((response) => response.ok ? response.json() : { records: [] }),
+        fetch('data/qualification-rules.json').then((response) => response.ok ? response.json() : null).catch(() => null),
       ]);
       cutoffBenchmarks = cutoffBenchmarks.records || cutoffBenchmarks.benchmarks || [];
       await aggregateTopics();
@@ -59,7 +61,10 @@
       const requestedExamination = new URLSearchParams(window.location.search).get('examination');
       if (requestedExamination) {
         const matching = cutoffBenchmarks.find((record) => record.examinationId === requestedExamination);
-        if (matching) {
+        if (/^(SSC CPO|IMD )/.test(requestedExamination)) {
+          const select = App.qs('#overview-examination');
+          if ([...select.options].some(option => option.value === requestedExamination)) select.value = requestedExamination;
+        } else if (matching) {
           const examSelect = App.qs('#overview-examination');
           const option = [...examSelect.options].find((item) =>
             matching.alternativeNames.some((alias) => normalizeText(item.value).includes(normalizeText(alias)))
@@ -75,12 +80,21 @@
     App.finishStartup();
   }
 
+  function completedEntries(store) {
+    return Object.entries(store).flatMap(([key, state]) => {
+      if (!/^(ssc-cpo-|imd-)/.test(key) || !state?.attempts?.length) return [[key, state]];
+      return state.attempts.map(attempt => [key, {
+        ...attempt, status: 'submitted', submittedAt: attempt.date
+      }]);
+    });
+  }
+
   async function aggregateTopics() {
     const store = App.loadStore();
     topicStats = new Map();
     const period = App.qs('#overview-period')?.value || 'all';
 
-    for (const [key, state] of Object.entries(store)) {
+    for (const [key, state] of completedEntries(store)) {
       if (!state || state.status !== 'submitted') continue;
       const submitted = new Date(state.submittedAt || state.startedAt || 0);
       if (period !== 'all' && Number.isFinite(submitted.getTime())) {
@@ -91,6 +105,23 @@
       const paperId = key.split('::')[0];
       const paper = papers.find((item) => item.id === paperId);
       if (!paper?.file) continue;
+      if (paper.sscCpo || paper.imd) {
+        for (const [topic, totals] of Object.entries(state.topicTotals || {})) {
+          const subject = paper.paperSubject;
+          const id = subject + '::' + topic;
+          const current = topicStats.get(id) || {
+            subject, topic, attempted: 0, correct: 0, incorrect: 0, sessions: new Set(),
+            firstDate: state.submittedAt, lastDate: state.submittedAt
+          };
+          current.correct += totals.correct;
+          current.incorrect += totals.wrong;
+          current.attempted += totals.correct + totals.wrong;
+          current.sessions.add(state.submittedAt);
+          current.lastDate = state.submittedAt;
+          topicStats.set(id, current);
+        }
+        continue;
+      }
       let paperData;
       try {
         paperData = await App.loadPaper(paper.file);
@@ -131,9 +162,10 @@
   }
 
   function populateFilters() {
+    const finished = new Set(completedEntries(App.loadStore()).filter(([, state]) => state?.status === 'submitted').map(([key]) => key.split('::')[0]));
     const exams = [...new Set(papers
-      .filter((paper) => App.getPaperState(paper.id)?.status === 'submitted')
-      .map((paper) => paper.exam || paper.paperSubject || paper.subject || 'General'))].sort();
+      .filter((paper) => finished.has(paper.id))
+      .map((paper) => (paper.sscCpo || paper.imd) ? paper.paperSubject : paper.exam || paper.paperSubject || paper.subject || 'General'))].sort();
     const subjectSelect = App.qs('#overview-subject');
     const examSelect = App.qs('#overview-examination');
     [...new Set([...topicStats.values()].map((value) => value.subject))].sort().forEach((subject) => {
@@ -174,7 +206,9 @@
     const subject = App.qs('#overview-subject').value;
     const status = App.qs('#overview-status').value;
     const sort = App.qs('#overview-sort').value;
+    const exam = App.qs('#overview-examination').value;
     let rows = [...topicStats.values()].filter((row) =>
+      (!/^(SSC CPO|IMD )/.test(exam) || row.subject === exam) &&
       (!subject || row.subject === subject) &&
       (!status || row.status === status)
     );
@@ -224,13 +258,18 @@
   function getAttemptedExaminations() {
     const store = App.loadStore();
     const grouped = new Map();
-    Object.entries(store).forEach(([key, state]) => {
+    completedEntries(store).forEach(([key, state]) => {
       if (!state || state.status !== 'submitted') return;
       const paperId = key.split('::')[0];
       const paper = papers.find((item) => item.id === paperId);
       if (!paper) return;
       const examName = paper.exam || paper.paperSubject || paper.subject || paper.title || 'Other Examination';
-      const benchmark = matchingBenchmark(examName, paper);
+      if (paper.sscCpo && paper.id.endsWith('subject-practice')) return;
+      if (paper.imd && paper.imdTrack !== '2022') return;
+      const benchmark = paper.imd ? cutoffBenchmarks.find(record => record.imd) : paper.sscCpo
+        ? { ...cutoffBenchmarks.find(record => record.examinationId === 'ssc-cpo-dp-si'),
+            examinationId: paper.paperSubject, examinationName: paper.paperSubject, alternativeNames: [] }
+        : matchingBenchmark(examName, paper);
       if (!benchmark) return;
       const recordKey = benchmark.examinationId;
       const current = grouped.get(recordKey) || {
@@ -277,7 +316,7 @@
     const attemptedExams = getAttemptedExaminations();
     const selectedExamination = App.qs('#overview-examination')?.value || '';
     const filteredAttemptedExams = selectedExamination
-      ? attemptedExams.filter((group) => [group.benchmark.examinationName, ...(group.benchmark.alternativeNames || [])].some((alias) => normalizeText(selectedExamination).includes(normalizeText(alias)) || normalizeText(alias).includes(normalizeText(selectedExamination))))
+      ? attemptedExams.filter((group) => group.benchmark.examinationName.startsWith('SSC CPO') ? selectedExamination === group.benchmark.examinationName : [group.benchmark.examinationName, ...(group.benchmark.alternativeNames || [])].some((alias) => normalizeText(selectedExamination).includes(normalizeText(alias)) || normalizeText(alias).includes(normalizeText(selectedExamination))))
       : attemptedExams;
     App.qs('#overview-examination-table').innerHTML = filteredAttemptedExams.length ? filteredAttemptedExams.map((group) => {
       const attempts = group.attempts;
@@ -286,13 +325,13 @@
       const latest = attempts[attempts.length - 1]?.percentage ?? 0;
       const best = percentages.length ? Math.max(...percentages) : 0;
       const officialCutoff = group.benchmark.officialCutoffMarks;
-      let status = 'Official Cutoff Unavailable';
+      let status = group.benchmark.imd ? 'Raw vs normalised' : group.benchmark.examinationName === 'SSC CPO Paper-I' ? '2024 scale differs' : 'Official Cutoff Unavailable';
       let gap = 'N/A';
       if (officialCutoff != null) {
         gap = `${Math.round((latest - officialCutoff) * 100) / 100}`;
         status = latest >= officialCutoff ? 'Above Benchmark' : 'Below Benchmark';
       }
-      const params = new URLSearchParams({ examination: group.benchmark.examinationId });
+      const params = new URLSearchParams({ examination: group.benchmark.imd ? group.benchmark.examinationName : group.benchmark.examinationId });
       return `<tr>
         <td>${escapeHtml(group.benchmark.examinationName)}</td>
         <td>${group.paperIds.size}</td>
@@ -300,7 +339,7 @@
         <td>${group.maximumMarks.toFixed(2)}</td>
         <td>${Math.round(average * 10) / 10}%</td>
         <td>${latest}%</td><td>${Math.round(best * 10) / 10}%</td>
-        <td>${officialCutoff != null ? `${officialCutoff} marks` : 'Official cutoff unavailable'}</td>
+        <td>${group.benchmark.imd ? '<a href="imd.html#cutoffs">2022 · ' + App.imdCutoff(group.benchmark, App.qs('#overview-category').value) + '</a>' : group.benchmark.examinationName === 'SSC CPO Paper-I' ? '<a href="ssc-cpo.html#cutoffs">2024 reference</a>' : officialCutoff != null ? `${officialCutoff} marks` : 'Official cutoff unavailable'}</td>
         <td>${gap}</td><td>${status}</td>
         <td><a class="classic-action-link" href="performance-overview.html?${params.toString()}">View Detailed Overview</a></td>
       </tr>`;
@@ -308,7 +347,7 @@
 
     App.qs('#overview-topic-table').innerHTML = rows.length ? rows.map((row) => {
       const resource = getResource(row.topic);
-      const practiceUrl = 'subject.html';
+      const practiceUrl = row.subject.startsWith('IMD ') ? 'imd.html#revision' : row.subject.startsWith('SSC CPO') ? 'ssc-cpo.html#practice' : 'subject.html';
       return `<tr>
         <td>${escapeHtml(row.subject)}</td>
         <td>${escapeHtml(row.topic)}</td>
@@ -330,8 +369,8 @@
       return `<tr>
         <td>${priority}</td><td>${escapeHtml(row.topic)}</td><td>${row.accuracy}%</td>
         <td><a class="classic-action-link" href="${escapeHtml(resource)}" target="_blank" rel="noopener noreferrer">Watch Lesson</a></td>
-        <td><a class="classic-action-link" href="revision.html">Open Revision Notes</a></td>
-        <td><a class="classic-action-link" href="subject.html">Practise Topic</a></td>
+        <td><a class="classic-action-link" href="revision.html${row.subject.startsWith('IMD ') ? '?module=imd-scientific-assistant-revision' : row.subject.startsWith('SSC CPO') ? '?module=ssc-cpo-si-revision' : ''}">Open Revision Notes</a></td>
+        <td><a class="classic-action-link" href="${row.subject.startsWith('IMD ') ? 'imd.html#revision' : row.subject.startsWith('SSC CPO') ? 'ssc-cpo.html#practice' : 'subject.html'}">Practise Topic</a></td>
       </tr>`;
     }).join('') : '<tr><td colspan="6">No weak or developing topics currently require priority improvement.</td></tr>';
 
@@ -347,9 +386,23 @@
         (!post || benchmark.post === post || benchmark.academy === post || benchmark.branch === post) &&
         (!region || benchmark.region === region || benchmark.state === region)
       );
-    App.qs('#overview-cutoffs').innerHTML = relevant.length ? relevant.map((benchmark) =>
-      `<div class="classic-cutoff-item"><strong>${escapeHtml(benchmark.alternativeNames?.[0] || benchmark.examinationName)}</strong><br>Category: <b>${escapeHtml(selectedCategory)}</b> — Official cutoff: <b>Official Cutoff Unavailable</b><br>Sectional qualifying requirement: ${escapeHtml(benchmark.sectionalCutoff || 'Not specified')}<br><a href="${escapeHtml(benchmark.officialSourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(benchmark.sourceDocument || benchmark.examinationName)} official source</a></div>`
-    ).join('') : '<p>No relevant official cutoff benchmark is available for the attempted examinations.</p>';
+    App.qs('#overview-cutoffs').innerHTML = relevant.length ? relevant.map((benchmark) => {
+      const ev = window.QualificationEvaluator && qualificationRules
+        ? window.QualificationEvaluator.evaluateQualification({
+            examId: benchmark.examinationId,
+            stage: benchmark.stage,
+            category: selectedCategory,
+            benchmarks: cutoffBenchmarks,
+          }, qualificationRules)
+        : null;
+      const qualSummary = ev
+        ? `<br>Sectional status: <b>${escapeHtml(ev.sectionalMinStatus)}</b> · Overall rule: <b>${escapeHtml(ev.finalStatus)}</b>`
+        : '';
+      if (benchmark.imd) {
+        return `<div class="classic-cutoff-item"><strong>IMD 2022</strong> · ${App.imdCutoff(benchmark, selectedCategory)} · Normalised reference only.${qualSummary} <a href="imd.html#cutoffs">View official lists</a></div>`;
+      }
+      return `<div class="classic-cutoff-item"><strong>${escapeHtml(benchmark.alternativeNames?.[0] || benchmark.examinationName)}</strong><br>Category: <b>${escapeHtml(selectedCategory)}</b> — Official cutoff: <b>Official Cutoff Unavailable</b><br>Sectional qualifying requirement: ${escapeHtml(benchmark.sectionalCutoff || 'Not specified')}${qualSummary}<br><a href="${escapeHtml(benchmark.officialSourceUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(benchmark.sourceDocument || benchmark.examinationName)} official source</a></div>`;
+    }).join('') : '<p>No relevant official cutoff benchmark is available for the attempted examinations.</p>';
   }
 
   document.addEventListener('DOMContentLoaded', init);

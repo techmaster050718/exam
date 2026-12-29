@@ -1,0 +1,1831 @@
+{
+  "id": "ssc-cpo-paper-i-07",
+  "title": "SSC CPO Paper-I Mock 07 — Practice",
+  "paperType": "Paper-I",
+  "difficultyLevel": "Practice",
+  "sscCpo": true,
+  "patternStatus": "SSC_2026",
+  "sections": [
+    {
+      "name": "General Intelligence & Reasoning",
+      "durationMin": 15,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-176",
+          "options": [
+            "80",
+            "135",
+            "70",
+            "105"
+          ],
+          "answer": 1,
+          "topic": "Clock",
+          "difficulty": "Moderate",
+          "explanation": "The minute hand is at 180° and the hour hand at 45°. The smaller angle is 135°.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "At 1:30, how many degrees separate the hands of a clock along the smaller arc?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-177",
+          "options": [
+            "Some officers are disciplined",
+            "Ravi is honest",
+            "Some disciplined persons are not officers",
+            "No officer is disciplined"
+          ],
+          "answer": 1,
+          "topic": "Syllogism",
+          "difficulty": "Easy",
+          "explanation": "Every officer is honest by premise. Ravi belongs to this group. Discipline is unspecified.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Statements: All officers are honest. Ravi is an officer. Which conclusion is valid?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-178",
+          "options": [
+            "Below A",
+            "At the same rank",
+            "6 ranks above A",
+            "Cannot be determined"
+          ],
+          "answer": 2,
+          "topic": "Seating & Ranking",
+          "difficulty": "Moderate",
+          "explanation": "From D, move down 3, down 5, then up 2 to reach A. D is 6 ranks above A.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "A is 2 ranks above B. B is 5 ranks below C. C is 3 ranks below D. What is D relative to A?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-179",
+          "options": [
+            "down",
+            "left",
+            "right",
+            "up"
+          ],
+          "answer": 2,
+          "topic": "Visual Series",
+          "difficulty": "Easy",
+          "explanation": "Each turn is 90° clockwise. Turning from up gives right.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "img": "images/ssc-cpo/rotation-1-1.svg",
+          "imgAlt": "right, down, left, up, ?",
+          "q": "An arrow rotates clockwise through a fixed angle at each step. Which direction comes next?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-180",
+          "options": [
+            "21",
+            "18",
+            "19",
+            "20"
+          ],
+          "answer": 2,
+          "topic": "Missing Numbers",
+          "difficulty": "Moderate",
+          "explanation": "Even positions increase by 6, so the missing term is 25 − 6 = 19.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Missing number: 3, ?, 12, 25, 21, 31. Find ? if odd and even positions each form an arithmetic progression."
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-181",
+          "topic": "Date and city matching",
+          "q": "The register lists Pune on 04 June, Surat on 14 June and Kochi on 24 June. Which entry matches both city and date?",
+          "options": [
+            "Pune, 14 June",
+            "Surat, 24 June",
+            "Surat, 14 June",
+            "Kochi, 04 June"
+          ],
+          "answer": 2,
+          "explanation": "The middle entry pairs Surat with 14 June.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "CPO-EXT-37"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-182",
+          "options": [
+            "31",
+            "34",
+            "35",
+            "24"
+          ],
+          "answer": 1,
+          "topic": "Number Series",
+          "difficulty": "Easy",
+          "explanation": "Each term increases by 5. Add this to 29 to get 34.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Find the next number: 9, 14, 19, 24, 29, ?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-183",
+          "options": [
+            "G",
+            "B",
+            "F",
+            "E"
+          ],
+          "answer": 2,
+          "topic": "Coding-Decoding",
+          "difficulty": "Easy",
+          "explanation": "A to D advances three places. Moving three places from C gives F.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Each letter moves forward by the same number of places in the alphabet. If A becomes D, what does C become?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-184",
+          "options": [
+            "North-West",
+            "South-West",
+            "South-East",
+            "North-East"
+          ],
+          "answer": 3,
+          "topic": "Direction & Distance",
+          "difficulty": "Easy",
+          "explanation": "Relative to R, P has both a positive eastward displacement and a positive northward displacement.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "P is 11 km east of Q. Q is 5 km north of R. What is the direction of P from R?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-185",
+          "options": [
+            "20",
+            "22",
+            "21",
+            "4"
+          ],
+          "answer": 0,
+          "topic": "Ranking & Ordering",
+          "difficulty": "Easy",
+          "explanation": "Count the student only once. There are 11 above and 8 below, giving 20 in all.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "With no ties, a student ranks 12 from the top and 9 from the bottom. How many students are there?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-186",
+          "options": [
+            "85",
+            "50",
+            "45",
+            "75"
+          ],
+          "answer": 2,
+          "topic": "Clock",
+          "difficulty": "Moderate",
+          "explanation": "The minute hand is at 180° and the hour hand at 135°. The smaller angle is 45°.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "At 4:30, how many degrees separate the hands of a clock along the smaller arc?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-187",
+          "q": "A code reverses the order of letters and then moves each one forward a place, wrapping Z to A. How is FIELD written?",
+          "options": [
+            "EMEJG",
+            "DLFIE",
+            "EMFJG",
+            "GJFME"
+          ],
+          "answer": 2,
+          "explanation": "Reverse FIELD to DLEIF. Shifting each letter forward gives EMFJG.",
+          "topic": "Coding-Decoding",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-R-188"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-188",
+          "options": [
+            "9 ranks above A",
+            "Below A",
+            "Cannot be determined",
+            "At the same rank"
+          ],
+          "answer": 0,
+          "topic": "Seating & Ranking",
+          "difficulty": "Moderate",
+          "explanation": "From D, move down 3, down 8, then up 2 to reach A. D is 9 ranks above A.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "A is 2 ranks above B. B is 8 ranks below C. C is 3 ranks below D. What is D relative to A?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-189",
+          "options": [
+            "down",
+            "up",
+            "right",
+            "left"
+          ],
+          "answer": 1,
+          "topic": "Visual Series",
+          "difficulty": "Easy",
+          "explanation": "Each turn is 180° clockwise. Turning from down gives up.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "img": "images/ssc-cpo/rotation-0-2.svg",
+          "imgAlt": "up, down, up, down, ?",
+          "q": "An arrow rotates clockwise through a fixed angle at each step. Which direction comes next?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-190",
+          "options": [
+            "16",
+            "17",
+            "18",
+            "19"
+          ],
+          "answer": 1,
+          "topic": "Missing Numbers",
+          "difficulty": "Moderate",
+          "explanation": "Even positions increase by 6, so the missing term is 23 − 6 = 17.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Missing number: 3, ?, 12, 23, 21, 29. Find ? if odd and even positions each form an arithmetic progression."
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-191",
+          "options": [
+            "22",
+            "35",
+            "34",
+            "30"
+          ],
+          "answer": 2,
+          "topic": "Number Series",
+          "difficulty": "Easy",
+          "explanation": "Each term increases by 6. Add this to 28 to get 34.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Find the next number: 4, 10, 16, 22, 28, ?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-192",
+          "options": [
+            "35",
+            "31",
+            "36",
+            "23"
+          ],
+          "answer": 0,
+          "topic": "Number Series",
+          "difficulty": "Easy",
+          "explanation": "Each term increases by 6. Add this to 29 to get 35.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Find the next number: 5, 11, 17, 23, 29, ?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-193",
+          "options": [
+            "L",
+            "P",
+            "Q",
+            "O"
+          ],
+          "answer": 1,
+          "topic": "Coding-Decoding",
+          "difficulty": "Easy",
+          "explanation": "A to D advances three places. Moving three places from M gives P.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Each letter moves forward by the same number of places in the alphabet. If A becomes D, what does M become?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-194",
+          "options": [
+            "South-East",
+            "South-West",
+            "North-West",
+            "North-East"
+          ],
+          "answer": 3,
+          "topic": "Direction & Distance",
+          "difficulty": "Easy",
+          "explanation": "Relative to R, P has both a positive eastward displacement and a positive northward displacement.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "P is 10 km east of Q. Q is 6 km north of R. What is the direction of P from R?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-195",
+          "q": "Every file cleared today has a digital signature. Some signed files are confidential. Which statement must follow?",
+          "options": [
+            "Every signed file was cleared today",
+            "No unsigned file was cleared today",
+            "Some files cleared today are confidential",
+            "No confidential file was cleared today"
+          ],
+          "answer": 1,
+          "explanation": "The first premise excludes unsigned files from today’s clearances. The confidential subset need not overlap those clearances.",
+          "topic": "Statement and conclusion",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-R-194"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-196",
+          "q": "Using the relation of an instrument to the quantity it measures, complete the analogy. Barometer is to pressure as hygrometer is to what?",
+          "options": [
+            "Wind speed",
+            "Humidity",
+            "Temperature",
+            "Altitude"
+          ],
+          "answer": 1,
+          "explanation": "A hygrometer measures humidity. Wind speed is measured by an anemometer.",
+          "topic": "Analogy",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-R-198"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-197",
+          "q": "If 1 January of a leap year is Monday, what day is 1 March of that year?",
+          "options": [
+            "Saturday",
+            "Wednesday",
+            "Friday",
+            "Thursday"
+          ],
+          "answer": 2,
+          "explanation": "January and February contain 60 days together. The remainder on division by seven is four.",
+          "topic": "Calendar",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-R-193"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-198",
+          "q": "Five people sit in a row facing north. P sits immediately left of Q. R sits at the right end. S sits between Q and R, adjacent to both. Who sits at the left end if T is the fifth person?",
+          "options": [
+            "T",
+            "P",
+            "S",
+            "Q"
+          ],
+          "answer": 0,
+          "explanation": "Place R fifth, S fourth, Q third and P second. The remaining seat belongs to T.",
+          "topic": "Seating & Ranking",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-R-189"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-199",
+          "options": [
+            "right",
+            "up",
+            "left",
+            "down"
+          ],
+          "answer": 2,
+          "topic": "Visual Series",
+          "difficulty": "Easy",
+          "explanation": "Each turn is 270° clockwise. Turning from up gives left.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "img": "images/ssc-cpo/rotation-3-3.svg",
+          "imgAlt": "left, down, right, up, ?",
+          "q": "An arrow rotates clockwise through a fixed angle at each step. Which direction comes next?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-R-200",
+          "q": "Kiran’s brother Ajay is the father of Veena. Veena’s mother is the only child of Ravi. How is Ravi related to Veena?",
+          "options": [
+            "Brother",
+            "Uncle",
+            "Paternal grandfather",
+            "Maternal grandfather"
+          ],
+          "answer": 3,
+          "explanation": "Ravi is the father of Veena’s mother. Kiran’s relationship is irrelevant.",
+          "topic": "Blood relations",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-R-199"
+        }
+      ]
+    },
+    {
+      "name": "General Knowledge & Awareness",
+      "durationMin": 15,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-176",
+          "options": [
+            "Ministry of Finance",
+            "SEBI",
+            "NITI Aayog",
+            "Reserve Bank of India"
+          ],
+          "answer": 3,
+          "topic": "Economics",
+          "difficulty": "Easy",
+          "explanation": "The RBI announces the committee’s decisions on the policy repo rate.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which institution publishes the monetary policy resolutions of India’s Monetary Policy Committee?",
+          "referenceUrl": "https://rbi.org.in/scriptS/BS_PressReleaseDisplay.aspx?prid=64116"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-177",
+          "options": [
+            "Ohm",
+            "Volt",
+            "Ampere",
+            "Coulomb"
+          ],
+          "answer": 0,
+          "topic": "Science",
+          "difficulty": "Easy",
+          "explanation": "One ohm is one volt per ampere, from R = V/I.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "What is the SI derived unit of electrical resistance?",
+          "referenceUrl": "https://www.nist.gov/glossary-term/28441"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-178",
+          "options": [
+            "Golgi apparatus",
+            "Chloroplast",
+            "Ribosome",
+            "Mitochondria"
+          ],
+          "answer": 1,
+          "topic": "Science",
+          "difficulty": "Easy",
+          "explanation": "Chloroplasts contain chlorophyll, which absorbs light for photosynthesis.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "In which organelle of a green leaf cell does photosynthesis occur?",
+          "referenceUrl": "https://ncert.nic.in/textbook/pdf/iesc102.pdf#page=11"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-179",
+          "options": [
+            "Kerala",
+            "Odisha",
+            "Assam",
+            "Tamil Nadu"
+          ],
+          "answer": 3,
+          "topic": "Culture",
+          "difficulty": "Easy",
+          "explanation": "Bharatanatyam belongs to the classical dance tradition of Tamil Nadu.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "With which Indian state is Bharatanatyam traditionally associated?",
+          "referenceUrl": "https://www.indiainfiji.gov.in/images/Indian-Classical-Dance-BHARATNATYAM-01.pdf#page=1"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-180",
+          "options": [
+            "BSF",
+            "CISF",
+            "SSB",
+            "ITBP"
+          ],
+          "answer": 0,
+          "topic": "Defence",
+          "difficulty": "Easy",
+          "explanation": "The Border Security Force guards these borders. The ITBP guards the India–China frontier.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which force primarily guards India’s international borders with Pakistan and Bangladesh in peacetime?",
+          "referenceUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2344931&lang=2&reg=48"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-181",
+          "options": [
+            "Article 370",
+            "Article 19",
+            "Article 21",
+            "Article 32"
+          ],
+          "answer": 2,
+          "topic": "Polity",
+          "difficulty": "Easy",
+          "explanation": "Article 21 requires a procedure established by law before either can be taken away.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which article of the Indian Constitution protects life and personal liberty?",
+          "referenceUrl": "https://www.indiacode.nic.in/bitstream/123456789/16124/1/the_constitution_of_india.pdf?fm=pdf#page=28"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-182",
+          "options": [
+            "12",
+            "11",
+            "13",
+            "10"
+          ],
+          "answer": 1,
+          "topic": "Polity",
+          "difficulty": "Easy",
+          "explanation": "Ten duties were included initially. The 86th Amendment added the eleventh.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "How many Fundamental Duties are listed in Article 51A?",
+          "referenceUrl": "https://jnanabhumi.ap.gov.in/files/Materials24/Meterial_20240208_191536.pdf#page=47"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-183",
+          "options": [
+            "1856",
+            "1764",
+            "1857",
+            "1757"
+          ],
+          "answer": 1,
+          "topic": "History",
+          "difficulty": "Easy",
+          "explanation": "The East India Company fought the combined armies at Buxar in October 1764. Plassey was in 1757.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "In which year was the Battle of Buxar fought?",
+          "referenceUrl": "https://censusindia.gov.in/nada/index.php/catalog/262/download/698/DH_2011_1030_PART_A_DCHB_BUXAR.pdf#page=7"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-184",
+          "options": [
+            "Harsha",
+            "Chandragupta Maurya",
+            "Samudragupta",
+            "Ashoka"
+          ],
+          "answer": 1,
+          "topic": "History",
+          "difficulty": "Easy",
+          "explanation": "Chandragupta Maurya displaced the Nanda dynasty. Ashoka ruled later.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Who founded the Mauryan Empire?",
+          "referenceUrl": "https://eastgodavari.ap.gov.in/about-district/history/"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-185",
+          "options": [
+            "Arctic Circle",
+            "Tropic of Capricorn",
+            "Equator",
+            "Tropic of Cancer"
+          ],
+          "answer": 3,
+          "topic": "Geography",
+          "difficulty": "Easy",
+          "explanation": "The Tropic of Cancer crosses the district near Ormanjhi, about 23.5° north of the equator.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which line of latitude passes through the Ranchi district of Jharkhand?",
+          "referenceUrl": "https://tourism.jharkhand.gov.in/destinationDetails/196"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-186",
+          "topic": "Economics",
+          "q": "Under section 42 of the RBI Act, which requirement concerns the minimum cash balance scheduled commercial banks maintain with the RBI?",
+          "options": [
+            "Bank Rate",
+            "Statutory Liquidity Ratio",
+            "Cash Reserve Ratio",
+            "Capital Adequacy Ratio"
+          ],
+          "answer": 2,
+          "explanation": "CRR refers to the prescribed cash balance with the Reserve Bank.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://dbieold.rbi.org.in/DBIE/doc/Comprehensive%20Guide%20for%20Monthly%20Bulletin.pdf#page=8",
+          "canonicalId": "GA-18"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-187",
+          "topic": "Polity",
+          "q": "In which House of Parliament may a Union Money Bill be introduced?",
+          "options": [
+            "A joint sitting only",
+            "Rajya Sabha alone",
+            "Lok Sabha alone",
+            "Either House"
+          ],
+          "answer": 2,
+          "explanation": "Article 109 bars introduction in the Council of States, leaving the House of the People.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://indiacode.gov.in/server/api/core/bitstreams/2bd776ff-891e-444c-9344-f63df7b299fc/content",
+          "canonicalId": "GA-12"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-188",
+          "q": "Which team did India defeat in the 2024 ICC Men’s T20 World Cup final?",
+          "options": [
+            "New Zealand",
+            "South Africa",
+            "Australia",
+            "England"
+          ],
+          "answer": 1,
+          "explanation": "India won the final against South Africa by seven runs.",
+          "topic": "Sports",
+          "difficulty": "Easy",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://www.icc-cricket.com/tournaments/t20cricketworldcup/news/live-india-and-south-africa-face-off-in-t20-world-cup-final",
+          "canonicalId": "SCPO-G-200"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-189",
+          "q": "Which city is the capital of Nepal?",
+          "options": [
+            "Dhaka",
+            "Colombo",
+            "Kathmandu",
+            "Thimphu"
+          ],
+          "answer": 2,
+          "explanation": "Kathmandu is Nepal’s capital. Thimphu and Dhaka are the capitals of Bhutan and Bangladesh respectively.",
+          "topic": "Neighbouring countries",
+          "difficulty": "Easy",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://nic.gov.np/files/new_files/constitution-of-nepal.pdf#page=193",
+          "canonicalId": "SCPO-G-198"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-190",
+          "topic": "Science",
+          "q": "A laboratory records a temperature of 300 K. What is its value on the Celsius scale?",
+          "options": [
+            "26.85 °C",
+            "573.15 °C",
+            "−26.85 °C",
+            "27.85 °C"
+          ],
+          "answer": 0,
+          "explanation": "Subtract 273.15 from the kelvin value to obtain 26.85 °C.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+          "canonicalId": "GA-5"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-191",
+          "topic": "Science",
+          "q": "Which pair contains only SI base units?",
+          "options": [
+            "Newton and metre",
+            "Mole and candela",
+            "Kelvin and joule",
+            "Volt and ampere"
+          ],
+          "answer": 1,
+          "explanation": "Mole and candela measure amount of substance and luminous intensity respectively. Joule, newton and volt are derived units.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+          "canonicalId": "GA-4"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-192",
+          "topic": "Polity",
+          "q": "The 74th Constitutional Amendment principally concerns which institution?",
+          "options": [
+            "Municipalities",
+            "Inter-State Council",
+            "High Courts",
+            "Finance Commission"
+          ],
+          "answer": 0,
+          "explanation": "The amendment concerns urban local bodies under Part IXA.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://secforuts.mha.gov.in/documents/",
+          "canonicalId": "GA-17"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-193",
+          "topic": "Science",
+          "q": "Which physical quantity has the SI unit tesla?",
+          "options": [
+            "Luminous intensity",
+            "Magnetic flux density",
+            "Electric charge",
+            "Potential difference"
+          ],
+          "answer": 1,
+          "explanation": "Magnetic flux density is measured in teslas, equivalent to webers per square metre.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+          "canonicalId": "GA-8"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-194",
+          "topic": "Culture",
+          "q": "Which state gives its name to the classical dance form Odissi?",
+          "options": [
+            "Gujarat",
+            "Assam",
+            "Odisha",
+            "Kerala"
+          ],
+          "answer": 2,
+          "explanation": "Odissi is the classical dance tradition of Odisha.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/experiences/art/dance-forms.html",
+          "canonicalId": "GA-22"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-195",
+          "topic": "Polity",
+          "q": "Which schedule lists 29 subjects relevant to the functions of Panchayats?",
+          "options": [
+            "Eleventh",
+            "Tenth",
+            "Twelfth",
+            "Seventh"
+          ],
+          "answer": 0,
+          "explanation": "The Eleventh Schedule accompanies the provisions for rural local government.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://secforuts.mha.gov.in/documents/",
+          "canonicalId": "GA-16"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-196",
+          "q": "Which ISRO mission demonstrated docking of two Indian satellites on 16 January 2025?",
+          "options": [
+            "Aditya-L1",
+            "SpaDeX",
+            "AstroSat",
+            "Chandrayaan-2"
+          ],
+          "answer": 1,
+          "explanation": "SpaDeX demonstrated in-orbit docking of the two spacecraft in January 2025.",
+          "topic": "Current affairs",
+          "difficulty": "Easy",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://www.isro.gov.in/spadex_docking.html",
+          "canonicalId": "SCPO-G-199"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-197",
+          "topic": "Current affairs",
+          "q": "Which pairing correctly identifies the lander and rover of Chandrayaan-3, in that order?",
+          "options": [
+            "Pragyan and Vikram",
+            "Aryabhata and Rohini",
+            "Vikram and Pragyan",
+            "Vikram and Aditya"
+          ],
+          "answer": 2,
+          "explanation": "Vikram carried the rover Pragyan during the lunar landing of 23 August 2023.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://www.isro.gov.in/ISRO_EN/Release_of_Chandrayaan-3_science_data_to_the_Scientific_Community.html",
+          "canonicalId": "GA-1"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-198",
+          "topic": "Polity",
+          "q": "Which article expressly provides for the right to education as a Fundamental Right?",
+          "options": [
+            "Article 41",
+            "Article 21A",
+            "Article 19",
+            "Article 51"
+          ],
+          "answer": 1,
+          "explanation": "Article 21A appears in Part III. Article 41 is a Directive Principle.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://indiacode.gov.in/server/api/core/bitstreams/2bd776ff-891e-444c-9344-f63df7b299fc/content",
+          "canonicalId": "GA-11"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-199",
+          "topic": "Culture",
+          "q": "Which classical dance form is associated with the monastic traditions of Assam?",
+          "options": [
+            "Odissi",
+            "Sattriya",
+            "Manipuri",
+            "Kathakali"
+          ],
+          "answer": 1,
+          "explanation": "Sattriya developed in the religious institutions of Assam.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://www.prod.incredibleindia.gov.in/content/incredible-india-v2/en/experiences/art/dance-forms.html",
+          "canonicalId": "GA-20"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-G-200",
+          "topic": "Polity",
+          "q": "Which constitutional provision expressly abolishes untouchability?",
+          "options": [
+            "Article 23",
+            "Article 14",
+            "Article 17",
+            "Article 18"
+          ],
+          "answer": 2,
+          "explanation": "Article 17 prohibits the practice of untouchability in any form. Article 18 concerns titles.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://indiacode.gov.in/server/api/core/bitstreams/2bd776ff-891e-444c-9344-f63df7b299fc/content",
+          "canonicalId": "GA-9"
+        }
+      ]
+    },
+    {
+      "name": "Quantitative Aptitude",
+      "durationMin": 15,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-176",
+          "options": [
+            "₹1250",
+            "₹1025",
+            "₹750",
+            "₹1000"
+          ],
+          "answer": 0,
+          "topic": "Percentage & Profit",
+          "difficulty": "Easy",
+          "explanation": "Profit is ₹250. Add it to ₹1000 to obtain ₹1250.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "An article costs ₹1000. At what selling price does the profit become 25%?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-177",
+          "options": [
+            "36.5",
+            "38",
+            "38.5",
+            "37.5"
+          ],
+          "answer": 3,
+          "topic": "Average",
+          "difficulty": "Easy",
+          "explanation": "The endpoints are 24 and 51. Their midpoint is 37.5.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "What is the mean of 28 consecutive integers starting at 24?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-178",
+          "topic": "Bar charts",
+          "q": "The heights of three bars are 4, 7 and 9 cm. The first represents 120 units. What percentage of the total does the tallest bar represent on this linear scale with a zero baseline?",
+          "options": [
+            "60%",
+            "40%",
+            "50%",
+            "45%"
+          ],
+          "answer": 3,
+          "explanation": "The scale cancels. The tallest bar accounts for 9 of 20 cm, or 45%.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "CPO-EXT-07"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-179",
+          "options": [
+            "440",
+            "629",
+            "2200",
+            "1069"
+          ],
+          "answer": 3,
+          "topic": "Mensuration",
+          "difficulty": "Moderate",
+          "explanation": "Two bases and the curved wall give 2πr(r+h) = 44 × 10 × 17 / 7 ≈ 1069 cm².",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Find the total surface area of a closed cylinder with radius 10 cm and height 7 cm (use π=22/7 and round to the nearest square centimetre)."
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-180",
+          "options": [
+            "42.00 km/h",
+            "13.00 km/h",
+            "1.17 km/h",
+            "1.00 km/h"
+          ],
+          "answer": 2,
+          "topic": "Time, Speed & Distance",
+          "difficulty": "Easy",
+          "explanation": "Divide distance by elapsed time. 7 km / 6 h gives 1.17 km/h to two decimal places.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "A vehicle covers 7 km in 6 hours. What is its average speed? Give the answer to two decimal places."
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-181",
+          "topic": "Ratio",
+          "q": "If A to B is 3 to 5 and B to C is 10 to 7, what is C’s share of a total of ₹4,600?",
+          "options": [
+            "₹1,600",
+            "₹1,400",
+            "₹2,000",
+            "₹1,200"
+          ],
+          "answer": 1,
+          "explanation": "The combined ratio is 6 to 10 to 7. Each of 23 parts is ₹200, so C gets ₹1,400.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "CPO-EXT-27"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-182",
+          "options": [
+            "15",
+            "17",
+            "16.5",
+            "16"
+          ],
+          "answer": 3,
+          "topic": "Average",
+          "difficulty": "Easy",
+          "explanation": "The endpoints are 10 and 22. Their midpoint is 16.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "What is the mean of 13 consecutive integers starting at 10?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-183",
+          "options": [
+            "35",
+            "24",
+            "59",
+            "40"
+          ],
+          "answer": 2,
+          "topic": "Algebraic Identities",
+          "difficulty": "Easy",
+          "explanation": "Apply the difference of squares to get 49 − 25 + 35 = 59.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Simplify: (7+5)(7−5) + 35."
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-184",
+          "options": [
+            "534",
+            "943",
+            "157",
+            "377"
+          ],
+          "answer": 0,
+          "topic": "Mensuration",
+          "difficulty": "Moderate",
+          "explanation": "Two bases and the curved wall give 2πr(r+h) = 44 × 5 × 17 / 7 ≈ 534 cm².",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Find the total surface area of a closed cylinder with radius 5 cm and height 12 cm (use π=22/7 and round to the nearest square centimetre)."
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-185",
+          "options": [
+            "18.00 km/h",
+            "72.00 km/h",
+            "6.00 km/h",
+            "2.00 km/h"
+          ],
+          "answer": 3,
+          "topic": "Time, Speed & Distance",
+          "difficulty": "Easy",
+          "explanation": "Divide distance by elapsed time. 12 km / 6 h gives 2.00 km/h to two decimal places.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "A vehicle covers 12 km in 6 hours. What is its average speed? Give the answer to two decimal places."
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-186",
+          "options": [
+            "₹850.5",
+            "₹1249.5",
+            "₹1050",
+            "₹1069"
+          ],
+          "answer": 1,
+          "topic": "Percentage & Profit",
+          "difficulty": "Easy",
+          "explanation": "Profit is ₹199.5. Add it to ₹1050 to obtain ₹1249.5.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "An article costs ₹1050. At what selling price does the profit become 19%?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-187",
+          "options": [
+            "25.5",
+            "23.5",
+            "25",
+            "24.5"
+          ],
+          "answer": 3,
+          "topic": "Average",
+          "difficulty": "Easy",
+          "explanation": "The endpoints are 16 and 33. Their midpoint is 24.5.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "What is the mean of 18 consecutive integers starting at 16?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-188",
+          "options": [
+            "44",
+            "164",
+            "130",
+            "120"
+          ],
+          "answer": 1,
+          "topic": "Algebraic Identities",
+          "difficulty": "Easy",
+          "explanation": "Apply the difference of squares to get 144 − 100 + 120 = 164.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Simplify: (12+10)(12−10) + 120."
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-189",
+          "options": [
+            "1194",
+            "629",
+            "2829",
+            "566"
+          ],
+          "answer": 0,
+          "topic": "Mensuration",
+          "difficulty": "Moderate",
+          "explanation": "Two bases and the curved wall give 2πr(r+h) = 44 × 10 × 19 / 7 ≈ 1194 cm².",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Find the total surface area of a closed cylinder with radius 10 cm and height 9 cm (use π=22/7 and round to the nearest square centimetre)."
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-190",
+          "options": [
+            "12.00 km/h",
+            "1.00 km/h",
+            "36.00 km/h",
+            "0.00 km/h"
+          ],
+          "answer": 1,
+          "topic": "Time, Speed & Distance",
+          "difficulty": "Easy",
+          "explanation": "Divide distance by elapsed time. 6 km / 6 h gives 1.00 km/h to two decimal places.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "A vehicle covers 6 km in 6 hours. What is its average speed? Give the answer to two decimal places."
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-191",
+          "options": [
+            "₹850",
+            "₹646",
+            "₹1054",
+            "₹874"
+          ],
+          "answer": 2,
+          "topic": "Percentage & Profit",
+          "difficulty": "Easy",
+          "explanation": "Profit is ₹204. Add it to ₹850 to obtain ₹1054.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "An article costs ₹850. At what selling price does the profit become 24%?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-192",
+          "q": "An inlet fills a tank in 6 hours. With a leak it takes 8 hours. How long would the leak alone take to empty half a full tank at constant rate?",
+          "options": [
+            "12 hours",
+            "16 hours",
+            "4 hours",
+            "24 hours"
+          ],
+          "answer": 0,
+          "explanation": "The leak drains 1/6 − 1/8 = 1/24 tank per hour. Half a tank takes 12 hours.",
+          "topic": "Work and time",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-192"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-193",
+          "q": "A positive number x satisfies x + 1/x = 5. Find x³ + 1/x³.",
+          "options": [
+            "115",
+            "100",
+            "110",
+            "125"
+          ],
+          "answer": 2,
+          "explanation": "Cubing the given sum gives x³ + 1/x³ + 3 × 5 = 125.",
+          "topic": "Algebraic Identities",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-181"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-194",
+          "q": "At a fixed rate, compound interest compounded annually exceeds simple interest by ₹72 over two years on ₹5,000. What is the positive annual rate?",
+          "options": [
+            "6%",
+            "14.4%",
+            "10%",
+            "12%"
+          ],
+          "answer": 3,
+          "explanation": "The difference equals principal times the squared annual rate. √(72/5000) = 0.12.",
+          "topic": "Interest",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-191"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-195",
+          "q": "For acute θ, tan θ = 3/4. Find (sin θ + cos θ)².",
+          "options": [
+            "1/25",
+            "25/49",
+            "7/5",
+            "49/25"
+          ],
+          "answer": 3,
+          "explanation": "A right triangle with legs 3 and 4 has hypotenuse 5. Squaring (3 + 4)/5 gives 49/25.",
+          "topic": "Trigonometry",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-200"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-196",
+          "q": "A and B invest in the ratio 3 to 5. After four months A doubles the investment and B withdraws one fifth. What is A’s share of ₹28,000 annual profit, proportional to capital multiplied by time?",
+          "options": [
+            "₹10,500",
+            "₹13,000",
+            "₹15,000",
+            "₹16,800"
+          ],
+          "answer": 2,
+          "explanation": "Capital-months are 3 × 4 + 6 × 8 = 60 and 5 × 4 + 4 × 8 = 52. A receives 15/28.",
+          "topic": "Ratio",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-189"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-197",
+          "q": "What is the units digit of 7 raised to the power 103 plus 3 raised to the power 102?",
+          "options": [
+            "2",
+            "0",
+            "8",
+            "6"
+          ],
+          "answer": 0,
+          "explanation": "Powers of both bases repeat their last digits every four terms. The last digits are 3 and 9.",
+          "topic": "Number systems",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-185"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-198",
+          "q": "A trader marks goods 40% above cost, then allows successive discounts of 10% and 15%. What is the profit percentage?",
+          "options": [
+            "9%",
+            "7.1%",
+            "5%",
+            "11.5%"
+          ],
+          "answer": 1,
+          "explanation": "The selling price relative to cost is 1.4 × 0.9 × 0.85 = 1.071.",
+          "topic": "Discount",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-184"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-199",
+          "q": "In a pie chart of a ₹72,000 budget, rent occupies 110° and travel 65°. If 20% of rent is transferred to travel, what is the new travel allocation?",
+          "options": [
+            "₹15,600",
+            "₹17,400",
+            "₹18,000",
+            "₹13,000"
+          ],
+          "answer": 1,
+          "explanation": "Each degree represents ₹200. Travel gains 22°, bringing it to 87 × ₹200.",
+          "topic": "Data interpretation",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-194"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-Q-200",
+          "q": "Two similar triangles have areas in the ratio 25 to 49. Their perimeters differ by 18 cm. Find the larger perimeter.",
+          "options": [
+            "45 cm",
+            "63 cm",
+            "72 cm",
+            "54 cm"
+          ],
+          "answer": 1,
+          "explanation": "Perimeters are in the ratio 5 to 7. Two parts equal 18 cm, so seven parts equal 63 cm.",
+          "topic": "Geometry",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-Q-183"
+        }
+      ]
+    },
+    {
+      "name": "English Comprehension",
+      "durationMin": 15,
+      "questions": [
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-011",
+          "options": [
+            "Hypotheses need no revision",
+            "Tradition is more reliable than measurement",
+            "Evidence and testing improve scientific conclusions",
+            "Popularity proves scientific truth"
+          ],
+          "answer": 2,
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "passage": "Science progresses through disciplined doubt. A hypothesis must be tested against evidence, repeated under comparable conditions, and revised when observations contradict it. Popularity is not proof, and tradition does not replace measurement.",
+          "explanation": "The author calls for repeated tests and revision when observations conflict with a hypothesis.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which statement best summarises the passage?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-012",
+          "options": [
+            "Rivers clean themselves",
+            "Citizens should avoid reporting pollution",
+            "Only factories pollute rivers",
+            "Policy must combine regulation, infrastructure and participation"
+          ],
+          "answer": 3,
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "passage": "Urban rivers often fail because waste flows are treated as someone else’s problem. Effective water policy combines monitoring, industrial accountability, sewage treatment and public participation. Clean water is therefore a shared administrative and civic responsibility.",
+          "explanation": "Monitoring and industrial accountability require sewage treatment and citizen participation as well.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which statement best summarises the passage?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-013",
+          "options": [
+            "Rules replace accountability",
+            "Public institutions need secrecy",
+            "Transparency and timely execution sustain institutions",
+            "Transparency delays administration"
+          ],
+          "answer": 2,
+          "topic": "Reading Comprehension",
+          "difficulty": "Moderate",
+          "passage": "Reliable public institutions depend on transparent decisions and accessible rules. When procedures are clear, citizens can plan their actions and hold officials accountable. However, transparency must be paired with timely execution; a published rule that remains ignored is little more than rhetoric.",
+          "explanation": "The author values accessible rules but warns that publication alone cannot ensure implementation.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which statement best summarises the passage?"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-014",
+          "options": [
+            "plentiful",
+            "ample",
+            "belated",
+            "numerous"
+          ],
+          "answer": 2,
+          "topic": "Vocabulary",
+          "difficulty": "Easy",
+          "explanation": "Belated describes something that comes late. Timely means occurring at the appropriate time.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Choose the antonym of “timely”.",
+          "referenceUrl": "https://dictionary.cambridge.org/us/dictionary/english/belated"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-015",
+          "options": [
+            "Tangible",
+            "Legible",
+            "Audible",
+            "Visible"
+          ],
+          "answer": 2,
+          "topic": "One-word Substitution",
+          "difficulty": "Easy",
+          "explanation": "Audible means capable of being heard.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which word means “capable of being heard”?",
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/audible"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-016",
+          "options": [
+            "The proposals is acceptable.",
+            "Neither of the proposals is acceptable.",
+            "A pair of shoes were missing.",
+            "Each of the proposals are acceptable."
+          ],
+          "answer": 1,
+          "topic": "Grammar",
+          "difficulty": "Easy",
+          "explanation": "Neither and each take singular verbs here. The plural proposals requires are as a subject, and pair requires was.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which sentence follows formal subject–verb agreement?",
+          "referenceUrl": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-017",
+          "options": [
+            "accommodation",
+            "accomodation",
+            "acommodation",
+            "accommadation"
+          ],
+          "answer": 0,
+          "topic": "Spelling",
+          "difficulty": "Easy",
+          "explanation": "Accommodation contains both a double c and a double m.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Select the correctly spelt word.",
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/accommodation"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-018",
+          "options": [
+            "Raise the bar",
+            "Carry forward",
+            "Drop the ball",
+            "Call off"
+          ],
+          "answer": 3,
+          "topic": "Idioms & Phrases",
+          "difficulty": "Easy",
+          "explanation": "To call off a meeting is to cancel it. To carry it forward is to continue it.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which phrasal verb means to cancel a scheduled event?",
+          "referenceUrl": "https://dictionary.cambridge.org/thesaurus/articles/to-cancel-something"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-019",
+          "options": [
+            "at",
+            "in",
+            "between",
+            "of"
+          ],
+          "answer": 1,
+          "topic": "Prepositions",
+          "difficulty": "Easy",
+          "explanation": "The fixed expression is “in consultation with”, meaning after discussing the matter with someone.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Choose the correct preposition: “The decision was taken ___ consultation with the advisory board.”",
+          "referenceUrl": "https://dictionary.cambridge.org/us/dictionary/english/in-consultation-with"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-020",
+          "options": [
+            "R S P Q",
+            "R S Q P",
+            "R Q P S",
+            "R P S Q"
+          ],
+          "answer": 0,
+          "topic": "Sentence Rearrangement",
+          "difficulty": "Easy",
+          "explanation": "The board approved the policy after a detailed review. The direct object follows approved.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Arrange P (the policy), Q (after a detailed review), R (the board) and S (approved) to say what the board did. Begin with R."
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-021",
+          "topic": "Narration",
+          "q": "Choose the reported form of “Have you checked the lock?” she asked me. Use backshift.",
+          "options": [
+            "She told me to check the lock.",
+            "She asked me whether I had checked the lock.",
+            "She asked me whether have I checked the lock.",
+            "She asked me had I checked the lock."
+          ],
+          "answer": 1,
+          "explanation": "Whether introduces a yes-or-no question in statement order. Present perfect becomes past perfect.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/reported-speech",
+          "canonicalId": "EN-43"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-022",
+          "topic": "Voice",
+          "q": "Change “Someone stole the documents last night” to the passive without naming the agent.",
+          "options": [
+            "The documents had stolen last night.",
+            "The documents were stealing last night.",
+            "The documents were stolen last night.",
+            "The documents are stolen last night."
+          ],
+          "answer": 2,
+          "explanation": "The simple past passive uses were and the participle stolen.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/active-passive-voice?page=1",
+          "canonicalId": "EN-33"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-023",
+          "topic": "Prepositions",
+          "q": "The panel congratulated her ___ winning the scholarship.",
+          "options": [
+            "into",
+            "from",
+            "to",
+            "on"
+          ],
+          "answer": 3,
+          "explanation": "The usual construction is congratulate someone on an achievement.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-22"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-024",
+          "options": [
+            "ample",
+            "verbose",
+            "numerous",
+            "plentiful"
+          ],
+          "answer": 1,
+          "topic": "Vocabulary",
+          "difficulty": "Easy",
+          "explanation": "Verbose means using more words than necessary, the opposite of concise.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Choose the antonym of “concise”.",
+          "referenceUrl": "https://dictionary.cambridge.org/dictionary/english/verbose"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-025",
+          "options": [
+            "Psephologist",
+            "Philologist",
+            "Cartographer",
+            "Palaeontologist"
+          ],
+          "answer": 0,
+          "topic": "One-word Substitution",
+          "difficulty": "Easy",
+          "explanation": "Psephologist means a person who studies elections and voting statistics.",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "q": "Which word means “a person who studies elections and voting statistics”?",
+          "referenceUrl": "https://dictionary.cambridge.org/us/dictionary/english-portuguese/psephologist"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-026",
+          "topic": "Voice",
+          "q": "Change “Who wrote this note?” to a formal passive question.",
+          "options": [
+            "By whom is this note writing?",
+            "By whom was this note written?",
+            "Whom wrote this note?",
+            "Who was this note wrote by?"
+          ],
+          "answer": 1,
+          "explanation": "The agent appears after by in objective case, and the passive uses was written.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/active-passive-voice?page=1",
+          "canonicalId": "EN-37"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-027",
+          "topic": "Reading Comprehension",
+          "q": "Why did the office preserve the scanned originals beside transcriptions?",
+          "options": [
+            "To replace every older script",
+            "To prevent people from searching",
+            "To prove the software was always correct",
+            "To allow uncertain readings to be checked"
+          ],
+          "answer": 3,
+          "explanation": "The original image allows a disputed transcription to be verified.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "A records office digitised its archive and made scanned pages searchable. Names written in older scripts were often misread by the software. Instead of overwriting uncertain entries, archivists kept images of the originals beside proposed transcriptions and invited corrections with supporting evidence. Searches became faster, but the office continued to treat the original page as the final authority whenever two readings conflicted.",
+          "canonicalId": "rc-19"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-028",
+          "topic": "Reading Comprehension",
+          "q": "Which submissions did the archivists encourage?",
+          "options": [
+            "Corrections backed by evidence",
+            "Anonymous changes without explanation",
+            "Requests to destroy paper records",
+            "Only complaints about search speed"
+          ],
+          "answer": 0,
+          "explanation": "Supporting evidence was a condition for proposed corrections.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "A records office digitised its archive and made scanned pages searchable. Names written in older scripts were often misread by the software. Instead of overwriting uncertain entries, archivists kept images of the originals beside proposed transcriptions and invited corrections with supporting evidence. Searches became faster, but the office continued to treat the original page as the final authority whenever two readings conflicted.",
+          "canonicalId": "rc-20"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-029",
+          "topic": "Reading Comprehension",
+          "q": "What does “final authority” refer to in this passage?",
+          "options": [
+            "The fastest search result",
+            "The source used to resolve conflicting readings",
+            "The person who designed the software",
+            "The newest proposed spelling"
+          ],
+          "answer": 1,
+          "explanation": "The office relied on the original page when interpretations differed.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "A records office digitised its archive and made scanned pages searchable. Names written in older scripts were often misread by the software. Instead of overwriting uncertain entries, archivists kept images of the originals beside proposed transcriptions and invited corrections with supporting evidence. Searches became faster, but the office continued to treat the original page as the final authority whenever two readings conflicted.",
+          "canonicalId": "rc-21"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-030",
+          "topic": "Reading Comprehension",
+          "q": "What trade-off does the passage explore?",
+          "options": [
+            "Public access and ticket pricing",
+            "Search efficiency and fidelity to the original",
+            "Handwriting speed and paper quality",
+            "Staff salaries and office rent"
+          ],
+          "answer": 1,
+          "explanation": "Digitisation improved speed while transcription errors created accuracy concerns.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "A records office digitised its archive and made scanned pages searchable. Names written in older scripts were often misread by the software. Instead of overwriting uncertain entries, archivists kept images of the originals beside proposed transcriptions and invited corrections with supporting evidence. Searches became faster, but the office continued to treat the original page as the final authority whenever two readings conflicted.",
+          "canonicalId": "rc-22"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-031",
+          "topic": "Reading Comprehension",
+          "q": "Which policy best reflects the office’s approach?",
+          "options": [
+            "Allow reviewable corrections while retaining original evidence",
+            "Discard images once searchable text exists",
+            "Reject every correction automatically",
+            "Accept only the most recent reading"
+          ],
+          "answer": 0,
+          "explanation": "The process permits revision while keeping the original available for verification.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "passage": "A records office digitised its archive and made scanned pages searchable. Names written in older scripts were often misread by the software. Instead of overwriting uncertain entries, archivists kept images of the originals beside proposed transcriptions and invited corrections with supporting evidence. Searches became faster, but the office continued to treat the original page as the final authority whenever two readings conflicted.",
+          "canonicalId": "rc-23"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-032",
+          "q": "Choose the verb pair. “Neither the supervisor nor the clerks ___ available, but each of the files ___ complete.”",
+          "options": [
+            "was, was",
+            "were, were",
+            "was, were",
+            "were, was"
+          ],
+          "answer": 3,
+          "explanation": "The nearer subject clerks takes were. Each takes the singular was.",
+          "topic": "Grammar",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "SCPO-E-189"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-033",
+          "topic": "Grammar",
+          "q": "The quality of these reports ___ improved since April.",
+          "options": [
+            "have",
+            "are",
+            "has",
+            "were"
+          ],
+          "answer": 2,
+          "explanation": "The singular head noun quality takes has.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "referenceUrl": "https://owl.purdue.edu/owl/general_writing/grammar/subject_verb_agreement.html",
+          "canonicalId": "EN-2"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-034",
+          "topic": "Sentence improvement",
+          "q": "Replace “to meeting” in “We hope to meeting the director soon.”",
+          "options": [
+            "meeting to",
+            "to met",
+            "to meet",
+            "for meet"
+          ],
+          "answer": 2,
+          "explanation": "Hope takes a to-infinitive with the base form of meet.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-55"
+        },
+        {
+          "id": "ssc-cpo-paper-i-07-SCPO-E-035",
+          "topic": "Tenses",
+          "q": "By next July, I ___ here for ten years. Choose the future perfect.",
+          "options": [
+            "had worked",
+            "will have worked",
+            "have worked",
+            "work"
+          ],
+          "answer": 1,
+          "explanation": "Will have worked measures completed duration at a future point.",
+          "difficulty": "Moderate",
+          "sourceType": "PRACTICE",
+          "sourceLabel": "Original practice",
+          "reviewRequired": false,
+          "canonicalId": "EN-25"
+        }
+      ]
+    }
+  ]
+}

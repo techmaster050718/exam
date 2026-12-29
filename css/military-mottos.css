@@ -1,0 +1,57 @@
+.military-top-actions{display:flex;align-items:center;gap:8px}
+.military-shell{position:relative;z-index:1;width:min(1180px,calc(100% - 32px));margin:24px auto 90px}
+.military-hero{display:flex;justify-content:space-between;align-items:center;gap:24px;padding:28px 32px;border-radius:24px}
+.military-kicker{margin:0 0 6px;color:var(--accent);font-weight:800;letter-spacing:.12em;font-size:12px}
+.military-hero h1{margin:0;font-size:clamp(32px,5vw,52px)}
+.military-hero p{margin:6px 0}
+.military-hero-stats{display:grid;grid-template-columns:repeat(3,minmax(100px,1fr));gap:10px}
+.military-hero-stats div{min-width:110px;text-align:center;padding:12px;border-radius:14px;background:var(--surface-hover)}
+.military-hero-stats strong,.military-hero-stats span{display:block}
+.military-hero-stats strong{font-size:22px}
+.military-hero-stats span{font-size:12px;color:var(--text-muted)}
+.military-tabs{display:flex;gap:8px;overflow-x:auto;padding:18px 0 12px;scrollbar-width:none}
+.military-tab{flex:0 0 auto;border:1px solid var(--border);background:var(--surface);color:var(--text-primary);border-radius:999px;padding:11px 16px;cursor:pointer;font-weight:750}
+.military-tab.active{color:#fff;background:var(--accent);border-color:var(--accent)}
+.military-layout{display:grid;grid-template-columns:240px minmax(0,1fr);gap:18px}
+.military-sidebar,.military-card,.military-panel,.timed-card,.weak-card{border-radius:20px}
+.military-sidebar{height:max-content;padding:20px}
+.military-progress{height:8px;border-radius:999px;background:var(--border);overflow:hidden}
+.military-progress span{display:block;height:100%;background:var(--success)}
+.military-sidebar-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:14px}
+.military-sidebar-grid div{background:var(--surface-hover);border-radius:12px;padding:10px;text-align:center}
+.military-sidebar-grid strong,.military-sidebar-grid span{display:block}
+.military-sidebar-grid span{font-size:11px;color:var(--text-muted)}
+.military-card{min-height:480px;padding:26px}
+.military-card-head{display:flex;justify-content:space-between;align-items:center}
+.military-chip{border-radius:999px;background:var(--info-bg);color:var(--info);padding:6px 10px;font-size:12px;font-weight:800}
+.military-bookmark{border:0;background:transparent;color:var(--text-secondary);cursor:pointer;font-weight:700}
+.military-card h2{font-size:clamp(20px,3vw,28px);line-height:1.35;margin:18px 0 22px}
+.military-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.military-option{display:flex;align-items:center;gap:12px;min-height:64px;width:100%;text-align:left;border:1px solid var(--border);background:var(--surface);color:var(--text-primary);border-radius:14px;padding:12px 14px;cursor:pointer}
+.military-option.correct{border-color:var(--success);background:var(--success-bg)}
+.military-option.incorrect{border-color:var(--danger);background:var(--danger-bg)}
+.military-letter{display:grid;place-items:center;flex:0 0 34px;height:34px;border-radius:50%;background:var(--surface-hover);font-weight:800}
+.military-feedback{margin-top:16px;border-left:4px solid var(--accent);background:var(--surface-hover);border-radius:12px;padding:14px 16px;line-height:1.6}
+.military-actions{display:flex;gap:8px;margin-top:20px}
+.military-actions .btn-primary{margin-left:auto}
+.military-flashcard{min-height:360px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;cursor:pointer;perspective:800px}
+.military-flashcard strong{font-size:clamp(24px,5vw,42px)}
+.military-flashcard p{max-width:760px;color:var(--text-secondary);line-height:1.7}
+.military-timed-grid,.military-weak-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.timed-card,.weak-card,.military-panel{border:1px solid var(--border);padding:18px;background:var(--surface)}
+.timed-card{display:flex;flex-direction:column;align-items:flex-start;gap:8px;text-align:left;cursor:pointer;color:var(--text-primary)}
+.timed-card strong{font-size:17px}
+.timed-card span{color:var(--text-secondary)}
+.timed-card em{margin-top:auto;color:var(--accent);font-style:normal;font-weight:800}
+.revision-controls{display:grid;grid-template-columns:1fr 220px;gap:10px;margin-bottom:12px}
+.revision-controls input,.revision-controls select{width:100%;min-height:42px;border:1px solid var(--border);background:var(--surface);color:var(--text-primary);border-radius:10px;padding:8px 10px}
+.revision-table-wrap{overflow-x:auto}
+.revision-table{width:100%;border-collapse:collapse}
+.revision-table th,.revision-table td{border:1px solid var(--border);padding:10px;text-align:left;vertical-align:top}
+.revision-table th{background:var(--surface-hover)}
+.revision-source{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.revision-source a{color:var(--accent);font-size:12px}
+.weak-chip-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.weak-chip-list span{border:1px solid var(--border);border-radius:999px;padding:5px 8px;font-size:11px}
+@media(max-width:900px){.military-layout{grid-template-columns:1fr}.military-sidebar{display:none}.military-timed-grid,.military-weak-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.military-shell{width:min(100% - 20px,1180px);margin-top:12px}.military-hero{display:block;padding:20px}.military-hero-stats{grid-template-columns:repeat(2,1fr);margin-top:18px}.military-card{padding:18px}.military-options{grid-template-columns:1fr}.military-actions{flex-wrap:wrap}.military-actions .btn-primary{width:100%;margin-left:0}.revision-controls{grid-template-columns:1fr}}

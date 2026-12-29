@@ -1,0 +1,96 @@
+{
+  "id": "ssc-cpo-si-v1",
+  "title": "SSC CPO — Delhi Police SI & CAPFs SI",
+  "subtitle": "Sub-Inspector Recruitment | Paper-I & Paper-II CBT | Practice & Revision",
+  "scope": [
+    "Delhi Police Sub-Inspector (Executive)",
+    "BSF Sub-Inspector",
+    "CRPF Sub-Inspector",
+    "CISF Sub-Inspector",
+    "ITBP Sub-Inspector",
+    "Sashastra Seema Bal Sub-Inspector"
+  ],
+  "excluded": [
+    "Delhi Police Constable",
+    "SSC GD Constable",
+    "CAPF Constable",
+    "Head Constable",
+    "Assistant Sub-Inspector",
+    "UPSC CAPF Assistant Commandant"
+  ],
+  "officialStatus": {
+    "pattern": "SSC_2026",
+    "schedule": "NOT_CONFIRMED",
+    "source": "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf",
+    "lastChecked": "2026-12-29"
+  },
+  "paperI": {
+    "questions": 100,
+    "marks": 100,
+    "durationMin": 60,
+    "correctMark": 1,
+    "negativeMark": 0.25,
+    "sections": [
+      {
+        "name": "General Intelligence & Reasoning",
+        "questions": 25,
+        "durationMin": 15
+      },
+      {
+        "name": "General Knowledge & Awareness",
+        "questions": 25,
+        "durationMin": 15
+      },
+      {
+        "name": "Quantitative Aptitude",
+        "questions": 25,
+        "durationMin": 15
+      },
+      {
+        "name": "English Comprehension",
+        "questions": 25,
+        "durationMin": 15
+      }
+    ]
+  },
+  "paperII": {
+    "questions": 160,
+    "marks": 320,
+    "durationMin": 120,
+    "correctMark": 2,
+    "negativeMark": 0.5,
+    "sections": [
+      {
+        "name": "General Intelligence & Reasoning",
+        "questions": 20,
+        "durationMin": 20
+      },
+      {
+        "name": "General Knowledge & Awareness",
+        "questions": 20,
+        "durationMin": 20
+      },
+      {
+        "name": "Quantitative Aptitude",
+        "questions": 20,
+        "durationMin": 20
+      },
+      {
+        "name": "English Language & Comprehension",
+        "questions": 100,
+        "durationMin": 60
+      }
+    ]
+  },
+  "sources": [
+    "https://ssc.gov.in/api/attachment/uploads/masterData/NoticeBoards/Notice_of_adv_capf_2026.pdf",
+    "https://ssc.gov.in/",
+    "https://delhipolice.gov.in/",
+    "https://mha.gov.in/",
+    "https://bsf.gov.in/",
+    "https://crpf.gov.in/",
+    "https://cisf.gov.in/",
+    "https://itbp.gov.in/",
+    "https://ssb.gov.in/"
+  ]
+}

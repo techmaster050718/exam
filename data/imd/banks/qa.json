@@ -1,0 +1,5588 @@
+{
+  "IMD-QA-0001": {
+    "id": "IMD-QA-0001",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      0,
+      "SCPO-Q-001"
+    ]
+  },
+  "IMD-QA-0002": {
+    "id": "IMD-QA-0002",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      1,
+      "SCPO-Q-002"
+    ]
+  },
+  "IMD-QA-0003": {
+    "id": "IMD-QA-0003",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      2,
+      "SCPO-Q-003"
+    ]
+  },
+  "IMD-QA-0004": {
+    "id": "IMD-QA-0004",
+    "topic": "Mensuration",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      3,
+      "SCPO-Q-004"
+    ]
+  },
+  "IMD-QA-0005": {
+    "id": "IMD-QA-0005",
+    "topic": "Time, Speed & Distance",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      4,
+      "SCPO-Q-005"
+    ]
+  },
+  "IMD-QA-0006": {
+    "id": "IMD-QA-0006",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      5,
+      "SCPO-Q-006"
+    ]
+  },
+  "IMD-QA-0007": {
+    "id": "IMD-QA-0007",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      6,
+      "SCPO-Q-007"
+    ]
+  },
+  "IMD-QA-0008": {
+    "id": "IMD-QA-0008",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      7,
+      "SCPO-Q-008"
+    ]
+  },
+  "IMD-QA-0009": {
+    "id": "IMD-QA-0009",
+    "topic": "Mensuration",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      8,
+      "SCPO-Q-009"
+    ]
+  },
+  "IMD-QA-0010": {
+    "id": "IMD-QA-0010",
+    "topic": "Time, Speed & Distance",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      9,
+      "SCPO-Q-010"
+    ]
+  },
+  "IMD-QA-0011": {
+    "id": "IMD-QA-0011",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      10,
+      "SCPO-Q-011"
+    ]
+  },
+  "IMD-QA-0012": {
+    "id": "IMD-QA-0012",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      11,
+      "SCPO-Q-012"
+    ]
+  },
+  "IMD-QA-0013": {
+    "id": "IMD-QA-0013",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      12,
+      "SCPO-Q-013"
+    ]
+  },
+  "IMD-QA-0014": {
+    "id": "IMD-QA-0014",
+    "topic": "Mensuration",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      13,
+      "SCPO-Q-014"
+    ]
+  },
+  "IMD-QA-0015": {
+    "id": "IMD-QA-0015",
+    "topic": "Time, Speed & Distance",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      14,
+      "SCPO-Q-015"
+    ]
+  },
+  "IMD-QA-0016": {
+    "id": "IMD-QA-0016",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      15,
+      "SCPO-Q-016"
+    ]
+  },
+  "IMD-QA-0017": {
+    "id": "IMD-QA-0017",
+    "topic": "Mensuration",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      18,
+      "SCPO-Q-019"
+    ]
+  },
+  "IMD-QA-0018": {
+    "id": "IMD-QA-0018",
+    "topic": "Mensuration",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      23,
+      "SCPO-Q-024"
+    ]
+  },
+  "IMD-QA-0019": {
+    "id": "IMD-QA-0019",
+    "topic": "Mensuration",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      28,
+      "SCPO-Q-029"
+    ]
+  },
+  "IMD-QA-0020": {
+    "id": "IMD-QA-0020",
+    "topic": "Mensuration",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      33,
+      "SCPO-Q-034"
+    ]
+  },
+  "IMD-QA-0021": {
+    "id": "IMD-QA-0021",
+    "topic": "Mensuration",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      38,
+      "SCPO-Q-039"
+    ]
+  },
+  "IMD-QA-0022": {
+    "id": "IMD-QA-0022",
+    "topic": "Trigonometry",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      104,
+      "SCPO-Q-182"
+    ]
+  },
+  "IMD-QA-0023": {
+    "id": "IMD-QA-0023",
+    "topic": "Geometry",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      105,
+      "SCPO-Q-183"
+    ]
+  },
+  "IMD-QA-0024": {
+    "id": "IMD-QA-0024",
+    "topic": "Discount",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      106,
+      "SCPO-Q-184"
+    ]
+  },
+  "IMD-QA-0025": {
+    "id": "IMD-QA-0025",
+    "topic": "Number systems",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      107,
+      "SCPO-Q-185"
+    ]
+  },
+  "IMD-QA-0026": {
+    "id": "IMD-QA-0026",
+    "topic": "Number systems",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      108,
+      "SCPO-Q-186"
+    ]
+  },
+  "IMD-QA-0027": {
+    "id": "IMD-QA-0027",
+    "topic": "Mixtures",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      109,
+      "SCPO-Q-187"
+    ]
+  },
+  "IMD-QA-0028": {
+    "id": "IMD-QA-0028",
+    "topic": "Mixtures",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      110,
+      "SCPO-Q-188"
+    ]
+  },
+  "IMD-QA-0029": {
+    "id": "IMD-QA-0029",
+    "topic": "Ratio",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      111,
+      "SCPO-Q-189"
+    ]
+  },
+  "IMD-QA-0030": {
+    "id": "IMD-QA-0030",
+    "topic": "Interest",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      112,
+      "SCPO-Q-190"
+    ]
+  },
+  "IMD-QA-0031": {
+    "id": "IMD-QA-0031",
+    "topic": "Interest",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      113,
+      "SCPO-Q-191"
+    ]
+  },
+  "IMD-QA-0032": {
+    "id": "IMD-QA-0032",
+    "topic": "Work and time",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      114,
+      "SCPO-Q-192"
+    ]
+  },
+  "IMD-QA-0033": {
+    "id": "IMD-QA-0033",
+    "topic": "Work and time",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      115,
+      "SCPO-Q-193"
+    ]
+  },
+  "IMD-QA-0034": {
+    "id": "IMD-QA-0034",
+    "topic": "Data interpretation",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      116,
+      "SCPO-Q-194"
+    ]
+  },
+  "IMD-QA-0035": {
+    "id": "IMD-QA-0035",
+    "topic": "Data interpretation",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      117,
+      "SCPO-Q-195"
+    ]
+  },
+  "IMD-QA-0036": {
+    "id": "IMD-QA-0036",
+    "topic": "Geometry",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      118,
+      "SCPO-Q-196"
+    ]
+  },
+  "IMD-QA-0037": {
+    "id": "IMD-QA-0037",
+    "topic": "Geometry",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      119,
+      "SCPO-Q-197"
+    ]
+  },
+  "IMD-QA-0038": {
+    "id": "IMD-QA-0038",
+    "topic": "Geometry",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      120,
+      "SCPO-Q-198"
+    ]
+  },
+  "IMD-QA-0039": {
+    "id": "IMD-QA-0039",
+    "topic": "Trigonometry",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      121,
+      "SCPO-Q-199"
+    ]
+  },
+  "IMD-QA-0040": {
+    "id": "IMD-QA-0040",
+    "topic": "Trigonometry",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      122,
+      "SCPO-Q-200"
+    ]
+  },
+  "IMD-QA-0041": {
+    "id": "IMD-QA-0041",
+    "topic": "Surds",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      123,
+      "CPO-EXT-01"
+    ]
+  },
+  "IMD-QA-0042": {
+    "id": "IMD-QA-0042",
+    "topic": "Surds",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      124,
+      "CPO-EXT-02"
+    ]
+  },
+  "IMD-QA-0043": {
+    "id": "IMD-QA-0043",
+    "topic": "Graphs of linear equations",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      125,
+      "CPO-EXT-03"
+    ]
+  },
+  "IMD-QA-0044": {
+    "id": "IMD-QA-0044",
+    "topic": "Graphs of linear equations",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      126,
+      "CPO-EXT-04"
+    ]
+  },
+  "IMD-QA-0045": {
+    "id": "IMD-QA-0045",
+    "topic": "Histograms",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      127,
+      "CPO-EXT-05"
+    ]
+  },
+  "IMD-QA-0046": {
+    "id": "IMD-QA-0046",
+    "topic": "Frequency polygons",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      128,
+      "CPO-EXT-06"
+    ]
+  },
+  "IMD-QA-0047": {
+    "id": "IMD-QA-0047",
+    "topic": "Bar charts",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      129,
+      "CPO-EXT-07"
+    ]
+  },
+  "IMD-QA-0048": {
+    "id": "IMD-QA-0048",
+    "topic": "Prisms and pyramids",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      130,
+      "CPO-EXT-08"
+    ]
+  },
+  "IMD-QA-0049": {
+    "id": "IMD-QA-0049",
+    "topic": "Prisms and pyramids",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      131,
+      "CPO-EXT-09"
+    ]
+  },
+  "IMD-QA-0050": {
+    "id": "IMD-QA-0050",
+    "topic": "Spheres and hemispheres",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      132,
+      "CPO-EXT-10"
+    ]
+  },
+  "IMD-QA-0051": {
+    "id": "IMD-QA-0051",
+    "topic": "Spheres and hemispheres",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      133,
+      "CPO-EXT-11"
+    ]
+  },
+  "IMD-QA-0052": {
+    "id": "IMD-QA-0052",
+    "topic": "Complementary angles",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      134,
+      "CPO-EXT-12"
+    ]
+  },
+  "IMD-QA-0053": {
+    "id": "IMD-QA-0053",
+    "topic": "Angle measures",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      135,
+      "CPO-EXT-13"
+    ]
+  },
+  "IMD-QA-0054": {
+    "id": "IMD-QA-0054",
+    "topic": "Geometry",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      136,
+      "CPO-EXT-14"
+    ]
+  },
+  "IMD-QA-0055": {
+    "id": "IMD-QA-0055",
+    "topic": "Geometry",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      137,
+      "CPO-EXT-15"
+    ]
+  },
+  "IMD-QA-0056": {
+    "id": "IMD-QA-0056",
+    "topic": "Geometry",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      138,
+      "CPO-EXT-16"
+    ]
+  },
+  "IMD-QA-0057": {
+    "id": "IMD-QA-0057",
+    "topic": "Geometry",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      139,
+      "CPO-EXT-17"
+    ]
+  },
+  "IMD-QA-0058": {
+    "id": "IMD-QA-0058",
+    "topic": "Geometry",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      140,
+      "CPO-EXT-18"
+    ]
+  },
+  "IMD-QA-0059": {
+    "id": "IMD-QA-0059",
+    "topic": "Geometry",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      141,
+      "CPO-EXT-19"
+    ]
+  },
+  "IMD-QA-0060": {
+    "id": "IMD-QA-0060",
+    "topic": "Mensuration",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      142,
+      "CPO-EXT-20"
+    ]
+  },
+  "IMD-QA-0061": {
+    "id": "IMD-QA-0061",
+    "topic": "Mensuration",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      143,
+      "CPO-EXT-21"
+    ]
+  },
+  "IMD-QA-0062": {
+    "id": "IMD-QA-0062",
+    "topic": "Fractions",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      144,
+      "CPO-EXT-22"
+    ]
+  },
+  "IMD-QA-0063": {
+    "id": "IMD-QA-0063",
+    "topic": "Time, Speed & Distance",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      145,
+      "CPO-EXT-23"
+    ]
+  },
+  "IMD-QA-0064": {
+    "id": "IMD-QA-0064",
+    "topic": "Time, Speed & Distance",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      146,
+      "CPO-EXT-24"
+    ]
+  },
+  "IMD-QA-0065": {
+    "id": "IMD-QA-0065",
+    "topic": "Percentage & Profit",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      147,
+      "CPO-EXT-25"
+    ]
+  },
+  "IMD-QA-0066": {
+    "id": "IMD-QA-0066",
+    "topic": "Average",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      148,
+      "CPO-EXT-26"
+    ]
+  },
+  "IMD-QA-0067": {
+    "id": "IMD-QA-0067",
+    "topic": "Ratio",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      149,
+      "CPO-EXT-27"
+    ]
+  },
+  "IMD-QA-0068": {
+    "id": "IMD-QA-0068",
+    "topic": "Interest",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      150,
+      "CPO-EXT-28"
+    ]
+  },
+  "IMD-QA-0069": {
+    "id": "IMD-QA-0069",
+    "topic": "Work and time",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      151,
+      "CPO-EXT-29"
+    ]
+  },
+  "IMD-QA-0070": {
+    "id": "IMD-QA-0070",
+    "topic": "Number systems",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-subject-practice.json",
+      2,
+      152,
+      "CPO-EXT-30"
+    ]
+  },
+  "IMD-QA-0071": {
+    "id": "IMD-QA-0071",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-09.json",
+      2,
+      0,
+      "ssc-cpo-paper-ii-09-SCPO-Q-181"
+    ]
+  },
+  "IMD-QA-0072": {
+    "id": "IMD-QA-0072",
+    "topic": "Time, Speed & Distance",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-09.json",
+      2,
+      4,
+      "ssc-cpo-paper-ii-09-SCPO-Q-185"
+    ]
+  },
+  "IMD-QA-0073": {
+    "id": "IMD-QA-0073",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-09.json",
+      2,
+      5,
+      "ssc-cpo-paper-ii-09-SCPO-Q-186"
+    ]
+  },
+  "IMD-QA-0074": {
+    "id": "IMD-QA-0074",
+    "topic": "Time, Speed & Distance",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-09.json",
+      2,
+      9,
+      "ssc-cpo-paper-ii-09-SCPO-Q-190"
+    ]
+  },
+  "IMD-QA-0075": {
+    "id": "IMD-QA-0075",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-09.json",
+      2,
+      10,
+      "ssc-cpo-paper-ii-09-SCPO-Q-191"
+    ]
+  },
+  "IMD-QA-0076": {
+    "id": "IMD-QA-0076",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-08.json",
+      2,
+      0,
+      "ssc-cpo-paper-ii-08-SCPO-Q-161"
+    ]
+  },
+  "IMD-QA-0077": {
+    "id": "IMD-QA-0077",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-08.json",
+      2,
+      1,
+      "ssc-cpo-paper-ii-08-SCPO-Q-162"
+    ]
+  },
+  "IMD-QA-0078": {
+    "id": "IMD-QA-0078",
+    "topic": "Time, Speed & Distance",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-08.json",
+      2,
+      4,
+      "ssc-cpo-paper-ii-08-SCPO-Q-165"
+    ]
+  },
+  "IMD-QA-0079": {
+    "id": "IMD-QA-0079",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-08.json",
+      2,
+      5,
+      "ssc-cpo-paper-ii-08-SCPO-Q-166"
+    ]
+  },
+  "IMD-QA-0080": {
+    "id": "IMD-QA-0080",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-08.json",
+      2,
+      6,
+      "ssc-cpo-paper-ii-08-SCPO-Q-167"
+    ]
+  },
+  "IMD-QA-0081": {
+    "id": "IMD-QA-0081",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-08.json",
+      2,
+      7,
+      "ssc-cpo-paper-ii-08-SCPO-Q-168"
+    ]
+  },
+  "IMD-QA-0082": {
+    "id": "IMD-QA-0082",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-08.json",
+      2,
+      10,
+      "ssc-cpo-paper-ii-08-SCPO-Q-171"
+    ]
+  },
+  "IMD-QA-0083": {
+    "id": "IMD-QA-0083",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-07.json",
+      2,
+      0,
+      "ssc-cpo-paper-ii-07-SCPO-Q-141"
+    ]
+  },
+  "IMD-QA-0084": {
+    "id": "IMD-QA-0084",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-07.json",
+      2,
+      1,
+      "ssc-cpo-paper-ii-07-SCPO-Q-142"
+    ]
+  },
+  "IMD-QA-0085": {
+    "id": "IMD-QA-0085",
+    "topic": "Time, Speed & Distance",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-07.json",
+      2,
+      4,
+      "ssc-cpo-paper-ii-07-SCPO-Q-145"
+    ]
+  },
+  "IMD-QA-0086": {
+    "id": "IMD-QA-0086",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-07.json",
+      2,
+      5,
+      "ssc-cpo-paper-ii-07-SCPO-Q-146"
+    ]
+  },
+  "IMD-QA-0087": {
+    "id": "IMD-QA-0087",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-07.json",
+      2,
+      6,
+      "ssc-cpo-paper-ii-07-SCPO-Q-147"
+    ]
+  },
+  "IMD-QA-0088": {
+    "id": "IMD-QA-0088",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-07.json",
+      2,
+      7,
+      "ssc-cpo-paper-ii-07-SCPO-Q-148"
+    ]
+  },
+  "IMD-QA-0089": {
+    "id": "IMD-QA-0089",
+    "topic": "Time, Speed & Distance",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-07.json",
+      2,
+      9,
+      "ssc-cpo-paper-ii-07-SCPO-Q-150"
+    ]
+  },
+  "IMD-QA-0090": {
+    "id": "IMD-QA-0090",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-07.json",
+      2,
+      10,
+      "ssc-cpo-paper-ii-07-SCPO-Q-151"
+    ]
+  },
+  "IMD-QA-0091": {
+    "id": "IMD-QA-0091",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-06.json",
+      2,
+      0,
+      "ssc-cpo-paper-ii-06-SCPO-Q-121"
+    ]
+  },
+  "IMD-QA-0092": {
+    "id": "IMD-QA-0092",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-06.json",
+      2,
+      5,
+      "ssc-cpo-paper-ii-06-SCPO-Q-126"
+    ]
+  },
+  "IMD-QA-0093": {
+    "id": "IMD-QA-0093",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-06.json",
+      2,
+      7,
+      "ssc-cpo-paper-ii-06-SCPO-Q-128"
+    ]
+  },
+  "IMD-QA-0094": {
+    "id": "IMD-QA-0094",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-06.json",
+      2,
+      10,
+      "ssc-cpo-paper-ii-06-SCPO-Q-131"
+    ]
+  },
+  "IMD-QA-0095": {
+    "id": "IMD-QA-0095",
+    "topic": "Algebraic Identities",
+    "difficulty": "Moderate",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-06.json",
+      2,
+      13,
+      "ssc-cpo-paper-ii-06-SCPO-Q-134"
+    ]
+  },
+  "IMD-QA-0096": {
+    "id": "IMD-QA-0096",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-05.json",
+      2,
+      0,
+      "ssc-cpo-paper-ii-05-SCPO-Q-101"
+    ]
+  },
+  "IMD-QA-0097": {
+    "id": "IMD-QA-0097",
+    "topic": "Time, Speed & Distance",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-05.json",
+      2,
+      4,
+      "ssc-cpo-paper-ii-05-SCPO-Q-105"
+    ]
+  },
+  "IMD-QA-0098": {
+    "id": "IMD-QA-0098",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-05.json",
+      2,
+      5,
+      "ssc-cpo-paper-ii-05-SCPO-Q-106"
+    ]
+  },
+  "IMD-QA-0099": {
+    "id": "IMD-QA-0099",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-05.json",
+      2,
+      7,
+      "ssc-cpo-paper-ii-05-SCPO-Q-108"
+    ]
+  },
+  "IMD-QA-0100": {
+    "id": "IMD-QA-0100",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-05.json",
+      2,
+      10,
+      "ssc-cpo-paper-ii-05-SCPO-Q-111"
+    ]
+  },
+  "IMD-QA-0101": {
+    "id": "IMD-QA-0101",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-04.json",
+      2,
+      0,
+      "ssc-cpo-paper-ii-04-SCPO-Q-081"
+    ]
+  },
+  "IMD-QA-0102": {
+    "id": "IMD-QA-0102",
+    "topic": "Time, Speed & Distance",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-04.json",
+      2,
+      4,
+      "ssc-cpo-paper-ii-04-SCPO-Q-085"
+    ]
+  },
+  "IMD-QA-0103": {
+    "id": "IMD-QA-0103",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-04.json",
+      2,
+      5,
+      "ssc-cpo-paper-ii-04-SCPO-Q-086"
+    ]
+  },
+  "IMD-QA-0104": {
+    "id": "IMD-QA-0104",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-04.json",
+      2,
+      7,
+      "ssc-cpo-paper-ii-04-SCPO-Q-088"
+    ]
+  },
+  "IMD-QA-0105": {
+    "id": "IMD-QA-0105",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-04.json",
+      2,
+      10,
+      "ssc-cpo-paper-ii-04-SCPO-Q-091"
+    ]
+  },
+  "IMD-QA-0106": {
+    "id": "IMD-QA-0106",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-03.json",
+      2,
+      0,
+      "ssc-cpo-paper-ii-03-SCPO-Q-061"
+    ]
+  },
+  "IMD-QA-0107": {
+    "id": "IMD-QA-0107",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-03.json",
+      2,
+      5,
+      "ssc-cpo-paper-ii-03-SCPO-Q-066"
+    ]
+  },
+  "IMD-QA-0108": {
+    "id": "IMD-QA-0108",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-03.json",
+      2,
+      7,
+      "ssc-cpo-paper-ii-03-SCPO-Q-068"
+    ]
+  },
+  "IMD-QA-0109": {
+    "id": "IMD-QA-0109",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-03.json",
+      2,
+      10,
+      "ssc-cpo-paper-ii-03-SCPO-Q-071"
+    ]
+  },
+  "IMD-QA-0110": {
+    "id": "IMD-QA-0110",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-02.json",
+      2,
+      0,
+      "ssc-cpo-paper-ii-02-SCPO-Q-041"
+    ]
+  },
+  "IMD-QA-0111": {
+    "id": "IMD-QA-0111",
+    "topic": "Time, Speed & Distance",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-02.json",
+      2,
+      4,
+      "ssc-cpo-paper-ii-02-SCPO-Q-045"
+    ]
+  },
+  "IMD-QA-0112": {
+    "id": "IMD-QA-0112",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-02.json",
+      2,
+      5,
+      "ssc-cpo-paper-ii-02-SCPO-Q-046"
+    ]
+  },
+  "IMD-QA-0113": {
+    "id": "IMD-QA-0113",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-02.json",
+      2,
+      7,
+      "ssc-cpo-paper-ii-02-SCPO-Q-048"
+    ]
+  },
+  "IMD-QA-0114": {
+    "id": "IMD-QA-0114",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-02.json",
+      2,
+      10,
+      "ssc-cpo-paper-ii-02-SCPO-Q-051"
+    ]
+  },
+  "IMD-QA-0115": {
+    "id": "IMD-QA-0115",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-01.json",
+      2,
+      0,
+      "ssc-cpo-paper-ii-01-SCPO-Q-021"
+    ]
+  },
+  "IMD-QA-0116": {
+    "id": "IMD-QA-0116",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-01.json",
+      2,
+      5,
+      "ssc-cpo-paper-ii-01-SCPO-Q-026"
+    ]
+  },
+  "IMD-QA-0117": {
+    "id": "IMD-QA-0117",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-01.json",
+      2,
+      7,
+      "ssc-cpo-paper-ii-01-SCPO-Q-028"
+    ]
+  },
+  "IMD-QA-0118": {
+    "id": "IMD-QA-0118",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-ii-01.json",
+      2,
+      10,
+      "ssc-cpo-paper-ii-01-SCPO-Q-031"
+    ]
+  },
+  "IMD-QA-0119": {
+    "id": "IMD-QA-0119",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-10.json",
+      2,
+      1,
+      "ssc-cpo-paper-i-10-SCPO-Q-052"
+    ]
+  },
+  "IMD-QA-0120": {
+    "id": "IMD-QA-0120",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-10.json",
+      2,
+      6,
+      "ssc-cpo-paper-i-10-SCPO-Q-057"
+    ]
+  },
+  "IMD-QA-0121": {
+    "id": "IMD-QA-0121",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-10.json",
+      2,
+      7,
+      "ssc-cpo-paper-i-10-SCPO-Q-058"
+    ]
+  },
+  "IMD-QA-0122": {
+    "id": "IMD-QA-0122",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-10.json",
+      2,
+      12,
+      "ssc-cpo-paper-i-10-SCPO-Q-063"
+    ]
+  },
+  "IMD-QA-0123": {
+    "id": "IMD-QA-0123",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-09.json",
+      2,
+      6,
+      "ssc-cpo-paper-i-09-SCPO-Q-032"
+    ]
+  },
+  "IMD-QA-0124": {
+    "id": "IMD-QA-0124",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-09.json",
+      2,
+      7,
+      "ssc-cpo-paper-i-09-SCPO-Q-033"
+    ]
+  },
+  "IMD-QA-0125": {
+    "id": "IMD-QA-0125",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-09.json",
+      2,
+      10,
+      "ssc-cpo-paper-i-09-SCPO-Q-036"
+    ]
+  },
+  "IMD-QA-0126": {
+    "id": "IMD-QA-0126",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-09.json",
+      2,
+      11,
+      "ssc-cpo-paper-i-09-SCPO-Q-037"
+    ]
+  },
+  "IMD-QA-0127": {
+    "id": "IMD-QA-0127",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-09.json",
+      2,
+      12,
+      "ssc-cpo-paper-i-09-SCPO-Q-038"
+    ]
+  },
+  "IMD-QA-0128": {
+    "id": "IMD-QA-0128",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-07.json",
+      2,
+      0,
+      "ssc-cpo-paper-i-07-SCPO-Q-176"
+    ]
+  },
+  "IMD-QA-0129": {
+    "id": "IMD-QA-0129",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-06.json",
+      2,
+      7,
+      "ssc-cpo-paper-i-06-SCPO-Q-158"
+    ]
+  },
+  "IMD-QA-0130": {
+    "id": "IMD-QA-0130",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-06.json",
+      2,
+      12,
+      "ssc-cpo-paper-i-06-SCPO-Q-163"
+    ]
+  },
+  "IMD-QA-0131": {
+    "id": "IMD-QA-0131",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-05.json",
+      2,
+      7,
+      "ssc-cpo-paper-i-05-SCPO-Q-133"
+    ]
+  },
+  "IMD-QA-0132": {
+    "id": "IMD-QA-0132",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-05.json",
+      2,
+      10,
+      "ssc-cpo-paper-i-05-SCPO-Q-136"
+    ]
+  },
+  "IMD-QA-0133": {
+    "id": "IMD-QA-0133",
+    "topic": "Average",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-05.json",
+      2,
+      11,
+      "ssc-cpo-paper-i-05-SCPO-Q-137"
+    ]
+  },
+  "IMD-QA-0134": {
+    "id": "IMD-QA-0134",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-05.json",
+      2,
+      12,
+      "ssc-cpo-paper-i-05-SCPO-Q-138"
+    ]
+  },
+  "IMD-QA-0135": {
+    "id": "IMD-QA-0135",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-04.json",
+      2,
+      12,
+      "ssc-cpo-paper-i-04-SCPO-Q-113"
+    ]
+  },
+  "IMD-QA-0136": {
+    "id": "IMD-QA-0136",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-04.json",
+      2,
+      15,
+      "ssc-cpo-paper-i-04-SCPO-Q-116"
+    ]
+  },
+  "IMD-QA-0137": {
+    "id": "IMD-QA-0137",
+    "topic": "Percentage & Profit",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-03.json",
+      2,
+      0,
+      "ssc-cpo-paper-i-03-SCPO-Q-076"
+    ]
+  },
+  "IMD-QA-0138": {
+    "id": "IMD-QA-0138",
+    "topic": "Algebraic Identities",
+    "difficulty": "Easy",
+    "auditMethod": "canonical",
+    "origin": [
+      "data/ssc-cpo-paper-i-03.json",
+      2,
+      7,
+      "ssc-cpo-paper-i-03-SCPO-Q-083"
+    ]
+  },
+  "IMD-QA-0139": {
+    "id": "IMD-QA-0139",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹8900 are marked up 26% then discounted 4%. Find the profit in rupees.",
+    "options": [
+      "2051.98",
+      "1865.44",
+      "1678.9",
+      "1492.35"
+    ],
+    "answer": 1,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 1865.44.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0140": {
+    "id": "IMD-QA-0140",
+    "topic": "Percentage",
+    "q": "After a 26% fare increase, how much in percent must travel distance fall to reduce the original expense by 4% at a uniform rate? Round to two decimal places.",
+    "options": [
+      "28.57",
+      "23.81",
+      "26.19",
+      "19.05"
+    ],
+    "answer": 1,
+    "explanation": "The new distance fraction is desired spending fraction divided by the new fare factor. Subtract from one. Result: 23.81.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0141": {
+    "id": "IMD-QA-0141",
+    "topic": "Mixtures",
+    "q": "A 150 L solution contains 26% salt by volume. How many litres of water must evaporate to reach 30%, assuming additive volumes and no salt loss?",
+    "options": [
+      "21",
+      "20",
+      "22",
+      "19"
+    ],
+    "answer": 1,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 20.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0142": {
+    "id": "IMD-QA-0142",
+    "topic": "Compound interest",
+    "q": "₹8900 earns 4% in year one and 15% in year two. A withdrawal of ₹110 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "10517.9",
+      "8414.32",
+      "13673.27",
+      "9466.11"
+    ],
+    "answer": 0,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 10517.9.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0143": {
+    "id": "IMD-QA-0143",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹8900 earns ₹5340 in 15 years. How much interest in rupees will it earn in 11 months at the same rate? Round to two decimal places.",
+    "options": [
+      "293.7",
+      "326.33",
+      "424.23",
+      "261.06"
+    ],
+    "answer": 1,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 326.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0144": {
+    "id": "IMD-QA-0144",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 15 and 11 days. Both work for one day. What additional time in days does B need alone? Round to two decimal places.",
+    "options": [
+      "9.27",
+      "10.2",
+      "7.42",
+      "12.05"
+    ],
+    "answer": 0,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 9.27.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0145": {
+    "id": "IMD-QA-0145",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 15 and 11 hours. A drain empties it in 26 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "10.92",
+      "8.4",
+      "5.88",
+      "7.56"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 8.4.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0146": {
+    "id": "IMD-QA-0146",
+    "topic": "Relative speed",
+    "q": "Two trains 150 m and 110 m long approach at 54 and 171 km/h. How many seconds to pass completely?",
+    "options": [
+      "4.58",
+      "4.99",
+      "4.16",
+      "5.41"
+    ],
+    "answer": 2,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 4.16.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0147": {
+    "id": "IMD-QA-0147",
+    "topic": "Ratio",
+    "q": "An amount of ₹8900 is shared in the ratio 15 to 11 to 6. Find the difference in rupees between the largest and smallest shares. Round to two decimal places.",
+    "options": [
+      "2503.12",
+      "1752.18",
+      "2753.43",
+      "2002.5"
+    ],
+    "answer": 0,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 2503.12.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0148": {
+    "id": "IMD-QA-0148",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 15 and 11 that exceeds 8900?",
+    "options": [
+      "8910",
+      "9711",
+      "10512",
+      "8109"
+    ],
+    "answer": 0,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 8910.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0149": {
+    "id": "IMD-QA-0149",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 168 and 425 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "80",
+      "68",
+      "62",
+      "50"
+    ],
+    "answer": 1,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 457 cm. Result: 68.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0150": {
+    "id": "IMD-QA-0150",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 15 cm and height 11 cm is melted into cones of radius 4 cm and height 6 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "59",
+      "95",
+      "89",
+      "77"
+    ],
+    "answer": 3,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 77.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0151": {
+    "id": "IMD-QA-0151",
+    "topic": "Algebra",
+    "q": "If x + y = 26 and xy = 165, calculate x³ + y³.",
+    "options": [
+      "5552",
+      "3860",
+      "5129",
+      "4706"
+    ],
+    "answer": 3,
+    "explanation": "Cube the given sum and subtract three times the product times the sum. Result: 4706.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0152": {
+    "id": "IMD-QA-0152",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 15/11. Compute 165 × (tan θ + cot θ).",
+    "options": [
+      "284",
+      "315",
+      "377",
+      "346"
+    ],
+    "answer": 3,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 346.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0153": {
+    "id": "IMD-QA-0153",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   1500   390\nB   1100   330\nC   600   204\nWhat percentage of all applications was accepted? Round to two decimal places.",
+    "options": [
+      "25.99",
+      "28.88",
+      "20.22",
+      "31.77"
+    ],
+    "answer": 1,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 28.88.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0154": {
+    "id": "IMD-QA-0154",
+    "topic": "Average",
+    "q": "An average of 21 scores was recorded as 66. A score of 30 was entered instead of 22. Find the corrected mean. Round to two decimal places.",
+    "options": [
+      "52.5",
+      "65.62",
+      "59.06",
+      "45.93"
+    ],
+    "answer": 1,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 65.62.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0155": {
+    "id": "IMD-QA-0155",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹5500 are marked up 10% then discounted 2%. Find the profit in rupees.",
+    "options": [
+      "543",
+      "429",
+      "505",
+      "391"
+    ],
+    "answer": 1,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 429.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0156": {
+    "id": "IMD-QA-0156",
+    "topic": "Percentage",
+    "q": "After a 10% fare increase, how much in percent must travel distance fall to reduce the original expense by 2% at a uniform rate? Round to two decimal places.",
+    "options": [
+      "7.64",
+      "13.09",
+      "10.91",
+      "12"
+    ],
+    "answer": 2,
+    "explanation": "The new distance fraction is desired spending fraction divided by the new fare factor. Subtract from one. Result: 10.91.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0157": {
+    "id": "IMD-QA-0157",
+    "topic": "Mixtures",
+    "q": "A 60 L solution contains 10% salt by volume. How many litres of water must evaporate to reach 12%, assuming additive volumes and no salt loss?",
+    "options": [
+      "8",
+      "11",
+      "9",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 10.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0158": {
+    "id": "IMD-QA-0158",
+    "topic": "Compound interest",
+    "q": "₹5500 earns 2% in year one and 6% in year two. A withdrawal of ₹50 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "5893.6",
+      "7072.32",
+      "6482.96",
+      "5304.24"
+    ],
+    "answer": 0,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 5893.6.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0159": {
+    "id": "IMD-QA-0159",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹5500 earns ₹660 in 6 years. How much interest in rupees will it earn in 5 months at the same rate? Round to two decimal places.",
+    "options": [
+      "50.41",
+      "45.83",
+      "59.58",
+      "32.08"
+    ],
+    "answer": 1,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 45.83.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0160": {
+    "id": "IMD-QA-0160",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 6 and 5 days. Both work for one day. What additional time in days does B need alone? Round to two decimal places.",
+    "options": [
+      "3.17",
+      "2.54",
+      "4.12",
+      "3.49"
+    ],
+    "answer": 0,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 3.17.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0161": {
+    "id": "IMD-QA-0161",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 6 and 5 hours. A drain empties it in 11 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "3.63",
+      "4.36",
+      "3.27",
+      "3.99"
+    ],
+    "answer": 0,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 3.63.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0162": {
+    "id": "IMD-QA-0162",
+    "topic": "Relative speed",
+    "q": "Two trains 60 m and 50 m long approach at 216 and 90 km/h. How many seconds to pass completely? Round to two decimal places.",
+    "options": [
+      "1.16",
+      "0.9",
+      "1.55",
+      "1.29"
+    ],
+    "answer": 3,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 1.29.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0163": {
+    "id": "IMD-QA-0163",
+    "topic": "Ratio",
+    "q": "An amount of ₹5500 is shared in the ratio 6 to 5 to 24. Find the difference in rupees between the largest and smallest shares. Round to two decimal places.",
+    "options": [
+      "2985.71",
+      "3881.42",
+      "3582.85",
+      "2388.57"
+    ],
+    "answer": 0,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 2985.71.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0164": {
+    "id": "IMD-QA-0164",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 6 and 5 that exceeds 5500?",
+    "options": [
+      "4528",
+      "7008",
+      "5520",
+      "6016"
+    ],
+    "answer": 2,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 5520.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0165": {
+    "id": "IMD-QA-0165",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 88 and 480 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "31",
+      "40",
+      "46",
+      "49"
+    ],
+    "answer": 1,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 488 cm. Result: 40.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0166": {
+    "id": "IMD-QA-0166",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 6 cm and height 5 cm is melted into cones of radius 2 cm and height 24 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "5",
+      "7",
+      "8",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0167": {
+    "id": "IMD-QA-0167",
+    "topic": "Algebra",
+    "q": "If x + y = 11 and xy = 30, calculate x³ + y³.",
+    "options": [
+      "371",
+      "311",
+      "341",
+      "251"
+    ],
+    "answer": 2,
+    "explanation": "Cube the given sum and subtract three times the product times the sum. Result: 341.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0168": {
+    "id": "IMD-QA-0168",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 6/5. Compute 30 × (tan θ + cot θ).",
+    "options": [
+      "51",
+      "61",
+      "46",
+      "71"
+    ],
+    "answer": 1,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 61.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0169": {
+    "id": "IMD-QA-0169",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   600   60\nB   500   60\nC   2400   336\nWhat percentage of all applications was accepted? Round to two decimal places.",
+    "options": [
+      "14.33",
+      "9.12",
+      "16.94",
+      "13.03"
+    ],
+    "answer": 3,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 13.03.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0170": {
+    "id": "IMD-QA-0170",
+    "topic": "Average",
+    "q": "An average of 22 scores was recorded as 50. A score of 12 was entered instead of 10. Find the corrected mean. Round to two decimal places.",
+    "options": [
+      "59.89",
+      "54.9",
+      "49.91",
+      "39.93"
+    ],
+    "answer": 2,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 49.91.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0171": {
+    "id": "IMD-QA-0171",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹5800 are marked up 8% then discounted 8%. Find the profit in rupees.",
+    "options": [
+      "-29.7",
+      "-40.83",
+      "-37.12",
+      "-25.98"
+    ],
+    "answer": 2,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: -37.12.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0172": {
+    "id": "IMD-QA-0172",
+    "topic": "Percentage",
+    "q": "After a 8% fare increase, how much in percent must travel distance fall to reduce the original expense by 8% at a uniform rate? Round to two decimal places.",
+    "options": [
+      "19.25",
+      "13.33",
+      "16.29",
+      "14.81"
+    ],
+    "answer": 3,
+    "explanation": "The new distance fraction is desired spending fraction divided by the new fare factor. Subtract from one. Result: 14.81.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0173": {
+    "id": "IMD-QA-0173",
+    "topic": "Mixtures",
+    "q": "A 220 L solution contains 8% salt by volume. How many litres of water must evaporate to reach 16%, assuming additive volumes and no salt loss?",
+    "options": [
+      "92",
+      "110",
+      "101",
+      "83"
+    ],
+    "answer": 1,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 110.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0174": {
+    "id": "IMD-QA-0174",
+    "topic": "Compound interest",
+    "q": "₹5800 earns 8% in year one and 22% in year two. A withdrawal of ₹110 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "7507.88",
+      "9760.24",
+      "5255.52",
+      "9009.46"
+    ],
+    "answer": 0,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 7507.88.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0175": {
+    "id": "IMD-QA-0175",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹5800 earns ₹10208 in 22 years. How much interest in rupees will it earn in 11 months at the same rate? Round to two decimal places.",
+    "options": [
+      "425.33",
+      "552.93",
+      "382.8",
+      "297.73"
+    ],
+    "answer": 0,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 425.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0176": {
+    "id": "IMD-QA-0176",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 22 and 11 days. Both work for one day. What additional time in days does B need alone?",
+    "options": [
+      "9.5",
+      "7.6",
+      "8.55",
+      "6.65"
+    ],
+    "answer": 0,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 9.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0177": {
+    "id": "IMD-QA-0177",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 22 and 11 hours. A drain empties it in 33 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "10.37",
+      "11.32",
+      "9.43",
+      "7.54"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 9.43.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0178": {
+    "id": "IMD-QA-0178",
+    "topic": "Relative speed",
+    "q": "Two trains 220 m and 110 m long approach at 207 and 72 km/h. How many seconds to pass completely? Round to two decimal places.",
+    "options": [
+      "4.26",
+      "4.69",
+      "5.11",
+      "5.54"
+    ],
+    "answer": 0,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 4.26.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0179": {
+    "id": "IMD-QA-0179",
+    "topic": "Ratio",
+    "q": "An amount of ₹5800 is shared in the ratio 22 to 11 to 23. Find the difference in rupees between the largest and smallest shares. Round to two decimal places.",
+    "options": [
+      "1367.15",
+      "1491.43",
+      "1242.86",
+      "994.29"
+    ],
+    "answer": 2,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 1242.86.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0180": {
+    "id": "IMD-QA-0180",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 22 and 11 that exceeds 5800?",
+    "options": [
+      "6330",
+      "5808",
+      "4764",
+      "6852"
+    ],
+    "answer": 1,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 5808.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0181": {
+    "id": "IMD-QA-0181",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 368 and 465 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "110",
+      "130",
+      "140",
+      "120"
+    ],
+    "answer": 3,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 593 cm. Result: 120.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0182": {
+    "id": "IMD-QA-0182",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 22 cm and height 11 cm is melted into cones of radius 8 cm and height 23 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "11",
+      "7",
+      "13",
+      "10"
+    ],
+    "answer": 3,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 10.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0183": {
+    "id": "IMD-QA-0183",
+    "topic": "Algebra",
+    "q": "If x + y = 33 and xy = 242, calculate x³ + y³.",
+    "options": [
+      "15213",
+      "9823",
+      "14135",
+      "11979"
+    ],
+    "answer": 3,
+    "explanation": "Cube the given sum and subtract three times the product times the sum. Result: 11979.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0184": {
+    "id": "IMD-QA-0184",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 22/11. Compute 242 × (tan θ + cot θ).",
+    "options": [
+      "551",
+      "605",
+      "767",
+      "497"
+    ],
+    "answer": 1,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 605.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0185": {
+    "id": "IMD-QA-0185",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   2200   176\nB   1100   176\nC   2300   552\nWhat percentage of all applications was accepted? Round to two decimal places.",
+    "options": [
+      "14.53",
+      "12.91",
+      "11.3",
+      "16.14"
+    ],
+    "answer": 3,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 16.14.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0186": {
+    "id": "IMD-QA-0186",
+    "topic": "Average",
+    "q": "An average of 23 scores was recorded as 48. A score of 44 was entered instead of 22. Find the corrected mean. Round to two decimal places.",
+    "options": [
+      "37.63",
+      "32.93",
+      "47.04",
+      "42.34"
+    ],
+    "answer": 2,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 47.04.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0187": {
+    "id": "IMD-QA-0187",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹8200 are marked up 23% then discounted 8%. Find the profit in rupees.",
+    "options": [
+      "1187.03",
+      "1079.12",
+      "1294.94",
+      "1402.86"
+    ],
+    "answer": 1,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 1079.12.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0188": {
+    "id": "IMD-QA-0188",
+    "topic": "Percentage",
+    "q": "After a 23% fare increase, how much in percent must travel distance fall to reduce the original expense by 8% at a uniform rate? Round to two decimal places.",
+    "options": [
+      "27.72",
+      "25.2",
+      "17.64",
+      "30.24"
+    ],
+    "answer": 1,
+    "explanation": "The new distance fraction is desired spending fraction divided by the new fare factor. Subtract from one. Result: 25.2.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0189": {
+    "id": "IMD-QA-0189",
+    "topic": "Mixtures",
+    "q": "A 200 L solution contains 23% salt by volume. How many litres of water must evaporate to reach 31%, assuming additive volumes and no salt loss? Round to two decimal places.",
+    "options": [
+      "36.13",
+      "46.45",
+      "51.61",
+      "61.93"
+    ],
+    "answer": 2,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 51.61.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0190": {
+    "id": "IMD-QA-0190",
+    "topic": "Compound interest",
+    "q": "₹8200 earns 8% in year one and 20% in year two. A withdrawal of ₹150 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "10447.2",
+      "7313.04",
+      "12536.64",
+      "8357.76"
+    ],
+    "answer": 0,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 10447.2.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0191": {
+    "id": "IMD-QA-0191",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹8200 earns ₹13120 in 20 years. How much interest in rupees will it earn in 15 months at the same rate?",
+    "options": [
+      "893",
+      "747",
+      "820",
+      "966"
+    ],
+    "answer": 2,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 820.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0192": {
+    "id": "IMD-QA-0192",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 20 and 15 days. Both work for one day. What additional time in days does B need alone?",
+    "options": [
+      "13.25",
+      "9.27",
+      "11.93",
+      "14.57"
+    ],
+    "answer": 0,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 13.25.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0193": {
+    "id": "IMD-QA-0193",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 20 and 15 hours. A drain empties it in 35 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "10.21",
+      "14.75",
+      "9.08",
+      "11.35"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 11.35.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0194": {
+    "id": "IMD-QA-0194",
+    "topic": "Relative speed",
+    "q": "Two trains 200 m and 150 m long approach at 54 and 198 km/h. How many seconds to pass completely?",
+    "options": [
+      "5",
+      "6",
+      "3",
+      "4"
+    ],
+    "answer": 0,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0195": {
+    "id": "IMD-QA-0195",
+    "topic": "Ratio",
+    "q": "An amount of ₹8200 is shared in the ratio 20 to 15 to 6. Find the difference in rupees between the largest and smallest shares.",
+    "options": [
+      "2800",
+      "2548",
+      "2044",
+      "3556"
+    ],
+    "answer": 0,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 2800.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0196": {
+    "id": "IMD-QA-0196",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 20 and 15 that exceeds 8200?",
+    "options": [
+      "10437",
+      "8220",
+      "9698",
+      "7481"
+    ],
+    "answer": 1,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 8220.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0197": {
+    "id": "IMD-QA-0197",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 272 and 225 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "72",
+      "54",
+      "84",
+      "78"
+    ],
+    "answer": 0,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 353 cm. Result: 72.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0198": {
+    "id": "IMD-QA-0198",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 20 cm and height 15 cm is melted into cones of radius 8 cm and height 6 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "50",
+      "46",
+      "34",
+      "54"
+    ],
+    "answer": 1,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 46.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0199": {
+    "id": "IMD-QA-0199",
+    "topic": "Algebra",
+    "q": "If x + y = 35 and xy = 300, calculate x³ + y³.",
+    "options": [
+      "11375",
+      "12398",
+      "10352",
+      "14444"
+    ],
+    "answer": 0,
+    "explanation": "Cube the given sum and subtract three times the product times the sum. Result: 11375.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0200": {
+    "id": "IMD-QA-0200",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 20/15. Compute 300 × (tan θ + cot θ).",
+    "options": [
+      "457",
+      "681",
+      "513",
+      "625"
+    ],
+    "answer": 3,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 625.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0201": {
+    "id": "IMD-QA-0201",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   2000   460\nB   1500   465\nC   600   234\nWhat percentage of all applications was accepted? Round to two decimal places.",
+    "options": [
+      "22.62",
+      "28.27",
+      "33.92",
+      "31.1"
+    ],
+    "answer": 1,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 28.27.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0202": {
+    "id": "IMD-QA-0202",
+    "topic": "Average",
+    "q": "An average of 17 scores was recorded as 63. A score of 40 was entered instead of 30. Find the corrected mean. Round to two decimal places.",
+    "options": [
+      "56.17",
+      "43.69",
+      "81.13",
+      "62.41"
+    ],
+    "answer": 3,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 62.41.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0203": {
+    "id": "IMD-QA-0203",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹6200 are marked up 27% then discounted 6%. Find the profit in rupees.",
+    "options": [
+      "1201.56",
+      "1081.4",
+      "1562.03",
+      "841.09"
+    ],
+    "answer": 0,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 1201.56.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0204": {
+    "id": "IMD-QA-0204",
+    "topic": "Percentage",
+    "q": "After a 27% fare increase, how much in percent must travel distance fall to reduce the original expense by 6% at a uniform rate? Round to two decimal places.",
+    "options": [
+      "25.98",
+      "33.77",
+      "31.18",
+      "20.78"
+    ],
+    "answer": 0,
+    "explanation": "The new distance fraction is desired spending fraction divided by the new fare factor. Subtract from one. Result: 25.98.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0205": {
+    "id": "IMD-QA-0205",
+    "topic": "Mixtures",
+    "q": "A 120 L solution contains 27% salt by volume. How many litres of water must evaporate to reach 33%, assuming additive volumes and no salt loss? Round to two decimal places.",
+    "options": [
+      "19.64",
+      "28.37",
+      "26.18",
+      "21.82"
+    ],
+    "answer": 3,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 21.82.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0206": {
+    "id": "IMD-QA-0206",
+    "topic": "Compound interest",
+    "q": "₹6200 earns 6% in year one and 12% in year two. A withdrawal of ₹80 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "7998.14",
+      "7271.04",
+      "5089.73",
+      "8725.25"
+    ],
+    "answer": 1,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 7271.04.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0207": {
+    "id": "IMD-QA-0207",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹6200 earns ₹4464 in 12 years. How much interest in rupees will it earn in 8 months at the same rate?",
+    "options": [
+      "292",
+      "182",
+      "248",
+      "204"
+    ],
+    "answer": 2,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 248.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0208": {
+    "id": "IMD-QA-0208",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 12 and 8 days. Both work for one day. What additional time in days does B need alone? Round to two decimal places.",
+    "options": [
+      "4.43",
+      "8.23",
+      "5.06",
+      "6.33"
+    ],
+    "answer": 3,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 6.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0209": {
+    "id": "IMD-QA-0209",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 12 and 8 hours. A drain empties it in 20 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "5.06",
+      "7.58",
+      "6.95",
+      "6.32"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 6.32.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0210": {
+    "id": "IMD-QA-0210",
+    "topic": "Relative speed",
+    "q": "Two trains 120 m and 80 m long approach at 216 and 117 km/h. How many seconds to pass completely? Round to two decimal places.",
+    "options": [
+      "2.38",
+      "2.16",
+      "1.73",
+      "2.59"
+    ],
+    "answer": 1,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 2.16.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0211": {
+    "id": "IMD-QA-0211",
+    "topic": "Ratio",
+    "q": "An amount of ₹6200 is shared in the ratio 12 to 8 to 24. Find the difference in rupees between the largest and smallest shares. Round to two decimal places.",
+    "options": [
+      "2254.55",
+      "2029.1",
+      "1578.18",
+      "2480.01"
+    ],
+    "answer": 0,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 2254.55.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0212": {
+    "id": "IMD-QA-0212",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 12 and 8 that exceeds 6200?",
+    "options": [
+      "5098",
+      "6775",
+      "6216",
+      "7893"
+    ],
+    "answer": 2,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 6216.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0213": {
+    "id": "IMD-QA-0213",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 144 and 108 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "36",
+      "33",
+      "39",
+      "30"
+    ],
+    "answer": 0,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 180 cm. Result: 36.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0214": {
+    "id": "IMD-QA-0214",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 12 cm and height 8 cm is melted into cones of radius 6 cm and height 24 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "6",
+      "4",
+      "1",
+      "5"
+    ],
+    "answer": 1,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 4.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0215": {
+    "id": "IMD-QA-0215",
+    "topic": "Algebra",
+    "q": "If x + y = 20 and xy = 96, calculate x³ + y³.",
+    "options": [
+      "2642",
+      "2240",
+      "1637",
+      "2039"
+    ],
+    "answer": 1,
+    "explanation": "Cube the given sum and subtract three times the product times the sum. Result: 2240.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0216": {
+    "id": "IMD-QA-0216",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 12/8. Compute 96 × (tan θ + cot θ).",
+    "options": [
+      "172",
+      "262",
+      "154",
+      "208"
+    ],
+    "answer": 3,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 208.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0217": {
+    "id": "IMD-QA-0217",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   1200   324\nB   800   264\nC   2400   936\nWhat percentage of all applications was accepted? Round to two decimal places.",
+    "options": [
+      "34.64",
+      "27.71",
+      "45.03",
+      "41.57"
+    ],
+    "answer": 0,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 34.64.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0218": {
+    "id": "IMD-QA-0218",
+    "topic": "Average",
+    "q": "An average of 12 scores was recorded as 67. A score of 24 was entered instead of 16. Find the corrected mean. Round to two decimal places.",
+    "options": [
+      "46.43",
+      "72.96",
+      "59.7",
+      "66.33"
+    ],
+    "answer": 3,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 66.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0219": {
+    "id": "IMD-QA-0219",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹5200 are marked up 17% then discounted 5%. Find the profit in rupees.",
+    "options": [
+      "463.84",
+      "405.86",
+      "579.8",
+      "521.82"
+    ],
+    "answer": 2,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 579.8.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0220": {
+    "id": "IMD-QA-0220",
+    "topic": "Percentage",
+    "q": "After a 17% fare increase, how much in percent must travel distance fall to reduce the original expense by 5% at a uniform rate? Round to two decimal places.",
+    "options": [
+      "16.92",
+      "18.8",
+      "15.04",
+      "24.44"
+    ],
+    "answer": 1,
+    "explanation": "The new distance fraction is desired spending fraction divided by the new fare factor. Subtract from one. Result: 18.8.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0221": {
+    "id": "IMD-QA-0221",
+    "topic": "Mixtures",
+    "q": "A 180 L solution contains 17% salt by volume. How many litres of water must evaporate to reach 22%, assuming additive volumes and no salt loss? Round to two decimal places.",
+    "options": [
+      "53.18",
+      "32.73",
+      "40.91",
+      "49.09"
+    ],
+    "answer": 2,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 40.91.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0222": {
+    "id": "IMD-QA-0222",
+    "topic": "Compound interest",
+    "q": "₹5200 earns 5% in year one and 18% in year two. A withdrawal of ₹50 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "5745.42",
+      "7022.18",
+      "6383.8",
+      "4468.66"
+    ],
+    "answer": 2,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 6383.8.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0223": {
+    "id": "IMD-QA-0223",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹5200 earns ₹4680 in 18 years. How much interest in rupees will it earn in 5 months at the same rate? Round to two decimal places.",
+    "options": [
+      "119.16",
+      "108.33",
+      "130",
+      "75.83"
+    ],
+    "answer": 1,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 108.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0224": {
+    "id": "IMD-QA-0224",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 18 and 5 days. Both work for one day. What additional time in days does B need alone? Round to two decimal places.",
+    "options": [
+      "2.6",
+      "4.84",
+      "4.46",
+      "3.72"
+    ],
+    "answer": 3,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 3.72.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0225": {
+    "id": "IMD-QA-0225",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 18 and 5 hours. A drain empties it in 23 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "6.14",
+      "5.66",
+      "4.72",
+      "5.19"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 4.72.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0226": {
+    "id": "IMD-QA-0226",
+    "topic": "Relative speed",
+    "q": "Two trains 180 m and 50 m long approach at 27 and 216 km/h. How many seconds to pass completely? Round to two decimal places.",
+    "options": [
+      "3.75",
+      "2.39",
+      "3.07",
+      "3.41"
+    ],
+    "answer": 3,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 3.41.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0227": {
+    "id": "IMD-QA-0227",
+    "topic": "Ratio",
+    "q": "An amount of ₹5200 is shared in the ratio 18 to 5 to 3. Find the difference in rupees between the largest and smallest shares.",
+    "options": [
+      "3810",
+      "3540",
+      "3000",
+      "2730"
+    ],
+    "answer": 2,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 3000.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0228": {
+    "id": "IMD-QA-0228",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 18 and 5 that exceeds 5200?",
+    "options": [
+      "5689",
+      "3813",
+      "5220",
+      "4282"
+    ],
+    "answer": 2,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 5220.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0229": {
+    "id": "IMD-QA-0229",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 130 and 144 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "34",
+      "43",
+      "37",
+      "40"
+    ],
+    "answer": 3,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 194 cm. Result: 40.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0230": {
+    "id": "IMD-QA-0230",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 18 cm and height 5 cm is melted into cones of radius 5 cm and height 3 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "59",
+      "79",
+      "54",
+      "64"
+    ],
+    "answer": 3,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 64.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0231": {
+    "id": "IMD-QA-0231",
+    "topic": "Algebra",
+    "q": "If x + y = 23 and xy = 90, calculate x³ + y³.",
+    "options": [
+      "7565",
+      "5421",
+      "4885",
+      "5957"
+    ],
+    "answer": 3,
+    "explanation": "Cube the given sum and subtract three times the product times the sum. Result: 5957.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0232": {
+    "id": "IMD-QA-0232",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 18/5. Compute 90 × (tan θ + cot θ).",
+    "options": [
+      "411",
+      "318",
+      "349",
+      "442"
+    ],
+    "answer": 2,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 349.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0233": {
+    "id": "IMD-QA-0233",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   1800   306\nB   500   110\nC   300   81\nWhat percentage of all applications was accepted? Round to two decimal places.",
+    "options": [
+      "17.21",
+      "13.38",
+      "22.94",
+      "19.12"
+    ],
+    "answer": 3,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 19.12.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0234": {
+    "id": "IMD-QA-0234",
+    "topic": "Average",
+    "q": "An average of 13 scores was recorded as 57. A score of 36 was entered instead of 10. Find the corrected mean.",
+    "options": [
+      "67",
+      "55",
+      "63",
+      "59"
+    ],
+    "answer": 1,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 55.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0235": {
+    "id": "IMD-QA-0235",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹8400 are marked up 16% then discounted 8%. Find the profit in rupees.",
+    "options": [
+      "508.03",
+      "451.58",
+      "564.48",
+      "733.82"
+    ],
+    "answer": 2,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 564.48.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0236": {
+    "id": "IMD-QA-0236",
+    "topic": "Percentage",
+    "q": "After a 16% fare increase, how much in percent must travel distance fall to reduce the original expense by 8% at a uniform rate? Round to two decimal places.",
+    "options": [
+      "20.69",
+      "18.62",
+      "14.48",
+      "16.55"
+    ],
+    "answer": 0,
+    "explanation": "The new distance fraction is desired spending fraction divided by the new fare factor. Subtract from one. Result: 20.69.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0237": {
+    "id": "IMD-QA-0237",
+    "topic": "Mixtures",
+    "q": "A 240 L solution contains 16% salt by volume. How many litres of water must evaporate to reach 24%, assuming additive volumes and no salt loss?",
+    "options": [
+      "66",
+      "59",
+      "87",
+      "80"
+    ],
+    "answer": 3,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 80.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0238": {
+    "id": "IMD-QA-0238",
+    "topic": "Compound interest",
+    "q": "₹8400 earns 8% in year one and 24% in year two. A withdrawal of ₹130 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "14414.5",
+      "8870.46",
+      "11088.08",
+      "13305.7"
+    ],
+    "answer": 2,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 11088.08.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0239": {
+    "id": "IMD-QA-0239",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹8400 earns ₹16128 in 24 years. How much interest in rupees will it earn in 13 months at the same rate?",
+    "options": [
+      "793",
+      "728",
+      "663",
+      "598"
+    ],
+    "answer": 1,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 728.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0240": {
+    "id": "IMD-QA-0240",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 24 and 13 days. Both work for one day. What additional time in days does B need alone? Round to two decimal places.",
+    "options": [
+      "14.9",
+      "11.46",
+      "12.61",
+      "8.02"
+    ],
+    "answer": 1,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 11.46.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0241": {
+    "id": "IMD-QA-0241",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 24 and 13 hours. A drain empties it in 37 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "10.92",
+      "12.01",
+      "13.1",
+      "14.2"
+    ],
+    "answer": 0,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 10.92.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0242": {
+    "id": "IMD-QA-0242",
+    "topic": "Relative speed",
+    "q": "Two trains 240 m and 130 m long approach at 54 and 198 km/h. How many seconds to pass completely? Round to two decimal places.",
+    "options": [
+      "5.29",
+      "4.23",
+      "6.88",
+      "4.76"
+    ],
+    "answer": 0,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 5.29.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0243": {
+    "id": "IMD-QA-0243",
+    "topic": "Ratio",
+    "q": "An amount of ₹8400 is shared in the ratio 24 to 13 to 6. Find the difference in rupees between the largest and smallest shares. Round to two decimal places.",
+    "options": [
+      "4571.16",
+      "2813.02",
+      "3516.28",
+      "3164.65"
+    ],
+    "answer": 2,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 3516.28.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0244": {
+    "id": "IMD-QA-0244",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 24 and 13 that exceeds 8400?",
+    "options": [
+      "6150",
+      "6908",
+      "7666",
+      "8424"
+    ],
+    "answer": 3,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 8424.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0245": {
+    "id": "IMD-QA-0245",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 240 and 161 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "56",
+      "61",
+      "41",
+      "66"
+    ],
+    "answer": 0,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 289 cm. Result: 56.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0246": {
+    "id": "IMD-QA-0246",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 24 cm and height 13 cm is melted into cones of radius 8 cm and height 6 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "58",
+      "68",
+      "43",
+      "48"
+    ],
+    "answer": 0,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 58.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0247": {
+    "id": "IMD-QA-0247",
+    "topic": "Algebra",
+    "q": "If x + y = 37 and xy = 312, calculate x³ + y³.",
+    "options": [
+      "13139",
+      "11698",
+      "16021",
+      "18903"
+    ],
+    "answer": 2,
+    "explanation": "Cube the given sum and subtract three times the product times the sum. Result: 16021.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0248": {
+    "id": "IMD-QA-0248",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 24/13. Compute 312 × (tan θ + cot θ).",
+    "options": [
+      "745",
+      "544",
+      "812",
+      "946"
+    ],
+    "answer": 0,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 745.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0249": {
+    "id": "IMD-QA-0249",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   2400   384\nB   1300   312\nC   600   192\nWhat percentage of all applications was accepted? Round to two decimal places.",
+    "options": [
+      "20.65",
+      "16.52",
+      "26.84",
+      "22.71"
+    ],
+    "answer": 0,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 20.65.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0250": {
+    "id": "IMD-QA-0250",
+    "topic": "Average",
+    "q": "An average of 15 scores was recorded as 56. A score of 48 was entered instead of 26. Find the corrected mean. Round to two decimal places.",
+    "options": [
+      "38.17",
+      "54.53",
+      "59.98",
+      "70.89"
+    ],
+    "answer": 1,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 54.53.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0251": {
+    "id": "IMD-QA-0251",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹2000 are marked up 24% then discounted 4%. Find the profit in rupees.",
+    "options": [
+      "456.96",
+      "342.72",
+      "380.8",
+      "418.88"
+    ],
+    "answer": 2,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 380.8.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0252": {
+    "id": "IMD-QA-0252",
+    "topic": "Percentage",
+    "q": "After a 24% fare increase, how much in percent must travel distance fall to reduce the original expense by 4% at a uniform rate? Round to two decimal places.",
+    "options": [
+      "24.84",
+      "22.58",
+      "20.32",
+      "27.1"
+    ],
+    "answer": 1,
+    "explanation": "The new distance fraction is desired spending fraction divided by the new fare factor. Subtract from one. Result: 22.58.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0253": {
+    "id": "IMD-QA-0253",
+    "topic": "Mixtures",
+    "q": "A 100 L solution contains 24% salt by volume. How many litres of water must evaporate to reach 28%, assuming additive volumes and no salt loss? Round to two decimal places.",
+    "options": [
+      "14.29",
+      "10",
+      "17.15",
+      "11.43"
+    ],
+    "answer": 0,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 14.29.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0254": {
+    "id": "IMD-QA-0254",
+    "topic": "Compound interest",
+    "q": "₹2000 earns 4% in year one and 10% in year two. A withdrawal of ₹240 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "2206",
+      "1478",
+      "2024",
+      "2570"
+    ],
+    "answer": 2,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 2024.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0255": {
+    "id": "IMD-QA-0255",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹2000 earns ₹800 in 10 years. How much interest in rupees will it earn in 24 months at the same rate?",
+    "options": [
+      "160",
+      "174",
+      "202",
+      "118"
+    ],
+    "answer": 0,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 160.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0256": {
+    "id": "IMD-QA-0256",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 10 and 24 days. Both work for one day. What additional time in days does B need alone?",
+    "options": [
+      "24.72",
+      "20.6",
+      "16.48",
+      "26.78"
+    ],
+    "answer": 1,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 20.6.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0257": {
+    "id": "IMD-QA-0257",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 10 and 24 hours. A drain empties it in 34 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "8.02",
+      "8.91",
+      "7.13",
+      "6.24"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 8.91.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0258": {
+    "id": "IMD-QA-0258",
+    "topic": "Relative speed",
+    "q": "Two trains 100 m and 240 m long approach at 171 and 63 km/h. How many seconds to pass completely? Round to two decimal places.",
+    "options": [
+      "5.23",
+      "6.8",
+      "6.28",
+      "4.71"
+    ],
+    "answer": 0,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 5.23.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0259": {
+    "id": "IMD-QA-0259",
+    "topic": "Ratio",
+    "q": "An amount of ₹2000 is shared in the ratio 10 to 24 to 19. Find the difference in rupees between the largest and smallest shares. Round to two decimal places.",
+    "options": [
+      "369.81",
+      "475.47",
+      "528.3",
+      "686.79"
+    ],
+    "answer": 2,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 528.3.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0260": {
+    "id": "IMD-QA-0260",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 10 and 24 that exceeds 2000?",
+    "options": [
+      "2406",
+      "1491",
+      "1674",
+      "2040"
+    ],
+    "answer": 3,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 2040.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0261": {
+    "id": "IMD-QA-0261",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 176 and 468 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "54",
+      "72",
+      "60",
+      "78"
+    ],
+    "answer": 1,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 500 cm. Result: 72.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0262": {
+    "id": "IMD-QA-0262",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 10 cm and height 24 cm is melted into cones of radius 4 cm and height 19 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "29",
+      "27",
+      "23",
+      "25"
+    ],
+    "answer": 2,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 23.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0263": {
+    "id": "IMD-QA-0263",
+    "topic": "Algebra",
+    "q": "If x + y = 34 and xy = 240, calculate x³ + y³.",
+    "options": [
+      "12156",
+      "17492",
+      "14824",
+      "10822"
+    ],
+    "answer": 2,
+    "explanation": "Cube the given sum and subtract three times the product times the sum. Result: 14824.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0264": {
+    "id": "IMD-QA-0264",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 10/24. Compute 240 × (tan θ + cot θ).",
+    "options": [
+      "736",
+      "856",
+      "676",
+      "556"
+    ],
+    "answer": 2,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 676.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0265": {
+    "id": "IMD-QA-0265",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   1000   240\nB   2400   672\nC   1900   608\nWhat percentage of all applications was accepted? Round to two decimal places.",
+    "options": [
+      "22.94",
+      "28.68",
+      "25.81",
+      "31.55"
+    ],
+    "answer": 1,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 28.68.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0266": {
+    "id": "IMD-QA-0266",
+    "topic": "Average",
+    "q": "An average of 22 scores was recorded as 64. A score of 20 was entered instead of 48. Find the corrected mean. Round to two decimal places.",
+    "options": [
+      "45.69",
+      "65.27",
+      "52.22",
+      "58.74"
+    ],
+    "answer": 1,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 65.27.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0267": {
+    "id": "IMD-QA-0267",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹3400 are marked up 25% then discounted 3%. Find the profit in rupees.",
+    "options": [
+      "867",
+      "939.25",
+      "650.25",
+      "722.5"
+    ],
+    "answer": 3,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 722.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0268": {
+    "id": "IMD-QA-0268",
+    "topic": "Percentage",
+    "q": "After a 25% fare increase, how much in percent must travel distance fall to reduce the original expense by 3% at a uniform rate?",
+    "options": [
+      "20.16",
+      "17.92",
+      "15.68",
+      "22.4"
+    ],
+    "answer": 3,
+    "explanation": "The new distance fraction is desired spending fraction divided by the new fare factor. Subtract from one. Result: 22.4.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0269": {
+    "id": "IMD-QA-0269",
+    "topic": "Mixtures",
+    "q": "A 80 L solution contains 25% salt by volume. How many litres of water must evaporate to reach 28%, assuming additive volumes and no salt loss? Round to two decimal places.",
+    "options": [
+      "7.71",
+      "6",
+      "8.57",
+      "9.43"
+    ],
+    "answer": 2,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 8.57.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0270": {
+    "id": "IMD-QA-0270",
+    "topic": "Compound interest",
+    "q": "₹3400 earns 3% in year one and 8% in year two. A withdrawal of ₹140 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "4720.25",
+      "3267.86",
+      "2541.67",
+      "3630.96"
+    ],
+    "answer": 3,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 3630.96.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0271": {
+    "id": "IMD-QA-0271",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹3400 earns ₹816 in 8 years. How much interest in rupees will it earn in 14 months at the same rate?",
+    "options": [
+      "119",
+      "149",
+      "109",
+      "89"
+    ],
+    "answer": 0,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 119.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0272": {
+    "id": "IMD-QA-0272",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 8 and 14 days. Both work for one day. What additional time in days does B need alone?",
+    "options": [
+      "11.25",
+      "14.62",
+      "10.12",
+      "12.38"
+    ],
+    "answer": 0,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 11.25.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0273": {
+    "id": "IMD-QA-0273",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 8 and 14 hours. A drain empties it in 22 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "6.62",
+      "7.28",
+      "5.3",
+      "4.63"
+    ],
+    "answer": 0,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 6.62.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0274": {
+    "id": "IMD-QA-0274",
+    "topic": "Relative speed",
+    "q": "Two trains 80 m and 140 m long approach at 90 and 153 km/h. How many seconds to pass completely? Round to two decimal places.",
+    "options": [
+      "3.26",
+      "2.93",
+      "3.91",
+      "2.28"
+    ],
+    "answer": 0,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 3.26.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0275": {
+    "id": "IMD-QA-0275",
+    "topic": "Ratio",
+    "q": "An amount of ₹3400 is shared in the ratio 8 to 14 to 10. Find the difference in rupees between the largest and smallest shares.",
+    "options": [
+      "573.75",
+      "765",
+      "446.25",
+      "637.5"
+    ],
+    "answer": 3,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 637.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0276": {
+    "id": "IMD-QA-0276",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 8 and 14 that exceeds 3400?",
+    "options": [
+      "3109",
+      "3416",
+      "4337",
+      "2495"
+    ],
+    "answer": 1,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 3416.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0277": {
+    "id": "IMD-QA-0277",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 96 and 247 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "48",
+      "33",
+      "45",
+      "39"
+    ],
+    "answer": 3,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 265 cm. Result: 39.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0278": {
+    "id": "IMD-QA-0278",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 8 cm and height 14 cm is melted into cones of radius 3 cm and height 10 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "23",
+      "33",
+      "29",
+      "25"
+    ],
+    "answer": 2,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 29.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0279": {
+    "id": "IMD-QA-0279",
+    "topic": "Algebra",
+    "q": "If x + y = 22 and xy = 112, calculate x³ + y³.",
+    "options": [
+      "3256",
+      "2670",
+      "3549",
+      "4135"
+    ],
+    "answer": 0,
+    "explanation": "Cube the given sum and subtract three times the product times the sum. Result: 3256.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0280": {
+    "id": "IMD-QA-0280",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 8/14. Compute 112 × (tan θ + cot θ).",
+    "options": [
+      "329",
+      "260",
+      "214",
+      "191"
+    ],
+    "answer": 1,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 260.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0281": {
+    "id": "IMD-QA-0281",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   800   200\nB   1400   392\nC   1000   310\nWhat percentage of all applications was accepted? Round to two decimal places.",
+    "options": [
+      "33.83",
+      "28.19",
+      "19.73",
+      "36.65"
+    ],
+    "answer": 1,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 28.19.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0282": {
+    "id": "IMD-QA-0282",
+    "topic": "Average",
+    "q": "An average of 16 scores was recorded as 65. A score of 16 was entered instead of 28. Find the corrected mean.",
+    "options": [
+      "72.33",
+      "52.6",
+      "59.17",
+      "65.75"
+    ],
+    "answer": 3,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 65.75.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0283": {
+    "id": "IMD-QA-0283",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹7800 are marked up 22% then discounted 7%. Find the profit in rupees.",
+    "options": [
+      "1154.87",
+      "1049.88",
+      "944.89",
+      "734.92"
+    ],
+    "answer": 1,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 1049.88.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0284": {
+    "id": "IMD-QA-0284",
+    "topic": "Percentage",
+    "q": "After a 22% fare increase, how much in percent must travel distance fall to reduce the original expense by 7% at a uniform rate? Round to two decimal places.",
+    "options": [
+      "23.77",
+      "21.39",
+      "26.15",
+      "16.64"
+    ],
+    "answer": 0,
+    "explanation": "The new distance fraction is desired spending fraction divided by the new fare factor. Subtract from one. Result: 23.77.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0285": {
+    "id": "IMD-QA-0285",
+    "topic": "Mixtures",
+    "q": "A 180 L solution contains 22% salt by volume. How many litres of water must evaporate to reach 29%, assuming additive volumes and no salt loss? Round to two decimal places.",
+    "options": [
+      "43.45",
+      "47.8",
+      "52.14",
+      "34.76"
+    ],
+    "answer": 0,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 43.45.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0286": {
+    "id": "IMD-QA-0286",
+    "topic": "Compound interest",
+    "q": "₹7800 earns 7% in year one and 18% in year two. A withdrawal of ₹120 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "9706.68",
+      "11648.02",
+      "12618.68",
+      "10677.35"
+    ],
+    "answer": 0,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 9706.68.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0287": {
+    "id": "IMD-QA-0287",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹7800 earns ₹9828 in 18 years. How much interest in rupees will it earn in 12 months at the same rate?",
+    "options": [
+      "546",
+      "693",
+      "595",
+      "448"
+    ],
+    "answer": 0,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 546.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0288": {
+    "id": "IMD-QA-0288",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 18 and 12 days. Both work for one day. What additional time in days does B need alone? Round to two decimal places.",
+    "options": [
+      "8.26",
+      "10.33",
+      "9.3",
+      "7.23"
+    ],
+    "answer": 1,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 10.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0289": {
+    "id": "IMD-QA-0289",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 18 and 12 hours. A drain empties it in 30 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "12.31",
+      "9.47",
+      "10.42",
+      "7.58"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 9.47.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0290": {
+    "id": "IMD-QA-0290",
+    "topic": "Relative speed",
+    "q": "Two trains 180 m and 120 m long approach at 216 and 189 km/h. How many seconds to pass completely? Round to two decimal places.",
+    "options": [
+      "2.67",
+      "3.2",
+      "2.94",
+      "2.4"
+    ],
+    "answer": 0,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 2.67.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0291": {
+    "id": "IMD-QA-0291",
+    "topic": "Ratio",
+    "q": "An amount of ₹7800 is shared in the ratio 18 to 12 to 24. Find the difference in rupees between the largest and smallest shares. Round to two decimal places.",
+    "options": [
+      "1733.33",
+      "2080",
+      "2253.33",
+      "1386.66"
+    ],
+    "answer": 0,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 1733.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0292": {
+    "id": "IMD-QA-0292",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 18 and 12 that exceeds 7800?",
+    "options": [
+      "7109",
+      "7812",
+      "9218",
+      "6406"
+    ],
+    "answer": 1,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 7812.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0293": {
+    "id": "IMD-QA-0293",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 196 and 147 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "57",
+      "49",
+      "41",
+      "45"
+    ],
+    "answer": 1,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 245 cm. Result: 49.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0294": {
+    "id": "IMD-QA-0294",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 18 cm and height 12 cm is melted into cones of radius 7 cm and height 24 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "10",
+      "9",
+      "6",
+      "11"
+    ],
+    "answer": 1,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 9.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0295": {
+    "id": "IMD-QA-0295",
+    "topic": "Algebra",
+    "q": "If x + y = 30 and xy = 216, calculate x³ + y³.",
+    "options": [
+      "7560",
+      "6880",
+      "8240",
+      "5520"
+    ],
+    "answer": 0,
+    "explanation": "Cube the given sum and subtract three times the product times the sum. Result: 7560.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0296": {
+    "id": "IMD-QA-0296",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 18/12. Compute 216 × (tan θ + cot θ).",
+    "options": [
+      "384",
+      "510",
+      "468",
+      "594"
+    ],
+    "answer": 2,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 468.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0297": {
+    "id": "IMD-QA-0297",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   1800   396\nB   1200   348\nC   2400   864\nWhat percentage of all applications was accepted? Round to two decimal places.",
+    "options": [
+      "26.8",
+      "35.74",
+      "23.82",
+      "29.78"
+    ],
+    "answer": 3,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 29.78.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0298": {
+    "id": "IMD-QA-0298",
+    "topic": "Average",
+    "q": "An average of 14 scores was recorded as 62. A score of 36 was entered instead of 24. Find the corrected mean. Round to two decimal places.",
+    "options": [
+      "67.25",
+      "61.14",
+      "48.91",
+      "55.03"
+    ],
+    "answer": 1,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 61.14.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0299": {
+    "id": "IMD-QA-0299",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹4800 are marked up 25% then discounted 7%. Find the profit in rupees.",
+    "options": [
+      "920",
+      "570",
+      "850",
+      "780"
+    ],
+    "answer": 3,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 780.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0300": {
+    "id": "IMD-QA-0300",
+    "topic": "Percentage",
+    "q": "After a 25% fare increase, how much in percent must travel distance fall to reduce the original expense by 7% at a uniform rate?",
+    "options": [
+      "30.72",
+      "25.6",
+      "28.16",
+      "20.48"
+    ],
+    "answer": 1,
+    "explanation": "The new distance fraction is desired spending fraction divided by the new fare factor. Subtract from one. Result: 25.6.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0301": {
+    "id": "IMD-QA-0301",
+    "topic": "Mixtures",
+    "q": "A 30 L solution contains 25% salt by volume. How many litres of water must evaporate to reach 32%, assuming additive volumes and no salt loss? Round to two decimal places.",
+    "options": [
+      "5.9",
+      "7.87",
+      "6.56",
+      "8.53"
+    ],
+    "answer": 2,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 6.56.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0302": {
+    "id": "IMD-QA-0302",
+    "topic": "Compound interest",
+    "q": "₹4800 earns 7% in year one and 3% in year two. A withdrawal of ₹130 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "5156.18",
+      "5671.8",
+      "4640.56",
+      "3609.33"
+    ],
+    "answer": 0,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 5156.18.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0303": {
+    "id": "IMD-QA-0303",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹4800 earns ₹1008 in 3 years. How much interest in rupees will it earn in 13 months at the same rate?",
+    "options": [
+      "364",
+      "332",
+      "268",
+      "428"
+    ],
+    "answer": 0,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 364.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0304": {
+    "id": "IMD-QA-0304",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 3 and 13 days. Both work for one day. What additional time in days does B need alone? Round to two decimal places.",
+    "options": [
+      "9.97",
+      "6.14",
+      "9.2",
+      "7.67"
+    ],
+    "answer": 3,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 7.67.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0305": {
+    "id": "IMD-QA-0305",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 3 and 13 hours. A drain empties it in 16 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "3.46",
+      "2.02",
+      "3.74",
+      "2.88"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 2.88.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0306": {
+    "id": "IMD-QA-0306",
+    "topic": "Relative speed",
+    "q": "Two trains 30 m and 130 m long approach at 36 and 45 km/h. How many seconds to pass completely? Round to two decimal places.",
+    "options": [
+      "7.11",
+      "6.4",
+      "9.24",
+      "4.98"
+    ],
+    "answer": 0,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 7.11.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0307": {
+    "id": "IMD-QA-0307",
+    "topic": "Ratio",
+    "q": "An amount of ₹4800 is shared in the ratio 3 to 13 to 4. Find the difference in rupees between the largest and smallest shares.",
+    "options": [
+      "1752",
+      "2400",
+      "2616",
+      "2832"
+    ],
+    "answer": 1,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 2400.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0308": {
+    "id": "IMD-QA-0308",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 3 and 13 that exceeds 4800?",
+    "options": [
+      "3966",
+      "4836",
+      "5706",
+      "5271"
+    ],
+    "answer": 1,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 4836.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0309": {
+    "id": "IMD-QA-0309",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 140 and 51 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "20",
+      "19",
+      "21",
+      "24"
+    ],
+    "answer": 2,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 149 cm. Result: 21.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0310": {
+    "id": "IMD-QA-0310",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 3 cm and height 13 cm is melted into cones of radius 7 cm and height 4 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "3",
+      "1",
+      "0",
+      "2"
+    ],
+    "answer": 1,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 1.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0311": {
+    "id": "IMD-QA-0311",
+    "topic": "Algebra",
+    "q": "If x + y = 16 and xy = 39, calculate x³ + y³.",
+    "options": [
+      "1824",
+      "1624",
+      "2624",
+      "2224"
+    ],
+    "answer": 3,
+    "explanation": "Cube the given sum and subtract three times the product times the sum. Result: 2224.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0312": {
+    "id": "IMD-QA-0312",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 3/13. Compute 39 × (tan θ + cot θ).",
+    "options": [
+      "146",
+      "162",
+      "226",
+      "178"
+    ],
+    "answer": 3,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 178.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0313": {
+    "id": "IMD-QA-0313",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   300   75\nB   1300   416\nC   400   156\nWhat percentage of all applications was accepted?",
+    "options": [
+      "32.35",
+      "22.64",
+      "25.88",
+      "42.06"
+    ],
+    "answer": 0,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 32.35.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0314": {
+    "id": "IMD-QA-0314",
+    "topic": "Average",
+    "q": "An average of 10 scores was recorded as 65. A score of 6 was entered instead of 26. Find the corrected mean.",
+    "options": [
+      "67",
+      "79",
+      "61",
+      "85"
+    ],
+    "answer": 0,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 67.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0315": {
+    "id": "IMD-QA-0315",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹8600 are marked up 13% then discounted 2%. Find the profit in rupees.",
+    "options": [
+      "923.64",
+      "1200.73",
+      "831.28",
+      "738.91"
+    ],
+    "answer": 0,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 923.64.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0316": {
+    "id": "IMD-QA-0316",
+    "topic": "Percentage",
+    "q": "After a 13% fare increase, how much in percent must travel distance fall to reduce the original expense by 2% at a uniform rate? Round to two decimal places.",
+    "options": [
+      "17.25",
+      "9.29",
+      "11.94",
+      "13.27"
+    ],
+    "answer": 3,
+    "explanation": "The new distance fraction is desired spending fraction divided by the new fare factor. Subtract from one. Result: 13.27.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0317": {
+    "id": "IMD-QA-0317",
+    "topic": "Mixtures",
+    "q": "A 230 L solution contains 13% salt by volume. How many litres of water must evaporate to reach 15%, assuming additive volumes and no salt loss? Round to two decimal places.",
+    "options": [
+      "30.67",
+      "27.6",
+      "39.87",
+      "21.47"
+    ],
+    "answer": 0,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 30.67.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0318": {
+    "id": "IMD-QA-0318",
+    "topic": "Compound interest",
+    "q": "₹8600 earns 2% in year one and 23% in year two. A withdrawal of ₹120 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "11706.16",
+      "10641.96",
+      "7449.37",
+      "9577.76"
+    ],
+    "answer": 1,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 10641.96.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0319": {
+    "id": "IMD-QA-0319",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹8600 earns ₹3956 in 23 years. How much interest in rupees will it earn in 12 months at the same rate?",
+    "options": [
+      "127",
+      "202",
+      "187",
+      "172"
+    ],
+    "answer": 3,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 172.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0320": {
+    "id": "IMD-QA-0320",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 23 and 12 days. Both work for one day. What additional time in days does B need alone? Round to two decimal places.",
+    "options": [
+      "13.62",
+      "10.48",
+      "9.43",
+      "11.53"
+    ],
+    "answer": 1,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 10.48.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0321": {
+    "id": "IMD-QA-0321",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 23 and 12 hours. A drain empties it in 35 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "12.22",
+      "13.23",
+      "10.18",
+      "9.16"
+    ],
+    "answer": 2,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 10.18.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0322": {
+    "id": "IMD-QA-0322",
+    "topic": "Relative speed",
+    "q": "Two trains 230 m and 120 m long approach at 117 and 216 km/h. How many seconds to pass completely? Round to two decimal places.",
+    "options": [
+      "3.78",
+      "3.4",
+      "4.54",
+      "4.16"
+    ],
+    "answer": 0,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 3.78.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0323": {
+    "id": "IMD-QA-0323",
+    "topic": "Ratio",
+    "q": "An amount of ₹8600 is shared in the ratio 23 to 12 to 13. Find the difference in rupees between the largest and smallest shares. Round to two decimal places.",
+    "options": [
+      "1773.75",
+      "1970.83",
+      "2167.91",
+      "1379.58"
+    ],
+    "answer": 1,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 1970.83.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0324": {
+    "id": "IMD-QA-0324",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 23 and 12 that exceeds 8600?",
+    "options": [
+      "8038",
+      "11214",
+      "7244",
+      "8832"
+    ],
+    "answer": 3,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 8832.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0325": {
+    "id": "IMD-QA-0325",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 56 and 192 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "24",
+      "18",
+      "22",
+      "20"
+    ],
+    "answer": 0,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 200 cm. Result: 24.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0326": {
+    "id": "IMD-QA-0326",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 23 cm and height 12 cm is melted into cones of radius 2 cm and height 13 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "398",
+      "430",
+      "302",
+      "366"
+    ],
+    "answer": 3,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 366.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0327": {
+    "id": "IMD-QA-0327",
+    "topic": "Algebra",
+    "q": "If x + y = 35 and xy = 276, calculate x³ + y³.",
+    "options": [
+      "13895",
+      "10145",
+      "17645",
+      "15145"
+    ],
+    "answer": 0,
+    "explanation": "Cube the given sum and subtract three times the product times the sum. Result: 13895.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0328": {
+    "id": "IMD-QA-0328",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 23/12. Compute 276 × (tan θ + cot θ).",
+    "options": [
+      "853",
+      "793",
+      "673",
+      "493"
+    ],
+    "answer": 2,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 673.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0329": {
+    "id": "IMD-QA-0329",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   2300   299\nB   1200   180\nC   1300   221\nWhat percentage of all applications was accepted? Round to two decimal places.",
+    "options": [
+      "17.5",
+      "10.21",
+      "14.58",
+      "16.04"
+    ],
+    "answer": 2,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 14.58.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0330": {
+    "id": "IMD-QA-0330",
+    "topic": "Average",
+    "q": "An average of 14 scores was recorded as 53. A score of 46 was entered instead of 24. Find the corrected mean. Round to two decimal places.",
+    "options": [
+      "36",
+      "51.43",
+      "41.14",
+      "46.29"
+    ],
+    "answer": 1,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 51.43.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0331": {
+    "id": "IMD-QA-0331",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹5200 are marked up 26% then discounted 4%. Find the profit in rupees.",
+    "options": [
+      "1307.9",
+      "980.93",
+      "1416.9",
+      "1089.92"
+    ],
+    "answer": 3,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 1089.92.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0332": {
+    "id": "IMD-QA-0332",
+    "topic": "Mixtures",
+    "q": "A 100 L solution contains 26% salt by volume. How many litres of water must evaporate to reach 30%, assuming additive volumes and no salt loss? Round to two decimal places.",
+    "options": [
+      "13.33",
+      "14.66",
+      "10.66",
+      "12"
+    ],
+    "answer": 0,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 13.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0333": {
+    "id": "IMD-QA-0333",
+    "topic": "Compound interest",
+    "q": "₹5200 earns 4% in year one and 10% in year two. A withdrawal of ₹180 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "5750.8",
+      "7476.04",
+      "4600.64",
+      "5175.72"
+    ],
+    "answer": 0,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 5750.8.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0334": {
+    "id": "IMD-QA-0334",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹5200 earns ₹2080 in 10 years. How much interest in rupees will it earn in 18 months at the same rate?",
+    "options": [
+      "396",
+      "284",
+      "312",
+      "368"
+    ],
+    "answer": 2,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 312.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0335": {
+    "id": "IMD-QA-0335",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 10 and 18 days. Both work for one day. What additional time in days does B need alone?",
+    "options": [
+      "15.2",
+      "12.16",
+      "19.76",
+      "16.72"
+    ],
+    "answer": 0,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 15.2.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0336": {
+    "id": "IMD-QA-0336",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 10 and 18 hours. A drain empties it in 28 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "9.17",
+      "8.34",
+      "10.84",
+      "10.01"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 8.34.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0337": {
+    "id": "IMD-QA-0337",
+    "topic": "Relative speed",
+    "q": "Two trains 100 m and 180 m long approach at 81 and 117 km/h. How many seconds to pass completely? Round to two decimal places.",
+    "options": [
+      "6.62",
+      "5.09",
+      "6.11",
+      "5.6"
+    ],
+    "answer": 1,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 5.09.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0338": {
+    "id": "IMD-QA-0338",
+    "topic": "Ratio",
+    "q": "An amount of ₹5200 is shared in the ratio 10 to 18 to 9. Find the difference in rupees between the largest and smallest shares. Round to two decimal places.",
+    "options": [
+      "1264.86",
+      "1644.32",
+      "1138.37",
+      "1011.89"
+    ],
+    "answer": 0,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 1264.86.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0339": {
+    "id": "IMD-QA-0339",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 10 and 18 that exceeds 5200?",
+    "options": [
+      "4282",
+      "3813",
+      "5220",
+      "6158"
+    ],
+    "answer": 2,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 5220.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0340": {
+    "id": "IMD-QA-0340",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 136 and 273 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "44",
+      "64",
+      "48",
+      "52"
+    ],
+    "answer": 3,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 305 cm. Result: 52.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0341": {
+    "id": "IMD-QA-0341",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 10 cm and height 18 cm is melted into cones of radius 4 cm and height 9 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "37",
+      "31",
+      "40",
+      "34"
+    ],
+    "answer": 0,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 37.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0342": {
+    "id": "IMD-QA-0342",
+    "topic": "Algebra",
+    "q": "If x + y = 28 and xy = 180, calculate x³ + y³.",
+    "options": [
+      "4990",
+      "6832",
+      "7446",
+      "5604"
+    ],
+    "answer": 1,
+    "explanation": "Cube the given sum and subtract three times the product times the sum. Result: 6832.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0343": {
+    "id": "IMD-QA-0343",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 10/18. Compute 180 × (tan θ + cot θ).",
+    "options": [
+      "424",
+      "348",
+      "500",
+      "462"
+    ],
+    "answer": 0,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 424.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0344": {
+    "id": "IMD-QA-0344",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   1000   260\nB   1800   540\nC   900   306\nWhat percentage of all applications was accepted? Round to two decimal places.",
+    "options": [
+      "38.86",
+      "35.87",
+      "29.89",
+      "26.9"
+    ],
+    "answer": 2,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 29.89.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0345": {
+    "id": "IMD-QA-0345",
+    "topic": "Average",
+    "q": "An average of 17 scores was recorded as 66. A score of 20 was entered instead of 36. Find the corrected mean. Round to two decimal places.",
+    "options": [
+      "60.25",
+      "66.94",
+      "53.55",
+      "46.86"
+    ],
+    "answer": 1,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 66.94.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0346": {
+    "id": "IMD-QA-0346",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹5100 are marked up 21% then discounted 5%. Find the profit in rupees.",
+    "options": [
+      "914.94",
+      "686.21",
+      "838.7",
+      "762.45"
+    ],
+    "answer": 3,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 762.45.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0347": {
+    "id": "IMD-QA-0347",
+    "topic": "Percentage",
+    "q": "After a 21% fare increase, how much in percent must travel distance fall to reduce the original expense by 5% at a uniform rate? Round to two decimal places.",
+    "options": [
+      "21.49",
+      "27.94",
+      "17.19",
+      "15.04"
+    ],
+    "answer": 0,
+    "explanation": "The new distance fraction is desired spending fraction divided by the new fare factor. Subtract from one. Result: 21.49.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0348": {
+    "id": "IMD-QA-0348",
+    "topic": "Mixtures",
+    "q": "A 220 L solution contains 21% salt by volume. How many litres of water must evaporate to reach 26%, assuming additive volumes and no salt loss? Round to two decimal places.",
+    "options": [
+      "50.77",
+      "42.31",
+      "33.85",
+      "46.54"
+    ],
+    "answer": 1,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 42.31.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0349": {
+    "id": "IMD-QA-0349",
+    "topic": "Compound interest",
+    "q": "₹5100 earns 5% in year one and 22% in year two. A withdrawal of ₹190 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "8191.69",
+      "5671.17",
+      "7561.56",
+      "6301.3"
+    ],
+    "answer": 3,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 6301.3.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0350": {
+    "id": "IMD-QA-0350",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹5100 earns ₹5610 in 22 years. How much interest in rupees will it earn in 19 months at the same rate?",
+    "options": [
+      "403.75",
+      "282.62",
+      "323",
+      "484.5"
+    ],
+    "answer": 0,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 403.75.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0351": {
+    "id": "IMD-QA-0351",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 22 and 19 days. Both work for one day. What additional time in days does B need alone? Round to two decimal places.",
+    "options": [
+      "22.28",
+      "17.14",
+      "20.57",
+      "12"
+    ],
+    "answer": 1,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 17.14.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0352": {
+    "id": "IMD-QA-0352",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 22 and 19 hours. A drain empties it in 41 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "12.21",
+      "17.64",
+      "14.93",
+      "13.57"
+    ],
+    "answer": 3,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 13.57.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0353": {
+    "id": "IMD-QA-0353",
+    "topic": "Relative speed",
+    "q": "Two trains 220 m and 190 m long approach at 54 and 144 km/h. How many seconds to pass completely? Round to two decimal places.",
+    "options": [
+      "8.2",
+      "5.96",
+      "9.69",
+      "7.45"
+    ],
+    "answer": 3,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 7.45.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0354": {
+    "id": "IMD-QA-0354",
+    "topic": "Ratio",
+    "q": "An amount of ₹5100 is shared in the ratio 22 to 19 to 6. Find the difference in rupees between the largest and smallest shares. Round to two decimal places.",
+    "options": [
+      "1736.17",
+      "1909.79",
+      "1388.94",
+      "2257.02"
+    ],
+    "answer": 0,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 1736.17.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0355": {
+    "id": "IMD-QA-0355",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 22 and 19 that exceeds 5100?",
+    "options": [
+      "5434",
+      "6412",
+      "4945",
+      "3967"
+    ],
+    "answer": 0,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 5434.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0356": {
+    "id": "IMD-QA-0356",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 240 and 551 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "79",
+      "119",
+      "95",
+      "87"
+    ],
+    "answer": 2,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 601 cm. Result: 95.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0357": {
+    "id": "IMD-QA-0357",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 22 cm and height 19 cm is melted into cones of radius 5 cm and height 6 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "183",
+      "215",
+      "231",
+      "199"
+    ],
+    "answer": 0,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 183.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0358": {
+    "id": "IMD-QA-0358",
+    "topic": "Algebra",
+    "q": "If x + y = 41 and xy = 418, calculate x³ + y³.",
+    "options": [
+      "15932",
+      "19082",
+      "17507",
+      "12782"
+    ],
+    "answer": 2,
+    "explanation": "Cube the given sum and subtract three times the product times the sum. Result: 17507.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0359": {
+    "id": "IMD-QA-0359",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 22/19. Compute 418 × (tan θ + cot θ).",
+    "options": [
+      "845",
+      "1073",
+      "921",
+      "693"
+    ],
+    "answer": 0,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 845.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0360": {
+    "id": "IMD-QA-0360",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   2200   462\nB   1900   494\nC   600   186\nWhat percentage of all applications was accepted? Round to two decimal places.",
+    "options": [
+      "24.3",
+      "19.44",
+      "29.16",
+      "21.87"
+    ],
+    "answer": 0,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 24.3.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0361": {
+    "id": "IMD-QA-0361",
+    "topic": "Average",
+    "q": "An average of 24 scores was recorded as 61. A score of 44 was entered instead of 38. Find the corrected mean.",
+    "options": [
+      "42.52",
+      "48.6",
+      "60.75",
+      "78.97"
+    ],
+    "answer": 2,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 60.75.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0362": {
+    "id": "IMD-QA-0362",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹4300 are marked up 8% then discounted 5%. Find the profit in rupees.",
+    "options": [
+      "78.26",
+      "111.8",
+      "89.44",
+      "145.34"
+    ],
+    "answer": 1,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 111.8.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0363": {
+    "id": "IMD-QA-0363",
+    "topic": "Percentage",
+    "q": "After a 8% fare increase, how much in percent must travel distance fall to reduce the original expense by 5% at a uniform rate? Round to two decimal places.",
+    "options": [
+      "15.65",
+      "12.04",
+      "9.63",
+      "8.43"
+    ],
+    "answer": 1,
+    "explanation": "The new distance fraction is desired spending fraction divided by the new fare factor. Subtract from one. Result: 12.04.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0364": {
+    "id": "IMD-QA-0364",
+    "topic": "Mixtures",
+    "q": "A 160 L solution contains 8% salt by volume. How many litres of water must evaporate to reach 13%, assuming additive volumes and no salt loss? Round to two decimal places.",
+    "options": [
+      "49.23",
+      "61.54",
+      "43.08",
+      "80"
+    ],
+    "answer": 1,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 61.54.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0365": {
+    "id": "IMD-QA-0365",
+    "topic": "Compound interest",
+    "q": "₹4300 earns 5% in year one and 16% in year two. A withdrawal of ₹120 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "6627.66",
+      "5608.02",
+      "6117.84",
+      "5098.2"
+    ],
+    "answer": 3,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 5098.2.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0366": {
+    "id": "IMD-QA-0366",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹4300 earns ₹3440 in 16 years. How much interest in rupees will it earn in 12 months at the same rate?",
+    "options": [
+      "234",
+      "158",
+      "215",
+      "272"
+    ],
+    "answer": 2,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 215.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0367": {
+    "id": "IMD-QA-0367",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 16 and 12 days. Both work for one day. What additional time in days does B need alone?",
+    "options": [
+      "13.32",
+      "10.25",
+      "8.2",
+      "9.22"
+    ],
+    "answer": 1,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 10.25.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0368": {
+    "id": "IMD-QA-0368",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 16 and 12 hours. A drain empties it in 28 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "11.8",
+      "9.08",
+      "8.17",
+      "9.99"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 9.08.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0369": {
+    "id": "IMD-QA-0369",
+    "topic": "Relative speed",
+    "q": "Two trains 160 m and 120 m long approach at 36 and 216 km/h. How many seconds to pass completely?",
+    "options": [
+      "2",
+      "4",
+      "3",
+      "6"
+    ],
+    "answer": 1,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 4.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0370": {
+    "id": "IMD-QA-0370",
+    "topic": "Ratio",
+    "q": "An amount of ₹4300 is shared in the ratio 16 to 12 to 4. Find the difference in rupees between the largest and smallest shares.",
+    "options": [
+      "1612.5",
+      "1935",
+      "2096.25",
+      "1128.75"
+    ],
+    "answer": 0,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 1612.5.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0371": {
+    "id": "IMD-QA-0371",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 16 and 12 that exceeds 4300?",
+    "options": [
+      "3156",
+      "4320",
+      "3544",
+      "4708"
+    ],
+    "answer": 1,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 4320.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0372": {
+    "id": "IMD-QA-0372",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 190 and 336 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "70",
+      "52",
+      "76",
+      "88"
+    ],
+    "answer": 0,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 386 cm. Result: 70.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0373": {
+    "id": "IMD-QA-0373",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 16 cm and height 12 cm is melted into cones of radius 5 cm and height 4 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "108",
+      "116",
+      "92",
+      "76"
+    ],
+    "answer": 2,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 92.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0374": {
+    "id": "IMD-QA-0374",
+    "topic": "Algebra",
+    "q": "If x + y = 28 and xy = 192, calculate x³ + y³.",
+    "options": [
+      "4776",
+      "5824",
+      "5300",
+      "6872"
+    ],
+    "answer": 1,
+    "explanation": "Cube the given sum and subtract three times the product times the sum. Result: 5824.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0375": {
+    "id": "IMD-QA-0375",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 16/12. Compute 192 × (tan θ + cot θ).",
+    "options": [
+      "472",
+      "400",
+      "292",
+      "328"
+    ],
+    "answer": 1,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 400.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0376": {
+    "id": "IMD-QA-0376",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   1600   128\nB   1200   156\nC   400   72\nWhat percentage of all applications was accepted? Round to two decimal places.",
+    "options": [
+      "14.46",
+      "12.23",
+      "7.78",
+      "11.12"
+    ],
+    "answer": 3,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 11.12.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0377": {
+    "id": "IMD-QA-0377",
+    "topic": "Average",
+    "q": "An average of 19 scores was recorded as 48. A score of 32 was entered instead of 24. Find the corrected mean. Round to two decimal places.",
+    "options": [
+      "42.82",
+      "33.31",
+      "61.85",
+      "47.58"
+    ],
+    "answer": 3,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 47.58.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0378": {
+    "id": "IMD-QA-0378",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹2900 are marked up 19% then discounted 7%. Find the profit in rupees.",
+    "options": [
+      "309.43",
+      "278.49",
+      "371.32",
+      "340.37"
+    ],
+    "answer": 0,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 309.43.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0379": {
+    "id": "IMD-QA-0379",
+    "topic": "Percentage",
+    "q": "After a 19% fare increase, how much in percent must travel distance fall to reduce the original expense by 7% at a uniform rate? Round to two decimal places.",
+    "options": [
+      "21.85",
+      "24.04",
+      "26.22",
+      "19.67"
+    ],
+    "answer": 0,
+    "explanation": "The new distance fraction is desired spending fraction divided by the new fare factor. Subtract from one. Result: 21.85.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0380": {
+    "id": "IMD-QA-0380",
+    "topic": "Mixtures",
+    "q": "A 190 L solution contains 19% salt by volume. How many litres of water must evaporate to reach 26%, assuming additive volumes and no salt loss? Round to two decimal places.",
+    "options": [
+      "51.15",
+      "40.92",
+      "66.5",
+      "61.38"
+    ],
+    "answer": 0,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 51.15.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0381": {
+    "id": "IMD-QA-0381",
+    "topic": "Compound interest",
+    "q": "₹2900 earns 7% in year one and 19% in year two. A withdrawal of ₹220 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "2401.54",
+      "3087.69",
+      "3430.77",
+      "2744.62"
+    ],
+    "answer": 2,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 3430.77.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0382": {
+    "id": "IMD-QA-0382",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹2900 earns ₹3857 in 19 years. How much interest in rupees will it earn in 22 months at the same rate? Round to two decimal places.",
+    "options": [
+      "372.17",
+      "446.6",
+      "297.74",
+      "334.95"
+    ],
+    "answer": 0,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 372.17.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0383": {
+    "id": "IMD-QA-0383",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 19 and 22 days. Both work for one day. What additional time in days does B need alone? Round to two decimal places.",
+    "options": [
+      "19.84",
+      "21.82",
+      "13.89",
+      "25.79"
+    ],
+    "answer": 0,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 19.84.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0384": {
+    "id": "IMD-QA-0384",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 19 and 22 hours. A drain empties it in 41 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "13.57",
+      "14.93",
+      "9.5",
+      "10.86"
+    ],
+    "answer": 0,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 13.57.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0385": {
+    "id": "IMD-QA-0385",
+    "topic": "Relative speed",
+    "q": "Two trains 190 m and 220 m long approach at 81 and 72 km/h. How many seconds to pass completely? Round to two decimal places.",
+    "options": [
+      "9.65",
+      "10.62",
+      "8.69",
+      "12.55"
+    ],
+    "answer": 0,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 9.65.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0386": {
+    "id": "IMD-QA-0386",
+    "topic": "Ratio",
+    "q": "An amount of ₹2900 is shared in the ratio 19 to 22 to 9. Find the difference in rupees between the largest and smallest shares.",
+    "options": [
+      "754",
+      "620",
+      "687",
+      "888"
+    ],
+    "answer": 0,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 754.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0387": {
+    "id": "IMD-QA-0387",
+    "topic": "Number system",
+    "q": "What is the least positive multiple of 19 and 22 that exceeds 2900?",
+    "options": [
+      "3715",
+      "2926",
+      "3452",
+      "2663"
+    ],
+    "answer": 1,
+    "explanation": "Compute the LCM, divide the threshold by it and take the next integer multiple. Result: 2926.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0388": {
+    "id": "IMD-QA-0388",
+    "topic": "Geometry",
+    "q": "A right triangle has legs 322 and 480 cm. What is the radius in cm of its inscribed circle?",
+    "options": [
+      "82",
+      "112",
+      "132",
+      "102"
+    ],
+    "answer": 1,
+    "explanation": "Use half the sum of the legs minus half the hypotenuse. The Pythagorean hypotenuse is 578 cm. Result: 112.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0389": {
+    "id": "IMD-QA-0389",
+    "topic": "Mensuration",
+    "q": "A cylinder of radius 19 cm and height 22 cm is melted into cones of radius 7 cm and height 9 cm. How many whole cones can be made without other losses?",
+    "options": [
+      "42",
+      "54",
+      "58",
+      "50"
+    ],
+    "answer": 1,
+    "explanation": "Divide cylinder volume by cone volume. The common π cancels. Round down. Result: 54.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0390": {
+    "id": "IMD-QA-0390",
+    "topic": "Trigonometry",
+    "q": "For acute θ, tan θ = 19/22. Compute 418 × (tan θ + cot θ).",
+    "options": [
+      "769",
+      "845",
+      "1073",
+      "693"
+    ],
+    "answer": 1,
+    "explanation": "Insert the ratio and its reciprocal. Multiplication by the product clears both denominators. Result: 845.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0391": {
+    "id": "IMD-QA-0391",
+    "topic": "Data interpretation",
+    "q": "A centre recorded applications and acceptances as follows.\nA   1900   361\nB   2200   572\nC   900   297\nWhat percentage of all applications was accepted?",
+    "options": [
+      "19.68",
+      "17.22",
+      "22.14",
+      "24.6"
+    ],
+    "answer": 3,
+    "explanation": "Add accepted counts first. Divide by total applications and convert to percent. Result: 24.6.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0392": {
+    "id": "IMD-QA-0392",
+    "topic": "Average",
+    "q": "An average of 23 scores was recorded as 59. A score of 38 was entered instead of 44. Find the corrected mean. Round to two decimal places.",
+    "options": [
+      "53.33",
+      "59.26",
+      "47.41",
+      "77.04"
+    ],
+    "answer": 1,
+    "explanation": "Adjust the total by correct minus recorded, then divide by the original count. Result: 59.26.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0393": {
+    "id": "IMD-QA-0393",
+    "topic": "Profit and loss",
+    "q": "Goods costing ₹2100 are marked up 19% then discounted 7%. Find the profit in rupees.",
+    "options": [
+      "291.29",
+      "224.07",
+      "246.48",
+      "156.85"
+    ],
+    "answer": 1,
+    "explanation": "Apply markup to cost and discount to marked price. Subtract the cost. Result: 224.07.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0394": {
+    "id": "IMD-QA-0394",
+    "topic": "Mixtures",
+    "q": "A 90 L solution contains 19% salt by volume. How many litres of water must evaporate to reach 26%, assuming additive volumes and no salt loss? Round to two decimal places.",
+    "options": [
+      "26.65",
+      "24.23",
+      "29.08",
+      "21.81"
+    ],
+    "answer": 1,
+    "explanation": "The salt volume stays fixed. Divide the original salt amount by the target concentration and subtract the final volume from the original. Result: 24.23.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0395": {
+    "id": "IMD-QA-0395",
+    "topic": "Compound interest",
+    "q": "₹2100 earns 7% in year one and 9% in year two. A withdrawal of ₹210 occurs after the first credit. Find the closing amount in rupees.",
+    "options": [
+      "2220.33",
+      "2664.4",
+      "2886.43",
+      "2442.36"
+    ],
+    "answer": 0,
+    "explanation": "Credit year one, subtract the withdrawal, then multiply by the second growth factor. Result: 2220.33.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0396": {
+    "id": "IMD-QA-0396",
+    "topic": "Simple interest",
+    "q": "At simple interest, a principal of ₹2100 earns ₹1323 in 9 years. How much interest in rupees will it earn in 21 months at the same rate?",
+    "options": [
+      "282.98",
+      "308.7",
+      "257.25",
+      "231.53"
+    ],
+    "answer": 2,
+    "explanation": "Find annual interest by dividing by years, then multiply by months over twelve. Result: 257.25.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0397": {
+    "id": "IMD-QA-0397",
+    "topic": "Time and work",
+    "q": "A and B alone finish a job in 9 and 21 days. Both work for one day. What additional time in days does B need alone? Round to two decimal places.",
+    "options": [
+      "22.97",
+      "21.2",
+      "17.67",
+      "14.14"
+    ],
+    "answer": 2,
+    "explanation": "Subtract one day of both rates from one job and multiply by B’s solo time. Result: 17.67.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0398": {
+    "id": "IMD-QA-0398",
+    "topic": "Pipes",
+    "q": "Inlets fill a tank in 9 and 21 hours. A drain empties it in 30 hours. Starting empty, how many hours with all three open? Round to two decimal places.",
+    "options": [
+      "6.38",
+      "7.97",
+      "8.77",
+      "7.17"
+    ],
+    "answer": 1,
+    "explanation": "Subtract the drain rate from the sum of inlet rates, then invert. Result: 7.97.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0399": {
+    "id": "IMD-QA-0399",
+    "topic": "Relative speed",
+    "q": "Two trains 90 m and 210 m long approach at 117 and 180 km/h. How many seconds to pass completely? Round to two decimal places.",
+    "options": [
+      "2.55",
+      "3.64",
+      "3.28",
+      "4.37"
+    ],
+    "answer": 1,
+    "explanation": "Divide the combined length by the sum of speeds converted to metres per second. Result: 3.64.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  },
+  "IMD-QA-0400": {
+    "id": "IMD-QA-0400",
+    "topic": "Ratio",
+    "q": "An amount of ₹2100 is shared in the ratio 9 to 21 to 13. Find the difference in rupees between the largest and smallest shares. Round to two decimal places.",
+    "options": [
+      "761.87",
+      "410.23",
+      "644.65",
+      "586.05"
+    ],
+    "answer": 3,
+    "explanation": "Multiply total value per ratio unit by the spread of the three weights. Result: 586.05.",
+    "difficulty": "Hard",
+    "auditMethod": "calculated"
+  }
+}

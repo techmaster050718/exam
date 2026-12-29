@@ -178,7 +178,42 @@
   }
 
   async function loadPaper(filePath) {
-    return await fetchJSON(filePath);
+    const paper = await fetchJSON(filePath);
+    if (!filePath.startsWith('data/imd/')) return paper;
+
+    // Reuse the source question and answer key, without importing the source exam's marks.
+    const files = new Map();
+    function shared(path) {
+      if (!files.has(path)) files.set(path, fetchJSON(path));
+      return files.get(path);
+    }
+    async function resolve(row) {
+      if (!row.origin) return { ...row, sourceType: paper.sourceType };
+      const [path, section, index, id] = row.origin;
+      const source = (await shared(path)).sections[section]?.questions[index];
+      if (!source || (source.id ?? null) !== id) throw new Error(`Source changed for ${row.id}`);
+      const { q, options, passage, passageTitle, img, imgAlt, referenceUrl } = source;
+      let { answer, explanation } = source;
+      if (row.keyfile) {
+        const entry = (await shared(row.keyfile)).answers.find(item => item.id === id);
+        answer = 'ABCD'.indexOf(entry?.correct_answer);
+        if (!entry || options[answer] !== entry.correct_option) throw new Error(`Key mismatch for ${row.id}`);
+        explanation = entry.explanation;
+      }
+      return { ...row, q, options, passage, passageTitle, img, imgAlt, referenceUrl,
+        answer, explanation, sourceType: paper.sourceType };
+    }
+    await Promise.all(paper.sections.map(async section => {
+      const bank = await shared(`data/imd/banks/${section.bank}.json`);
+      section.questions = await Promise.all(section.ids.map(id => resolve(bank[id])));
+    }));
+    return paper;
+  }
+
+  function imdCutoff(benchmark, category) {
+    const key = ({ 'General/UR': 'UR', 'OBC-NCL': 'OBC' })[category] || category;
+    const value = benchmark.cycles.find(cycle => cycle.year === 2022).cutoffs[key];
+    return value == null ? 'No combined figure' : `${key} ${value} / 200`;
   }
 
   async function fetchJSON(url) {
@@ -1267,7 +1302,7 @@
     loadStore, saveStore, getPaperState, savePaperState, clearPaperState,
     resetAll,
     // Data
-    loadPapersList, loadPaper, loadSubjects, loadSite, loadAnswerKey, mergeAnswerKey, fetchJSON, applyBranding, normaliseSubjects, subjectIdFor, flattenQuestions, filterQuestionSections, getPracticeStateKey, renderOirVisual, getQuestionSearchText, questionVisibilityKey, filterGeneralQuestionPool,
+    loadPapersList, loadPaper, imdCutoff, loadSubjects, loadSite, loadAnswerKey, mergeAnswerKey, fetchJSON, applyBranding, normaliseSubjects, subjectIdFor, flattenQuestions, filterQuestionSections, getPracticeStateKey, renderOirVisual, getQuestionSearchText, questionVisibilityKey, filterGeneralQuestionPool,
     // Scoring
     computeScore, computeSectionStats, isAnswerCorrect,
     // Time
