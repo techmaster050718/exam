@@ -52,7 +52,7 @@
 
     try {
       const papers = await App.loadPapersList();
-      paperMeta = papers.find((p) => p.id === paperId);
+      paperMeta = App.getPaperState(paperId)?.grammar || papers.find((p) => p.id === paperId);
       if (!paperMeta) throw new Error(`Paper "${paperId}" not found in papers.json`);
 
       paperData = await App.loadPaper(paperMeta.file);
@@ -338,6 +338,7 @@
   }
 
   function startTimer() {
+    if (paperMeta.groups && !paperMeta.durationMin) return updateTimerDisplayText('Untimed practice');
     if ((paperMeta.id === 'ssb-oir-practice-100' || paperMeta.id === 'cgcat-topic-bank') && !timedMode) {
       updateTimerDisplayText('Untimed practice');
       return;
@@ -404,6 +405,7 @@
   }
 
   function isTimedMathQuestion(question) {
+    if (paperMeta.groups) return false;
     if (paperMeta.id === 'ssb-oir-practice-100' && !timedMode) return false;
     if (paperMeta.sscCpo || paperMeta.imd) return false;
     if (paperMeta.subject === 'geometry') return true;
@@ -651,7 +653,7 @@
       : q.topic
         ? `Topic: ${q.topic}${q.subtopic ? ` · Subtopic: ${q.subtopic}` : ''}`
         : q.sectionName;
-    App.qs('#q-section').textContent = sectorText;
+    App.qs('#q-section').textContent = state.grammar ? q.topic + ' · ' + q.difficulty : sectorText;
 
     // Question text (safe render)
     App.qs('.cgcat-passage')?.remove();
@@ -660,6 +662,11 @@
         App.el('h3', {}, q.passageTitle || 'Reading Passage'),
         App.renderBilingualText(q.passage)
       );
+      if (state.grammar && q.blank) {
+        const marker = '(' + q.blank + ') ___';
+        const [before, after] = q.passage.split(marker);
+        passageBlock.lastElementChild.replaceChildren(before, App.el('mark', {}, marker), after);
+      }
       App.qs('#q-text').insertAdjacentElement('beforebegin', passageBlock);
     }
     App.qs('#q-text').replaceChildren(paperMeta.imd && q.language
@@ -1042,13 +1049,13 @@
     // Calculate time taken
     const startedAt    = new Date(state.startedAt).getTime();
     const elapsedSec = Math.round((Date.now() - startedAt) / 1000);
-    const timeTakenSec = (paperMeta.sscCpo || paperMeta.imd) ? Math.min(elapsedSec, paperMeta.durationMin * 60) : elapsedSec;
+    const timeTakenSec = (paperMeta.sscCpo || paperMeta.imd || (paperMeta.groups && paperMeta.durationMin)) ? Math.min(elapsedSec, paperMeta.durationMin * 60) : elapsedSec;
 
     // Score
     const scoreResult  = App.computeScore(questions, state.answers, paperMeta);
     const sectionStats = App.computeSectionStats(questions, state.answers, paperMeta);
     const topicTotals = {};
-    if (paperMeta.sscCpo || paperMeta.imd) {
+    if (paperMeta.groups || paperMeta.sscCpo || paperMeta.imd) {
       for (const question of questions) {
         const answer = state.answers[question.globalIndex];
         if (answer == null || answer === '') continue;
@@ -1079,6 +1086,7 @@
     // Save final state
     const finalState = {
       ...state,
+      ...(paperMeta.groups ? {topicTotals} : {}),
       status:      'submitted',
       submittedAt: new Date().toISOString(),
       timeTakenSec,

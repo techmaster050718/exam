@@ -144,7 +144,8 @@
 
     Object.entries(store).forEach(([key, state]) => {
       if (!state || typeof state !== 'object') return;
-      const paperMeta = paperMap.get(key) || paperMap.get(key.split('::')[0]) || {
+      if (state.grammar && state.status !== 'submitted') return;
+      const paperMeta = state.grammar || paperMap.get(key) || paperMap.get(key.split('::')[0]) || {
         id: key,
         title: key,
         subject: 'General',
@@ -215,7 +216,7 @@
       }
 
       (state.sectionStats || []).forEach((section) => {
-        const name = (paperMeta.sscCpo || paperMeta.imd) ? paperMeta.paperSubject + ' / ' + section.name : section.name || 'General';
+        const name = (state.grammar || paperMeta.sscCpo || paperMeta.imd) ? paperMeta.paperSubject + ' / ' + section.name : section.name || 'General';
         const current = subjectStats.get(name) || { total: 0, correct: 0, wrong: 0, unattempted: 0, marks: 0, maxMarks: 0 };
         current.total += toNumber(section.total);
         current.correct += toNumber(section.correct);
@@ -240,7 +241,7 @@
       unattempted += toNumber(state.unattempted);
       penalty += toNumber(state.penalty);
       timeTaken += toNumber(state.timeTakenSec);
-      questionsAttempted += toNumber(state.correct) + toNumber(state.wrong) + ((paperMeta.sscCpo || paperMeta.imd) ? 0 : toNumber(state.unattempted));
+      questionsAttempted += toNumber(state.correct) + toNumber(state.wrong) + ((state.grammar || paperMeta.sscCpo || paperMeta.imd) ? 0 : toNumber(state.unattempted));
       marksGained += toNumber(state.score);
       maximumMarks += toNumber(state.totalMark);
     });
@@ -251,7 +252,7 @@
       current.completed += 1;
       current.percentages.push(attempt.percentage);
       current.accuracies.push(attempt.accuracy);
-      current.attempted += (attempt.correct == null ? 0 : toNumber(attempt.correct) + toNumber(attempt.wrong) + (/^(ssc-cpo-|imd-)/.test(attempt.paperId) ? 0 : toNumber(attempt.unattempted)));
+      current.attempted += (attempt.correct == null ? 0 : toNumber(attempt.correct) + toNumber(attempt.wrong) + (/^(ssc-cpo-|imd-|egm-)/.test(attempt.paperId) ? 0 : toNumber(attempt.unattempted)));
       current.time += attempt.timeTakenSec;
       examStats.set(attempt.exam, current);
     });
@@ -453,7 +454,7 @@
     addSectionTitle(doc, 'V. SUBJECT-WISE PERFORMANCE', doc.lastAutoTable ? doc.lastAutoTable.finalY + 12 : 100);
     const subjectRows = [...report.subjectStats.entries()].map(([subject, value]) => {
       const attempted = value.correct + value.wrong;
-      return [subject, /^(SSC CPO|IMD )/.test(subject) ? attempted : attempted + value.unattempted, value.correct, value.wrong, `${attempted ? Math.round(value.correct / attempted * 1000) / 10 : 0}%`, `${value.marks.toFixed(2)}/${value.maxMarks.toFixed(2)}`];
+      return [subject, /^(SSC CPO|IMD |English Grammar Mastery)/.test(subject) ? attempted : attempted + value.unattempted, value.correct, value.wrong, `${attempted ? Math.round(value.correct / attempted * 1000) / 10 : 0}%`, `${value.marks.toFixed(2)}/${value.maxMarks.toFixed(2)}`];
     });
     addTable(doc,
       ['Subject', 'Attempted', 'Correct', 'Incorrect', 'Accuracy', 'Marks'],
@@ -481,9 +482,10 @@
       { 0: { cellWidth: 31 }, 1: { cellWidth: 30 }, 2: { cellWidth: 46 }, 3: { cellWidth: 18 }, 4: { cellWidth: 18 }, 5: { cellWidth: 20 }, 6: { cellWidth: 20 }, 7: { cellWidth: 17 } }
     );
 
-    const attemptedExamNames = new Set(report.history.map((attempt) => attempt.exam.toLowerCase()));
-    const attemptedPaperSubjects = new Set(report.history.map((attempt) => String(attempt.paperSubject || '').toLowerCase()).filter(Boolean));
-    const attemptedPaperIds = new Set(report.history.map((attempt) => String(attempt.paperId || '').toLowerCase()).filter(Boolean));
+    const examHistory = report.history.filter(attempt => !attempt.paperId?.startsWith('egm-'));
+    const attemptedExamNames = new Set(examHistory.map((attempt) => attempt.exam.toLowerCase()));
+    const attemptedPaperSubjects = new Set(examHistory.map((attempt) => String(attempt.paperSubject || '').toLowerCase()).filter(Boolean));
+    const attemptedPaperIds = new Set(examHistory.map((attempt) => String(attempt.paperId || '').toLowerCase()).filter(Boolean));
     const savedCategory = (() => {
       try { return localStorage.getItem('lakshya_benchmark_category') || 'General/UR'; }
       catch { return 'General/UR'; }
@@ -661,7 +663,7 @@
     addSectionTitle(doc, 'Subject-Wise Performance', 42);
     const subjectRows = (state.sectionStats || []).map((section) => [
       section.name || 'General',
-      (paperMeta?.sscCpo || paperMeta?.imd) ? toNumber(section.correct) + toNumber(section.wrong) : toNumber(section.total),
+      (state.grammar || paperMeta?.sscCpo || paperMeta?.imd) ? toNumber(section.correct) + toNumber(section.wrong) : toNumber(section.total),
       toNumber(section.correct),
       toNumber(section.wrong),
       `${toNumber(section.correct) + toNumber(section.wrong) ? Math.round(toNumber(section.correct) / (toNumber(section.correct) + toNumber(section.wrong)) * 1000) / 10 : 0}%`,

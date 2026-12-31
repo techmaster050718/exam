@@ -34,7 +34,7 @@
 
     try {
       const [papers, subjects] = await Promise.all([App.loadPapersList(), App.loadSubjects()]);
-      paperMeta = papers.find((p) => p.id === paperId);
+      paperMeta = App.getPaperState(paperId)?.grammar || papers.find((p) => p.id === paperId);
       if (!paperMeta) throw new Error(`Paper "${paperId}" not found`);
 
       if (paperMeta.id === 'ssb-oir-practice-100') {
@@ -157,7 +157,32 @@
     root.innerHTML = '';
 
     root.appendChild(buildScoreHero());
-    root.appendChild(buildCutoffAnalysis());
+    if (!paperMeta.groups) root.appendChild(buildCutoffAnalysis());
+    else {
+      const summary = App.el('section', {className:'section-box glass'}, App.el('h2', {}, 'Grammar review'));
+      const grammarTests = Object.values(App.loadStore()).filter(s => s?.grammar && s.status === 'submitted');
+      const prior = grammarTests.filter(s => s.grammar.title === paperMeta.title &&
+        s.submittedAt < state.submittedAt).sort((a,b) => b.submittedAt.localeCompare(a.submittedAt))[0];
+      if (prior) summary.append(App.el('p', {}, 'Accuracy change since last set · ' +
+        (state.accuracy - prior.accuracy).toFixed(1) + ' percentage points'));
+      for (const [topic, t] of Object.entries(state.topicTotals)) {
+        summary.append(App.el('p', {}, topic + ' · ' + t.correct + '/' + (t.correct+t.wrong) +
+          (t.wrong ? ' · Revise' : '')));
+      }
+      const missed = new Set();
+      for (const previous of grammarTests.filter(s => s.submittedAt < state.submittedAt)) {
+        const ids = previous.grammar.groups.flatMap(group => group.ids);
+        for (const [index,answer] of Object.entries(previous.answers)) {
+          const question = questions.find(q => q.id === ids[index]);
+          if (question && answer != null && answer !== '' && !App.isAnswerCorrect(question,answer)) missed.add(question.id);
+        }
+      }
+      const repeated = questions.filter(q => missed.has(q.id) && state.answers[q.globalIndex] != null &&
+        !App.isAnswerCorrect(q, state.answers[q.globalIndex]));
+      summary.append(App.el('p', {}, 'Repeated mistakes in scored tests · ' + repeated.length));
+      summary.append(App.el('a', {href:'grammar.html#mistakes'}, 'Review repeated mistakes →'));
+      root.append(summary);
+    }
     if (paperMeta.imd) {
       const summary = App.el('section', { className: 'section-box glass' }, App.el('h2', {}, 'IMD analysis'));
       if (state.sectionStats.length > 1) {
@@ -206,6 +231,7 @@
     const positiveMarks = Math.round((state.correct * (paperMeta.correctMark ?? 1)) * 100) / 100;
     const stats = [
       { cls: 'stat-correct',  val: questions.length,                    lbl: 'Total Questions' },
+      ...(state.grammar ? [{cls: 'stat-correct', val: state.correct + state.wrong, lbl: 'Attempted'}] : []),
       { cls: 'stat-correct',  val: positiveMarks,                       lbl: 'Positive Marks' },
       { cls: 'stat-correct',  val: state.correct,                    lbl: 'Correct' },
       { cls: 'stat-wrong',    val: state.wrong,                      lbl: 'Wrong' },
@@ -713,6 +739,10 @@
     }, '📊 View Detailed Overview');
     wrap.appendChild(overviewBtn);
 
+    if (paperMeta.groups) {
+      wrap.append(App.el('a',{href:'grammar.html',className:'btn btn-primary'},'Continue Grammar Practice'));
+      return wrap;
+    }
     const homeBtn = App.el('a', { href: 'index.html', className: 'btn btn-secondary btn-lg' }, '⌂ Home');
     wrap.appendChild(homeBtn);
     wrap.appendChild(App.el('a', { href: paperMeta.imd ? 'imd.html#performance' : paperMeta.sscCpo ? 'ssc-cpo.html' : `subject.html?subject=${encodeURIComponent(subjectId)}`, className: 'btn btn-secondary btn-lg' }, '← Back to Subject'));

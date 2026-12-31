@@ -103,9 +103,9 @@
       }
 
       const paperId = key.split('::')[0];
-      const paper = papers.find((item) => item.id === paperId);
+      const paper = state.grammar || papers.find((item) => item.id === paperId);
       if (!paper?.file) continue;
-      if (paper.sscCpo || paper.imd) {
+      if (state.grammar || paper.sscCpo || paper.imd) {
         for (const [topic, totals] of Object.entries(state.topicTotals || {})) {
           const subject = paper.paperSubject;
           const id = subject + '::' + topic;

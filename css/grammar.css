@@ -1,0 +1,91 @@
+#grammar {
+  padding-block: 2rem 5rem;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+#grammar :is(h1, h2, h3) {
+  line-height: 1.25;
+  margin-block: 0.45rem;
+}
+#grammar h1 {
+  font-size: clamp(1.55rem, 4vw, 2.6rem);
+}
+#grammar .grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1rem;
+  margin-block: 1rem;
+}
+#grammar .section-box {
+  margin: 0 0 1rem;
+  min-width: 0;
+}
+#grammar .grid .section-box {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 0.5rem;
+}
+#grammar .grid button {
+  margin-top: auto;
+}
+#grammar .btn {
+  white-space: normal;
+  height: auto;
+  max-width: 100%;
+  margin: 0.4rem 0.45rem 0.4rem 0;
+}
+#grammar label {
+  display: inline-block;
+  margin: 0.45rem;
+  max-width: 95%;
+}
+#grammar :is(input, select) {
+  padding: 0.55rem;
+  border-radius: 0.5rem;
+  max-width: 100%;
+  border: 1px solid #8888;
+  color: inherit;
+  background: transparent;
+}
+#grammar .answers {
+  display: grid;
+}
+#grammar .answers button {
+  justify-content: start;
+  text-align: left;
+}
+#grammar summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+#grammar p {
+  margin-block: 0.6rem;
+}
+#grammar mark {
+  background: #ffdb82;
+  color: #422100;
+}
+#grammar table {
+  width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin-bottom: 1rem;
+}
+#grammar :is(td, th) {
+  white-space: normal;
+  text-align: left;
+  border-bottom: 1px solid #8885;
+  padding: 0.35rem;
+}
+#grammar td .btn {
+  font-size: inherit;
+  padding: 0.35rem;
+  margin: 0;
+}
+@media (max-width: 500px) {
+  #grammar table {
+    font-size: 0.82rem;
+  }
+}

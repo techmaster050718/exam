@@ -125,6 +125,7 @@
   }
 
   function resetAll() {
+    localStorage.removeItem('grammar-learning');
     localStorage.removeItem(STORAGE_KEY);
     localStorage.removeItem(THEME_KEY);
     localStorage.removeItem(LANGUAGE_MODE_KEY);
@@ -178,6 +179,14 @@
   }
 
   async function loadPaper(filePath) {
+    if (filePath.startsWith('grammar:')) {
+      document.body.classList.add('grammar-session');
+      document.querySelector('.language-mode-control')?.remove();
+      const meta = getPaperState(filePath.slice(8))?.grammar;
+      const bank = new Map((await fetchJSON('data/grammar.json')).map(q => [q.id, q]));
+      const sections = meta.groups.map(({name, ids}) => ({name, questions: ids.map(id => bank.get(id))}));
+      return { ...meta, sections };
+    }
     const paper = await fetchJSON(filePath);
     if (!filePath.startsWith('data/imd/')) return paper;
 
@@ -859,6 +868,9 @@
   }
 
   function renderBilingualText(raw) {
+    if (document.body.classList.contains('grammar-session') && typeof raw === 'string') {
+      return el('span', {className:'grammar-content'}, raw);
+    }
     const wrapper = el('span', { className: 'bilingual-text' });
     if (typeof raw === 'string') {
       const source = el('span', { className: 'bilingual-line' },
