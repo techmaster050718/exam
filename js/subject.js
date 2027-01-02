@@ -26,12 +26,15 @@
       await render(subject, subjectPapers);
       if (subject.id === 'geography') root.prepend(App.el('p', {}, App.el('a', { className: 'btn btn-outline', href: 'geography.html' }, '🌍 Geography Command Center')));
       if (subject.id === 'general-awareness') {
-        const caBar = App.el('div', { className: 'section-box glass', style: 'margin-bottom:1.25rem; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;' },
+        const caBar = App.el('div', {
+          className: 'section-box glass',
+          style: { marginBottom: '1.25rem', display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: '12px' }
+        },
           App.el('div', {},
-            App.el('strong', { style: 'display:block; font-size:1.05rem;' }, '📰 Current Affairs 2026 Practice Hub (528 MCQs + 30 Verified)'),
-            App.el('span', { className: 'text-muted', style: 'font-size:0.9rem;' }, 'Instant Practice · Topic-Wise (22) · Month-Wise · Year-Wise · Mixed Challenges (10/25/50/100) · Custom Test · Weak Topics & Mistake Notebook')
+            App.el('strong', { style: { display: 'block', fontSize: '1.05rem' } }, '📰 Current Affairs 2026 Practice Hub (528 MCQs + 30 Verified)'),
+            App.el('span', { className: 'text-muted', style: { fontSize: '0.9rem' } }, 'Instant Practice · Topic-Wise (22) · Month-Wise · Year-Wise · Mixed Challenges (10/25/50/100) · Custom Test · Weak Topics & Mistake Notebook')
           ),
-          App.el('div', { style: 'display:flex; gap:8px; flex-wrap:wrap;' },
+          App.el('div', { style: { display: 'flex', gap: '8px', flexWrap: 'wrap' } },
             App.el('a', { className: 'btn btn-primary', href: 'current-affairs.html' }, 'Open Practice Hub →'),
             App.el('a', { className: 'btn btn-outline', href: 'revision.html?module=current-affairs-2026-master-revision' }, '📖 Revision Notes')
           )
