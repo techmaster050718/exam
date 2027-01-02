@@ -1,0 +1,160 @@
+{
+  "status": "COMPLETED",
+  "updatedAt": "2027-01-02T11:30:00+05:30",
+  "pdfPagesProcessed": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "totalPdfPages": 20,
+  "answerKeyPage": 20,
+  "totalQuestionsFoundInPdf": 528,
+  "questionsExtracted": 528,
+  "primarySourceVerified": 49,
+  "secondaryVerified": 5,
+  "pdfKeyMappedPendingDeepVerification": 474,
+  "incorrectAnswerKeysCorrected": 0,
+  "wordingAndOcrCorrections": 12,
+  "correctionDetails": [
+    {
+      "qnum": 65,
+      "issue": "Question asked 'Which edition' while options describe exercise type",
+      "fix": "Reworded to 'What type of exercise is Khaan Quest...'"
+    },
+    {
+      "qnum": 219,
+      "issue": "Grammar 'In which state are... respectively'",
+      "fix": "Changed to 'In which states are...'"
+    },
+    {
+      "qnum": 267,
+      "issue": "Missing closing parenthesis in option (d)",
+      "fix": "Closed parenthesis '(Rs 45,000 crore)'"
+    },
+    {
+      "qnum": 292,
+      "issue": "Asked 'What percentage' while options are Rs lakh crore",
+      "fix": "Reworded to 'How much of India's fiscal borrowing plan...'"
+    },
+    {
+      "qnum": 333,
+      "issue": "Asked 'How many deep-sea fish species/depths' while options are depth zones",
+      "fix": "Reworded to 'Which deep-sea depth zone was mapped...'"
+    },
+    {
+      "qnum": 352,
+      "issue": "Wording 'Which state/country'",
+      "fix": "Cleaned to 'Which country'"
+    },
+    {
+      "qnum": 386,
+      "issue": "Asked 'Which country hosted' while options are Indian states",
+      "fix": "Reworded to 'Which Indian state enforced...'"
+    },
+    {
+      "qnum": 485,
+      "issue": "OCR dropped diacritics in 'Yáng Shu■ng-z■'",
+      "fix": "Restored 'Yáng Shuāng-zǐ' from PDF page 17"
+    },
+    {
+      "qnum": 498,
+      "issue": "OCR dropped diacritics in 'Iga ■wi■tek'",
+      "fix": "Restored 'Iga Świątek' from PDF page 17"
+    },
+    {
+      "qnum": 499,
+      "issue": "OCR dropped diacritics in player names",
+      "fix": "Restored 'Iga Świątek' and 'Maja Chwalińska' from PDF page 18"
+    },
+    {
+      "qnum": 508,
+      "issue": "OCR dropped diacritics in 'Sa■sk■ra'",
+      "fix": "Restored 'Saṁskāra' from PDF page 18"
+    },
+    {
+      "qnum": 512,
+      "issue": "OCR dropped diacritic in 'Csaba K■rösi'",
+      "fix": "Restored 'Csaba Kőrösi' from PDF page 18"
+    }
+  ],
+  "existingQuestionsScanned": 29857,
+  "exactDuplicatesInExistingDb": [],
+  "semanticDuplicatesInExistingDb": [
+    {
+      "qnum": 503,
+      "similarity": 0.833,
+      "existing_file": "latest-cgcat-advanced-550.json",
+      "existing_id": "latest-cgcat-advanced-550-q-452",
+      "pdf_q": "Who served as the 26th Director General of the Indian Coast Guard in 2026?",
+      "existing_q": "Who is the 26th Director General of the Indian Coast Guard?"
+    },
+    {
+      "qnum": 511,
+      "similarity": 0.8,
+      "existing_file": "latest-cgcat-advanced-550.json",
+      "existing_id": "latest-cgcat-advanced-550-q-471",
+      "pdf_q": "India hosted the 18th BRICS Summit in September 2026 at Bharat Mandapam, New Delhi under which theme",
+      "existing_q": "Which country hosted the 18th BRICS Summit in September 2026 at Bharat Mandapam, New Delhi?"
+    }
+  ],
+  "internalDuplicatesInPdf": [],
+  "canonicalQuestionsReused": {
+    "39": "ca-2026-029",
+    "298": "ca-2026-018",
+    "329": "ca-2026-027",
+    "467": "ca-2026-028",
+    "500": "ca-2026-001",
+    "503": "latest-cgcat-advanced-550-q-452"
+  },
+  "newUniqueQuestionsAdded": 522,
+  "monthDatedQuestions": 142,
+  "undatedMonthQuestions": 386,
+  "categoryDistribution": {
+    "National Current Affairs": 37,
+    "International Current Affairs": 8,
+    "Defence and Military Exercises": 43,
+    "Indian Army, Navy, Air Force and Coast Guard": 25,
+    "Defence Technology": 12,
+    "DRDO": 9,
+    "International Relations": 32,
+    "Polity and Governance": 53,
+    "Government Schemes": 50,
+    "Economy and Banking": 64,
+    "Science and Technology": 33,
+    "ISRO and Space": 10,
+    "Environment and Climate": 59,
+    "Sports": 15,
+    "Awards and Honours": 19,
+    "Important Appointments": 10,
+    "Reports and Indices": 14,
+    "Summits and Conferences": 17,
+    "Important Days and Themes": 4,
+    "Books and Authors": 5,
+    "Uttar Pradesh Current Affairs": 6,
+    "Miscellaneous Current Affairs": 3
+  },
+  "revisionIndexUpdated": true,
+  "outputFiles": [
+    "data/current-affairs-2026-pdf-master.json",
+    "data/revision/general-awareness/current-affairs-2026-master-revision.md",
+    "data/papers.json",
+    "data/revision/revision-index.json"
+  ]
+}

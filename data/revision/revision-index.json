@@ -173,14 +173,34 @@
       "file": "data/revision/defence/ssc-cpo-si-revision.md",
       "category": "defence-gk-exam",
       "subCategory": "Defence",
-      "exams": ["SSC CPO","Delhi Police SI","CAPF SI"],
+      "exams": [
+        "SSC CPO",
+        "Delhi Police SI",
+        "CAPF SI"
+      ],
       "depth": "Overview",
       "estimatedTime": "11 min",
       "estimatedReadMin": 11,
       "lineCount": 159,
       "wordCount": 1533,
       "subtopicsCount": 15,
-      "subtopics": ["Examination Overview", "Paper-I Subject Coverage", "Paper-II Weights", "Mathematics Formula Bank", "English Trap Table", "Reasoning Shortcuts", "Visual reasoning", "General Awareness Tables", "Quick factual checks", "Worked examples", "Recruitment awareness outside the CBT syllabus", "Current affairs practice", "Historical selection data", "Official Sources", "Smart Revision"]
+      "subtopics": [
+        "Examination Overview",
+        "Paper-I Subject Coverage",
+        "Paper-II Weights",
+        "Mathematics Formula Bank",
+        "English Trap Table",
+        "Reasoning Shortcuts",
+        "Visual reasoning",
+        "General Awareness Tables",
+        "Quick factual checks",
+        "Worked examples",
+        "Recruitment awareness outside the CBT syllabus",
+        "Current affairs practice",
+        "Historical selection data",
+        "Official Sources",
+        "Smart Revision"
+      ]
     },
     {
       "id": "military-mottos-war-cries-revision",
@@ -188,13 +208,26 @@
       "file": "data/revision/defence/military-mottos-war-cries-revision.md",
       "category": "defence-gk-exam",
       "subCategory": "Defence",
-      "exams": ["CDS","AFCAT","CAPF","NDA","SSB"],
+      "exams": [
+        "CDS",
+        "AFCAT",
+        "CAPF",
+        "NDA",
+        "SSB"
+      ],
       "depth": "Deep",
       "estimatedTime": "10 min",
       "lineCount": 100,
       "wordCount": 900,
       "subtopicsCount": 6,
-      "subtopics": ["Armed Forces","CAPFs","Indian Army Regiments","Special Forces","Army Corps","Frequently Confused Facts"]
+      "subtopics": [
+        "Armed Forces",
+        "CAPFs",
+        "Indian Army Regiments",
+        "Special Forces",
+        "Army Corps",
+        "Frequently Confused Facts"
+      ]
     },
     {
       "id": "upsc-cse-foundations-revision",
@@ -205,7 +238,16 @@
       "wordCount": 700,
       "estimatedReadMin": 6,
       "subtopicsCount": 8,
-      "subtopics": ["Indian Polity","Indian Economy","Geography","Environment","Science and Technology","International Relations","Ethics","Prelims Revision Takeaway"]
+      "subtopics": [
+        "Indian Polity",
+        "Indian Economy",
+        "Geography",
+        "Environment",
+        "Science and Technology",
+        "International Relations",
+        "Ethics",
+        "Prelims Revision Takeaway"
+      ]
     },
     {
       "id": "ai-ml-revision",
@@ -1715,7 +1757,14 @@
       "wordCount": 700,
       "estimatedReadMin": 5,
       "subtopicsCount": 6,
-      "subtopics": ["Java Fundamentals","Object Model","Collections","Exceptions","Streams and Concurrency","Short Revision"]
+      "subtopics": [
+        "Java Fundamentals",
+        "Object Model",
+        "Collections",
+        "Exceptions",
+        "Streams and Concurrency",
+        "Short Revision"
+      ]
     },
     {
       "id": "oop-revision",
@@ -1726,7 +1775,15 @@
       "wordCount": 600,
       "estimatedReadMin": 5,
       "subtopicsCount": 7,
-      "subtopics": ["Core Pillars","Relationships","SOLID","Polymorphism","Design Patterns","Quality","Short Revision"]
+      "subtopics": [
+        "Core Pillars",
+        "Relationships",
+        "SOLID",
+        "Polymorphism",
+        "Design Patterns",
+        "Quality",
+        "Short Revision"
+      ]
     },
     {
       "id": "sre-revision",
@@ -1749,6 +1806,39 @@
         "SLO",
         "SLA"
       ]
+    },
+    {
+      "id": "current-affairs-2026-master-revision",
+      "title": "Current Affairs 2026 — Master Revision (528 Facts)",
+      "file": "data/revision/general-awareness/current-affairs-2026-master-revision.md",
+      "category": "Current Affairs",
+      "tags": [
+        "Current Affairs",
+        "2026",
+        "Defence",
+        "Polity",
+        "Economy",
+        "Environment",
+        "Awards",
+        "Sports",
+        "Summits",
+        "ISRO",
+        "DRDO",
+        "UP GK"
+      ],
+      "exams": [
+        "CDS",
+        "AFCAT",
+        "CAPF",
+        "SSB",
+        "UP SI",
+        "IBPS",
+        "SBI SO",
+        "General Government Exams"
+      ],
+      "depth": "Deep",
+      "estimatedTime": "Deep Revision",
+      "description": "Searchable, category-wise factual revision tables distilled from the 528-question Current Affairs 2026 Master MCQ Bank."
     }
   ]
 }

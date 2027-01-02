@@ -312,6 +312,24 @@
     "verificationStatus": "PRIMARY_SOURCE_VERIFIED"
   },
   {
+    "id": "current-affairs-2026-pdf-master",
+    "subject": "general-awareness",
+    "title": "CURRENT AFFAIRS 2026 — Master MCQ Bank (528 Qs)",
+    "subtitle": "All 528 MCQs extracted from PDF (22 categories) · Instant, Topic, Month, Year, Mixed & Custom practice via Current Affairs Hub",
+    "file": "data/current-affairs-2026-pdf-master.json",
+    "questionCount": 528,
+    "durationMin": 300,
+    "correctMark": 1,
+    "negativeMark": 0.3333,
+    "exam": "CDS / AFCAT / CGCAT / CAPF AC / UPSC CSE / SSC CPO / Banking",
+    "paperType": "PRACTICE",
+    "contentMode": "INTERNAL",
+    "sourceLabel": "PDF_EXTRACTED_MIXED_VERIFICATION",
+    "realPyqCount": 0,
+    "source": "Current Affairs 2026 Master MCQ PDF (20 pages, Q1–Q528); key highlights verified against PIB, NobelPrize.org, PadmaAwards.gov.in, UNESCO, FIFA, PRS India, UN, UNFCCC, G20, ISRO, ICG & Ramsar.",
+    "verificationStatus": "PDF_EXTRACTED_MIXED_VERIFICATION"
+  },
+  {
     "id": "geometry-cds-capf-180",
     "subject": "geometry",
     "title": "GEOMETRY — CDS + CAPF 220-Question Bank",

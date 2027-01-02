@@ -1,0 +1,230 @@
+.ca-hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.ca-hero h1 {
+  font-size: clamp(1.45rem, 2.8vw, 2.1rem);
+  margin: 0.25rem 0 0.35rem;
+}
+
+.ca-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.ca-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--border, rgba(128, 128, 128, 0.25));
+  background: var(--surface-alt, rgba(128, 128, 128, 0.08));
+}
+
+.ca-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.25rem;
+}
+
+.ca-tab {
+  cursor: pointer;
+  padding: 0.55rem 0.95rem;
+  border-radius: 10px;
+  border: 1px solid var(--border, rgba(128, 128, 128, 0.28));
+  background: var(--surface, transparent);
+  color: inherit;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: transform 0.12s ease, background 0.12s ease;
+}
+
+.ca-tab.active {
+  background: var(--primary, #1f6f4a);
+  color: #fff;
+  border-color: transparent;
+}
+
+.ca-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 0.85rem;
+}
+
+.ca-card {
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid var(--border, rgba(128, 128, 128, 0.22));
+  background: var(--surface, rgba(255, 255, 255, 0.04));
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+}
+
+.ca-card h3 {
+  font-size: 1rem;
+  margin: 0;
+}
+
+.ca-card p {
+  font-size: 0.85rem;
+  margin: 0;
+  opacity: 0.85;
+}
+
+.ca-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.ca-field label {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+}
+
+.ca-field select,
+.ca-field input {
+  width: 100%;
+  padding: 0.5rem 0.65rem;
+  border-radius: 8px;
+  border: 1px solid var(--border, rgba(128, 128, 128, 0.35));
+  background: var(--bg, #fff);
+  color: inherit;
+  font-size: 0.9rem;
+}
+
+.ca-runner {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.ca-runner-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--border, rgba(128, 128, 128, 0.22));
+}
+
+.ca-question-box {
+  font-size: 1.05rem;
+  line-height: 1.55;
+  margin: 0.9rem 0 1.1rem;
+}
+
+.ca-options {
+  display: grid;
+  gap: 0.6rem;
+}
+
+.ca-option {
+  text-align: left;
+  cursor: pointer;
+  padding: 0.75rem 0.95rem;
+  border-radius: 10px;
+  border: 1px solid var(--border, rgba(128, 128, 128, 0.3));
+  background: var(--surface, transparent);
+  color: inherit;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.ca-option.selected {
+  border-color: var(--primary, #1f6f4a);
+  background: rgba(31, 111, 74, 0.12);
+}
+
+.ca-option.correct {
+  border-color: #16a34a;
+  background: rgba(22, 163, 74, 0.16);
+}
+
+.ca-option.wrong {
+  border-color: #dc2626;
+  background: rgba(220, 38, 38, 0.14);
+}
+
+.ca-explanation {
+  margin-top: 1rem;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  border-left: 4px solid var(--primary, #1f6f4a);
+  background: rgba(31, 111, 74, 0.08);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.ca-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.ca-timer {
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  padding: 0.3rem 0.65rem;
+  border-radius: 8px;
+  background: rgba(217, 119, 6, 0.14);
+  color: #b45309;
+}
+
+.ca-result-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.ca-stat {
+  padding: 0.75rem;
+  border-radius: 10px;
+  text-align: center;
+  border: 1px solid var(--border, rgba(128, 128, 128, 0.22));
+}
+
+.ca-stat strong {
+  display: block;
+  font-size: 1.25rem;
+}
+
+.ca-mistake-item {
+  padding: 0.9rem;
+  border-radius: 10px;
+  border: 1px solid var(--border, rgba(128, 128, 128, 0.22));
+  margin-bottom: 0.75rem;
+}
+
+@media (max-width: 640px) {
+  .ca-runner-bar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .ca-actions {
+    flex-direction: column;
+  }
+  .ca-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
